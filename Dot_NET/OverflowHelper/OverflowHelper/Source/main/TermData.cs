@@ -11928,22 +11928,34 @@ namespace OverflowHelper.core
 
             correctionAdd("eventuallity", "eventuality");
 
-            correctionAdd("Even Parity", "even parity");
+            correctionAdd("complexe", "complex");
+            correctionAdd("complext", "complex");
+            correctionAdd("complez", "complex");
 
-            correctionAdd("parody", "parity");
-            correctionAdd("prity", "parity");
+            correctionAdd("complexicity", "complexity");
+            correctionAdd("complexitiy", "complexity");
+            correctionAdd("complexcity", "complexity");
+            correctionAdd("Complexity", "complexity");
+            correctionAdd("complicity", "complexity");
+            correctionAdd("complixity", "complexity");
+            correctionAdd("complexty", "complexity");
+            correctionAdd("comlexity", "complexity");
 
-            correctionAdd("8-None-1", "eight data bits, no parity bit, and one stop bit");
-            correctionAdd("8-N-1", "eight data bits, no parity bit, and one stop bit");
-            correctionAdd("8N1", "eight data bits, no parity bit, and one stop bit");
+            correctionAdd("McCabe complexity test", "cyclomatic complexity");
+            correctionAdd("cyclomatic", "cyclomatic complexity");
+            correctionAdd("McCabe", "cyclomatic complexity");
+
+            correctionAdd("time Complexity", "time complexity");
+            correctionAdd("Time Complexity", "time complexity");
+            correctionAdd("time comlexity", "time complexity");
+
+            correctionAdd("Complex number", "complex number");
 
             correctionAdd("pluperfect digital invariant", "narcissistic number");
             correctionAdd("plus perfect number", "narcissistic number");
             correctionAdd("Armstrong number", "narcissistic number");
             correctionAdd("armstrong number", "narcissistic number");
             correctionAdd("PPDI", "narcissistic number");
-
-            correctionAdd("Complex number", "complex number");
 
             correctionAdd("pseudo random number generation", "pseudorandom number generator");
             correctionAdd("Pseudo Random Number Generator", "pseudorandom number generator");
@@ -11979,6 +11991,15 @@ namespace OverflowHelper.core
             correctionAdd("ss#", "Social Security number");
 
             correctionAdd("PAN", "permanent account number");
+
+            correctionAdd("Even Parity", "even parity");
+
+            correctionAdd("parody", "parity");
+            correctionAdd("prity", "parity");
+
+            correctionAdd("8-None-1", "eight data bits, no parity bit, and one stop bit");
+            correctionAdd("8-N-1", "eight data bits, no parity bit, and one stop bit");
+            correctionAdd("8N1", "eight data bits, no parity bit, and one stop bit");
 
             correctionAdd("consecuence", "consequence");
             correctionAdd("consequense", "consequence");
@@ -12759,23 +12780,6 @@ namespace OverflowHelper.core
 
             // The verb
             correctionAdd("show-case", "showcase");
-
-            correctionAdd("complexicity", "complexity");
-            correctionAdd("complexitiy", "complexity");
-            correctionAdd("complexcity", "complexity");
-            correctionAdd("Complexity", "complexity");
-            correctionAdd("complicity", "complexity");
-            correctionAdd("complixity", "complexity");
-            correctionAdd("complexty", "complexity");
-            correctionAdd("comlexity", "complexity");
-
-            correctionAdd("McCabe complexity test", "cyclomatic complexity");
-            correctionAdd("cyclomatic", "cyclomatic complexity");
-            correctionAdd("McCabe", "cyclomatic complexity");
-
-            correctionAdd("time Complexity", "time complexity");
-            correctionAdd("Time Complexity", "time complexity");
-            correctionAdd("time comlexity", "time complexity");
 
             correctionAdd("passtime", "pastime");
             correctionAdd("pasttime", "pastime");
@@ -33629,13 +33633,244 @@ namespace OverflowHelper.core
             correctionAdd("Trojan Horse", "Trojan horse");
 
             // Idiomatic
-            correctionAdd("The plot thickens", "the plot thickens");
-
-            // Idiomatic
             correctionAdd("a hitch", "without a hitch");
 
             // Idiomatic
             correctionAdd("pinch", "in a pinch");
+
+            correctionAdd("gnu", "GNU");
+            correctionAdd("Gnu", "GNU");
+
+            correctionAdd("GnuStep", "GNUstep");
+
+            correctionAdd("nextstep", "NeXTSTEP");
+            correctionAdd("Nextstep", "NeXTSTEP");
+            correctionAdd("NeXTSTeP", "NeXTSTEP");
+
+            correctionAdd("gnumeric", "Gnumeric");
+
+            correctionAdd("gnus", "Gnus");
+
+            // An extension language
+            correctionAdd("Guile", "GNU Guile");
+
+            correctionAdd("GNUPLOT", "gnuplot");
+
+            correctionAdd("Plot", "plot");
+
+            correctionAdd("Ploting", "plotting");
+            correctionAdd("ploting", "plotting");
+
+            // Idiomatic
+            correctionAdd("The plot thickens", "the plot thickens");
+
+            // Statistics / probability
+            correctionAdd("QQ plots", "Q–Q plot");
+            correctionAdd("Q-Q plot", "Q–Q plot");
+            correctionAdd("qq plot", "Q–Q plot");
+            correctionAdd("qqplot", "Q–Q plot");
+
+            // Statistics / probability
+            correctionAdd("boxplot", "box plot");
+
+            correctionAdd("scatterplot", "scatter plot");
+
+            correctionAdd("bar graph", "bar chart");
+            correctionAdd("barchart", "bar chart");
+            correctionAdd("bar plot", "bar chart");
+            correctionAdd("bargraph", "bar chart");
+            correctionAdd("barplot", "bar chart");
+
+            correctionAdd("stasistics", "statistics");
+            correctionAdd("Statistics", "statistics");
+            correctionAdd("statistic", "statistics");
+            correctionAdd("Statistic", "statistics");
+            correctionAdd("Stats", "statistics");
+            correctionAdd("stats", "statistics");
+
+            correctionAdd("Statistical", "statistical");
+
+            correctionAdd("stastisticaly", "statistically");
+            correctionAdd("Stastisticly", "statistically");
+            correctionAdd("stastisticly", "statistically");
+            correctionAdd("statisically", "statistically");
+
+            correctionAdd("Stochastically", "stochastically");
+
+            correctionAdd("pareto principle", "Pareto principle");
+            correctionAdd("Pareto Principle", "Pareto principle");
+            correctionAdd("Pareto's law", "Pareto principle");
+            correctionAdd("pareto", "Pareto principle");
+            correctionAdd("Pareto", "Pareto principle");
+
+            correctionAdd("Generalized Pareto distribution", "generalized Pareto distribution");
+            correctionAdd("GPD", "generalized Pareto distribution");
+
+            correctionAdd("BoxCox", "Box–Cox distribution");
+
+            // "Be conservative in what you do, and be
+            // liberal in what you accept from others".
+            correctionAdd("Robustness Principle", "Postel's law");
+            correctionAdd("robustness principle", "Postel's law");
+
+            correctionAdd("Le Chateliers principle", "Le Chatelier's principle");
+
+            correctionAdd("Fick's law", "Fick's laws");
+
+            correctionAdd("distribution of numbers", "Benford's law");
+
+            correctionAdd("Stokes Law", "Stokes' law");
+
+            correctionAdd("LoD", "Law of Demeter");
+
+            correctionAdd("Beer-Lambert law", "Beer–Lambert law");
+            correctionAdd("Beer-Lambert Law", "Beer–Lambert law");
+
+            correctionAdd("Snell's Law", "Snell's law");
+            correctionAdd("Snells law", "Snell's law");
+
+            correctionAdd("Stefan-Boltzmann law", "Stefan–Boltzmann law");
+            correctionAdd("Stefan-Boltzmann Law", "Stefan–Boltzmann law");
+
+            correctionAdd("cunningham's law", "Cunningham's Law");
+
+            correctionAdd("Wien’s displacement law", "Wien's approximation");
+            correctionAdd("Wien distribution law", "Wien's approximation");
+            correctionAdd("Wien’s approximation", "Wien's approximation");
+            correctionAdd("Wien's law", "Wien's approximation");
+            correctionAdd("Wien’s law", "Wien's approximation");
+
+            correctionAdd("Stirling's Approximation", "Stirling's approximation");
+            correctionAdd("Stirling Approximation", "Stirling's approximation");
+            correctionAdd("Stirling's formula", "Stirling's approximation");
+
+            correctionAdd("Lorentz force equation", "Lorentz force");
+            correctionAdd("lorentz force law", "Lorentz force");
+            correctionAdd("lorentz force", "Lorentz force");
+
+            correctionAdd("Power Law", "power law");
+
+            correctionAdd("Moore's law", "Moore’s law");
+            correctionAdd("More's law", "Moore’s law");
+
+            correctionAdd("lawsi", "lousy");
+            correctionAdd("lawsy", "lousy");
+            correctionAdd("lowsy", "lousy");
+
+            correctionAdd("Theorem", "theorem");
+
+            correctionAdd("Radon-Nikodym theorem", "Radon–Nikodym theorem");
+            correctionAdd("Radon-Nikodym Theorem", "Radon–Nikodym theorem");
+
+            correctionAdd("fock state", "Fock state");
+
+            correctionAdd("Pythagoras' theorem", "Pythagorean theorem");
+            correctionAdd("pythagorean theorem", "Pythagorean theorem");
+            correctionAdd("Pythagoras' Theorem", "Pythagorean theorem");
+            correctionAdd("Pythagoreas", "Pythagorean theorem"); // Misspelling of "Pythagoras"
+            correctionAdd("Pythagoras", "Pythagorean theorem");
+
+            correctionAdd("Poincarre Reccurrance theorem", "Poincaré recurrence theorem");
+
+            correctionAdd("Central Limit Theorem", "central limit theorem");
+
+            correctionAdd("rice's theorem", "Rice's theorem");
+
+            correctionAdd("Eckart-Young theorem", "Eckart–Young–Mirsky theorem");
+
+            correctionAdd("Bayes–Price theorem", "Bayes' theorem");
+            correctionAdd("Bayes' Theorem", "Bayes' theorem");
+            correctionAdd("bayes theorem", "Bayes' theorem");
+            correctionAdd("Bayes' rule", "Bayes' theorem");
+            correctionAdd("Bayes' law", "Bayes' theorem");
+            correctionAdd("bayes", "Bayes' theorem");
+
+            correctionAdd("Binomial", "binomial");
+
+            correctionAdd("Binomial Distribution", "binomial distribution");
+
+            correctionAdd("Gamma Distribution", "gamma distribution");
+
+            correctionAdd("bic", "Bayesian information criterion");
+            correctionAdd("BIC", "Bayesian information criterion");
+
+            correctionAdd("Variational Bayes", "variational Bayes");
+
+            correctionAdd("Bayasian", "Bayesian");
+            correctionAdd("Beyasian", "Bayesian");
+            correctionAdd("Baysian", "Bayesian");
+
+            correctionAdd("Noether's Theorem", "Noether's theorem");
+
+            correctionAdd("poytning theorem", "Poynting's theorem");
+            correctionAdd("Poynting theorem", "Poynting's theorem");
+            correctionAdd("Poytning theorem", "Poynting's theorem");
+            correctionAdd("Poynting law", "Poynting's theorem");
+
+            correctionAdd("Hess's law", "Hess's law of constant heat summation");
+            correctionAdd("Hess' law", "Hess's law of constant heat summation");
+
+            correctionAdd("Barban-Davenport-Halberstam theorem", "Barban–Davenport–Halberstam theorem");
+
+            correctionAdd("Ehrenfest Theorem", "Ehrenfest theorem");
+
+            correctionAdd("Lusin", "Lusin's theorem");
+
+            correctionAdd("bloch's theorem", "Bloch's theorem");
+
+            // Computer science. Analysis of algorithms
+            correctionAdd("Master theorem", "master theorem");
+
+            correctionAdd("Kronig-Penney Model", "Kronig–Penney model");
+            correctionAdd("Kronig-Penney model", "Kronig–Penney model");
+            correctionAdd("kronig penney model", "Kronig–Penney model");
+            correctionAdd("kronig-penney model", "Kronig–Penney model");
+
+            correctionAdd("BSDF", "bidirectional scattering distribution function");
+
+            correctionAdd("CDF", "cumulative distribution function");
+
+            correctionAdd("bin width", "binwidth");
+
+            // Depending on context, "imputed" may not be a typo...
+            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
+            //
+            correctionAdd("inputed", "inputted");
+            correctionAdd("imputed", "inputted");
+
+            // Depending on context, "imputs" may not be a typo...
+            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
+            //
+            correctionAdd("imputs", "inputs");
+            correctionAdd("Inputs", "inputs");
+
+            correctionAdd("P value", "p-value");
+            correctionAdd("P-value", "p-value");
+
+            // Note: "probability" is in an alternative word set
+            correctionAdd("Probability Distribution Function", "probability distribution function");
+
+            correctionAdd("probabilites", "probabilities");
+
+            correctionAdd("Probabalistic", "probabilistic");
+            correctionAdd("probabalistic", "probabilistic");
+            correctionAdd("Probabilistic", "probabilistic");
+
+            correctionAdd("probhable", "probable");
+            correctionAdd("probabe", "probable");
+
+            correctionAdd("Normal distribution", "normal distribution");
+            correctionAdd("Normal Distribution", "normal distribution");
+
+            correctionAdd("Poisson Distribution", "Poisson distribution");
+            correctionAdd("poisson distribution", "Poisson distribution");
+            correctionAdd("Poisson", "Poisson distribution");
+            correctionAdd("poisson", "Poisson distribution");
+
+            correctionAdd("student's t-distribution", "Student's t-distribution");
+            correctionAdd("Student's T", "Student's t-distribution");
+
+            correctionAdd("tweedie distribution", "Tweedie distribution");
 
             // No one has ever misspelt "spring"! (as observed)
             correctionAdd("autuomn", "autumn");
@@ -33681,8 +33916,6 @@ namespace OverflowHelper.core
             correctionAdd("sumarization", "summarisation");
 
             correctionAdd("summarly", "summarily");
-
-            correctionAdd("Plot", "plot");
 
             correctionAdd("fall from", "far from"); // An autocorrect "masterpiece"?
 
@@ -41437,208 +41670,6 @@ namespace OverflowHelper.core
 
             correctionAdd("fail2ban", "Fail2ban");
 
-            correctionAdd("stasistics", "statistics");
-            correctionAdd("Statistics", "statistics");
-            correctionAdd("statistic", "statistics");
-            correctionAdd("Statistic", "statistics");
-            correctionAdd("Stats", "statistics");
-            correctionAdd("stats", "statistics");
-
-            correctionAdd("Statistical", "statistical");
-
-            correctionAdd("stastisticaly", "statistically");
-            correctionAdd("Stastisticly", "statistically");
-            correctionAdd("stastisticly", "statistically");
-            correctionAdd("statisically", "statistically");
-
-            correctionAdd("Stochastically", "stochastically");
-
-            correctionAdd("pareto principle", "Pareto principle");
-            correctionAdd("Pareto Principle", "Pareto principle");
-            correctionAdd("Pareto's law", "Pareto principle");
-            correctionAdd("pareto", "Pareto principle");
-            correctionAdd("Pareto", "Pareto principle");
-
-            correctionAdd("Generalized Pareto distribution", "generalized Pareto distribution");
-            correctionAdd("GPD", "generalized Pareto distribution");
-
-            correctionAdd("BoxCox", "Box–Cox distribution");
-
-            // "Be conservative in what you do, and be
-            // liberal in what you accept from others".
-            correctionAdd("Robustness Principle", "Postel's law");
-            correctionAdd("robustness principle", "Postel's law");
-
-            correctionAdd("Le Chateliers principle", "Le Chatelier's principle");
-
-            correctionAdd("Fick's law", "Fick's laws");
-
-            correctionAdd("distribution of numbers", "Benford's law");
-
-            correctionAdd("Stokes Law", "Stokes' law");
-
-            correctionAdd("LoD", "Law of Demeter");
-
-            correctionAdd("Beer-Lambert law", "Beer–Lambert law");
-            correctionAdd("Beer-Lambert Law", "Beer–Lambert law");
-
-            correctionAdd("Snell's Law", "Snell's law");
-            correctionAdd("Snells law", "Snell's law");
-
-            correctionAdd("Stefan-Boltzmann law", "Stefan–Boltzmann law");
-            correctionAdd("Stefan-Boltzmann Law", "Stefan–Boltzmann law");
-
-            correctionAdd("cunningham's law", "Cunningham's Law");
-
-            correctionAdd("Wien’s displacement law", "Wien's approximation");
-            correctionAdd("Wien distribution law", "Wien's approximation");
-            correctionAdd("Wien’s approximation", "Wien's approximation");
-            correctionAdd("Wien's law", "Wien's approximation");
-            correctionAdd("Wien’s law", "Wien's approximation");
-
-            correctionAdd("Stirling's Approximation", "Stirling's approximation");
-            correctionAdd("Stirling Approximation", "Stirling's approximation");
-            correctionAdd("Stirling's formula", "Stirling's approximation");
-
-            correctionAdd("Lorentz force equation", "Lorentz force");
-            correctionAdd("lorentz force law", "Lorentz force");
-            correctionAdd("lorentz force", "Lorentz force");
-
-            correctionAdd("Power Law", "power law");
-
-            correctionAdd("Moore's law", "Moore’s law");
-            correctionAdd("More's law", "Moore’s law");
-
-            correctionAdd("lawsi", "lousy");
-            correctionAdd("lawsy", "lousy");
-            correctionAdd("lowsy", "lousy");
-
-            correctionAdd("Theorem", "theorem");
-
-            correctionAdd("Radon-Nikodym theorem", "Radon–Nikodym theorem");
-            correctionAdd("Radon-Nikodym Theorem", "Radon–Nikodym theorem");
-
-            correctionAdd("fock state", "Fock state");
-
-            correctionAdd("Pythagoras' theorem", "Pythagorean theorem");
-            correctionAdd("pythagorean theorem", "Pythagorean theorem");
-            correctionAdd("Pythagoras' Theorem", "Pythagorean theorem");
-            correctionAdd("Pythagoreas", "Pythagorean theorem"); // Misspelling of "Pythagoras"
-            correctionAdd("Pythagoras", "Pythagorean theorem");
-
-            correctionAdd("Poincarre Reccurrance theorem", "Poincaré recurrence theorem");
-
-            correctionAdd("Central Limit Theorem", "central limit theorem");
-
-            correctionAdd("rice's theorem", "Rice's theorem");
-
-            correctionAdd("Eckart-Young theorem", "Eckart–Young–Mirsky theorem");
-
-            correctionAdd("Bayes–Price theorem", "Bayes' theorem");
-            correctionAdd("Bayes' Theorem", "Bayes' theorem");
-            correctionAdd("bayes theorem", "Bayes' theorem");
-            correctionAdd("Bayes' rule", "Bayes' theorem");
-            correctionAdd("Bayes' law", "Bayes' theorem");
-            correctionAdd("bayes", "Bayes' theorem");
-
-            correctionAdd("Binomial", "binomial");
-
-            correctionAdd("Binomial Distribution", "binomial distribution");
-
-            correctionAdd("Gamma Distribution", "gamma distribution");
-
-            correctionAdd("bic", "Bayesian information criterion");
-            correctionAdd("BIC", "Bayesian information criterion");
-
-            correctionAdd("Variational Bayes", "variational Bayes");
-
-            correctionAdd("Bayasian", "Bayesian");
-            correctionAdd("Beyasian", "Bayesian");
-            correctionAdd("Baysian", "Bayesian");
-
-            correctionAdd("Noether's Theorem", "Noether's theorem");
-
-            correctionAdd("poytning theorem", "Poynting's theorem");
-            correctionAdd("Poynting theorem", "Poynting's theorem");
-            correctionAdd("Poytning theorem", "Poynting's theorem");
-            correctionAdd("Poynting law", "Poynting's theorem");
-
-            correctionAdd("Hess's law", "Hess's law of constant heat summation");
-            correctionAdd("Hess' law", "Hess's law of constant heat summation");
-
-            correctionAdd("Barban-Davenport-Halberstam theorem", "Barban–Davenport–Halberstam theorem");
-
-            correctionAdd("Ehrenfest Theorem", "Ehrenfest theorem");
-
-            correctionAdd("Lusin", "Lusin's theorem");
-
-            correctionAdd("bloch's theorem", "Bloch's theorem");
-
-            // Computer science. Analysis of algorithms
-            correctionAdd("Master theorem", "master theorem");
-
-            correctionAdd("Kronig-Penney Model", "Kronig–Penney model");
-            correctionAdd("Kronig-Penney model", "Kronig–Penney model");
-            correctionAdd("kronig penney model", "Kronig–Penney model");
-            correctionAdd("kronig-penney model", "Kronig–Penney model");
-
-            correctionAdd("BSDF", "bidirectional scattering distribution function");
-
-            correctionAdd("CDF", "cumulative distribution function");
-
-            correctionAdd("bin width", "binwidth");
-
-            // Statistics / probability
-            correctionAdd("QQ plots", "Q–Q plot");
-            correctionAdd("Q-Q plot", "Q–Q plot");
-            correctionAdd("qq plot", "Q–Q plot");
-            correctionAdd("qqplot", "Q–Q plot");
-
-            // Statistics / probability
-            correctionAdd("boxplot", "box plot");
-
-            correctionAdd("scatterplot", "scatter plot");
-
-            // Depending on context, "imputed" may not be a typo...
-            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
-            //
-            correctionAdd("inputed", "inputted");
-            correctionAdd("imputed", "inputted");
-
-            // Depending on context, "imputs" may not be a typo...
-            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
-            //
-            correctionAdd("imputs", "inputs");
-            correctionAdd("Inputs", "inputs");
-
-            correctionAdd("P value", "p-value");
-            correctionAdd("P-value", "p-value");
-
-            // Note: "probability" is in an alternative word set
-            correctionAdd("Probability Distribution Function", "probability distribution function");
-
-            correctionAdd("probabilites", "probabilities");
-
-            correctionAdd("Probabalistic", "probabilistic");
-            correctionAdd("probabalistic", "probabilistic");
-            correctionAdd("Probabilistic", "probabilistic");
-
-            correctionAdd("probhable", "probable");
-            correctionAdd("probabe", "probable");
-
-            correctionAdd("Normal distribution", "normal distribution");
-            correctionAdd("Normal Distribution", "normal distribution");
-
-            correctionAdd("Poisson Distribution", "Poisson distribution");
-            correctionAdd("poisson distribution", "Poisson distribution");
-            correctionAdd("Poisson", "Poisson distribution");
-            correctionAdd("poisson", "Poisson distribution");
-
-            correctionAdd("student's t-distribution", "Student's t-distribution");
-            correctionAdd("Student's T", "Student's t-distribution");
-
-            correctionAdd("tweedie distribution", "Tweedie distribution");
-
             correctionAdd("Kubenernetes", "Kubernetes");
             correctionAdd("Kubernates", "Kubernetes");
             correctionAdd("kubernates", "Kubernetes");
@@ -45017,6 +45048,10 @@ namespace OverflowHelper.core
 
             // A sample data set for principal component analysis, etc.
             correctionAdd("word2vec", "Word2Vec");
+
+            // Statistics. Related to principal component analysis (PCA)
+            correctionAdd("Varimax Rotation", "varimax rotation");
+            correctionAdd("Varimax rotation", "varimax rotation");
 
             // A matrix thing
             correctionAdd("Principal minor", "principal minor");
@@ -49781,8 +49816,8 @@ namespace OverflowHelper.core
             correctionAdd("plotly", "Plotly");
 
             // Python. Plotly
-            correctionAdd("cufflink", "Cufflinks");
             correctionAdd("cufflinks", "Cufflinks");
+            correctionAdd("cufflink", "Cufflinks");
 
             // Python. Linter
             correctionAdd("PyLint", "Pylint");
@@ -56865,6 +56900,7 @@ namespace OverflowHelper.core
 
             // An audio file format
             correctionAdd(".ogg", "Ogg");
+            correctionAdd(".ogv", "Ogg"); // Another file extension (for video)
             correctionAdd("ogg", "Ogg");
 
             // An audio file format(?). PCM.
@@ -56902,6 +56938,7 @@ namespace OverflowHelper.core
             correctionAdd("dbaa", "DBAA");
 
             correctionAdd("aac", "AAC");
+            correctionAdd("ACC", "AAC");
 
             correctionAdd("rmi", "RMI");
 
@@ -81664,12 +81701,6 @@ namespace OverflowHelper.core
             correctionAdd("WANING", "warning");
             correctionAdd("warg", "warning");
 
-            correctionAdd("bar graph", "bar chart");
-            correctionAdd("barchart", "bar chart");
-            correctionAdd("bar plot", "bar chart");
-            correctionAdd("bargraph", "bar chart");
-            correctionAdd("barplot", "bar chart");
-
             correctionAdd("plea-bargain", "plea bargain");
             correctionAdd("plea deal", "plea bargain");
 
@@ -85899,6 +85930,20 @@ namespace OverflowHelper.core
             // mechanical keyboard.
             //
             // 2 x 27 = 54 keys.
+            //
+            // Vial source code:
+            //
+            //   Is close to the reference to this entry, but not exactly:
+            //
+            //     <https://github.com/Squalius-cephalus/silakka54/tree/main/firmware>
+            //
+            //   It is also in the official Vial project:
+            //
+            //     <https://github.com/vial-kb/vial-qmk/tree/vial/keyboards/silakka54>
+            //
+            // QMK source code:
+            //
+            //   <https://github.com/qmk/qmk_firmware/tree/master/keyboards/silakka54>
             //
             // Alternative URLs:
             //
@@ -98828,7 +98873,11 @@ namespace OverflowHelper.core
 
             correctionAdd("duplicacy", "duplication");
 
-            correctionAdd("ball-park", "ballpark"); // The adjective
+            // The adjective
+            correctionAdd("ball-park", "ballpark");
+
+            // The noun
+            correctionAdd("ball parks", "ballparks");
 
             correctionAdd("Pinball", "pinball");
 
@@ -100555,24 +100604,6 @@ namespace OverflowHelper.core
 
             correctionAdd("non flexible", "nonflexible");
             correctionAdd("non flex", "nonflexible");
-
-            correctionAdd("gnu", "GNU");
-            correctionAdd("Gnu", "GNU");
-
-            correctionAdd("GnuStep", "GNUstep");
-
-            correctionAdd("nextstep", "NeXTSTEP");
-            correctionAdd("Nextstep", "NeXTSTEP");
-            correctionAdd("NeXTSTeP", "NeXTSTEP");
-
-            correctionAdd("GNUPLOT", "gnuplot");
-
-            correctionAdd("gnumeric", "Gnumeric");
-
-            correctionAdd("gnus", "Gnus");
-
-            // An extension language
-            correctionAdd("Guile", "GNU Guile");
 
             correctionAdd("polynormal", "polynomial");
 
@@ -105944,10 +105975,6 @@ namespace OverflowHelper.core
 
             correctionAdd("chauvanism", "chauvinism");
 
-            correctionAdd("complexe", "complex");
-            correctionAdd("complext", "complex");
-            correctionAdd("complez", "complex");
-
             correctionAdd("mocha", "Mocha");
 
             correctionAdd("admissble", "admissible");
@@ -110754,8 +110781,6 @@ namespace OverflowHelper.core
 
             URL_Add("QBasic", "https://en.wikipedia.org/wiki/QBasic");
 
-            URL_Add("unit test", "https://en.wikipedia.org/wiki/Unit_testing");
-
             URL_Add("FPGA", "https://en.wikipedia.org/wiki/Field-programmable_gate_array");
 
             URL_Add("WhatsApp", "https://en.wikipedia.org/wiki/WhatsApp");
@@ -113482,8 +113507,6 @@ namespace OverflowHelper.core
 
             URL_Add("superseded", "https://en.wiktionary.org/wiki/supersede#Verb");
 
-            URL_Add("Silk Test", "https://en.wikipedia.org/wiki/Silk_Test");
-
             URL_Add("agile", "https://en.wikipedia.org/wiki/Agile_software_development");
 
             URL_Add("skipped", "https://en.wiktionary.org/wiki/skip#Verb");
@@ -113871,8 +113894,6 @@ namespace OverflowHelper.core
             URL_Add("xUnit.net", "https://en.wikipedia.org/wiki/XUnit.net");
 
             URL_Add("MiG-21", "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21");
-
-            URL_Add("Turing test", "https://en.wikipedia.org/wiki/Turing_test");
 
             URL_Add("practice", "https://en.wiktionary.org/wiki/practise#Noun");
 
@@ -115403,8 +115424,6 @@ namespace OverflowHelper.core
             URL_Add("snapshot", "https://en.wiktionary.org/wiki/snapshot#Noun");
 
             URL_Add("snapshotting", "https://en.wiktionary.org/wiki/snapshot#Verb");
-
-            URL_Add("Chi-squared test", "https://en.wikipedia.org/wiki/Chi-squared_test");
 
             URL_Add("autosuggest", "https://en.wiktionary.org/wiki/autosuggest#Verb");
 
@@ -117270,8 +117289,6 @@ namespace OverflowHelper.core
 
             URL_Add("attenuator", "https://en.wikipedia.org/wiki/Attenuator_%28electronics%29");
 
-            URL_Add("bootstrap test", "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)");
-
             URL_Add("introducing", "https://en.wiktionary.org/wiki/introduce#Verb");
 
             URL_Add("superficially", "https://en.wiktionary.org/wiki/superficially#Adverb");
@@ -117943,8 +117960,6 @@ namespace OverflowHelper.core
             URL_Add("upvoting", "https://en.wiktionary.org/wiki/upvote#Verb");
 
             URL_Add("Vsauce", "https://www.youtube.com/c/vsauce1/videos");
-
-            URL_Add("cyclomatic complexity", "https://en.wikipedia.org/wiki/Cyclomatic_complexity");
 
             URL_Add("loops", "https://en.wiktionary.org/wiki/loop#Noun");
 
@@ -120280,8 +120295,6 @@ namespace OverflowHelper.core
 
             URL_Add("et al", "https://en.wiktionary.org/wiki/et_al.#Phrase");
 
-            URL_Add("Google Test", "https://en.wikipedia.org/wiki/Google_Test");
-
             URL_Add("shareable", "https://en.wiktionary.org/wiki/shareable#Adjective");
 
             URL_Add("variety", "https://en.wiktionary.org/wiki/variety#Noun");
@@ -120539,8 +120552,6 @@ namespace OverflowHelper.core
             URL_Add("interim", "https://en.wiktionary.org/wiki/interim#Adjective");
 
             URL_Add("out-of-band", "https://en.wiktionary.org/wiki/out-of-band#Adjective");
-
-            URL_Add("Ballerina", "https://en.wikipedia.org/wiki/Ballerina_(programming_language)");
 
             URL_Add("disappointedly", "https://en.wiktionary.org/wiki/disappointedly#Adverb");
 
@@ -121194,7 +121205,13 @@ namespace OverflowHelper.core
 
             URL_Add("hibernating", "https://en.wiktionary.org/wiki/hibernate#Verb");
 
+            URL_Add("Ballerina", "https://en.wikipedia.org/wiki/Ballerina_(programming_language)");
+
             URL_Add("ballpark", "https://en.wiktionary.org/wiki/ballpark#Adjective");
+
+            URL_Add("ballparks", "https://en.wiktionary.org/wiki/ballpark#Noun");
+
+            URL_Add("ball transfer unit", "https://kbd.news/Trackball-bearing-comparison-1757.html");
 
             URL_Add("distinguishing", "https://en.wiktionary.org/wiki/distinguishing#Adjective");
 
@@ -121866,8 +121883,6 @@ namespace OverflowHelper.core
 
             URL_Add("Google Mock", "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks#C++");
 
-            URL_Add("system under test", "https://en.wikipedia.org/wiki/System_under_test");
-
             URL_Add("zoom in", "https://en.wiktionary.org/wiki/zoom_in#Verb");
 
             URL_Add("zoom out", "https://en.wiktionary.org/wiki/zoom_out#Verb");
@@ -122169,8 +122184,6 @@ namespace OverflowHelper.core
             URL_Add("toolchains", "https://en.wiktionary.org/wiki/toolchain#Noun");
 
             URL_Add("coordinate system", "https://en.wiktionary.org/wiki/coordinate_system#Noun");
-
-            URL_Add("Law School Admission Test", "https://en.wikipedia.org/wiki/Law_School_Admission_Test");
 
             URL_Add("editor in chief", "https://en.wiktionary.org/wiki/editor_in_chief#Noun");
 
@@ -123475,10 +123488,6 @@ namespace OverflowHelper.core
             URL_Add("conventions", "https://en.wiktionary.org/wiki/convention#Noun");
 
             URL_Add("embedded systems", "https://en.wikipedia.org/wiki/Embedded_system");
-
-            URL_Add("beta test", "https://en.wiktionary.org/wiki/beta_test#Verb");
-
-            URL_Add("beta testers", "https://en.wiktionary.org/wiki/beta_tester#Noun");
 
             URL_Add("bonkers", "https://en.wiktionary.org/wiki/bonkers#Adjective");
 
@@ -125733,8 +125742,6 @@ namespace OverflowHelper.core
             URL_Add("Token Ring", "https://en.wikipedia.org/wiki/Token_Ring");
 
             URL_Add("unused", "https://gcc.gnu.org/onlinedocs/gcc/Common-Function-Attributes.html#index-unused-function-attribute"); // Old: <https://gcc.gnu.org/onlinedocs/gcc-4.7.2/gcc/Function-Attributes.html#index-g_t_0040code_007bunused_007d-attribute_002e-2640>
-
-            URL_Add("JLPT", "https://en.wikipedia.org/wiki/Japanese-Language_Proficiency_Test");
 
             URL_Add("kanji", "https://en.wikipedia.org/wiki/Kanji");
 
@@ -130218,26 +130225,6 @@ namespace OverflowHelper.core
 
             URL_Add("Lego Mindstorms", "https://en.wikipedia.org/wiki/Lego_Mindstorms");
 
-            URL_Add("hypoxic", "https://en.wiktionary.org/wiki/hypoxic#Adjective");
-
-            URL_Add("hypothesis", "https://en.wiktionary.org/wiki/hypothesis#Noun");
-
-            URL_Add("hypothetical", "https://en.wiktionary.org/wiki/hypothetical#Adjective");
-
-            URL_Add("hypothetically", "https://en.wiktionary.org/wiki/hypothetically#Adverb");
-
-            URL_Add("hypothesis test", "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing");
-
-            URL_Add("hypotheses", "https://en.wiktionary.org/wiki/hypothesis#Noun");
-
-            URL_Add("hypocrisy", "https://en.wiktionary.org/wiki/hypocrisy#Noun");
-
-            URL_Add("hypocrite", "https://en.wiktionary.org/wiki/hypocrite#Noun");
-
-            URL_Add("hypocrites", "https://en.wiktionary.org/wiki/hypocrite#Noun");
-
-            URL_Add("hypocritical", "https://en.wiktionary.org/wiki/hypocritical#Adjective");
-
             URL_Add("AABB", "https://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box");
 
             URL_Add("syntaxes", "https://en.wiktionary.org/wiki/syntax#Noun");
@@ -130355,16 +130342,6 @@ namespace OverflowHelper.core
             URL_Add("small outline integrated circuit", "https://en.wikipedia.org/wiki/Small_outline_integrated_circuit");
 
             URL_Add("seasonal autoregressive integrated moving average", "https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average");
-
-            URL_Add("integration test", "https://en.wikipedia.org/wiki/Integration_testing#Approach");
-
-            URL_Add("integration testing", "https://en.wikipedia.org/wiki/Integration_testing");
-
-            URL_Add("continuous integration/continuous delivery", "https://en.wikipedia.org/wiki/Continuous_integration#Deploy_an_artefact_from_CI");
-
-            URL_Add("continuous integration", "https://en.wikipedia.org/wiki/Continuous_integration");
-
-            URL_Add("continuous deployment", "https://en.wikipedia.org/wiki/Continuous_delivery#Relationship_to_continuous_deployment");
 
             URL_Add("analog-mixed-signal", "https://en.wikipedia.org/wiki/Mixed-signal_integrated_circuit#Introduction");
 
@@ -134580,8 +134557,6 @@ namespace OverflowHelper.core
 
             URL_Add("RLua", "https://github.com/whitequark/rlua");
 
-            URL_Add("penetration test", "https://en.wikipedia.org/wiki/Penetration_test");
-
             URL_Add("none", "https://en.wiktionary.org/wiki/none#Adverb");
 
             URL_Add("nervous", "https://en.wiktionary.org/wiki/nervous#Adjective");
@@ -135322,10 +135297,6 @@ namespace OverflowHelper.core
             URL_Add("in the short run", "https://en.wiktionary.org/wiki/in_the_short_run#Prepositional_phrase");
 
             URL_Add("Try It Online", "https://tio.run/");
-
-            URL_Add("dotnet run", "https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-run");
-
-            URL_Add("dotnet test", "https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-test");
 
             URL_Add("crunch", "https://en.wiktionary.org/wiki/crunch#Verb");
 
@@ -137904,6 +137875,8 @@ namespace OverflowHelper.core
 
             URL_Add("information gain", "https://en.wikipedia.org/wiki/Information_gain_(decision_tree)");
 
+            URL_Add("varimax rotation", "https://en.wikipedia.org/wiki/Varimax_rotation");
+
             URL_Add("Word2Vec", "https://en.wikipedia.org/wiki/Word2Vec");
 
             URL_Add("principal minor", "https://mathematica.stackexchange.com/questions/154018/principal-submatrix-and-principal-minor-of-a-matrix");
@@ -140044,7 +140017,7 @@ namespace OverflowHelper.core
 
             URL_Add("Content Security Policy", "https://en.wikipedia.org/wiki/Content_Security_Policy");
 
-            URL_Add("Content-Type", "https://en.wikipedia.org/wiki/MIME#Content-Type");
+            URL_Add("Content-Type", "https://en.wikipedia.org/wiki/MIME#Content-Transfer-Encoding"); // Old: <https://en.wikipedia.org/wiki/MIME#Content-Type>
 
             URL_Add("Content-Length", "https://en.wikipedia.org/wiki/List_of_HTTP_header_fields#Standard_request_fields");
 
@@ -140261,6 +140234,8 @@ namespace OverflowHelper.core
             URL_Add("PySide 2", "https://en.wikipedia.org/wiki/PySide");
 
             URL_Add("plot", "https://en.wiktionary.org/wiki/plot#Noun");
+
+            URL_Add("plotting", "https://en.wiktionary.org/wiki/plot#Verb");
 
             URL_Add("the plot thickens", "https://en.wiktionary.org/wiki/the_plot_thickens#Phrase");
 
@@ -144392,12 +144367,6 @@ namespace OverflowHelper.core
 
             URL_Add("compromised", "https://en.wiktionary.org/wiki/compromise#Verb");
 
-            URL_Add("complex", "https://en.wiktionary.org/wiki/complex#Adjective");
-
-            URL_Add("complexity", "https://en.wiktionary.org/wiki/complexity#Noun");
-
-            URL_Add("complex number", "https://en.wiktionary.org/wiki/complex_number#Noun");
-
             URL_Add("compliant", "https://en.wiktionary.org/wiki/compliant#Adjective");
 
             URL_Add("comply", "https://en.wiktionary.org/wiki/comply#Verb");
@@ -147854,46 +147823,6 @@ namespace OverflowHelper.core
 
             URL_Add("judicious use of obnoxious lists", "https://meta.stackexchange.com/questions/17204/six-simple-tips-to-get-stack-overflow-reputation-fast/17205#17205");
 
-            URL_Add("load test", "https://en.wikipedia.org/wiki/Software_load_testing");
-
-            URL_Add("chain load", "https://en.wikipedia.org/wiki/Chain_loading");
-
-            URL_Add("hot code loading", "https://en.wikipedia.org/wiki/Erlang_(programming_language)#Hot_code_loading_and_modules");
-
-            URL_Add("lazy loading", "https://en.wikipedia.org/wiki/Lazy_loading");
-
-            URL_Add("upload", "https://en.wiktionary.org/wiki/upload#Verb");
-
-            URL_Add("uploaded", "https://en.wiktionary.org/wiki/uploaded#Adjective");
-
-            URL_Add("reupload", "https://en.wiktionary.org/wiki/reupload#Verb");
-
-            URL_Add("reuploading", "https://en.wiktionary.org/wiki/reupload#Verb");
-
-            URL_Add("autoreload", "https://en.wiktionary.org/wiki/autoload#Verb");
-
-            URL_Add("download", "https://en.wikipedia.org/wiki/Download");
-
-            URL_Add("downloaded", "https://en.wiktionary.org/wiki/download#Verb");
-
-            URL_Add("downloading", "https://en.wiktionary.org/wiki/download#Verb");
-
-            URL_Add("downloadable", "https://en.wiktionary.org/wiki/downloadable#Adjective");
-
-            URL_Add("downloads", "https://en.wiktionary.org/wiki/download#Noun");
-
-            URL_Add("downloader", "https://en.wiktionary.org/wiki/downloader#Noun");
-
-            URL_Add("truckload", "https://en.wiktionary.org/wiki/truckload#Noun");
-
-            URL_Add("load testing", "https://en.wikipedia.org/wiki/Load_testing");
-
-            URL_Add("load balancing", "https://en.wikipedia.org/wiki/Load_balancing_(computing)");
-
-            URL_Add("Slurm Workload Manager", "https://en.wikipedia.org/wiki/Slurm_Workload_Manager");
-
-            URL_Add("LoadRunner", "https://en.wikipedia.org/wiki/HP_LoadRunner");
-
             URL_Add("predefined", "https://en.wiktionary.org/wiki/predefined#Adjective");
 
             URL_Add("predefine", "https://en.wiktionary.org/wiki/predefine#Verb");
@@ -147939,46 +147868,6 @@ namespace OverflowHelper.core
             URL_Add("file size", "https://en.wiktionary.org/wiki/file_size#Noun");
 
             URL_Add("IntPtr.Size", "https://docs.microsoft.com/en-us/dotnet/api/system.intptr.size");
-
-            URL_Add("devices", "https://en.wiktionary.org/wiki/device#Noun");
-
-            URL_Add("device under test", "https://en.wikipedia.org/wiki/Device_under_test");
-
-            URL_Add("bring your own device", "https://en.wikipedia.org/wiki/Bring_your_own_device");
-
-            URL_Add("network block device", "https://en.wikipedia.org/wiki/Network_block_device");
-
-            URL_Add("device tree overlay", "https://wiki.analog.com/software/learn/linux/devicetree-overlays");
-
-            URL_Add("Device Manager", "https://en.wikipedia.org/wiki/Device_Manager");
-
-            URL_Add("Android Virtual Device", "https://developer.android.com/studio/run/managing-avds"); // Old (broken): http://developer.android.com/guide/developing/devices/index.html
-
-            URL_Add("Small Device C Compiler", "https://en.wikipedia.org/wiki/Small_Device_C_Compiler");
-
-            URL_Add("DeviceNet", "https://en.wikipedia.org/wiki/DeviceNet");
-
-            URL_Add("Distributed Replicated Block Device", "https://en.wikipedia.org/wiki/Distributed_Replicated_Block_Device");
-
-            URL_Add("Analog Devices", "https://en.wikipedia.org/wiki/Analog_Devices");
-
-            URL_Add("Windows Portable Devices", "https://docs.microsoft.com/en-us/windows/win32/windows-portable-devices");
-
-            URL_Add("iDevice", "https://en.wiktionary.org/wiki/iDevice#Noun");
-
-            URL_Add("CCD", "https://en.wikipedia.org/wiki/Charge-coupled_device");
-
-            URL_Add("VDI", "https://en.wikipedia.org/wiki/VirtualBox#Device_virtualization");
-
-            URL_Add("MDM", "https://en.wikipedia.org/wiki/Mobile_device_management");
-
-            URL_Add("NSS", "https://www.st.com/resource/en/application_note/dm00725181-enhanced-methods-to-handle-spi-communication-on-stm32-devices-stmicroelectronics.pdf");
-
-            URL_Add("DFU", "https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade_mechanism"); // Old: <https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade>
-
-            URL_Add("DTB", "https://en.wikipedia.org/wiki/Devicetree#Linux");
-
-            URL_Add("AMD", "https://en.wikipedia.org/wiki/Advanced_Micro_Devices");
 
             URL_Add("ohmic", "https://en.wiktionary.org/wiki/ohmic#Adjective");
 
@@ -151596,8 +151485,6 @@ namespace OverflowHelper.core
 
             URL_Add("stubborn", "https://en.wiktionary.org/wiki/stubborn#Adjective");
 
-            URL_Add("ball transfer unit", "https://kbd.news/Trackball-bearing-comparison-1757.html");
-
             URL_Add("science fair", "https://en.wikipedia.org/wiki/Science_fair");
 
             URL_Add("science", "https://en.wiktionary.org/wiki/science#Noun");
@@ -152160,72 +152047,6 @@ namespace OverflowHelper.core
 
             URL_Add("Rectified Linear Unit", "https://en.wikipedia.org/wiki/Rectifier_(neural_networks)");
 
-            URL_Add("noisy", "https://en.wiktionary.org/wiki/noisy#Adjective");
-
-            URL_Add("noisier", "https://en.wiktionary.org/wiki/noisy#Adjective");
-
-            URL_Add("noisiest", "https://en.wiktionary.org/wiki/noisiest#Adjective");
-
-            URL_Add("Johnson–Nyquist noise", "https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise");
-
-            URL_Add("Perlin noise", "https://en.wikipedia.org/wiki/Perlin_noise");
-
-            URL_Add("Gaussian noise", "https://en.wikipedia.org/wiki/Gaussian_noise");
-
-            URL_Add("Gaussian mixture model", "https://en.wikipedia.org/wiki/Mixture_model#Gaussian_mixture_model");
-
-            URL_Add("Gaussian", "https://en.wiktionary.org/wiki/Gaussian#Adjective");
-
-            URL_Add("non-Gaussian", "https://en.wiktionary.org/wiki/non-Gaussian#Adjective");
-
-            URL_Add("Gaussian blur", "https://en.wikipedia.org/wiki/Gaussian_blur");
-
-            URL_Add("standard deviation", "https://en.wikipedia.org/wiki/Standard_deviation");
-
-            URL_Add("Gauss's law", "https://en.wikipedia.org/wiki/Gauss's_law");
-
-            URL_Add("area theorem", "https://en.wikipedia.org/wiki/Black_hole_thermodynamics#The_second_law_2");
-
-            URL_Add("central limit theorem", "https://en.wikipedia.org/wiki/Central_limit_theorem");
-
-            URL_Add("Barban–Davenport–Halberstam theorem", "https://en.wikipedia.org/wiki/Barban%E2%80%93Davenport%E2%80%93Halberstam_theorem");
-
-            URL_Add("Bayes' theorem", "https://en.wikipedia.org/wiki/Bayes'_theorem");
-
-            URL_Add("Bell test", "https://en.wikipedia.org/wiki/Bell_test");
-
-            URL_Add("Bell (CHSH) inequality", "https://en.wikipedia.org/wiki/CHSH_inequality");
-
-            URL_Add("Bloch's theorem", "https://en.wikipedia.org/wiki/Bloch%27s_theorem");
-
-            URL_Add("Cauchy–Schwarz inequality", "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality");
-
-            URL_Add("Eckart–Young–Mirsky theorem", "https://en.wikipedia.org/wiki/Low-rank_approximation#Proof_of_Eckart%E2%80%93Young%E2%80%93Mirsky_theorem_(for_Frobenius_norm)");
-
-            URL_Add("Ehrenfest theorem", "https://en.wikipedia.org/wiki/Ehrenfest_theorem");
-
-            URL_Add("Lusin's theorem", "https://en.wikipedia.org/wiki/Lusin%27s_theorem");
-
-            URL_Add("Noether's theorem", "https://en.wikipedia.org/wiki/Noether's_theorem");
-
-            URL_Add("information theory", "https://en.wikipedia.org/wiki/Information_theory#Historical_background");
-
-            URL_Add("Nyquist frequency", "https://en.wikipedia.org/wiki/Nyquist_frequency");
-
-            URL_Add("Poincaré recurrence theorem", "https://en.wikipedia.org/wiki/Poincar%C3%A9_recurrence_theorem");
-
-            URL_Add("Poynting's theorem", "https://en.wikipedia.org/wiki/Poynting's_theorem");
-
-            URL_Add("Pythagorean theorem", "https://en.wikipedia.org/wiki/Pythagorean_theorem");
-
-            URL_Add("Radon–Nikodym theorem", "https://en.wikipedia.org/wiki/Radon%E2%80%93Nikodym_theorem");
-
-            URL_Add("Rice's theorem", "https://en.wikipedia.org/wiki/Rice%27s_theorem");
-
-            URL_Add("Thévenin's theorem", "https://en.wikipedia.org/wiki/Th%C3%A9venin%27s_theorem");
-
-            URL_Add("master theorem", "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)");
-
             URL_Add("position", "https://en.wiktionary.org/wiki/position#Noun");
 
             URL_Add("positioning", "https://en.wiktionary.org/wiki/position#Verb");
@@ -152343,6 +152164,218 @@ namespace OverflowHelper.core
             URL_Add("upgradable", "https://en.wiktionary.org/wiki/upgradable#Adjective");
 
             URL_Add("upgrades", "https://en.wiktionary.org/wiki/upgrade#Noun");
+
+            URL_Add("hypothesis test", "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing");
+
+            URL_Add("Chi-squared test", "https://en.wikipedia.org/wiki/Chi-squared_test");
+
+            URL_Add("Bell test", "https://en.wikipedia.org/wiki/Bell_test");
+
+            URL_Add("beta test", "https://en.wiktionary.org/wiki/beta_test#Verb");
+
+            URL_Add("beta testers", "https://en.wiktionary.org/wiki/beta_tester#Noun");
+
+            URL_Add("bootstrap test", "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)");
+
+            URL_Add("device under test", "https://en.wikipedia.org/wiki/Device_under_test");
+
+            URL_Add("system under test", "https://en.wikipedia.org/wiki/System_under_test");
+
+            URL_Add("unit test", "https://en.wikipedia.org/wiki/Unit_testing");
+
+            URL_Add("integration test", "https://en.wikipedia.org/wiki/Integration_testing#Approach");
+
+            URL_Add("load test", "https://en.wikipedia.org/wiki/Software_load_testing");
+
+            URL_Add("penetration test", "https://en.wikipedia.org/wiki/Penetration_test");
+
+            URL_Add("dotnet test", "https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-test");
+
+            URL_Add("Turing test", "https://en.wikipedia.org/wiki/Turing_test");
+
+            URL_Add("Silk Test", "https://en.wikipedia.org/wiki/Silk_Test");
+
+            URL_Add("Law School Admission Test", "https://en.wikipedia.org/wiki/Law_School_Admission_Test");
+
+            URL_Add("Google Test", "https://en.wikipedia.org/wiki/Google_Test");
+
+            URL_Add("cyclomatic complexity", "https://en.wikipedia.org/wiki/Cyclomatic_complexity");
+
+            URL_Add("complex", "https://en.wiktionary.org/wiki/complex#Adjective");
+
+            URL_Add("complexity", "https://en.wiktionary.org/wiki/complexity#Noun");
+
+            URL_Add("complex number", "https://en.wiktionary.org/wiki/complex_number#Noun");
+
+            URL_Add("JLPT", "https://en.wikipedia.org/wiki/Japanese-Language_Proficiency_Test");
+
+            URL_Add("hypoxic", "https://en.wiktionary.org/wiki/hypoxic#Adjective");
+
+            URL_Add("hypothesis", "https://en.wiktionary.org/wiki/hypothesis#Noun");
+
+            URL_Add("hypothetical", "https://en.wiktionary.org/wiki/hypothetical#Adjective");
+
+            URL_Add("hypothetically", "https://en.wiktionary.org/wiki/hypothetically#Adverb");
+
+            URL_Add("hypotheses", "https://en.wiktionary.org/wiki/hypothesis#Noun");
+
+            URL_Add("hypocrisy", "https://en.wiktionary.org/wiki/hypocrisy#Noun");
+
+            URL_Add("hypocrite", "https://en.wiktionary.org/wiki/hypocrite#Noun");
+
+            URL_Add("hypocrites", "https://en.wiktionary.org/wiki/hypocrite#Noun");
+
+            URL_Add("hypocritical", "https://en.wiktionary.org/wiki/hypocritical#Adjective");
+
+            URL_Add("integration testing", "https://en.wikipedia.org/wiki/Integration_testing");
+
+            URL_Add("continuous integration/continuous delivery", "https://en.wikipedia.org/wiki/Continuous_integration#Deploy_an_artefact_from_CI");
+
+            URL_Add("continuous integration", "https://en.wikipedia.org/wiki/Continuous_integration");
+
+            URL_Add("continuous deployment", "https://en.wikipedia.org/wiki/Continuous_delivery#Relationship_to_continuous_deployment");
+
+            URL_Add("dotnet run", "https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-run");
+
+            URL_Add("hot code loading", "https://en.wikipedia.org/wiki/Erlang_(programming_language)#Hot_code_loading_and_modules");
+
+            URL_Add("lazy loading", "https://en.wikipedia.org/wiki/Lazy_loading");
+
+            URL_Add("chain load", "https://en.wikipedia.org/wiki/Chain_loading");
+
+            URL_Add("upload", "https://en.wiktionary.org/wiki/upload#Verb");
+
+            URL_Add("uploaded", "https://en.wiktionary.org/wiki/uploaded#Adjective");
+
+            URL_Add("reupload", "https://en.wiktionary.org/wiki/reupload#Verb");
+
+            URL_Add("reuploading", "https://en.wiktionary.org/wiki/reupload#Verb");
+
+            URL_Add("autoreload", "https://en.wiktionary.org/wiki/autoload#Verb");
+
+            URL_Add("download", "https://en.wikipedia.org/wiki/Download");
+
+            URL_Add("downloaded", "https://en.wiktionary.org/wiki/download#Verb");
+
+            URL_Add("downloading", "https://en.wiktionary.org/wiki/download#Verb");
+
+            URL_Add("downloadable", "https://en.wiktionary.org/wiki/downloadable#Adjective");
+
+            URL_Add("downloads", "https://en.wiktionary.org/wiki/download#Noun");
+
+            URL_Add("downloader", "https://en.wiktionary.org/wiki/downloader#Noun");
+
+            URL_Add("truckload", "https://en.wiktionary.org/wiki/truckload#Noun");
+
+            URL_Add("load testing", "https://en.wikipedia.org/wiki/Load_testing");
+
+            URL_Add("load balancing", "https://en.wikipedia.org/wiki/Load_balancing_(computing)");
+
+            URL_Add("Slurm Workload Manager", "https://en.wikipedia.org/wiki/Slurm_Workload_Manager");
+
+            URL_Add("LoadRunner", "https://en.wikipedia.org/wiki/HP_LoadRunner");
+
+            URL_Add("devices", "https://en.wiktionary.org/wiki/device#Noun");
+
+            URL_Add("bring your own device", "https://en.wikipedia.org/wiki/Bring_your_own_device");
+
+            URL_Add("network block device", "https://en.wikipedia.org/wiki/Network_block_device");
+
+            URL_Add("device tree overlay", "https://wiki.analog.com/software/learn/linux/devicetree-overlays");
+
+            URL_Add("Device Manager", "https://en.wikipedia.org/wiki/Device_Manager");
+
+            URL_Add("Android Virtual Device", "https://developer.android.com/studio/run/managing-avds"); // Old (broken): http://developer.android.com/guide/developing/devices/index.html
+
+            URL_Add("Small Device C Compiler", "https://en.wikipedia.org/wiki/Small_Device_C_Compiler");
+
+            URL_Add("DeviceNet", "https://en.wikipedia.org/wiki/DeviceNet");
+
+            URL_Add("Distributed Replicated Block Device", "https://en.wikipedia.org/wiki/Distributed_Replicated_Block_Device");
+
+            URL_Add("Analog Devices", "https://en.wikipedia.org/wiki/Analog_Devices");
+
+            URL_Add("Windows Portable Devices", "https://docs.microsoft.com/en-us/windows/win32/windows-portable-devices");
+
+            URL_Add("iDevice", "https://en.wiktionary.org/wiki/iDevice#Noun");
+
+            URL_Add("CCD", "https://en.wikipedia.org/wiki/Charge-coupled_device");
+
+            URL_Add("VDI", "https://en.wikipedia.org/wiki/VirtualBox#Device_virtualization");
+
+            URL_Add("MDM", "https://en.wikipedia.org/wiki/Mobile_device_management");
+
+            URL_Add("NSS", "https://www.st.com/resource/en/application_note/dm00725181-enhanced-methods-to-handle-spi-communication-on-stm32-devices-stmicroelectronics.pdf");
+
+            URL_Add("DFU", "https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade_mechanism"); // Old: <https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade>
+
+            URL_Add("DTB", "https://en.wikipedia.org/wiki/Devicetree#Linux");
+
+            URL_Add("AMD", "https://en.wikipedia.org/wiki/Advanced_Micro_Devices");
+
+            URL_Add("noisy", "https://en.wiktionary.org/wiki/noisy#Adjective");
+
+            URL_Add("noisier", "https://en.wiktionary.org/wiki/noisy#Adjective");
+
+            URL_Add("noisiest", "https://en.wiktionary.org/wiki/noisiest#Adjective");
+
+            URL_Add("Johnson–Nyquist noise", "https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise");
+
+            URL_Add("Perlin noise", "https://en.wikipedia.org/wiki/Perlin_noise");
+
+            URL_Add("Gaussian noise", "https://en.wikipedia.org/wiki/Gaussian_noise");
+
+            URL_Add("Gaussian mixture model", "https://en.wikipedia.org/wiki/Mixture_model#Gaussian_mixture_model");
+
+            URL_Add("Gaussian", "https://en.wiktionary.org/wiki/Gaussian#Adjective");
+
+            URL_Add("non-Gaussian", "https://en.wiktionary.org/wiki/non-Gaussian#Adjective");
+
+            URL_Add("Gaussian blur", "https://en.wikipedia.org/wiki/Gaussian_blur");
+
+            URL_Add("standard deviation", "https://en.wikipedia.org/wiki/Standard_deviation");
+
+            URL_Add("Gauss's law", "https://en.wikipedia.org/wiki/Gauss's_law");
+
+            URL_Add("area theorem", "https://en.wikipedia.org/wiki/Black_hole_thermodynamics#The_second_law_2");
+
+            URL_Add("central limit theorem", "https://en.wikipedia.org/wiki/Central_limit_theorem");
+
+            URL_Add("Barban–Davenport–Halberstam theorem", "https://en.wikipedia.org/wiki/Barban%E2%80%93Davenport%E2%80%93Halberstam_theorem");
+
+            URL_Add("Bayes' theorem", "https://en.wikipedia.org/wiki/Bayes'_theorem");
+
+            URL_Add("Bell (CHSH) inequality", "https://en.wikipedia.org/wiki/CHSH_inequality");
+
+            URL_Add("Bloch's theorem", "https://en.wikipedia.org/wiki/Bloch%27s_theorem");
+
+            URL_Add("Cauchy–Schwarz inequality", "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality");
+
+            URL_Add("Eckart–Young–Mirsky theorem", "https://en.wikipedia.org/wiki/Low-rank_approximation#Proof_of_Eckart%E2%80%93Young%E2%80%93Mirsky_theorem_(for_Frobenius_norm)");
+
+            URL_Add("Ehrenfest theorem", "https://en.wikipedia.org/wiki/Ehrenfest_theorem");
+
+            URL_Add("Lusin's theorem", "https://en.wikipedia.org/wiki/Lusin%27s_theorem");
+
+            URL_Add("Noether's theorem", "https://en.wikipedia.org/wiki/Noether's_theorem");
+
+            URL_Add("information theory", "https://en.wikipedia.org/wiki/Information_theory#Historical_background");
+
+            URL_Add("Nyquist frequency", "https://en.wikipedia.org/wiki/Nyquist_frequency");
+
+            URL_Add("Poincaré recurrence theorem", "https://en.wikipedia.org/wiki/Poincar%C3%A9_recurrence_theorem");
+
+            URL_Add("Poynting's theorem", "https://en.wikipedia.org/wiki/Poynting's_theorem");
+
+            URL_Add("Pythagorean theorem", "https://en.wikipedia.org/wiki/Pythagorean_theorem");
+
+            URL_Add("Radon–Nikodym theorem", "https://en.wikipedia.org/wiki/Radon%E2%80%93Nikodym_theorem");
+
+            URL_Add("Rice's theorem", "https://en.wikipedia.org/wiki/Rice%27s_theorem");
+
+            URL_Add("Thévenin's theorem", "https://en.wikipedia.org/wiki/Th%C3%A9venin%27s_theorem");
+
+            URL_Add("master theorem", "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -153166,10 +153199,14 @@ namespace OverflowHelper.core
             correctionAdd("tpu_", "TPU_");
 
             // A training data set for machine learning
+            correctionAdd("Iris sample data set_", "Iris data set_");
+            correctionAdd("iris sample dataset_", "Iris data set_");
             correctionAdd("`iris` data set_", "Iris data set_");
             correctionAdd("iris data set_", "Iris data set_");
             correctionAdd("IRIS data set_", "Iris data set_");
             correctionAdd("IRIS dataset_", "Iris data set_");
+            correctionAdd("Iris sample_", "Iris data set_");
+            correctionAdd("iris sample_", "Iris data set_");
             correctionAdd("IRIS_", "Iris data set_");
             correctionAdd("iris_", "Iris data set_");
             correctionAdd("Iris_", "Iris data set_");
@@ -169084,8 +169121,6 @@ namespace OverflowHelper.core
 
             URL_Add("JAWS_", "https://en.wikipedia.org/wiki/JAWS_%28screen_reader%29");
 
-            URL_Add("SAT_", "https://en.wikipedia.org/wiki/SAT");
-
             URL_Add("hid_", "https://en.wiktionary.org/wiki/hide#Verb");
 
             URL_Add("local oscillator_", "https://en.wikipedia.org/wiki/Local_oscillator");
@@ -173452,8 +173487,6 @@ namespace OverflowHelper.core
 
             URL_Add("datetime_", "https://docs.python.org/3/library/datetime.html");
 
-            URL_Add("unittest_", "https://docs.python.org/3.8/library/unittest.html");
-
             URL_Add("map()_", "https://docs.python.org/3.8/library/functions.html#map");
 
             URL_Add("csv (the (literal) name of a Python module)_", "https://docs.python.org/3.8/library/csv.html");
@@ -173767,6 +173800,10 @@ namespace OverflowHelper.core
             URL_Add("upgrade_", "https://en.wiktionary.org/wiki/upgrade#Noun");
 
             URL_Add("Inertia.js_", "https://inertiajs.com/upgrade-guide");
+
+            URL_Add("unittest_", "https://docs.python.org/3.8/library/unittest.html");
+
+            URL_Add("SAT_", "https://en.wikipedia.org/wiki/SAT");
 
         } //addLookupData_alternativeWordSet()
 
@@ -176829,6 +176866,18 @@ namespace OverflowHelper.core
             correctionAdd("Joel test__", "The Joel Test__");
             correctionAdd("joel test__", "The Joel Test__");
             correctionAdd("usability__", "The Joel Test__");
+
+            correctionAdd("Kaiser-Meyer-Olkin test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("Kaiser Mayer test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("Kaiser Meyer test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("kaiser mayer test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("kaiser meyer test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("KMO test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("kmo test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("KO test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("ko test__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("kmo__", "Kaiser–Meyer–Olkin test__");
+            correctionAdd("ko__", "Kaiser–Meyer–Olkin test__");
 
             // VBA, e.g., for use in Excel (Microsoft Office)
             //
@@ -180537,6 +180586,8 @@ namespace OverflowHelper.core
 
             URL_Add("fucking__", "https://en.wiktionary.org/wiki/fucking#Adjective");
 
+            URL_Add("Kaiser–Meyer–Olkin test__", "https://en.wikipedia.org/wiki/Kaiser%E2%80%93Meyer%E2%80%93Olkin_test");
+
         } //addLookupData_alternativeWordSet2()
 
 
@@ -182073,6 +182124,7 @@ namespace OverflowHelper.core
             //   <https://www.reddit.com/r/ErgoMechKeyboards/comments/1xs0coj/comment/19se9tar4bup0/?context=3>
             //
             correctionAdd("Keychron Orca Echo___", "Keychron Orca Echo (50%)___");
+            correctionAdd("Keychron Orca echo___", "Keychron Orca Echo (50%)___");
             correctionAdd("Keycron Orca___", "Keychron Orca Echo (50%)___");
             correctionAdd("Orcha Echo___", "Keychron Orca Echo (50%)___");
             correctionAdd("Orca Echo___", "Keychron Orca Echo (50%)___");
