@@ -760,9 +760,12 @@ namespace OverflowHelper.core
 
             correctionAdd("dockingstation", "docking station");
 
+            correctionAdd("producting", "producing");
+
             correctionAdd("poduced", "produced");
 
-            correctionAdd("producting", "producing");
+            correctionAdd("massed produced", "mass-produced");
+            correctionAdd("mass produced", "mass-produced");
 
             correctionAdd("producitve", "productive");
 
@@ -10715,6 +10718,7 @@ namespace OverflowHelper.core
             correctionAdd("Morever", "moreover");
             correctionAdd("morever", "moreover");
 
+            correctionAdd("more-or-less", "more or less");
             correctionAdd("moreless", "more or less");
 
             correctionAdd("hairless", "Hairless");
@@ -15511,6 +15515,11 @@ namespace OverflowHelper.core
             correctionAdd("pcie", "PCIe");
 
             correctionAdd("shucking", "shucking external hard drives");
+
+            // A non-RAID drive architecture
+            correctionAdd("Just a Bunch of Drives", "JBOD");
+            correctionAdd("just a bunch of drives", "JBOD");
+            correctionAdd("jbod", "JBOD");
 
             correctionAdd("raid", "RAID");
             correctionAdd("Raid", "RAID");
@@ -26886,11 +26895,13 @@ namespace OverflowHelper.core
             correctionAdd("X axis", "x-axis");
             correctionAdd("x-Axis", "x-axis");
             correctionAdd("x Axis", "x-axis");
+            correctionAdd("axis X", "x-axis");
             correctionAdd("xaxis", "x-axis");
 
             correctionAdd("Y axis", "y-axis");
             correctionAdd("Y-axis", "y-axis");
             correctionAdd("y axis", "y-axis");
+            correctionAdd("axis Y", "y-axis");
 
             correctionAdd("X axes", "x-axes");
 
@@ -30348,8 +30359,9 @@ namespace OverflowHelper.core
             correctionAdd("sceteched", "sketched");
 
             // The verb
-            correctionAdd("clsos", "close");
-            correctionAdd("colse", "close");
+            correctionAdd("closee", "close"); // A true typo
+            correctionAdd("clsos", "close"); // A true typo (multiple)
+            correctionAdd("colse", "close"); // A true typo
 
             // The verb
             correctionAdd("coloses", "closes");
@@ -33674,6 +33686,9 @@ namespace OverflowHelper.core
             correctionAdd("boxplot", "box plot");
 
             correctionAdd("scatterplot", "scatter plot");
+
+            // Not a typo... (***not*** 'screen')
+            correctionAdd("screeplot", "scree plot");
 
             correctionAdd("bar graph", "bar chart");
             correctionAdd("barchart", "bar chart");
@@ -40183,6 +40198,7 @@ namespace OverflowHelper.core
             // MSI (Microsoft installer)
             correctionAdd("cab", "CAB");
 
+            correctionAdd("Windows-CE", "Windows CE");
             correctionAdd("Win CE", "Windows CE");
             correctionAdd("WinCE", "Windows CE");
             correctionAdd("wince", "Windows CE");
@@ -45028,12 +45044,14 @@ namespace OverflowHelper.core
             correctionAdd("Principal component analysis", "principal component analysis");
             correctionAdd("Principle component Analysis", "principal component analysis");
             correctionAdd("Principle component analysis", "principal component analysis");
+            correctionAdd("pricipal component analysis", "principal component analysis");
             correctionAdd("PCA", "principal component analysis");
             correctionAdd("pca", "principal component analysis");
             correctionAdd("PCS", "principal component analysis"); // A true typo
 
             correctionAdd("Principal Components", "principal components");
             correctionAdd("principle components", "principal components");
+            correctionAdd("pricipal components", "principal components");
             correctionAdd("princ. comps", "principal components");
             correctionAdd("PC's", "principal components");
             correctionAdd("PCs", "principal components");
@@ -45060,6 +45078,7 @@ namespace OverflowHelper.core
             // A matrix thing
             correctionAdd("eigen value", "eigenvalue");
             correctionAdd("Eigen value", "eigenvalue");
+            correctionAdd("Eigen Value", "eigenvalue");
             correctionAdd("EIG", "eigenvalue");
             correctionAdd("eig", "eigenvalue");
 
@@ -76631,6 +76650,7 @@ namespace OverflowHelper.core
             correctionAdd("similary", "similarly");
             correctionAdd("simirly", "similarly");
 
+            correctionAdd("similiarity", "similarity");
             correctionAdd("simliarty", "similarity");
 
             correctionAdd("artşculates", "articulates");
@@ -93939,6 +93959,7 @@ namespace OverflowHelper.core
             correctionAdd("keychron q14 pro", "Keychron Q14 Pro (100%)");
             correctionAdd("q14 pro", "Keychron Q14 Pro (100%)");
             correctionAdd("Q14 Pro", "Keychron Q14 Pro (100%)");
+            correctionAdd("Q14 pro", "Keychron Q14 Pro (100%)");
 
             // A 105-key (100%. Not true TKL) crippled wired and
             // wireless (both Bluetooth and '2.4 GHz') Alice
@@ -106619,8 +106640,6 @@ namespace OverflowHelper.core
             correctionAdd("savy", "savvy");
 
             correctionAdd("telethon", "Telethon");
-
-            correctionAdd("jbod", "JBOD");
 
             correctionAdd("cc0", "CC0");
 
@@ -121713,8 +121732,6 @@ namespace OverflowHelper.core
 
             URL_Add("believed", "https://en.wiktionary.org/wiki/believe#Verb");
 
-            URL_Add("produced", "https://en.wiktionary.org/wiki/produce#Verb");
-
             URL_Add("includes", "https://en.wiktionary.org/wiki/include#Verb");
 
             URL_Add("Oryx", "https://www.zsa.io/oryx");
@@ -122820,8 +122837,6 @@ namespace OverflowHelper.core
             URL_Add("facing", "https://en.wiktionary.org/wiki/face#Verb");
 
             URL_Add("paddings", "https://en.wiktionary.org/wiki/padding#Noun");
-
-            URL_Add("producing", "https://en.wiktionary.org/wiki/produce#Verb");
 
             URL_Add("Harvardian", "https://en.wiktionary.org/wiki/Harvardian#Noun");
 
@@ -128880,10 +128895,6 @@ namespace OverflowHelper.core
             URL_Add("consumer-grade", "https://www.usingenglish.com/forum/threads/consumer-grade.248258/");
 
             URL_Add("gyroscope", "https://en.wikipedia.org/wiki/Gyroscope#Consumer_electronics");
-
-            URL_Add("producer-consumer problem", "https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem");
-
-            URL_Add("consumer", "https://en.wiktionary.org/wiki/consumer#Noun");
 
             URL_Add("intelligible", "https://en.wiktionary.org/wiki/intelligible#Adjective");
 
@@ -140241,6 +140252,8 @@ namespace OverflowHelper.core
 
             URL_Add("scatter plot", "https://en.wiktionary.org/wiki/scatter_plot#Noun");
 
+            URL_Add("scree plot", "https://en.wikipedia.org/wiki/Scree_plot");
+
             URL_Add("Bode plot", "https://en.wikipedia.org/wiki/Bode_plot");
 
             URL_Add("Q–Q plot", "https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot");
@@ -143792,8 +143805,6 @@ namespace OverflowHelper.core
             URL_Add("doubtful", "https://en.wiktionary.org/wiki/doubtful#Adjective");
 
             URL_Add("in doubt", "https://en.wiktionary.org/wiki/in_doubt#Adjective");
-
-            URL_Add("FUD", "https://en.wikipedia.org/wiki/Fear%2C_uncertainty%2C_and_doubt#Software_producers");
 
             URL_Add("beyond a reasonable doubt", "https://en.wiktionary.org/wiki/beyond_a_reasonable_doubt#Prepositional_phrase");
 
@@ -148331,14 +148342,6 @@ namespace OverflowHelper.core
 
             URL_Add("reprimanded", "https://en.wiktionary.org/wiki/reprimand#Verb");
 
-            URL_Add("reproducible", "https://en.wiktionary.org/wiki/reproducible#Adjective");
-
-            URL_Add("reproduced", "https://en.wiktionary.org/wiki/reproduce#Verb");
-
-            URL_Add("reproducibly", "https://en.wiktionary.org/wiki/reproducibly#Adverb");
-
-            URL_Add("reproducibility", "https://en.wiktionary.org/wiki/reproducibility#Noun");
-
             URL_Add("reprogram", "https://en.wiktionary.org/wiki/reprogram#Verb");
 
             URL_Add("reprogramming", "https://en.wiktionary.org/wiki/reprogram#Verb");
@@ -152377,6 +152380,26 @@ namespace OverflowHelper.core
 
             URL_Add("master theorem", "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)");
 
+            URL_Add("producing", "https://en.wiktionary.org/wiki/produce#Verb");
+
+            URL_Add("produced", "https://en.wiktionary.org/wiki/produce#Verb");
+
+            URL_Add("mass-produced", "https://en.wiktionary.org/wiki/mass-produced#Adjective");
+
+            URL_Add("producer-consumer problem", "https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem");
+
+            URL_Add("reproducible", "https://en.wiktionary.org/wiki/reproducible#Adjective");
+
+            URL_Add("reproduced", "https://en.wiktionary.org/wiki/reproduce#Verb");
+
+            URL_Add("reproducibly", "https://en.wiktionary.org/wiki/reproducibly#Adverb");
+
+            URL_Add("reproducibility", "https://en.wiktionary.org/wiki/reproducibility#Noun");
+
+            URL_Add("consumer", "https://en.wiktionary.org/wiki/consumer#Noun");
+
+            URL_Add("FUD", "https://en.wikipedia.org/wiki/Fear%2C_uncertainty%2C_and_doubt#Software_producers");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -152744,6 +152767,7 @@ namespace OverflowHelper.core
 
             correctionAdd("reduce_", "reduced_");
 
+            // As in look
             correctionAdd("starring_", "staring_");
 
             correctionAdd("starred_", "stared_");
@@ -176458,6 +176482,7 @@ namespace OverflowHelper.core
             correctionAdd("fckn__", "fucking__");
             correctionAdd("Fkn__", "fucking__");
             correctionAdd("fkn__", "fucking__");
+            correctionAdd("FKN__", "fucking__");
             correctionAdd("f'n__", "fucking__");
             correctionAdd("fn__", "fucking__");
 
@@ -179199,7 +179224,8 @@ namespace OverflowHelper.core
             correctionAdd("steel__", "steep__"); // A true typo
             correctionAdd("step__", "steep__");
 
-            // E.g., in a film
+            // E.g., in a film (to do with stars). Or
+            // bookmarking, e.g., on a website
             correctionAdd("staring__", "starring__");
 
             correctionAdd("through__", "throw__");
@@ -184574,6 +184600,7 @@ namespace OverflowHelper.core
             correctionAdd("tue____", "the____");
             correctionAdd("tye____", "the____"); // A true typo
             correctionAdd("tne____", "the____"); // A true typo
+            correctionAdd("th3____", "the____"); // A true typo
             correctionAdd("ghe____", "the____"); // A true typo
             correctionAdd("fhe____", "the____");
             correctionAdd("rhe____", "the____");
@@ -188958,6 +188985,7 @@ namespace OverflowHelper.core
             correctionAdd("SF_______", "semifinal_______");
 
             correctionAdd("principle component_______", "principal component_______");
+            correctionAdd("pricipal component_______", "principal component_______");
             correctionAdd("princ. comp_______", "principal component_______");
             correctionAdd("PC_______", "principal component_______");
 
