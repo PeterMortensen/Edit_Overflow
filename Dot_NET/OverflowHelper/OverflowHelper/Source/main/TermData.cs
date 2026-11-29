@@ -4937,6 +4937,7 @@ namespace OverflowHelper.core
             correctionAdd("got ot", "go to");
             correctionAdd("Go to", "go to");
             correctionAdd("Go To", "go to");
+            correctionAdd("go-to", "go to");
             correctionAdd("goto", "go to");
             correctionAdd("Goto", "go to");
             correctionAdd("GoTo", "go to");
@@ -35496,6 +35497,10 @@ namespace OverflowHelper.core
             // A certificate authority (CA)
             correctionAdd("thawte", "Thawte");
 
+            correctionAdd("globalsign", "GlobalSign");
+
+            correctionAdd("safenet", "SafeNet");
+
             // Windows. A command line tool for certificates
             correctionAdd("makecert.exe", "MakeCert");
             correctionAdd("makecert", "MakeCert");
@@ -56643,6 +56648,8 @@ namespace OverflowHelper.core
             correctionAdd("loggined", "logged in");
             correctionAdd("loged in", "logged in");
 
+            correctionAdd("loggued off", "logged off");
+
             // The noun
             correctionAdd("auto-login", "autologin");
 
@@ -74430,6 +74437,7 @@ namespace OverflowHelper.core
 
             // The verb
             correctionAdd("supress", "suppress");
+            correctionAdd("Supress", "suppress");
 
             correctionAdd("supressing", "suppressing");
 
@@ -83131,14 +83139,6 @@ namespace OverflowHelper.core
 
             correctionAdd("zalando", "Zalando");
 
-            correctionAdd("Elasticsearches", "Elasticsearch");
-            correctionAdd("Elastic Search", "Elasticsearch");
-            correctionAdd("Elastic search", "Elasticsearch");
-            correctionAdd("elastic search", "Elasticsearch");
-            correctionAdd("elasticsearch", "Elasticsearch");
-            correctionAdd("ElasticSearch", "Elasticsearch");
-            correctionAdd("elastic", "Elasticsearch");
-
             correctionAdd("Elasticsearch, Logstash, and Kibana", "ELK");
 
             correctionAdd("Bezo's company", "Amazon DOT com");
@@ -84505,6 +84505,7 @@ namespace OverflowHelper.core
             correctionAdd("officaly", "officially");
 
             correctionAdd("unnoficial", "unofficial");
+            correctionAdd("inofficial", "unofficial");
             correctionAdd("unoffical", "unofficial");
             correctionAdd("unoficial", "unofficial");
 
@@ -130968,6 +130969,10 @@ namespace OverflowHelper.core
 
             URL_Add("Thawte", "https://en.wikipedia.org/wiki/Thawte");
 
+            URL_Add("GlobalSign", "https://en.wikipedia.org/wiki/GlobalSign");
+
+            URL_Add("SafeNet", "https://en.wikipedia.org/wiki/SafeNet");
+
             URL_Add("MakeCert", "https://learn.microsoft.com/en-us/windows/win32/seccrypto/makecert");
 
             URL_Add("SignTool", "https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool");
@@ -145523,8 +145528,6 @@ namespace OverflowHelper.core
 
             URL_Add("Yahoo Search", "https://en.wikipedia.org/wiki/Yahoo!_Search");
 
-            URL_Add("Elasticsearch", "https://en.wikipedia.org/wiki/Elasticsearch");
-
             URL_Add("OpenSearch", "https://en.wikipedia.org/wiki/OpenSearch");
 
             URL_Add("Wolfram Research", "https://en.wikipedia.org/wiki/Wolfram_Research");
@@ -149158,6 +149161,8 @@ namespace OverflowHelper.core
             URL_Add("logged in", "https://en.wiktionary.org/wiki/log_in#Verb");
 
             URL_Add("log on", "https://en.wiktionary.org/wiki/log_on#Verb");
+
+            URL_Add("logged off", "https://en.wiktionary.org/wiki/log_off#Verb");
 
             URL_Add("log out", "https://en.wiktionary.org/wiki/log_out#Verb");
 
@@ -179461,6 +179466,16 @@ namespace OverflowHelper.core
 
             correctionAdd("glits__", "glitch__");
 
+            correctionAdd("Elasticsearches__", "Elasticsearch__");
+            correctionAdd("Elastic Search__", "Elasticsearch__");
+            correctionAdd("Elastic search__", "Elasticsearch__");
+            correctionAdd("elastic search__", "Elasticsearch__");
+            correctionAdd("elasticsearch__", "Elasticsearch__");
+            correctionAdd("ElasticSearch__", "Elasticsearch__");
+            correctionAdd("elastic__", "Elasticsearch__");
+            correctionAdd("ES__", "Elasticsearch__");
+            correctionAdd("es__", "Elasticsearch__");
+
             // A book. For the reverse
             //
             // We need a better reference...
@@ -180795,6 +180810,8 @@ namespace OverflowHelper.core
             URL_Add("serves__", "https://en.wiktionary.org/wiki/serve#Verb");
 
             URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
+
+            URL_Add("Elasticsearch__", "https://en.wikipedia.org/wiki/Elasticsearch");
 
         } //addLookupData_alternativeWordSet2()
 
