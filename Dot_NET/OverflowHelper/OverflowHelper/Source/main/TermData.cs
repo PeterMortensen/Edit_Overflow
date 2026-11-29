@@ -11113,7 +11113,12 @@ namespace OverflowHelper.core
             correctionAdd("Twenty first", "twenty-first");
             correctionAdd("21st", "twenty-first");
 
+            correctionAdd("twenty-four, seven", "24/7");
             correctionAdd("twenty-four seven", "24/7");
+            correctionAdd("twenty-four-seven", "24/7");
+            correctionAdd("twenty-four/seven", "24/7");
+            correctionAdd("24-7", "24/7");
+            correctionAdd("24x7", "24/7");
 
             correctionAdd("twentysix", "twenty-six");
             correctionAdd("twenty six", "twenty-six");
@@ -35457,6 +35462,14 @@ namespace OverflowHelper.core
             correctionAdd("root CA", "root certificate authority");
             correctionAdd("RootCA", "root certificate authority");
 
+            // Alternative URLs:
+            //
+            //   <https://learn.microsoft.com/en-us/windows-hardware/drivers/dashboard/code-signing-cert-manage>
+            //     E.g., direct support for "code signing certificate",
+            //     code-signing certificate"
+            //
+            correctionAdd("Code Signing Certificates", "code signing certificate"); // Not 100% correct - plural/singular.
+            correctionAdd("code signing certificates", "code signing certificate"); // Not 100% correct - plural/singular.
             correctionAdd("code-signing certificate", "code signing certificate");
             correctionAdd("Code Signing Certificate", "code signing certificate");
             correctionAdd("Code-Signing Certificate", "code signing certificate");
@@ -35490,6 +35503,9 @@ namespace OverflowHelper.core
             // Windows. A command line tool related to certificates
             correctionAdd("signtool.exe", "SignTool");
             correctionAdd("signtool", "SignTool");
+
+            // Windows. A command line tool related to certificates
+            correctionAdd("pvk2pfx", "Pvk2Pfx");
 
             // Windows. A service. Certificates
             correctionAdd("certificate services", "Certificate Services");
@@ -36306,6 +36322,8 @@ namespace OverflowHelper.core
             correctionAdd("serve", "server");
             correctionAdd("servr", "server");
             correctionAdd("Serve", "server");
+
+            correctionAdd("Client-Server", "client-server");
 
             correctionAdd("Serving", "serving");
             correctionAdd("Seving", "serving");
@@ -40150,6 +40168,8 @@ namespace OverflowHelper.core
             correctionAdd("ptuuid", "PTUUID");
 
             correctionAdd("Partitioning", "partitioning");
+
+            correctionAdd("partioned", "partitioned");
 
             // Linux. Windows. Partitioning
             correctionAdd("partiution", "partition");
@@ -69569,6 +69589,7 @@ namespace OverflowHelper.core
             correctionAdd("hotswappable", "hot-swappable");
             correctionAdd("hot swapable", "hot-swappable");
             correctionAdd("hotswappalbe", "hot-swappable");
+            correctionAdd("hot-swappble", "hot-swappable");
             correctionAdd("Hot swapple", "hot-swappable");
             correctionAdd("hot swapple", "hot-swappable");
             correctionAdd("hot-swapple", "hot-swappable");
@@ -109244,6 +109265,7 @@ namespace OverflowHelper.core
             correctionAdd("sk", "suck");
 
             correctionAdd("s*cks", "sucks");
+            correctionAdd("s@cks", "sucks");
             correctionAdd("suxx", "sucks");
             correctionAdd("sux", "sucks");
 
@@ -110385,8 +110407,6 @@ namespace OverflowHelper.core
             URL_Add("JSFiddle", "https://en.wikipedia.org/wiki/JSFiddle"); // Old: http://jsfiddle.net/
 
             URL_Add("Cocoa Touch", "https://en.wikipedia.org/wiki/Cocoa_Touch");
-
-            URL_Add("Server Fault", "https://serverfault.com/tour"); // Old: https://en.wikipedia.org/wiki/Server_Fault
 
             URL_Add("JUnit", "https://en.wikipedia.org/wiki/JUnit");
 
@@ -112624,8 +112644,6 @@ namespace OverflowHelper.core
 
             URL_Add("more", "https://en.wikipedia.org/wiki/More_(command)");
 
-            URL_Add("server", "https://en.wikipedia.org/wiki/Server_(computing)");
-
             URL_Add("source control management", "https://en.wikipedia.org/wiki/Version_control");
 
             URL_Add("value", "https://en.wiktionary.org/wiki/value#Noun");
@@ -112687,8 +112705,6 @@ namespace OverflowHelper.core
             URL_Add("time frame", "https://en.wiktionary.org/wiki/time_frame#Noun");
 
             URL_Add("triggering", "https://en.wiktionary.org/wiki/trigger#Verb");
-
-            URL_Add("web servers", "https://en.wikipedia.org/wiki/Web_server");
 
             URL_Add("Adobe", "https://en.wikipedia.org/wiki/Adobe_Inc.");
 
@@ -113930,8 +113946,6 @@ namespace OverflowHelper.core
 
             URL_Add("sorry", "https://en.wiktionary.org/wiki/sorry#Interjection");
 
-            URL_Add("web server", "https://en.wikipedia.org/wiki/Web_server");
-
             URL_Add("data structure", "https://en.wikipedia.org/wiki/Data_structure");
 
             URL_Add("human", "https://en.wiktionary.org/wiki/human#Adjective");
@@ -114884,8 +114898,6 @@ namespace OverflowHelper.core
 
             URL_Add("participated", "https://en.wiktionary.org/wiki/participate#Verb");
 
-            URL_Add("serverless computing", "https://en.wikipedia.org/wiki/Serverless_computing");
-
             URL_Add("Coinbase", "https://en.wikipedia.org/wiki/Coinbase");
 
             URL_Add("JBehave", "https://en.wikipedia.org/wiki/Behavior-driven_development#Tooling_principles");
@@ -115632,10 +115644,6 @@ namespace OverflowHelper.core
 
             URL_Add("addition", "https://en.wiktionary.org/wiki/addition#Noun");
 
-            URL_Add("client-side", "https://en.wiktionary.org/wiki/client-side#Adjective");
-
-            URL_Add("server-side", "https://en.wiktionary.org/wiki/server-side#Adjective");
-
             URL_Add("Chef", "https://en.wikipedia.org/wiki/Chef_(software)");
 
             URL_Add("squish", "https://en.wiktionary.org/wiki/squish#Verb");
@@ -115939,8 +115947,6 @@ namespace OverflowHelper.core
             URL_Add("prevalence", "https://en.wiktionary.org/wiki/prevalence#Noun");
 
             URL_Add("Accelerated Mobile Pages", "https://en.wikipedia.org/wiki/Accelerated_Mobile_Pages");
-
-            URL_Add("WampServer", "https://en.wikipedia.org/wiki/WampServer");
 
             URL_Add("DomainMath IDE", "https://sourceforge.net/p/domainmath/wiki/wiki-home%20/");
 
@@ -118895,8 +118901,6 @@ namespace OverflowHelper.core
             URL_Add("AVL tree", "https://en.wikipedia.org/wiki/AVL_tree");
 
             URL_Add("Photino", "https://www.tryphotino.io/");
-
-            URL_Add("X.Org Server", "https://en.wikipedia.org/wiki/X.Org_Server");
 
             URL_Add("identifies", "https://en.wiktionary.org/wiki/identify#Verb");
 
@@ -122206,8 +122210,6 @@ namespace OverflowHelper.core
 
             URL_Add("MIPS R10000", "https://en.wikipedia.org/wiki/R10000");
 
-            URL_Add("Server Name Indication", "https://en.wikipedia.org/wiki/Server_Name_Indication");
-
             URL_Add("circuit breaker", "https://en.wikipedia.org/wiki/Circuit_breaker");
 
             URL_Add("iOS 16", "https://en.wikipedia.org/wiki/IOS_16");
@@ -124120,8 +124122,6 @@ namespace OverflowHelper.core
 
             URL_Add("structurally", "https://en.wiktionary.org/wiki/structurally#Adverb");
 
-            URL_Add("virtual dedicated server", "https://en.wikipedia.org/wiki/Virtual_private_server");
-
             URL_Add("averted", "https://en.wiktionary.org/wiki/avert#Verb");
 
             URL_Add("warrant", "https://en.wiktionary.org/wiki/warrant#Verb");
@@ -124577,54 +124577,6 @@ namespace OverflowHelper.core
             URL_Add("tiniest", "https://en.wiktionary.org/wiki/tiniest#Adjective");
 
             URL_Add("all good", "https://en.wiktionary.org/wiki/all_good#Phrase");
-
-            URL_Add("prioritise", "https://en.wiktionary.org/wiki/prioritise#Verb");
-
-            URL_Add("priority", "https://en.wiktionary.org/wiki/priority#Noun");
-
-            URL_Add("priorities", "https://en.wiktionary.org/wiki/priority#Noun");
-
-            URL_Add("prioritisation", "https://en.wiktionary.org/wiki/prioritisation#Noun");
-
-            URL_Add("priority inheritance", "https://en.wikipedia.org/wiki/Priority_inheritance");
-
-            URL_Add("priority ceiling protocol", "https://en.wikipedia.org/wiki/Priority_ceiling_protocol");
-
-            URL_Add("Prototype", "https://en.wikipedia.org/wiki/Prototype_JavaScript_Framework");
-
-            URL_Add("prototypal", "https://en.wikipedia.org/wiki/Prototype-based_programming");
-
-            URL_Add("ProtonMail", "https://en.wikipedia.org/wiki/ProtonMail");
-
-            URL_Add("prototyping", "https://en.wiktionary.org/wiki/prototyping#Noun");
-
-            URL_Add("prototype-based programming", "https://en.wikipedia.org/wiki/Prototype-based_programming");
-
-            URL_Add("Proton", "https://en.wikipedia.org/wiki/Proton_(software)");
-
-            URL_Add("ProtonDB", "https://en.wikipedia.org/wiki/Proton_(software)#ProtonDB");
-
-            URL_Add("prototype-based inheritance", "https://en.wikipedia.org/wiki/Prototype-based_programming#Criticism");
-
-            URL_Add("Protoize", "https://gcc.gnu.org/onlinedocs/gcc-4.4.7/gcc/Running-Protoize.html");
-
-            URL_Add("protocol", "https://en.wiktionary.org/wiki/protocol#Noun");
-
-            URL_Add("protocols", "https://en.wiktionary.org/wiki/protocol#Noun");
-
-            URL_Add("Protocol Buffers", "https://en.wikipedia.org/wiki/Protocol_Buffers");
-
-            URL_Add("Protocol Buffers Compiler", "https://en.wikipedia.org/wiki/Protocol_Buffers#Overview");
-
-            URL_Add("Test Anything Protocol", "https://en.wikipedia.org/wiki/Test_Anything_Protocol");
-
-            URL_Add("Language Server Protocol", "https://en.wikipedia.org/wiki/Language_Server_Protocol");
-
-            URL_Add("Enhanced Interior Gateway Routing Protocol", "https://en.wikipedia.org/wiki/Enhanced_Interior_Gateway_Routing_Protocol");
-
-            URL_Add("Layer 2 Tunneling Protocol", "https://en.wikipedia.org/wiki/L2TP");
-
-            URL_Add("Precision Time Protocol", "https://en.wikipedia.org/wiki/Precision_Time_Protocol");
 
             URL_Add("no good", "https://en.wiktionary.org/wiki/no_good#Adjective");
 
@@ -125232,11 +125184,7 @@ namespace OverflowHelper.core
 
             URL_Add("source files", "https://www.pcmag.com/encyclopedia/term/source-file");
 
-            URL_Add("Wild Media Server", "https://en.wikipedia.org/wiki/List_of_UPnP_AV_media_servers_and_clients#Cross-platform");
-
             URL_Add("DLNA", "https://en.wikipedia.org/wiki/DLNA");
-
-            URL_Add("TwonkyMedia server", "https://en.wikipedia.org/wiki/TwonkyMedia_server");
 
             URL_Add("Ju Wenjun", "https://en.wikipedia.org/wiki/Ju_Wenjun");
 
@@ -125631,10 +125579,6 @@ namespace OverflowHelper.core
             URL_Add("right on cue", "https://en.wiktionary.org/wiki/on_cue#Prepositional_phrase");
 
             URL_Add("once-in-a-lifetime", "https://en.wiktionary.org/wiki/once-in-a-lifetime#Adjective");
-
-            URL_Add("fileservers", "https://en.wiktionary.org/wiki/fileserver#Noun");
-
-            URL_Add("fileserver", "https://en.wiktionary.org/wiki/fileserver#Noun");
 
             URL_Add("VT52", "https://en.wikipedia.org/wiki/VT52#VT52");
 
@@ -128758,14 +128702,6 @@ namespace OverflowHelper.core
 
             URL_Add("teammates", "https://en.wiktionary.org/wiki/teammate#Noun");
 
-            URL_Add("observed", "https://en.wiktionary.org/wiki/observe#Verb");
-
-            URL_Add("observable", "https://en.wiktionary.org/wiki/observable#Adjective");
-
-            URL_Add("observability", "https://en.wiktionary.org/wiki/observability#Noun");
-
-            URL_Add("observer pattern", "https://en.wikipedia.org/wiki/Observer_pattern");
-
             URL_Add("patient", "https://en.wiktionary.org/wiki/patient#Adjective");
 
             URL_Add("PySpark", "https://www.tutorialspoint.com/pyspark/index.htm");
@@ -129053,8 +128989,6 @@ namespace OverflowHelper.core
             URL_Add("RTP", "https://en.wikipedia.org/wiki/Real-time_Transport_Protocol");
 
             URL_Add("AFP", "https://en.wikipedia.org/wiki/Apple_Filing_Protocol");
-
-            URL_Add("rendezvous server", "https://en.wikipedia.org/wiki/Rendezvous_protocol");
 
             URL_Add("SIP", "https://en.wikipedia.org/wiki/Session_Initiation_Protocol");
 
@@ -131038,6 +130972,8 @@ namespace OverflowHelper.core
 
             URL_Add("SignTool", "https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool");
 
+            URL_Add("Pvk2Pfx", "https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pvk2pfx");
+
             URL_Add("Certificate Services", "https://learn.microsoft.com/en-us/windows/win32/seccrypto/certificate-services");
 
             URL_Add("Windows Certificate Store", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/certificate-stores");
@@ -131401,26 +131337,6 @@ namespace OverflowHelper.core
             URL_Add("Amazon Elastic Container Registry", "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html");
 
             URL_Add("surrender", "https://en.wiktionary.org/wiki/surrender#Verb");
-
-            URL_Add("static site generator", "https://en.wikipedia.org/wiki/Static_site_generator");
-
-            URL_Add("rendering", "https://en.wiktionary.org/wiki/render#Verb");
-
-            URL_Add("server-side rendering", "https://en.wikipedia.org/wiki/Server-side_scripting#Server-side_rendering");
-
-            URL_Add("client-side rendering", "https://en.wikipedia.org/wiki/Dynamic_web_page");
-
-            URL_Add("render output unit", "https://en.wikipedia.org/wiki/Render_output_unit");
-
-            URL_Add("rerender", "https://en.wiktionary.org/wiki/rerender#Verb");
-
-            URL_Add("rerenders", "https://en.wiktionary.org/wiki/rerender#Verb");
-
-            URL_Add("rerendering", "https://en.wiktionary.org/wiki/rerender#Verb");
-
-            URL_Add("pre-rendered", "https://en.wiktionary.org/wiki/pre-render#Verb");
-
-            URL_Add("misrendered", "https://en.wiktionary.org/wiki/misrender#Verb");
 
             URL_Add("misremembering", "https://en.wiktionary.org/wiki/misremember#Verb");
 
@@ -131989,8 +131905,6 @@ namespace OverflowHelper.core
             URL_Add("loadeddata", "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/loadeddata_event");
 
             URL_Add("FileReader", "https://developer.mozilla.org/en-US/docs/Web/API/FileReader");
-
-            URL_Add("MutationObserver", "https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver");
 
             URL_Add("WebHID", "https://developer.mozilla.org/en-US/docs/Web/API/WebHID_API");
 
@@ -132798,8 +132712,6 @@ namespace OverflowHelper.core
 
             URL_Add("DevExpress", "https://www.devexpress.com/aboutus/"); // Old: http://www.devexpress.com/Home/Mission.xml
 
-            URL_Add("Cassini web server", "https://www.developer.com/net/deciding-on-a-microsoft-web-server-cassini-iis-and-iis-express.html");
-
             URL_Add("Visual Basic 2005 Express Edition", "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio_Express#Visual_Basic_Express");
 
             URL_Add("Visual Basic 2008 Express Edition", "https://en.wikipedia.org/wiki/Microsoft_Visual_Studio_Express#Visual_Basic_Express");
@@ -132855,60 +132767,6 @@ namespace OverflowHelper.core
             URL_Add("Visual Studio Code", "https://en.wikipedia.org/wiki/Visual_Studio_Code");
 
             URL_Add("Visual Studio Code Insiders", "https://code.visualstudio.com/insiders/");
-
-            URL_Add("Apache Software Foundation", "https://en.wikipedia.org/wiki/The_Apache_Software_Foundation");
-
-            URL_Add("Apache Commons", "https://en.wikipedia.org/wiki/Apache_Commons");
-
-            URL_Add("Apache Commons Lang", "https://en.wikipedia.org/wiki/Apache_Commons#Commons_Proper");
-
-            URL_Add("Apache HttpComponents", "https://hc.apache.org/");
-
-            URL_Add("Apache HTTP Server", "https://en.wikipedia.org/wiki/Apache_HTTP_Server");
-
-            URL_Add("Apache 2", "https://en.wikipedia.org/wiki/Apache_HTTP_Server#Versions");
-
-            URL_Add("Apache Directory Studio", "https://en.wikipedia.org/wiki/Apache_Directory");
-
-            URL_Add("Apache ActiveMQ", "https://en.wikipedia.org/wiki/Apache_ActiveMQ");
-
-            URL_Add("Apache Airflow", "https://en.wikipedia.org/wiki/Apache_Airflow");
-
-            URL_Add("Apache Ambari", "https://en.wikipedia.org/wiki/Apache_Ambari");
-
-            URL_Add("Apache Impala", "https://en.wikipedia.org/wiki/Apache_Impala");
-
-            URL_Add("Apache PDFBox", "https://en.wikipedia.org/wiki/Apache_PDFBox");
-
-            URL_Add("Apache Pulsar", "https://en.wikipedia.org/wiki/List_of_Apache_Software_Foundation_projects#Active_projects");
-
-            URL_Add("Apache Wicket", "https://en.wikipedia.org/wiki/Apache_Wicket");
-
-            URL_Add("Apache Batik", "https://en.wikipedia.org/wiki/Apache_Batik");
-
-            URL_Add("Apache Camel", "https://en.wikipedia.org/wiki/Apache_Camel");
-
-            URL_Add("Apache Derby", "https://en.wikipedia.org/wiki/Apache_Derby");
-
-            URL_Add("Apache Shiro", "https://en.wikipedia.org/wiki/Apache_Shiro");
-
-            URL_Add("Apache Spark", "https://en.wikipedia.org/wiki/Apache_Spark");
-
-            URL_Add("Apache Avro", "https://en.wikipedia.org/wiki/Apache_Avro");
-
-            URL_Add("Apache Hive", "https://en.wikipedia.org/wiki/Apache_Hive");
-
-            URL_Add("Apache NiFi", "https://en.wikipedia.org/wiki/Apache_NiFi");
-
-            URL_Add("Apache AGE", "https://age.apache.org/");
-
-            URL_Add("Apache CXF", "https://en.wikipedia.org/wiki/Apache_CXF");
-
-            URL_Add("Apache Ivy", "https://en.wikipedia.org/wiki/Apache_Ivy");
-
-            URL_Add("Apache POI", "https://en.wikipedia.org/wiki/Apache_POI");
-
-            URL_Add("Apache Mesos", "https://en.wikipedia.org/wiki/Apache_Mesos");
 
             URL_Add("Eclipse", "https://en.wikipedia.org/wiki/Eclipse_%28software%29");
 
@@ -135230,101 +135088,6 @@ namespace OverflowHelper.core
 
             URL_Add("supremacism", "https://en.wiktionary.org/wiki/supremacism#Noun");
 
-            URL_Add("system administrator", "https://en.wikipedia.org/wiki/System_administrator");
-
-            URL_Add("system administrators", "https://en.wikipedia.org/wiki/System_administrator");
-
-            URL_Add("database administrator", "https://en.wikipedia.org/wiki/Database_administrator");
-
-            URL_Add("database administrators", "https://en.wikipedia.org/wiki/Database_administrator");
-
-            // Relational database management system.
-            URL_Add("database", "https://en.wikipedia.org/wiki/Relational_database_management_system");
-
-            URL_Add("databases", "https://en.wiktionary.org/wiki/database#Noun");
-
-            URL_Add("database normalization", "https://en.wikipedia.org/wiki/Database_normalization");
-
-            URL_Add("full outer join", "https://en.wikipedia.org/wiki/Join_(SQL)#Full_outer_join");
-
-            URL_Add("left outer join", "https://en.wikipedia.org/wiki/Join_(SQL)#Left_outer_join");
-
-            URL_Add("NoSQL", "https://en.wikipedia.org/wiki/NoSQL");
-
-            URL_Add("SQL", "https://en.wikipedia.org/wiki/SQL");
-
-            URL_Add("SQL-92", "https://en.wikipedia.org/wiki/SQL-92");
-
-            URL_Add("SQL:1999", "https://en.wikipedia.org/wiki/SQL:1999");
-
-            URL_Add("SQL:2003", "https://en.wikipedia.org/wiki/SQL:2003");
-
-            URL_Add("SQL injection", "https://en.wikipedia.org/wiki/SQL_injection");
-
-            URL_Add("T-SQL", "https://en.wikipedia.org/wiki/Transact-SQL");
-
-            URL_Add("PL/SQL", "https://en.wikipedia.org/wiki/PL/SQL");
-
-            URL_Add("MySQL", "https://en.wikipedia.org/wiki/MySQL");
-
-            URL_Add("MySQL Workbench", "https://en.wikipedia.org/wiki/MySQL_Workbench");
-
-            URL_Add("MySQL server", "https://en.wikipedia.org/wiki/MySQL#Overview");
-
-            URL_Add("mysqladmin", "https://dev.mysql.com/doc/refman/8.0/en/mysqladmin.html");
-
-            URL_Add("SnowSQL", "https://docs.snowflake.com/en/user-guide/snowsql");
-
-            URL_Add("SQL Search", "https://en.wikipedia.org/wiki/Redgate#History");
-
-            URL_Add("SQL Fiddle", "https://sqlfiddle.com/");
-
-            URL_Add("SQL Plus", "https://en.wikipedia.org/wiki/SQL_Plus");
-
-            URL_Add("SQLAlchemy", "https://en.wikipedia.org/wiki/SQLAlchemy");
-
-            URL_Add("MySQLi", "https://en.wikipedia.org/wiki/MySQLi");
-
-            URL_Add("SQL/R", "https://www.marxmeier.com/sqlr/");
-
-            URL_Add("Hyper SQL Database", "https://en.wikipedia.org/wiki/HSQLDB");
-
-            URL_Add("Alembic", "https://alembic.sqlalchemy.org/en/latest/");
-
-            URL_Add("Sybase", "https://en.wikipedia.org/wiki/Adaptive_Server_Enterprise");
-
-            URL_Add("BCP", "https://en.wikipedia.org/wiki/SQL_Server_Integration_Services#Other_included_tools");
-
-            URL_Add("SQL Server", "https://en.wikipedia.org/wiki/Microsoft_SQL_Server");
-
-            URL_Add("SQL Server Express Edition", "https://en.wikipedia.org/wiki/SQL_Server_Express");
-
-            URL_Add("SQL Server Compact", "https://en.wikipedia.org/wiki/SQL_Server_Compact");
-
-            URL_Add("SQL Server Management Studio", "https://en.wikipedia.org/wiki/SQL_Server_Management_Studio");
-
-            URL_Add("SQL Server Reporting Services (SSRS)", "https://en.wikipedia.org/wiki/SQL_Server_Reporting_Services");
-
-            URL_Add("SSIS", "https://en.wikipedia.org/wiki/SQL_Server_Integration_Services");
-
-            URL_Add("SQL Server 2000", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2000"); // Old: https://en.wikipedia.org/wiki/Microsoft_SQL_Server#Genesis
-
-            URL_Add("SQL Server 2005", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2005"); // Old: https://en.wikipedia.org/wiki/Microsoft_SQL_Server#SQL_Server_2005
-
-            URL_Add("SQL Server 2008", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2008");
-
-            URL_Add("SQL Server 2008 R2", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2008_R2");
-
-            URL_Add("SQL Server 2012", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2012"); // https://en.wikipedia.org/wiki/Microsoft_SQL_Server#SQL_Server_2012
-
-            URL_Add("SQL Server 2014", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2014");
-
-            URL_Add("SQL Server 2016", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2016");
-
-            URL_Add("SQL Server 2017", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2017");
-
-            URL_Add("SQL Server 2019", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2019");
-
             URL_Add("strange", "https://en.wiktionary.org/wiki/strange#Adjective");
 
             URL_Add("stranger", "https://en.wiktionary.org/wiki/strange#Adjective");
@@ -135720,8 +135483,6 @@ namespace OverflowHelper.core
             URL_Add("vote to close", "https://meta.stackexchange.com/questions/40353/stack-exchange-glossary-dictionary-of-commonly-used-terms/256420#256420");
 
             URL_Add("bounties", "https://meta.stackexchange.com/questions/40353/stack-exchange-glossary-dictionary-of-commonly-used-terms/40354#40354");
-
-            URL_Add("Stack Overflow, Server Fault and Super User", "https://meta.stackexchange.com/questions/40353/stack-exchange-glossary-dictionary-of-commonly-used-terms/256420#256420");
 
             URL_Add("no longer needed", "https://meta.stackexchange.com/questions/40353/stack-exchange-glossary-dictionary-of-commonly-used-terms/256420#256420");
 
@@ -138800,8 +138561,6 @@ namespace OverflowHelper.core
 
             URL_Add("GHex", "https://wiki.gnome.org/Apps/Ghex");
 
-            URL_Add("Live Server", "https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer");
-
             URL_Add("KRunner", "https://en.wikipedia.org/wiki/KDE_Frameworks#Components");
 
             URL_Add("Krita", "https://en.wikipedia.org/wiki/Krita");
@@ -138941,232 +138700,6 @@ namespace OverflowHelper.core
             URL_Add("Great Lakes", "https://en.wikipedia.org/wiki/Great_Lakes");
 
             URL_Add("Lake Erie", "https://en.wikipedia.org/wiki/Lake_Erie");
-
-            URL_Add("Windows", "https://en.wikipedia.org/wiki/Microsoft_Windows");
-
-            URL_Add("Windows 3.11", "https://en.wikipedia.org/wiki/Windows_3.1x");
-
-            URL_Add("Windows NT", "https://en.wikipedia.org/wiki/Windows_NT");
-
-            URL_Add("Windows 95", "https://en.wikipedia.org/wiki/Windows_95");
-
-            URL_Add("Windows 98", "https://en.wikipedia.org/wiki/Windows_98");
-
-            URL_Add("Windows ME", "https://en.wikipedia.org/wiki/Windows_Me");
-
-            URL_Add("Windows 2000", "https://en.wikipedia.org/wiki/Windows_2000");
-
-            URL_Add("Windows XP", "https://en.wikipedia.org/wiki/Windows_XP");
-
-            URL_Add("Windows XP SP2", "https://en.wikipedia.org/wiki/Windows_XP#Service_Pack_2");
-
-            URL_Add("Windows XP SP3", "https://en.wikipedia.org/wiki/Windows_XP#Service_Pack_3");
-
-            URL_Add("Windows Vista", "https://en.wikipedia.org/wiki/Windows_Vista");
-
-            URL_Add("Windows Vista Ultimate", "https://en.wikipedia.org/wiki/Windows_Vista_editions#Editions_for_personal_computers");
-
-            URL_Add("Windows 7", "https://en.wikipedia.org/wiki/Windows_7");
-
-            URL_Add("Windows 7 Starter", "https://en.wikipedia.org/wiki/Windows_7_editions#Comparison_chart");
-
-            URL_Add("Windows 7 Enterprise", "https://en.wikipedia.org/wiki/Windows_7_editions#Main_editions");
-
-            URL_Add("Windows 8.1", "https://en.wikipedia.org/wiki/Windows_8.1");
-
-            URL_Add("Windows 10", "https://en.wikipedia.org/wiki/Windows_10");
-
-            URL_Add("Windows 10 Home", "https://en.wikipedia.org/wiki/Windows_10_editions#Base_editions"); // Old: https://en.wikipedia.org/wiki/Windows_10_editions#Baseline_editions
-
-            URL_Add("Windows 10 Pro", "https://en.wikipedia.org/wiki/Windows_10_editions#Base_editions");
-
-            URL_Add("Windows 10 Enterprise LTSC", "https://en.wikipedia.org/wiki/Windows_10_editions#Organizational_editions");
-
-            URL_Add("Windows 10 version 1607", "https://en.wikipedia.org/wiki/Windows_10_version_history#Version_1607_(Anniversary_Update)");
-
-            URL_Add("Windows 10 version 1703", "https://en.wikipedia.org/wiki/Windows_10,_version_1703"); // Old: <https://en.wikipedia.org/wiki/Windows_10_version_1703>
-
-            URL_Add("Windows 10, 2018-04-10 Update (version 1803)", "https://en.wikipedia.org/wiki/Windows_10_version_history#Version_1803_(April_2018_Update)");
-
-            URL_Add("Windows 10 version 1903 (May 2019 update)", "https://en.wikipedia.org/wiki/Windows_10_version_history#Version_1903_(May_2019_Update)");
-
-            URL_Add("Windows 10 Insider Preview Build 18945", "https://blogs.windows.com/windows-insider/2019/07/26/announcing-windows-10-insider-preview-build-18945/");
-
-            URL_Add("Windows 11", "https://en.wikipedia.org/wiki/Windows_11");
-
-            URL_Add("Windows Server 2000", "https://en.wikipedia.org/wiki/Windows_2000#Server_family_features");
-
-            URL_Add("Windows Server 2003", "https://en.wikipedia.org/wiki/Windows_Server_2003");
-
-            URL_Add("Windows Server 2008", "https://en.wikipedia.org/wiki/Windows_Server_2008");
-
-            URL_Add("Windows Server 2012 R2", "https://en.wikipedia.org/wiki/Windows_Server_2012_R2");
-
-            URL_Add("Windows Server 2016", "https://en.wikipedia.org/wiki/Windows_Server_2016");
-
-            URL_Add("Windows CE", "https://en.wikipedia.org/wiki/Windows_CE");
-
-            URL_Add("Windows IoT", "https://en.wikipedia.org/wiki/Windows_IoT");
-
-            URL_Add("Windows RT", "https://en.wikipedia.org/wiki/Windows_RT");
-
-            URL_Add("Windows Mobile", "https://en.wikipedia.org/wiki/Windows_Mobile");
-
-            URL_Add("Windows Update", "https://en.wikipedia.org/wiki/Windows_Update");
-
-            URL_Add("Windows Firewall", "https://en.wikipedia.org/wiki/Windows_Firewall");
-
-            URL_Add("Windows Registry", "https://en.wikipedia.org/wiki/Windows_Registry");
-
-            URL_Add("Windows Task Scheduler", "https://en.wikipedia.org/wiki/Windows_Task_Scheduler");
-
-            URL_Add("Windows Sandbox", "https://en.wikipedia.org/wiki/Sandbox_(computer_security)#Implementations");
-
-            URL_Add("Windows Script Host", "https://en.wikipedia.org/wiki/Windows_Script_Host");
-
-            URL_Add("Windows Defender", "https://en.wikipedia.org/wiki/Microsoft_Defender_Antivirus"); // Old: <https://en.wikipedia.org/wiki/Microsoft_Defender>. Even older: <https://en.wikipedia.org/wiki/Windows_Defender>
-
-            URL_Add("Windows Fast Startup", "https://en.wikipedia.org/wiki/Hibernation_(computing)");
-
-            URL_Add("Windows Credentials", "https://stackoverflow.com/questions/49033193/how-to-add-windows-credentials-to-credentials-manager-on-windows-programmaticall");
-
-            URL_Add("Windows shortcut (.lnk)", "https://en.wikipedia.org/wiki/Shortcut_(computing)#Microsoft_Windows");
-
-            URL_Add("Windowsy file path separator character", "https://en.wikipedia.org/wiki/Path_(computing)#In_DOS_and_Windows");
-
-            URL_Add("Windows Subsystem for Linux", "https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux");
-
-            URL_Add("Windows Media Player", "https://en.wikipedia.org/wiki/Windows_Media_Player");
-
-            URL_Add("Windows Terminal", "https://en.wikipedia.org/wiki/Windows_Terminal");
-
-            URL_Add("Windows Pseudo Console", "https://devblogs.microsoft.com/commandline/windows-command-line-introducing-the-windows-pseudo-console-conpty/");
-
-            URL_Add("Windows Media Center", "https://en.wikipedia.org/wiki/Windows_Media_Center");
-
-            URL_Add("Microsoft Office", "https://en.wikipedia.org/wiki/Microsoft_Office");
-
-            URL_Add("Windows Live", "https://en.wikipedia.org/wiki/Windows_Live");
-
-            URL_Add("Code page 936", "https://en.wikipedia.org/wiki/Code_page_936_(Microsoft_Windows)");
-
-            URL_Add("Windows-949", "https://en.wikipedia.org/wiki/Unified_Hangul_Code");
-
-            URL_Add("Windows-1250", "https://en.wikipedia.org/wiki/Windows-1250");
-
-            URL_Add("Windows-1251", "https://en.wikipedia.org/wiki/Windows-1251");
-
-            URL_Add("Windows-1252", "https://en.wikipedia.org/wiki/Windows-1252");
-
-            URL_Add("Windows-1253", "https://en.wikipedia.org/wiki/Windows-1253");
-
-            URL_Add("Win32", "https://en.wikipedia.org/wiki/Windows_API");
-
-            URL_Add("Windows SDK", "https://en.wikipedia.org/wiki/Microsoft_Windows_SDK");
-
-            URL_Add("Windows Forms", "https://en.wikipedia.org/wiki/Windows_Forms");
-
-            URL_Add("Windows Forms Designer", "https://learn.microsoft.com/en-us/visualstudio/designers/walkthrough-windows-forms-designer");
-
-            URL_Add("Windows Workflow Foundation", "https://en.wikipedia.org/wiki/Windows_Workflow_Foundation");
-
-            URL_Add("WPF", "https://en.wikipedia.org/wiki/Windows_Presentation_Foundation");
-
-            URL_Add("WCF", "https://en.wikipedia.org/wiki/Windows_Communication_Foundation");
-
-            URL_Add("Aero", "https://en.wikipedia.org/wiki/Windows_Aero");
-
-            URL_Add("Aero Peek", "https://en.wikipedia.org/wiki/Windows_Aero#Windows_7");
-
-            URL_Add("Task Manager", "https://en.wikipedia.org/wiki/Task_Manager_(Windows)"); // Old: https://en.wikipedia.org/wiki/Windows_Task_Manager
-
-            URL_Add("Sysinternals", "https://en.wikipedia.org/wiki/Sysinternals"); // Old: https://en.wikipedia.org/wiki/Winternals
-
-            URL_Add("Notepad", "https://en.wikipedia.org/wiki/Windows_Notepad"); // Old: https://en.wikipedia.org/wiki/Notepad_%28software%29
-
-            URL_Add("WordPad", "https://en.wikipedia.org/wiki/WordPad");
-
-            URL_Add("WMV", "https://en.wikipedia.org/wiki/Windows_Media_Video");
-
-            URL_Add("MSI", "https://en.wikipedia.org/wiki/Windows_Installer");
-
-            URL_Add("WMI", "https://en.wikipedia.org/wiki/Windows_Management_Instrumentation");
-
-            URL_Add("WinRM", "https://en.wikipedia.org/wiki/Windows_Remote_Management");
-
-            URL_Add("UWP", "https://en.wikipedia.org/wiki/Universal_Windows_Platform");
-
-            URL_Add("WinUI", "https://en.wikipedia.org/wiki/Windows_UI_Library");
-
-            URL_Add("WMIC", "https://en.wikipedia.org/wiki/Windows_Management_Instrumentation#WMI_tools"); // Old: https://en.wikipedia.org/wiki/Windows_Management_Instrumentation
-
-            URL_Add("DISM", "https://en.wikipedia.org/wiki/Windows_Assessment_and_Deployment_Kit#DISM");
-
-            URL_Add("Long-Term Servicing Channel", "https://en.wikipedia.org/wiki/Windows_10_editions#Long-Term_Servicing_Channel");
-
-            URL_Add("Narrator", "https://en.wikipedia.org/wiki/Narrator_(Windows)");
-
-            URL_Add("Event Tracing for Windows", "https://docs.microsoft.com/en-us/windows-hardware/test/wpt/event-tracing-for-windows");
-
-            URL_Add("Microsoft System Center Operations Manager", "https://en.wikipedia.org/wiki/System_Center_Operations_Manager");
-
-            URL_Add("CLR", "https://en.wikipedia.org/wiki/Common_Language_Runtime");
-
-            URL_Add("Microsoft Nano Server", "https://en.wikipedia.org/wiki/Windows_Server_2016#Nano_Server");
-
-            URL_Add("WinRT", "https://en.wikipedia.org/wiki/Windows_Runtime");
-
-            URL_Add("DLR", "https://en.wikipedia.org/wiki/Dynamic_Language_Runtime");
-
-            URL_Add("CoreCLR", "https://en.wikipedia.org/wiki/Common_Language_Runtime");
-
-            URL_Add("Native AOT", "https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot/");
-
-            URL_Add("cmdkey", "https://en.wikipedia.org/wiki/Management_features_new_to_Windows_Vista#Command-line_tools");
-
-            URL_Add("WoW", "https://en.wikipedia.org/wiki/Windows_on_Windows");
-
-            URL_Add("named pipe", "https://en.wikipedia.org/wiki/Named_pipe#In_Windows");
-
-            URL_Add("DEP", "https://en.wikipedia.org/wiki/Executable_space_protection#Windows");
-
-            URL_Add("CScript", "https://en.wikipedia.org/wiki/Windows_Script_Host#Available_scripting_engines");
-
-            URL_Add("WSL 2", "https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux#WSL_2");
-
-            URL_Add("FINDSTR", "https://ss64.com/nt/findstr.html");
-
-            URL_Add("NET USE", "https://ss64.com/nt/net-use.html");
-
-            URL_Add("NET STOP", "https://ss64.com/nt/net-service.html");
-
-            URL_Add("SETX", "https://ss64.com/nt/setx.html");
-
-            URL_Add("GPUPDATE.exe", "https://ss64.com/nt/gpupdate.html");
-
-            URL_Add("TASKLIST", "https://ss64.com/nt/tasklist.html");
-
-            URL_Add("xcopy", "https://ss64.com/nt/xcopy.html");
-
-            URL_Add("CHCP", "https://ss64.com/nt/chcp.html");
-
-            URL_Add("DEVCON.exe", "https://ss64.com/nt/devcon.html");
-
-            URL_Add("POWERCFG", "https://ss64.com/nt/powercfg.html");
-
-            URL_Add("TSKILL", "https://ss64.com/nt/tskill.html");
-
-            URL_Add("TASKKILL", "https://ss64.com/nt/taskkill.html");
-
-            URL_Add("NETSH", "https://ss64.com/nt/netsh.html");
-
-            URL_Add("pbcopy", "https://ss64.com/mac/pbcopy.html");
-
-            URL_Add("pbpaste", "https://ss64.com/mac/pbpaste.html");
-
-            URL_Add("ENDLOCAL", "https://ss64.com/nt/endlocal.html");
-
-            URL_Add("SETLOCAL", "https://ss64.com/nt/setlocal.html");
 
             URL_Add("depend", "https://en.wiktionary.org/wiki/depend#Verb");
 
@@ -139357,8 +138890,6 @@ namespace OverflowHelper.core
             URL_Add("encapsulating", "https://en.wiktionary.org/wiki/encapsulate#Verb");
 
             URL_Add("GraphQL", "https://en.wikipedia.org/wiki/GraphQL");
-
-            URL_Add("Apollo Server", "https://stackoverflow.com/tags/apollo-server/info");
 
             URL_Add("portion", "https://en.wiktionary.org/wiki/portion#Noun");
 
@@ -139671,34 +139202,6 @@ namespace OverflowHelper.core
             URL_Add("Zoom", "https://en.wikipedia.org/wiki/Zoom_Video_Communications#Products_and_services");
 
             URL_Add("NFC", "https://en.wikipedia.org/wiki/Near-field_communication"); // Old: https://en.wikipedia.org/wiki/Near_field_communication
-
-            URL_Add("Stack Overflow for Teams", "https://stackoverflow.design/brand/copywriting/naming/#specific-plans"); // Old: https://meta.stackoverflow.com/tags/stack-overflow-for-teams/info
-
-            URL_Add("Stack Overflow for Agents", "https://meta.stackoverflow.com/questions/438910/introducing-stack-overflow-for-agents");
-
-            URL_Add("Stack Overflow Discord server", "https://meta.stackoverflow.com/questions/411426/");
-
-            URL_Add("Stack Overflow Careers", "https://meta.stackoverflow.com/tags/jobs/info");
-
-            URL_Add("Stack Overflow Developer Story", "https://meta.stackoverflow.com/questions/415293/sunsetting-jobs-developer-story");
-
-            URL_Add("Stack Overflow Jobs", "https://meta.stackoverflow.com/questions/415293/sunsetting-jobs-developer-story");
-
-            URL_Add("Stack Overflow Trends", "https://insights.stackoverflow.com/trends?tags=");
-
-            URL_Add("Stack Overflow gave up enforcing the license", "https://meta.stackoverflow.com/a/413407");
-
-            URL_Add("Stack Overflow hates fun", "https://stackoverflow.blog/2010/01/04/stack-overflow-where-we-hate-fun/");
-
-            URL_Add("Stack Overflow Labs", "https://stackoverflow.co/labs/");
-
-            URL_Add("Stack Overflow AI Assist", "https://meta.stackexchange.com/questions/415115/ai-assist-is-now-available-on-stack-overflow");
-
-            URL_Add("Stack Overflow is not a forum", "https://meta.stackoverflow.com/questions/36818/would-you-recommend-stackexchange-sites-vs-other-types-of-forum/36828#36828");
-
-            URL_Add("Stack Overflow Employees have panic attacks", "https://meta.stackoverflow.com/questions/387546/we-re-removing-hot-meta-posts-from-stack-overflows-sidebar-for-now-moderator/387633#387633");
-
-            URL_Add("Should 'Hi', 'thanks', taglines, and salutations be removed from posts?", "https://meta.stackexchange.com/questions/2950/");
 
             URL_Add("SciPy", "https://en.wikipedia.org/wiki/SciPy");
 
@@ -142390,8 +141893,6 @@ namespace OverflowHelper.core
 
             URL_Add("Watson Studio", "https://en.wikipedia.org/wiki/IBM_Watson_Studio");
 
-            URL_Add("WebSphere Application Server", "https://en.wikipedia.org/wiki/IBM_WebSphere_Application_Server");
-
             URL_Add("IBM 142", "https://public.dhe.ibm.com/software/globalization/keyboards/KBD142.pdf");
 
             URL_Add("RLIBM", "https://github.com/rutgers-apl/The-RLIBM-Project");
@@ -144166,198 +143667,6 @@ namespace OverflowHelper.core
 
             URL_Add("COM port", "https://en.wikipedia.org/wiki/COM_%28hardware_interface%29");
 
-            URL_Add("sentence fragment", "https://en.wikipedia.org/wiki/Sentence_clause_structure#Incomplete_sentences");
-
-            URL_Add("sentence casing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/");
-
-            URL_Add("comma splicing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/#commas");
-
-            URL_Add("comma", "https://en.wiktionary.org/wiki/comma#Noun");
-
-            URL_Add("comma operator", "https://en.wikipedia.org/wiki/Comma_operator");
-
-            URL_Add("command", "https://en.wiktionary.org/wiki/command#Noun");
-
-            URL_Add("commands", "https://en.wiktionary.org/wiki/command#Noun");
-
-            URL_Add("command pattern", "https://en.wikipedia.org/wiki/Command_pattern");
-
-            URL_Add("command–query separation", "https://en.wikipedia.org/wiki/Command%E2%80%93query_separation");
-
-            URL_Add("command and control server (malware)", "https://en.wikipedia.org/wiki/Botnet#Command_and_control");
-
-            URL_Add("Command Query Responsibility Segregation", "https://en.wikipedia.org/wiki/Command_Query_Responsibility_Segregation");
-
-            URL_Add("command line", "https://en.wiktionary.org/wiki/command_line#Noun"); // Old: https://en.wikipedia.org/wiki/Command-line_interface
-
-            URL_Add("command lines", "https://en.wiktionary.org/wiki/command_line#Noun");
-
-            URL_Add("command-line interface", "https://en.wikipedia.org/wiki/Command-line_interface");
-
-            URL_Add("command interpreter", "https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter");
-
-            URL_Add("command prompt", "https://en.wikipedia.org/wiki/Command-line_interface#Command_prompt");
-
-            URL_Add("Command Palette", "https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette");
-
-            URL_Add("communicate", "https://en.wiktionary.org/wiki/communicate#Verb");
-
-            URL_Add("communicates", "https://en.wiktionary.org/wiki/communicate#Verb");
-
-            URL_Add("communicating", "https://en.wiktionary.org/wiki/communicate#Verb");
-
-            URL_Add("communicative", "https://en.wiktionary.org/wiki/communicative#Adjective");
-
-            URL_Add("communication", "https://en.wiktionary.org/wiki/communication#Noun");
-
-            URL_Add("wireless communication", "https://en.wikipedia.org/wiki/Wireless");
-
-            URL_Add("telecommunication", "https://en.wikipedia.org/wiki/Telecommunication");
-
-            URL_Add("telecommunications company", "https://en.wikipedia.org/wiki/Telephone_company");
-
-            URL_Add("common", "https://en.wiktionary.org/wiki/common#Adjective");
-
-            URL_Add("common sense", "https://en.wiktionary.org/wiki/common_sense#Noun");
-
-            URL_Add("commonplace", "https://en.wiktionary.org/wiki/commonplace#Adjective");
-
-            URL_Add("lowest common ancestor", "https://en.wikipedia.org/wiki/Lowest_common_ancestor");
-
-            URL_Add("lowest common denominator", "https://en.wikipedia.org/wiki/Lowest_common_denominator#Colloquial_usage");
-
-            URL_Add("common cold", "https://en.wikipedia.org/wiki/Common_cold");
-
-            URL_Add("common collector", "https://en.wikipedia.org/wiki/Common_collector");
-
-            URL_Add("common emitter", "https://en.wikipedia.org/wiki/Common_emitter");
-
-            URL_Add("common-emitter amplifier", "https://en.wikipedia.org/wiki/Common_emitter");
-
-            URL_Add("common table expression", "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL#Common_table_expression");
-
-            URL_Add("Commons IO", "https://commons.apache.org/proper/commons-io/");
-
-            URL_Add("Common Lisp", "https://en.wikipedia.org/wiki/Common_Lisp");
-
-            URL_Add("CommonMark", "https://en.wikipedia.org/wiki/Markdown#CommonMark");
-
-            URL_Add("Common Vulnerabilities and Exposures", "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures");
-
-            URL_Add("Common Weakness Enumeration", "https://en.wikipedia.org/wiki/Common_Weakness_Enumeration");
-
-            URL_Add("Common Voice", "https://en.wikipedia.org/wiki/Common_Voice");
-
-            URL_Add("Commons-Math", "https://cwiki.apache.org/confluence/display/COMMONS/Math");
-
-            URL_Add("CommonJS", "https://en.wikipedia.org/wiki/CommonJS");
-
-            URL_Add("compare", "https://en.wiktionary.org/wiki/compare#Verb");
-
-            URL_Add("comparing", "https://en.wiktionary.org/wiki/compare#Verb");
-
-            URL_Add("compared", "https://en.wiktionary.org/wiki/compare#Verb");
-
-            URL_Add("comparable", "https://en.wiktionary.org/wiki/comparable#Adjective");
-
-            URL_Add("comparatively", "https://en.wiktionary.org/wiki/comparatively#Adverb");
-
-            URL_Add("comparison", "https://en.wiktionary.org/wiki/comparison#Noun");
-
-            URL_Add("comparisons", "https://en.wiktionary.org/wiki/comparison#Noun");
-
-            URL_Add("comparator", "https://en.wikipedia.org/wiki/Comparator");
-
-            URL_Add("comparative fit index", "https://en.wikipedia.org/wiki/Confirmatory_factor_analysis#Comparative_fit_index");
-
-            URL_Add("compartmentalised", "https://en.wiktionary.org/wiki/compartmentalise#Verb");
-
-            URL_Add("compartmentalisation", "https://en.wiktionary.org/wiki/compartmentalisation#Noun");
-
-            URL_Add("commuter", "https://en.wiktionary.org/wiki/commuter#Noun");
-
-            URL_Add("community", "https://en.wiktionary.org/wiki/community#Noun");
-
-            URL_Add("communities", "https://en.wiktionary.org/wiki/community#Noun");
-
-            URL_Add("community-driven", "https://en.wikipedia.org/wiki/Community-driven_development");
-
-            URL_Add("Community Wiki", "https://meta.stackexchange.com/questions/11740/what-are-community-wiki-posts");
-
-            URL_Add("communist", "https://en.wiktionary.org/wiki/communist#Adjective");
-
-            URL_Add("What a very bad day at work taught me about building Stack Overflow's community", "https://stackoverflow.blog/2019/07/18/building-community-inclusivity-stack-overflow");
-
-            URL_Add("PyCharm Community Edition", "https://en.wikipedia.org/wiki/JetBrains#IDEs");
-
-            URL_Add("commercial", "https://en.wiktionary.org/wiki/commercial#Adjective");
-
-            URL_Add("commercially", "https://en.wiktionary.org/wiki/commercially#Adverb");
-
-            URL_Add("commercial off-the-shelf", "https://en.wikipedia.org/wiki/Commercial_off-the-shelf");
-
-            URL_Add("noncommercial", "https://en.wiktionary.org/wiki/noncommercial#Adjective");
-
-            URL_Add("comment out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
-
-            URL_Add("commenting out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
-
-            URL_Add("commented", "https://en.wiktionary.org/wiki/comment#Verb");
-
-            URL_Add("commenter", "https://en.wiktionary.org/wiki/commenter#Noun");
-
-            URL_Add("comments", "https://en.wiktionary.org/wiki/comment#Noun");
-
-            URL_Add("commenting", "https://en.wiktionary.org/wiki/comment#Verb");
-
-            URL_Add("commendable", "https://en.wiktionary.org/wiki/commendable#Adjective");
-
-            URL_Add("commented out", "https://en.wiktionary.org/wiki/comment_out#Verb");
-
-            URL_Add("Compiler Explorer", "https://github.com/mattgodbolt/compiler-explorer");
-
-            URL_Add("compile", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiles", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiling", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiled", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiler", "https://en.wikipedia.org/wiki/Compiler");
-
-            URL_Add("compilers", "https://en.wikipedia.org/wiki/Compiler");
-
-            URL_Add("compile time", "https://en.wiktionary.org/wiki/compile_time#Noun");
-
-            URL_Add("Compilers: Principles, Techniques, and Tools", "https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools");
-
-            URL_Add("compilable", "https://en.wiktionary.org/wiki/compilable#Adjective");
-
-            URL_Add("Compiz", "https://en.wikipedia.org/wiki/Compiz");
-
-            URL_Add("CompizConfig Settings Manager", "https://wiki.compiz.org/CCSM"); // Old: <http://wiki.compiz.org/CCSM>
-
-            URL_Add("component", "https://en.wiktionary.org/wiki/component#Noun");
-
-            URL_Add("components", "https://en.wiktionary.org/wiki/component#Noun");
-
-            URL_Add("ComponentOne", "https://en.wikipedia.org/wiki/GrapeCity#Acquisitions");
-
-            URL_Add("compound", "https://en.wiktionary.org/wiki/compound#Adjective");
-
-            URL_Add("compounded", "https://en.wiktionary.org/wiki/compound#Verb");
-
-            URL_Add("composed", "https://en.wiktionary.org/wiki/compose#Verb");
-
-            URL_Add("composition", "https://en.wiktionary.org/wiki/composition#Noun");
-
-            URL_Add("company", "https://en.wiktionary.org/wiki/company#Noun");
-
-            URL_Add("companies", "https://en.wiktionary.org/wiki/company#Noun");
-
-            URL_Add("companywide", "https://en.wiktionary.org/wiki/companywide#Adjective");
-
             URL_Add("backwards", "https://en.wiktionary.org/wiki/backwards#Adverb");
 
             URL_Add("backwardly", "https://en.wiktionary.org/wiki/backwardly#Adverb");
@@ -144909,10 +144218,6 @@ namespace OverflowHelper.core
             URL_Add("Financial Information eXchange", "https://en.wikipedia.org/wiki/Financial_Information_eXchange");
 
             URL_Add("Internetwork Packet Exchange", "https://en.wikipedia.org/wiki/Internetwork_Packet_Exchange");
-
-            URL_Add("Microsoft Exchange Server", "https://en.wikipedia.org/wiki/Microsoft_Exchange_Server");
-
-            URL_Add("Exchange Server 2003", "https://en.wikipedia.org/wiki/History_of_Microsoft_Exchange_Server#Exchange_Server_2003"); // Old: https://en.wikipedia.org/wiki/Microsoft_Exchange_Server#Exchange_Server_2003
 
             URL_Add("Stack Exchange Inc.", "https://stackoverflow.co/");
 
@@ -146481,6 +145786,8 @@ namespace OverflowHelper.core
             URL_Add("partitions", "https://en.wikipedia.org/wiki/Disk_partitioning");
 
             URL_Add("partitioning", "https://en.wiktionary.org/wiki/partition#Verb");
+
+            URL_Add("partitioned", "https://en.wiktionary.org/wiki/partition#Verb");
 
             URL_Add("parsec", "https://en.wikipedia.org/wiki/Parsec");
 
@@ -152531,6 +151838,727 @@ namespace OverflowHelper.core
             URL_Add("was", "https://en.wiktionary.org/wiki/was#Verb");
 
             URL_Add("were", "https://en.wiktionary.org/wiki/were#Verb");
+
+            URL_Add("client-side", "https://en.wiktionary.org/wiki/client-side#Adjective");
+
+            URL_Add("server", "https://en.wikipedia.org/wiki/Server_(computing)");
+
+            URL_Add("client-server", "https://en.wiktionary.org/wiki/client-server#Adjective");
+
+            URL_Add("server-side", "https://en.wiktionary.org/wiki/server-side#Adjective");
+
+            URL_Add("server-side rendering", "https://en.wikipedia.org/wiki/Server-side_scripting#Server-side_rendering");
+
+            URL_Add("serverless computing", "https://en.wikipedia.org/wiki/Serverless_computing");
+
+            URL_Add("fileservers", "https://en.wiktionary.org/wiki/fileserver#Noun");
+
+            URL_Add("fileserver", "https://en.wiktionary.org/wiki/fileserver#Noun");
+
+            URL_Add("web servers", "https://en.wikipedia.org/wiki/Web_server");
+
+            URL_Add("web server", "https://en.wikipedia.org/wiki/Web_server");
+
+            URL_Add("rendezvous server", "https://en.wikipedia.org/wiki/Rendezvous_protocol");
+
+            URL_Add("virtual dedicated server", "https://en.wikipedia.org/wiki/Virtual_private_server");
+
+            URL_Add("command and control server (malware)", "https://en.wikipedia.org/wiki/Botnet#Command_and_control");
+
+            URL_Add("Server Name Indication", "https://en.wikipedia.org/wiki/Server_Name_Indication");
+
+            URL_Add("Wild Media Server", "https://en.wikipedia.org/wiki/List_of_UPnP_AV_media_servers_and_clients#Cross-platform");
+
+            URL_Add("TwonkyMedia server", "https://en.wikipedia.org/wiki/TwonkyMedia_server");
+
+            URL_Add("WampServer", "https://en.wikipedia.org/wiki/WampServer");
+
+            URL_Add("X.Org Server", "https://en.wikipedia.org/wiki/X.Org_Server");
+
+            URL_Add("Language Server Protocol", "https://en.wikipedia.org/wiki/Language_Server_Protocol");
+
+            URL_Add("MutationObserver", "https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver");
+
+            URL_Add("Cassini web server", "https://www.developer.com/net/deciding-on-a-microsoft-web-server-cassini-iis-and-iis-express.html");
+
+            URL_Add("Apache HTTP Server", "https://en.wikipedia.org/wiki/Apache_HTTP_Server");
+
+            URL_Add("MySQL server", "https://en.wikipedia.org/wiki/MySQL#Overview");
+
+            URL_Add("Apollo Server", "https://stackoverflow.com/tags/apollo-server/info");
+
+            URL_Add("WebSphere Application Server", "https://en.wikipedia.org/wiki/IBM_WebSphere_Application_Server");
+
+            URL_Add("Windows Server 2000", "https://en.wikipedia.org/wiki/Windows_2000#Server_family_features");
+
+            URL_Add("Windows Server 2003", "https://en.wikipedia.org/wiki/Windows_Server_2003");
+
+            URL_Add("Windows Server 2008", "https://en.wikipedia.org/wiki/Windows_Server_2008");
+
+            URL_Add("Windows Server 2012 R2", "https://en.wikipedia.org/wiki/Windows_Server_2012_R2");
+
+            URL_Add("Windows Server 2016", "https://en.wikipedia.org/wiki/Windows_Server_2016");
+
+            URL_Add("Live Server", "https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer");
+
+            URL_Add("Microsoft Nano Server", "https://en.wikipedia.org/wiki/Windows_Server_2016#Nano_Server");
+
+            URL_Add("Microsoft Exchange Server", "https://en.wikipedia.org/wiki/Microsoft_Exchange_Server");
+
+            URL_Add("Exchange Server 2003", "https://en.wikipedia.org/wiki/History_of_Microsoft_Exchange_Server#Exchange_Server_2003"); // Old: https://en.wikipedia.org/wiki/Microsoft_Exchange_Server#Exchange_Server_2003
+
+            URL_Add("SQL Server", "https://en.wikipedia.org/wiki/Microsoft_SQL_Server");
+
+            URL_Add("SQL Server Express Edition", "https://en.wikipedia.org/wiki/SQL_Server_Express");
+
+            URL_Add("SQL Server Compact", "https://en.wikipedia.org/wiki/SQL_Server_Compact");
+
+            URL_Add("SQL Server Management Studio", "https://en.wikipedia.org/wiki/SQL_Server_Management_Studio");
+
+            URL_Add("SQL Server Reporting Services (SSRS)", "https://en.wikipedia.org/wiki/SQL_Server_Reporting_Services");
+
+            URL_Add("SQL Server 2000", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2000"); // Old: https://en.wikipedia.org/wiki/Microsoft_SQL_Server#Genesis
+
+            URL_Add("SQL Server 2005", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2005"); // Old: https://en.wikipedia.org/wiki/Microsoft_SQL_Server#SQL_Server_2005
+
+            URL_Add("SQL Server 2008", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2008");
+
+            URL_Add("SQL Server 2008 R2", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2008_R2");
+
+            URL_Add("SQL Server 2012", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2012"); // https://en.wikipedia.org/wiki/Microsoft_SQL_Server#SQL_Server_2012
+
+            URL_Add("SQL Server 2014", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2014");
+
+            URL_Add("SQL Server 2016", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2016");
+
+            URL_Add("SQL Server 2017", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2017");
+
+            URL_Add("SQL Server 2019", "https://en.wikipedia.org/wiki/History_of_Microsoft_SQL_Server#SQL_Server_2019");
+
+            URL_Add("Stack Overflow Discord server", "https://meta.stackoverflow.com/questions/411426/");
+
+            URL_Add("Stack Overflow, Server Fault and Super User", "https://meta.stackexchange.com/questions/40353/stack-exchange-glossary-dictionary-of-commonly-used-terms/256420#256420");
+
+            URL_Add("Server Fault", "https://serverfault.com/tour"); // Old: https://en.wikipedia.org/wiki/Server_Fault
+
+            URL_Add("observer pattern", "https://en.wikipedia.org/wiki/Observer_pattern");
+
+            URL_Add("prioritise", "https://en.wiktionary.org/wiki/prioritise#Verb");
+
+            URL_Add("priority", "https://en.wiktionary.org/wiki/priority#Noun");
+
+            URL_Add("priorities", "https://en.wiktionary.org/wiki/priority#Noun");
+
+            URL_Add("prioritisation", "https://en.wiktionary.org/wiki/prioritisation#Noun");
+
+            URL_Add("priority inheritance", "https://en.wikipedia.org/wiki/Priority_inheritance");
+
+            URL_Add("priority ceiling protocol", "https://en.wikipedia.org/wiki/Priority_ceiling_protocol");
+
+            URL_Add("Prototype", "https://en.wikipedia.org/wiki/Prototype_JavaScript_Framework");
+
+            URL_Add("prototypal", "https://en.wikipedia.org/wiki/Prototype-based_programming");
+
+            URL_Add("ProtonMail", "https://en.wikipedia.org/wiki/ProtonMail");
+
+            URL_Add("prototyping", "https://en.wiktionary.org/wiki/prototyping#Noun");
+
+            URL_Add("prototype-based programming", "https://en.wikipedia.org/wiki/Prototype-based_programming");
+
+            URL_Add("Proton", "https://en.wikipedia.org/wiki/Proton_(software)");
+
+            URL_Add("ProtonDB", "https://en.wikipedia.org/wiki/Proton_(software)#ProtonDB");
+
+            URL_Add("prototype-based inheritance", "https://en.wikipedia.org/wiki/Prototype-based_programming#Criticism");
+
+            URL_Add("Protoize", "https://gcc.gnu.org/onlinedocs/gcc-4.4.7/gcc/Running-Protoize.html");
+
+            URL_Add("protocol", "https://en.wiktionary.org/wiki/protocol#Noun");
+
+            URL_Add("protocols", "https://en.wiktionary.org/wiki/protocol#Noun");
+
+            URL_Add("Protocol Buffers", "https://en.wikipedia.org/wiki/Protocol_Buffers");
+
+            URL_Add("Protocol Buffers Compiler", "https://en.wikipedia.org/wiki/Protocol_Buffers#Overview");
+
+            URL_Add("Test Anything Protocol", "https://en.wikipedia.org/wiki/Test_Anything_Protocol");
+
+            URL_Add("Enhanced Interior Gateway Routing Protocol", "https://en.wikipedia.org/wiki/Enhanced_Interior_Gateway_Routing_Protocol");
+
+            URL_Add("Layer 2 Tunneling Protocol", "https://en.wikipedia.org/wiki/L2TP");
+
+            URL_Add("Precision Time Protocol", "https://en.wikipedia.org/wiki/Precision_Time_Protocol");
+
+            URL_Add("observed", "https://en.wiktionary.org/wiki/observe#Verb");
+
+            URL_Add("observable", "https://en.wiktionary.org/wiki/observable#Adjective");
+
+            URL_Add("observability", "https://en.wiktionary.org/wiki/observability#Noun");
+
+            URL_Add("static site generator", "https://en.wikipedia.org/wiki/Static_site_generator");
+
+            URL_Add("rendering", "https://en.wiktionary.org/wiki/render#Verb");
+
+            URL_Add("client-side rendering", "https://en.wikipedia.org/wiki/Dynamic_web_page");
+
+            URL_Add("render output unit", "https://en.wikipedia.org/wiki/Render_output_unit");
+
+            URL_Add("rerender", "https://en.wiktionary.org/wiki/rerender#Verb");
+
+            URL_Add("rerenders", "https://en.wiktionary.org/wiki/rerender#Verb");
+
+            URL_Add("rerendering", "https://en.wiktionary.org/wiki/rerender#Verb");
+
+            URL_Add("pre-rendered", "https://en.wiktionary.org/wiki/pre-render#Verb");
+
+            URL_Add("misrendered", "https://en.wiktionary.org/wiki/misrender#Verb");
+
+            URL_Add("Apache Software Foundation", "https://en.wikipedia.org/wiki/The_Apache_Software_Foundation");
+
+            URL_Add("Apache Commons", "https://en.wikipedia.org/wiki/Apache_Commons");
+
+            URL_Add("Apache Commons Lang", "https://en.wikipedia.org/wiki/Apache_Commons#Commons_Proper");
+
+            URL_Add("Apache HttpComponents", "https://hc.apache.org/");
+
+            URL_Add("Apache 2", "https://en.wikipedia.org/wiki/Apache_HTTP_Server#Versions");
+
+            URL_Add("Apache Directory Studio", "https://en.wikipedia.org/wiki/Apache_Directory");
+
+            URL_Add("Apache ActiveMQ", "https://en.wikipedia.org/wiki/Apache_ActiveMQ");
+
+            URL_Add("Apache Airflow", "https://en.wikipedia.org/wiki/Apache_Airflow");
+
+            URL_Add("Apache Ambari", "https://en.wikipedia.org/wiki/Apache_Ambari");
+
+            URL_Add("Apache Impala", "https://en.wikipedia.org/wiki/Apache_Impala");
+
+            URL_Add("Apache PDFBox", "https://en.wikipedia.org/wiki/Apache_PDFBox");
+
+            URL_Add("Apache Pulsar", "https://en.wikipedia.org/wiki/List_of_Apache_Software_Foundation_projects#Active_projects");
+
+            URL_Add("Apache Wicket", "https://en.wikipedia.org/wiki/Apache_Wicket");
+
+            URL_Add("Apache Batik", "https://en.wikipedia.org/wiki/Apache_Batik");
+
+            URL_Add("Apache Camel", "https://en.wikipedia.org/wiki/Apache_Camel");
+
+            URL_Add("Apache Derby", "https://en.wikipedia.org/wiki/Apache_Derby");
+
+            URL_Add("Apache Shiro", "https://en.wikipedia.org/wiki/Apache_Shiro");
+
+            URL_Add("Apache Spark", "https://en.wikipedia.org/wiki/Apache_Spark");
+
+            URL_Add("Apache Avro", "https://en.wikipedia.org/wiki/Apache_Avro");
+
+            URL_Add("Apache Hive", "https://en.wikipedia.org/wiki/Apache_Hive");
+
+            URL_Add("Apache NiFi", "https://en.wikipedia.org/wiki/Apache_NiFi");
+
+            URL_Add("Apache AGE", "https://age.apache.org/");
+
+            URL_Add("Apache CXF", "https://en.wikipedia.org/wiki/Apache_CXF");
+
+            URL_Add("Apache Ivy", "https://en.wikipedia.org/wiki/Apache_Ivy");
+
+            URL_Add("Apache POI", "https://en.wikipedia.org/wiki/Apache_POI");
+
+            URL_Add("Apache Mesos", "https://en.wikipedia.org/wiki/Apache_Mesos");
+
+            URL_Add("system administrator", "https://en.wikipedia.org/wiki/System_administrator");
+
+            URL_Add("system administrators", "https://en.wikipedia.org/wiki/System_administrator");
+
+            URL_Add("database administrator", "https://en.wikipedia.org/wiki/Database_administrator");
+
+            URL_Add("database administrators", "https://en.wikipedia.org/wiki/Database_administrator");
+
+            // Relational database management system.
+            URL_Add("database", "https://en.wikipedia.org/wiki/Relational_database_management_system");
+
+            URL_Add("databases", "https://en.wiktionary.org/wiki/database#Noun");
+
+            URL_Add("database normalization", "https://en.wikipedia.org/wiki/Database_normalization");
+
+            URL_Add("full outer join", "https://en.wikipedia.org/wiki/Join_(SQL)#Full_outer_join");
+
+            URL_Add("left outer join", "https://en.wikipedia.org/wiki/Join_(SQL)#Left_outer_join");
+
+            URL_Add("NoSQL", "https://en.wikipedia.org/wiki/NoSQL");
+
+            URL_Add("SQL", "https://en.wikipedia.org/wiki/SQL");
+
+            URL_Add("SQL-92", "https://en.wikipedia.org/wiki/SQL-92");
+
+            URL_Add("SQL:1999", "https://en.wikipedia.org/wiki/SQL:1999");
+
+            URL_Add("SQL:2003", "https://en.wikipedia.org/wiki/SQL:2003");
+
+            URL_Add("SQL injection", "https://en.wikipedia.org/wiki/SQL_injection");
+
+            URL_Add("T-SQL", "https://en.wikipedia.org/wiki/Transact-SQL");
+
+            URL_Add("PL/SQL", "https://en.wikipedia.org/wiki/PL/SQL");
+
+            URL_Add("MySQL", "https://en.wikipedia.org/wiki/MySQL");
+
+            URL_Add("MySQL Workbench", "https://en.wikipedia.org/wiki/MySQL_Workbench");
+
+            URL_Add("mysqladmin", "https://dev.mysql.com/doc/refman/8.0/en/mysqladmin.html");
+
+            URL_Add("SnowSQL", "https://docs.snowflake.com/en/user-guide/snowsql");
+
+            URL_Add("SQL Search", "https://en.wikipedia.org/wiki/Redgate#History");
+
+            URL_Add("SQL Fiddle", "https://sqlfiddle.com/");
+
+            URL_Add("SQL Plus", "https://en.wikipedia.org/wiki/SQL_Plus");
+
+            URL_Add("SQLAlchemy", "https://en.wikipedia.org/wiki/SQLAlchemy");
+
+            URL_Add("MySQLi", "https://en.wikipedia.org/wiki/MySQLi");
+
+            URL_Add("SQL/R", "https://www.marxmeier.com/sqlr/");
+
+            URL_Add("Hyper SQL Database", "https://en.wikipedia.org/wiki/HSQLDB");
+
+            URL_Add("Alembic", "https://alembic.sqlalchemy.org/en/latest/");
+
+            URL_Add("Sybase", "https://en.wikipedia.org/wiki/Adaptive_Server_Enterprise");
+
+            URL_Add("BCP", "https://en.wikipedia.org/wiki/SQL_Server_Integration_Services#Other_included_tools");
+
+            URL_Add("SSIS", "https://en.wikipedia.org/wiki/SQL_Server_Integration_Services");
+
+            URL_Add("Windows", "https://en.wikipedia.org/wiki/Microsoft_Windows");
+
+            URL_Add("Windows 3.11", "https://en.wikipedia.org/wiki/Windows_3.1x");
+
+            URL_Add("Windows NT", "https://en.wikipedia.org/wiki/Windows_NT");
+
+            URL_Add("Windows 95", "https://en.wikipedia.org/wiki/Windows_95");
+
+            URL_Add("Windows 98", "https://en.wikipedia.org/wiki/Windows_98");
+
+            URL_Add("Windows ME", "https://en.wikipedia.org/wiki/Windows_Me");
+
+            URL_Add("Windows 2000", "https://en.wikipedia.org/wiki/Windows_2000");
+
+            URL_Add("Windows XP", "https://en.wikipedia.org/wiki/Windows_XP");
+
+            URL_Add("Windows XP SP2", "https://en.wikipedia.org/wiki/Windows_XP#Service_Pack_2");
+
+            URL_Add("Windows XP SP3", "https://en.wikipedia.org/wiki/Windows_XP#Service_Pack_3");
+
+            URL_Add("Windows Vista", "https://en.wikipedia.org/wiki/Windows_Vista");
+
+            URL_Add("Windows Vista Ultimate", "https://en.wikipedia.org/wiki/Windows_Vista_editions#Editions_for_personal_computers");
+
+            URL_Add("Windows 7", "https://en.wikipedia.org/wiki/Windows_7");
+
+            URL_Add("Windows 7 Starter", "https://en.wikipedia.org/wiki/Windows_7_editions#Comparison_chart");
+
+            URL_Add("Windows 7 Enterprise", "https://en.wikipedia.org/wiki/Windows_7_editions#Main_editions");
+
+            URL_Add("Windows 8.1", "https://en.wikipedia.org/wiki/Windows_8.1");
+
+            URL_Add("Windows 10", "https://en.wikipedia.org/wiki/Windows_10");
+
+            URL_Add("Windows 10 Home", "https://en.wikipedia.org/wiki/Windows_10_editions#Base_editions"); // Old: https://en.wikipedia.org/wiki/Windows_10_editions#Baseline_editions
+
+            URL_Add("Windows 10 Pro", "https://en.wikipedia.org/wiki/Windows_10_editions#Base_editions");
+
+            URL_Add("Windows 10 Enterprise LTSC", "https://en.wikipedia.org/wiki/Windows_10_editions#Organizational_editions");
+
+            URL_Add("Windows 10 version 1607", "https://en.wikipedia.org/wiki/Windows_10_version_history#Version_1607_(Anniversary_Update)");
+
+            URL_Add("Windows 10 version 1703", "https://en.wikipedia.org/wiki/Windows_10,_version_1703"); // Old: <https://en.wikipedia.org/wiki/Windows_10_version_1703>
+
+            URL_Add("Windows 10, 2018-04-10 Update (version 1803)", "https://en.wikipedia.org/wiki/Windows_10_version_history#Version_1803_(April_2018_Update)");
+
+            URL_Add("Windows 10 version 1903 (May 2019 update)", "https://en.wikipedia.org/wiki/Windows_10_version_history#Version_1903_(May_2019_Update)");
+
+            URL_Add("Windows 10 Insider Preview Build 18945", "https://blogs.windows.com/windows-insider/2019/07/26/announcing-windows-10-insider-preview-build-18945/");
+
+            URL_Add("Windows 11", "https://en.wikipedia.org/wiki/Windows_11");
+
+            URL_Add("Windows CE", "https://en.wikipedia.org/wiki/Windows_CE");
+
+            URL_Add("Windows IoT", "https://en.wikipedia.org/wiki/Windows_IoT");
+
+            URL_Add("Windows RT", "https://en.wikipedia.org/wiki/Windows_RT");
+
+            URL_Add("Windows Mobile", "https://en.wikipedia.org/wiki/Windows_Mobile");
+
+            URL_Add("Windows Update", "https://en.wikipedia.org/wiki/Windows_Update");
+
+            URL_Add("Windows Firewall", "https://en.wikipedia.org/wiki/Windows_Firewall");
+
+            URL_Add("Windows Registry", "https://en.wikipedia.org/wiki/Windows_Registry");
+
+            URL_Add("Windows Task Scheduler", "https://en.wikipedia.org/wiki/Windows_Task_Scheduler");
+
+            URL_Add("Windows Sandbox", "https://en.wikipedia.org/wiki/Sandbox_(computer_security)#Implementations");
+
+            URL_Add("Windows Script Host", "https://en.wikipedia.org/wiki/Windows_Script_Host");
+
+            URL_Add("Windows Defender", "https://en.wikipedia.org/wiki/Microsoft_Defender_Antivirus"); // Old: <https://en.wikipedia.org/wiki/Microsoft_Defender>. Even older: <https://en.wikipedia.org/wiki/Windows_Defender>
+
+            URL_Add("Windows Fast Startup", "https://en.wikipedia.org/wiki/Hibernation_(computing)");
+
+            URL_Add("Windows Credentials", "https://stackoverflow.com/questions/49033193/how-to-add-windows-credentials-to-credentials-manager-on-windows-programmaticall");
+
+            URL_Add("Windows shortcut (.lnk)", "https://en.wikipedia.org/wiki/Shortcut_(computing)#Microsoft_Windows");
+
+            URL_Add("Windowsy file path separator character", "https://en.wikipedia.org/wiki/Path_(computing)#In_DOS_and_Windows");
+
+            URL_Add("Windows Subsystem for Linux", "https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux");
+
+            URL_Add("Windows Media Player", "https://en.wikipedia.org/wiki/Windows_Media_Player");
+
+            URL_Add("Windows Terminal", "https://en.wikipedia.org/wiki/Windows_Terminal");
+
+            URL_Add("Windows Pseudo Console", "https://devblogs.microsoft.com/commandline/windows-command-line-introducing-the-windows-pseudo-console-conpty/");
+
+            URL_Add("Windows Media Center", "https://en.wikipedia.org/wiki/Windows_Media_Center");
+
+            URL_Add("Microsoft Office", "https://en.wikipedia.org/wiki/Microsoft_Office");
+
+            URL_Add("Windows Live", "https://en.wikipedia.org/wiki/Windows_Live");
+
+            URL_Add("Code page 936", "https://en.wikipedia.org/wiki/Code_page_936_(Microsoft_Windows)");
+
+            URL_Add("Windows-949", "https://en.wikipedia.org/wiki/Unified_Hangul_Code");
+
+            URL_Add("Windows-1250", "https://en.wikipedia.org/wiki/Windows-1250");
+
+            URL_Add("Windows-1251", "https://en.wikipedia.org/wiki/Windows-1251");
+
+            URL_Add("Windows-1252", "https://en.wikipedia.org/wiki/Windows-1252");
+
+            URL_Add("Windows-1253", "https://en.wikipedia.org/wiki/Windows-1253");
+
+            URL_Add("Win32", "https://en.wikipedia.org/wiki/Windows_API");
+
+            URL_Add("Windows SDK", "https://en.wikipedia.org/wiki/Microsoft_Windows_SDK");
+
+            URL_Add("Windows Forms", "https://en.wikipedia.org/wiki/Windows_Forms");
+
+            URL_Add("Windows Forms Designer", "https://learn.microsoft.com/en-us/visualstudio/designers/walkthrough-windows-forms-designer");
+
+            URL_Add("Windows Workflow Foundation", "https://en.wikipedia.org/wiki/Windows_Workflow_Foundation");
+
+            URL_Add("WPF", "https://en.wikipedia.org/wiki/Windows_Presentation_Foundation");
+
+            URL_Add("WCF", "https://en.wikipedia.org/wiki/Windows_Communication_Foundation");
+
+            URL_Add("Aero", "https://en.wikipedia.org/wiki/Windows_Aero");
+
+            URL_Add("Aero Peek", "https://en.wikipedia.org/wiki/Windows_Aero#Windows_7");
+
+            URL_Add("Task Manager", "https://en.wikipedia.org/wiki/Task_Manager_(Windows)"); // Old: https://en.wikipedia.org/wiki/Windows_Task_Manager
+
+            URL_Add("Sysinternals", "https://en.wikipedia.org/wiki/Sysinternals"); // Old: https://en.wikipedia.org/wiki/Winternals
+
+            URL_Add("Notepad", "https://en.wikipedia.org/wiki/Windows_Notepad"); // Old: https://en.wikipedia.org/wiki/Notepad_%28software%29
+
+            URL_Add("WordPad", "https://en.wikipedia.org/wiki/WordPad");
+
+            URL_Add("WMV", "https://en.wikipedia.org/wiki/Windows_Media_Video");
+
+            URL_Add("MSI", "https://en.wikipedia.org/wiki/Windows_Installer");
+
+            URL_Add("WMI", "https://en.wikipedia.org/wiki/Windows_Management_Instrumentation");
+
+            URL_Add("WinRM", "https://en.wikipedia.org/wiki/Windows_Remote_Management");
+
+            URL_Add("UWP", "https://en.wikipedia.org/wiki/Universal_Windows_Platform");
+
+            URL_Add("WinUI", "https://en.wikipedia.org/wiki/Windows_UI_Library");
+
+            URL_Add("WMIC", "https://en.wikipedia.org/wiki/Windows_Management_Instrumentation#WMI_tools"); // Old: https://en.wikipedia.org/wiki/Windows_Management_Instrumentation
+
+            URL_Add("DISM", "https://en.wikipedia.org/wiki/Windows_Assessment_and_Deployment_Kit#DISM");
+
+            URL_Add("Long-Term Servicing Channel", "https://en.wikipedia.org/wiki/Windows_10_editions#Long-Term_Servicing_Channel");
+
+            URL_Add("Narrator", "https://en.wikipedia.org/wiki/Narrator_(Windows)");
+
+            URL_Add("Event Tracing for Windows", "https://docs.microsoft.com/en-us/windows-hardware/test/wpt/event-tracing-for-windows");
+
+            URL_Add("Microsoft System Center Operations Manager", "https://en.wikipedia.org/wiki/System_Center_Operations_Manager");
+
+            URL_Add("CLR", "https://en.wikipedia.org/wiki/Common_Language_Runtime");
+
+            URL_Add("WinRT", "https://en.wikipedia.org/wiki/Windows_Runtime");
+
+            URL_Add("DLR", "https://en.wikipedia.org/wiki/Dynamic_Language_Runtime");
+
+            URL_Add("CoreCLR", "https://en.wikipedia.org/wiki/Common_Language_Runtime");
+
+            URL_Add("Native AOT", "https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot/");
+
+            URL_Add("cmdkey", "https://en.wikipedia.org/wiki/Management_features_new_to_Windows_Vista#Command-line_tools");
+
+            URL_Add("WoW", "https://en.wikipedia.org/wiki/Windows_on_Windows");
+
+            URL_Add("named pipe", "https://en.wikipedia.org/wiki/Named_pipe#In_Windows");
+
+            URL_Add("DEP", "https://en.wikipedia.org/wiki/Executable_space_protection#Windows");
+
+            URL_Add("CScript", "https://en.wikipedia.org/wiki/Windows_Script_Host#Available_scripting_engines");
+
+            URL_Add("WSL 2", "https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux#WSL_2");
+
+            URL_Add("FINDSTR", "https://ss64.com/nt/findstr.html");
+
+            URL_Add("NET USE", "https://ss64.com/nt/net-use.html");
+
+            URL_Add("NET STOP", "https://ss64.com/nt/net-service.html");
+
+            URL_Add("SETX", "https://ss64.com/nt/setx.html");
+
+            URL_Add("GPUPDATE.exe", "https://ss64.com/nt/gpupdate.html");
+
+            URL_Add("TASKLIST", "https://ss64.com/nt/tasklist.html");
+
+            URL_Add("xcopy", "https://ss64.com/nt/xcopy.html");
+
+            URL_Add("CHCP", "https://ss64.com/nt/chcp.html");
+
+            URL_Add("DEVCON.exe", "https://ss64.com/nt/devcon.html");
+
+            URL_Add("POWERCFG", "https://ss64.com/nt/powercfg.html");
+
+            URL_Add("TSKILL", "https://ss64.com/nt/tskill.html");
+
+            URL_Add("TASKKILL", "https://ss64.com/nt/taskkill.html");
+
+            URL_Add("NETSH", "https://ss64.com/nt/netsh.html");
+
+            URL_Add("pbcopy", "https://ss64.com/mac/pbcopy.html");
+
+            URL_Add("pbpaste", "https://ss64.com/mac/pbpaste.html");
+
+            URL_Add("ENDLOCAL", "https://ss64.com/nt/endlocal.html");
+
+            URL_Add("SETLOCAL", "https://ss64.com/nt/setlocal.html");
+
+            URL_Add("Stack Overflow for Teams", "https://stackoverflow.design/brand/copywriting/naming/#specific-plans"); // Old: https://meta.stackoverflow.com/tags/stack-overflow-for-teams/info
+
+            URL_Add("Stack Overflow for Agents", "https://meta.stackoverflow.com/questions/438910/introducing-stack-overflow-for-agents");
+
+            URL_Add("Stack Overflow Careers", "https://meta.stackoverflow.com/tags/jobs/info");
+
+            URL_Add("Stack Overflow Developer Story", "https://meta.stackoverflow.com/questions/415293/sunsetting-jobs-developer-story");
+
+            URL_Add("Stack Overflow Jobs", "https://meta.stackoverflow.com/questions/415293/sunsetting-jobs-developer-story");
+
+            URL_Add("Stack Overflow Trends", "https://insights.stackoverflow.com/trends?tags=");
+
+            URL_Add("Stack Overflow gave up enforcing the license", "https://meta.stackoverflow.com/a/413407");
+
+            URL_Add("Stack Overflow hates fun", "https://stackoverflow.blog/2010/01/04/stack-overflow-where-we-hate-fun/");
+
+            URL_Add("Stack Overflow Labs", "https://stackoverflow.co/labs/");
+
+            URL_Add("Stack Overflow AI Assist", "https://meta.stackexchange.com/questions/415115/ai-assist-is-now-available-on-stack-overflow");
+
+            URL_Add("Stack Overflow is not a forum", "https://meta.stackoverflow.com/questions/36818/would-you-recommend-stackexchange-sites-vs-other-types-of-forum/36828#36828");
+
+            URL_Add("Stack Overflow Employees have panic attacks", "https://meta.stackoverflow.com/questions/387546/we-re-removing-hot-meta-posts-from-stack-overflows-sidebar-for-now-moderator/387633#387633");
+
+            URL_Add("Should 'Hi', 'thanks', taglines, and salutations be removed from posts?", "https://meta.stackexchange.com/questions/2950/");
+
+            URL_Add("sentence fragment", "https://en.wikipedia.org/wiki/Sentence_clause_structure#Incomplete_sentences");
+
+            URL_Add("sentence casing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/");
+
+            URL_Add("comma splicing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/#commas");
+
+            URL_Add("comma", "https://en.wiktionary.org/wiki/comma#Noun");
+
+            URL_Add("comma operator", "https://en.wikipedia.org/wiki/Comma_operator");
+
+            URL_Add("command", "https://en.wiktionary.org/wiki/command#Noun");
+
+            URL_Add("commands", "https://en.wiktionary.org/wiki/command#Noun");
+
+            URL_Add("command pattern", "https://en.wikipedia.org/wiki/Command_pattern");
+
+            URL_Add("command–query separation", "https://en.wikipedia.org/wiki/Command%E2%80%93query_separation");
+
+            URL_Add("Command Query Responsibility Segregation", "https://en.wikipedia.org/wiki/Command_Query_Responsibility_Segregation");
+
+            URL_Add("command line", "https://en.wiktionary.org/wiki/command_line#Noun"); // Old: https://en.wikipedia.org/wiki/Command-line_interface
+
+            URL_Add("command lines", "https://en.wiktionary.org/wiki/command_line#Noun");
+
+            URL_Add("command-line interface", "https://en.wikipedia.org/wiki/Command-line_interface");
+
+            URL_Add("command interpreter", "https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter");
+
+            URL_Add("command prompt", "https://en.wikipedia.org/wiki/Command-line_interface#Command_prompt");
+
+            URL_Add("Command Palette", "https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette");
+
+            URL_Add("communicate", "https://en.wiktionary.org/wiki/communicate#Verb");
+
+            URL_Add("communicates", "https://en.wiktionary.org/wiki/communicate#Verb");
+
+            URL_Add("communicating", "https://en.wiktionary.org/wiki/communicate#Verb");
+
+            URL_Add("communicative", "https://en.wiktionary.org/wiki/communicative#Adjective");
+
+            URL_Add("communication", "https://en.wiktionary.org/wiki/communication#Noun");
+
+            URL_Add("wireless communication", "https://en.wikipedia.org/wiki/Wireless");
+
+            URL_Add("telecommunication", "https://en.wikipedia.org/wiki/Telecommunication");
+
+            URL_Add("telecommunications company", "https://en.wikipedia.org/wiki/Telephone_company");
+
+            URL_Add("common", "https://en.wiktionary.org/wiki/common#Adjective");
+
+            URL_Add("common sense", "https://en.wiktionary.org/wiki/common_sense#Noun");
+
+            URL_Add("commonplace", "https://en.wiktionary.org/wiki/commonplace#Adjective");
+
+            URL_Add("lowest common ancestor", "https://en.wikipedia.org/wiki/Lowest_common_ancestor");
+
+            URL_Add("lowest common denominator", "https://en.wikipedia.org/wiki/Lowest_common_denominator#Colloquial_usage");
+
+            URL_Add("common cold", "https://en.wikipedia.org/wiki/Common_cold");
+
+            URL_Add("common collector", "https://en.wikipedia.org/wiki/Common_collector");
+
+            URL_Add("common emitter", "https://en.wikipedia.org/wiki/Common_emitter");
+
+            URL_Add("common-emitter amplifier", "https://en.wikipedia.org/wiki/Common_emitter");
+
+            URL_Add("common table expression", "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL#Common_table_expression");
+
+            URL_Add("Commons IO", "https://commons.apache.org/proper/commons-io/");
+
+            URL_Add("Common Lisp", "https://en.wikipedia.org/wiki/Common_Lisp");
+
+            URL_Add("CommonMark", "https://en.wikipedia.org/wiki/Markdown#CommonMark");
+
+            URL_Add("Common Vulnerabilities and Exposures", "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures");
+
+            URL_Add("Common Weakness Enumeration", "https://en.wikipedia.org/wiki/Common_Weakness_Enumeration");
+
+            URL_Add("Common Voice", "https://en.wikipedia.org/wiki/Common_Voice");
+
+            URL_Add("Commons-Math", "https://cwiki.apache.org/confluence/display/COMMONS/Math");
+
+            URL_Add("CommonJS", "https://en.wikipedia.org/wiki/CommonJS");
+
+            URL_Add("compare", "https://en.wiktionary.org/wiki/compare#Verb");
+
+            URL_Add("comparing", "https://en.wiktionary.org/wiki/compare#Verb");
+
+            URL_Add("compared", "https://en.wiktionary.org/wiki/compare#Verb");
+
+            URL_Add("comparable", "https://en.wiktionary.org/wiki/comparable#Adjective");
+
+            URL_Add("comparatively", "https://en.wiktionary.org/wiki/comparatively#Adverb");
+
+            URL_Add("comparison", "https://en.wiktionary.org/wiki/comparison#Noun");
+
+            URL_Add("comparisons", "https://en.wiktionary.org/wiki/comparison#Noun");
+
+            URL_Add("comparator", "https://en.wikipedia.org/wiki/Comparator");
+
+            URL_Add("comparative fit index", "https://en.wikipedia.org/wiki/Confirmatory_factor_analysis#Comparative_fit_index");
+
+            URL_Add("compartmentalised", "https://en.wiktionary.org/wiki/compartmentalise#Verb");
+
+            URL_Add("compartmentalisation", "https://en.wiktionary.org/wiki/compartmentalisation#Noun");
+
+            URL_Add("commuter", "https://en.wiktionary.org/wiki/commuter#Noun");
+
+            URL_Add("community", "https://en.wiktionary.org/wiki/community#Noun");
+
+            URL_Add("communities", "https://en.wiktionary.org/wiki/community#Noun");
+
+            URL_Add("community-driven", "https://en.wikipedia.org/wiki/Community-driven_development");
+
+            URL_Add("Community Wiki", "https://meta.stackexchange.com/questions/11740/what-are-community-wiki-posts");
+
+            URL_Add("communist", "https://en.wiktionary.org/wiki/communist#Adjective");
+
+            URL_Add("What a very bad day at work taught me about building Stack Overflow's community", "https://stackoverflow.blog/2019/07/18/building-community-inclusivity-stack-overflow");
+
+            URL_Add("PyCharm Community Edition", "https://en.wikipedia.org/wiki/JetBrains#IDEs");
+
+            URL_Add("commercial", "https://en.wiktionary.org/wiki/commercial#Adjective");
+
+            URL_Add("commercially", "https://en.wiktionary.org/wiki/commercially#Adverb");
+
+            URL_Add("commercial off-the-shelf", "https://en.wikipedia.org/wiki/Commercial_off-the-shelf");
+
+            URL_Add("noncommercial", "https://en.wiktionary.org/wiki/noncommercial#Adjective");
+
+            URL_Add("comment out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
+
+            URL_Add("commenting out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
+
+            URL_Add("commented", "https://en.wiktionary.org/wiki/comment#Verb");
+
+            URL_Add("commenter", "https://en.wiktionary.org/wiki/commenter#Noun");
+
+            URL_Add("comments", "https://en.wiktionary.org/wiki/comment#Noun");
+
+            URL_Add("commenting", "https://en.wiktionary.org/wiki/comment#Verb");
+
+            URL_Add("commendable", "https://en.wiktionary.org/wiki/commendable#Adjective");
+
+            URL_Add("commented out", "https://en.wiktionary.org/wiki/comment_out#Verb");
+
+            URL_Add("Compiler Explorer", "https://github.com/mattgodbolt/compiler-explorer");
+
+            URL_Add("compile", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiles", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiling", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiled", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiler", "https://en.wikipedia.org/wiki/Compiler");
+
+            URL_Add("compilers", "https://en.wikipedia.org/wiki/Compiler");
+
+            URL_Add("compile time", "https://en.wiktionary.org/wiki/compile_time#Noun");
+
+            URL_Add("Compilers: Principles, Techniques, and Tools", "https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools");
+
+            URL_Add("compilable", "https://en.wiktionary.org/wiki/compilable#Adjective");
+
+            URL_Add("Compiz", "https://en.wikipedia.org/wiki/Compiz");
+
+            URL_Add("CompizConfig Settings Manager", "https://wiki.compiz.org/CCSM"); // Old: <http://wiki.compiz.org/CCSM>
+
+            URL_Add("component", "https://en.wiktionary.org/wiki/component#Noun");
+
+            URL_Add("components", "https://en.wiktionary.org/wiki/component#Noun");
+
+            URL_Add("ComponentOne", "https://en.wikipedia.org/wiki/GrapeCity#Acquisitions");
+
+            URL_Add("compound", "https://en.wiktionary.org/wiki/compound#Adjective");
+
+            URL_Add("compounded", "https://en.wiktionary.org/wiki/compound#Verb");
+
+            URL_Add("composed", "https://en.wiktionary.org/wiki/compose#Verb");
+
+            URL_Add("composition", "https://en.wiktionary.org/wiki/composition#Noun");
+
+            URL_Add("company", "https://en.wiktionary.org/wiki/company#Noun");
+
+            URL_Add("companies", "https://en.wiktionary.org/wiki/company#Noun");
+
+            URL_Add("companywide", "https://en.wiktionary.org/wiki/companywide#Adjective");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -169647,8 +169675,6 @@ namespace OverflowHelper.core
 
             URL_Add("Python 3.6 (tag wiki)_", "https://stackoverflow.com/questions/tagged/python-3.6");
 
-            URL_Add("SQL Server (tag wiki)_", "https://stackoverflow.com/questions/tagged/sql-server");
-
             URL_Add("HTML (tag wiki)_", "https://stackoverflow.com/questions/tagged/html");
 
             URL_Add("HTML5 (tag wiki)_", "https://stackoverflow.com/questions/tagged/html5");
@@ -169664,6 +169690,8 @@ namespace OverflowHelper.core
             URL_Add(".NET (tag wiki)_", "https://stackoverflow.com/questions/tagged/.net");
 
             URL_Add("R (tag wiki)_", "https://stackoverflow.com/questions/tagged/r");
+
+            URL_Add("SQL Server (tag wiki)_", "https://stackoverflow.com/questions/tagged/sql-server");
 
             //URL_Add("Zephyr RTOS (tag wiki)_", "https://stackoverflow.com/questions/tagged/zephyr-rtos");
             //
@@ -170503,8 +170531,6 @@ namespace OverflowHelper.core
 
             URL_Add("roguelike games_", "https://en.wikipedia.org/wiki/Roguelike");
 
-            URL_Add("observe_", "https://en.wiktionary.org/wiki/observe#Verb");
-
             URL_Add("coding_", "https://en.wiktionary.org/wiki/coding#Verb");
 
             URL_Add("Spotlight_", "https://en.wikipedia.org/wiki/Spotlight_(Apple)");
@@ -170803,8 +170829,6 @@ namespace OverflowHelper.core
 
             URL_Add("hidden_", "https://en.wiktionary.org/wiki/hidden#Adjective");
 
-            URL_Add("name server_", "https://en.wikipedia.org/wiki/Name_server");
-
             URL_Add("collaborations_", "https://en.wiktionary.org/wiki/collaboration#Noun");
 
             URL_Add("role_", "https://en.wiktionary.org/wiki/role#Noun");
@@ -170822,8 +170846,6 @@ namespace OverflowHelper.core
             URL_Add("path_", "https://en.wiktionary.org/wiki/path#Noun");
 
             URL_Add("in depth_", "https://en.wiktionary.org/wiki/in_depth#Prepositional_phrase");
-
-            URL_Add("JavaServer Faces_", "https://en.wikipedia.org/wiki/Jakarta_Server_Faces"); // Old: https://en.wikipedia.org/wiki/JavaServer_Faces
 
             URL_Add("zoom_", "https://en.wiktionary.org/wiki/zoom#Noun");
 
@@ -171173,8 +171195,6 @@ namespace OverflowHelper.core
 
             URL_Add("Perforce_", "https://en.wikipedia.org/wiki/Perforce");
 
-            URL_Add("server-sent events_", "https://en.wikipedia.org/wiki/Server-sent_events");
-
             URL_Add("Preseed_", "https://en.wikipedia.org/wiki/Preseed");
 
             URL_Add("MIT_", "https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology");
@@ -171202,10 +171222,6 @@ namespace OverflowHelper.core
             URL_Add("ternary_", "https://en.wikipedia.org/wiki/Three-valued_logic");
 
             URL_Add("ALU_", "https://en.wikipedia.org/wiki/Arithmetic_logic_unit");
-
-            URL_Add("WebLogic_", "https://en.wikipedia.org/wiki/Oracle_WebLogic_Server");
-
-            URL_Add("WebLogic Server_", "https://en.wikipedia.org/wiki/Oracle_WebLogic_Server");
 
             URL_Add("XOR gate_", "https://en.wikipedia.org/wiki/XOR_gate");
 
@@ -171502,8 +171518,6 @@ namespace OverflowHelper.core
             URL_Add("game development_", "https://en.wikipedia.org/wiki/Video_game_development");
 
             URL_Add("Twitter-driven development_", "https://meta.stackexchange.com/questions/19478/the-many-memes-of-meta/318341#318341");
-
-            URL_Add("AWS Serverless Application Model_", "https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html");
 
             URL_Add("architecture_", "https://en.wikipedia.org/wiki/Computer_architecture");
 
@@ -171820,20 +171834,6 @@ namespace OverflowHelper.core
             URL_Add("FilterKeys_", "https://en.wikipedia.org/wiki/FilterKeys");
 
             URL_Add("ToggleKeys_", "https://en.wikipedia.org/wiki/ToggleKeys");
-
-            URL_Add("window manager_", "https://en.wikipedia.org/wiki/Window_manager");
-
-            URL_Add("Windows Server_", "https://en.wikipedia.org/wiki/Windows_Server");
-
-            URL_Add("Windows Server 2012_", "https://en.wikipedia.org/wiki/Windows_Server_2012");
-
-            URL_Add("Windows Server 2019_", "https://en.wikipedia.org/wiki/Windows_Server_2019");
-
-            URL_Add("Windows Server 2022_", "https://en.wikipedia.org/wiki/Windows_Server_2022");
-
-            URL_Add("Windows Explorer_", "https://en.wikipedia.org/wiki/File_Explorer"); // Old: https://en.wikipedia.org/wiki/Windows_Explorer
-
-            URL_Add("Virtual PC_", "https://en.wikipedia.org/wiki/Windows_Virtual_PC");
 
             URL_Add("trim()_", "https://docs.oracle.com/javase/8/docs/api/java/lang/String.html#trim--");
 
@@ -172218,8 +172218,6 @@ namespace OverflowHelper.core
             URL_Add("dump_", "https://en.wiktionary.org/wiki/dump#Verb");
 
             URL_Add("else_", "https://en.wikipedia.org/wiki/Conditional_(computer_programming)#If%E2%80%93then(%E2%80%93else)");
-
-            URL_Add("Server Programming Interface_", "https://www.postgresql.org/docs/7.0/spi.htm");
 
             URL_Add("inheritance_", "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)");
 
@@ -173982,6 +173980,36 @@ namespace OverflowHelper.core
             URL_Add("been_", "https://en.wiktionary.org/wiki/been#Verb");
 
             URL_Add("where_", "https://en.wiktionary.org/wiki/where#Adverb");
+
+            URL_Add("window manager_", "https://en.wikipedia.org/wiki/Window_manager");
+
+            URL_Add("observe_", "https://en.wiktionary.org/wiki/observe#Verb");
+
+            URL_Add("name server_", "https://en.wikipedia.org/wiki/Name_server");
+
+            URL_Add("server-sent events_", "https://en.wikipedia.org/wiki/Server-sent_events");
+
+            URL_Add("Server Programming Interface_", "https://www.postgresql.org/docs/7.0/spi.htm");
+
+            URL_Add("JavaServer Faces_", "https://en.wikipedia.org/wiki/Jakarta_Server_Faces"); // Old: https://en.wikipedia.org/wiki/JavaServer_Faces
+
+            URL_Add("AWS Serverless Application Model_", "https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html");
+
+            URL_Add("WebLogic_", "https://en.wikipedia.org/wiki/Oracle_WebLogic_Server");
+
+            URL_Add("WebLogic Server_", "https://en.wikipedia.org/wiki/Oracle_WebLogic_Server");
+
+            URL_Add("Windows Server_", "https://en.wikipedia.org/wiki/Windows_Server");
+
+            URL_Add("Windows Server 2012_", "https://en.wikipedia.org/wiki/Windows_Server_2012");
+
+            URL_Add("Windows Server 2019_", "https://en.wikipedia.org/wiki/Windows_Server_2019");
+
+            URL_Add("Windows Server 2022_", "https://en.wikipedia.org/wiki/Windows_Server_2022");
+
+            URL_Add("Windows Explorer_", "https://en.wikipedia.org/wiki/File_Explorer"); // Old: https://en.wikipedia.org/wiki/Windows_Explorer
+
+            URL_Add("Virtual PC_", "https://en.wikipedia.org/wiki/Windows_Virtual_PC");
 
         } //addLookupData_alternativeWordSet()
 
@@ -180302,10 +180330,6 @@ namespace OverflowHelper.core
 
             URL_Add("Google (company)__", "https://en.wikipedia.org/wiki/Google");
 
-            URL_Add("serves__", "https://en.wiktionary.org/wiki/serve#Verb");
-
-            URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
-
             URL_Add("numpy.copy()__", "https://numpy.org/doc/stable/reference/generated/numpy.copy.html");
 
             URL_Add("Create React App__", "https://create-react-app.dev/docs/getting-started/");
@@ -180767,6 +180791,10 @@ namespace OverflowHelper.core
             URL_Add("fucking__", "https://en.wiktionary.org/wiki/fucking#Adjective");
 
             URL_Add("Kaiser–Meyer–Olkin test__", "https://en.wikipedia.org/wiki/Kaiser%E2%80%93Meyer%E2%80%93Olkin_test");
+
+            URL_Add("serves__", "https://en.wiktionary.org/wiki/serve#Verb");
+
+            URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
 
         } //addLookupData_alternativeWordSet2()
 
@@ -183529,8 +183557,6 @@ namespace OverflowHelper.core
 
             URL_Add("Star Wars___", "https://en.wikipedia.org/wiki/Star_Wars");
 
-            URL_Add("domain controller___", "https://en.wikipedia.org/wiki/Domain_controller");
-
             URL_Add("Io___", "https://en.wikipedia.org/wiki/Io_(moon)");
 
             URL_Add("stop-loss order___", "https://en.wikipedia.org/wiki/Order_(exchange)#Stop_orders");
@@ -184076,6 +184102,8 @@ namespace OverflowHelper.core
             URL_Add("where___", "https://web.archive.org/web/20151124113514/https://www.wikihow.com/Use-Where,-Were-and-We're"); // Old: <https://www.wikihow.com/Use-Where,-Were-and-We're>
 
             URL_Add("zilch___", "https://en.wiktionary.org/wiki/zilch#Adjective");
+
+            URL_Add("domain controller___", "https://en.wikipedia.org/wiki/Domain_controller");
 
         } //addLookupData_alternativeWordSet3()
 
