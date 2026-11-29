@@ -11860,6 +11860,8 @@ namespace OverflowHelper.core
 
             correctionAdd("works as a magic", "works like magic");
 
+            correctionAdd("Black magic", "black magic");
+
             correctionAdd("Magic numbers", "magic number");
             correctionAdd("Magic Number", "magic number");
             correctionAdd("Magic number", "magic number");
@@ -15832,6 +15834,8 @@ namespace OverflowHelper.core
 
             correctionAdd("suppoter", "supporter");
 
+            correctionAdd("tech support", "technical support");
+
             correctionAdd("out of general support", "end of general support");
             correctionAdd("EOGS", "end of general support");
 
@@ -16001,6 +16005,8 @@ namespace OverflowHelper.core
             correctionAdd("proccesed", "processed");
 
             correctionAdd("in process", "in-process");
+            correctionAdd("in-proc", "in-process");
+            correctionAdd("inproc", "in-process");
 
             correctionAdd("Inter Process Communication", "inter-process communication");
             correctionAdd("inter process communication", "inter-process communication");
@@ -30738,6 +30744,8 @@ namespace OverflowHelper.core
             correctionAdd("artiface", "artefact");
             correctionAdd("artifacf", "artefact");
 
+            correctionAdd("bug fix", "bugfix");
+
             correctionAdd("Bug", "bug");
             correctionAdd("but", "bug");
 
@@ -30752,6 +30760,8 @@ namespace OverflowHelper.core
 
             correctionAdd("bugtracker", "bug tracker");
 
+            correctionAdd("bugreports", "bug reports");
+
             correctionAdd("trac", "Trac");
 
             correctionAdd("bugzilla", "Bugzilla");
@@ -30761,8 +30771,6 @@ namespace OverflowHelper.core
             correctionAdd("Fogbugz", "FogBugz");
 
             correctionAdd("bugs bunny", "Bugs Bunny");
-
-            correctionAdd("bug fix", "bugfix");
 
             correctionAdd("fixe", "fix");
             correctionAdd("fic", "fix");
@@ -31453,6 +31461,7 @@ namespace OverflowHelper.core
             correctionAdd("scandle", "scandal");
 
             correctionAdd("scandalopus", "scandalous");
+            correctionAdd("Scandalous", "scandalous");
             correctionAdd("scandalos", "scandalous");
 
             correctionAdd("non-contraction", "noncontraction");
@@ -33200,6 +33209,9 @@ namespace OverflowHelper.core
             correctionAdd("YOY", "year-over-year");
             correctionAdd("YoY", "year-over-year");
             correctionAdd("yoy", "year-over-year");
+
+            correctionAdd("three-years", "three-year");
+            correctionAdd("3-years", "three-year");
 
             correctionAdd("one day", "one-day");
 
@@ -35445,8 +35457,46 @@ namespace OverflowHelper.core
             correctionAdd("root CA", "root certificate authority");
             correctionAdd("RootCA", "root certificate authority");
 
-            // A certificate authority
+            correctionAdd("code-signing certificate", "code signing certificate");
+            correctionAdd("Code Signing Certificate", "code signing certificate");
+            correctionAdd("Code-Signing Certificate", "code signing certificate");
+            correctionAdd("code signing cert", "code signing certificate");
+
+            correctionAdd("code-signing", "codesigning");
+
+            // A certificate authority.
+            //
+            // Scandalous charging for code signing certificates
+            // in 2026: USD 700 - 100 ***per year***.
+            //
+            // Alternative URLs:
+            //
+            //   <https://twit.tv/shows/security-now/episodes/1105>
+            //   <https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/cap/sn_1105/ef7daafe-eb06-4b84-952d-0baceda5cb45.mp3>
+            //   <https://www.grc.com/sn/sn-1105.txt>
+            //     From 1 h 27 min 57 secs. The wider
+            //     story is from 1 h 20 min 34 secs.
+            //
             correctionAdd("Digi Cert", "DigiCert");
+            correctionAdd("Digicert", "DigiCert");
+
+            // A certificate authority (CA)
+            correctionAdd("thawte", "Thawte");
+
+            // Windows. A command line tool for certificates
+            correctionAdd("makecert.exe", "MakeCert");
+            correctionAdd("makecert", "MakeCert");
+
+            // Windows. A command line tool related to certificates
+            correctionAdd("signtool.exe", "SignTool");
+            correctionAdd("signtool", "SignTool");
+
+            // Windows. A service. Certificates
+            correctionAdd("certificate services", "Certificate Services");
+
+            // Windows. Certificates
+            correctionAdd("windows certificate store", "Windows Certificate Store");
+            correctionAdd("Windows certificate store", "Windows Certificate Store");
 
             // Security. Certificates. CentOS. Linux
             correctionAdd("P11-KIT", "p11-kit");
@@ -35461,12 +35511,14 @@ namespace OverflowHelper.core
             correctionAdd("pre-signed", "presigned");
             correctionAdd("presinged", "presigned");
 
+            correctionAdd("self signed code signing certificate", "self-signed certificates"); // Not 100% correct - more specific
             correctionAdd("self signed certificates", "self-signed certificates");
             correctionAdd("self singed certificates", "self-signed certificates");
             correctionAdd("self-singed certificates", "self-signed certificates");
             correctionAdd("self signed certificate", "self-signed certificates"); // Not 100% correct - plural/singular.
             correctionAdd("Self Signed Certificate", "self-signed certificates"); // Not 100% correct - plural/singular.
             correctionAdd("self-signed certificate", "self-signed certificates"); // Not 100% correct - plural/singular.
+            correctionAdd("Self-Signed Certificate", "self-signed certificates"); // Not 100% correct - plural/singular.
             correctionAdd("self-signed cert", "self-signed certificates"); // Not 100% correct - plural/singular.
             correctionAdd("self signed cert", "self-signed certificates");
 
@@ -35544,6 +35596,10 @@ namespace OverflowHelper.core
             correctionAdd("PKCS11", "PKCS #11");
             correctionAdd("pkcs11", "PKCS #11");
             correctionAdd("PKCS#1", "PKCS #11");
+
+            // Cryptography
+            correctionAdd("PKCS#12", "PKCS #12");
+            correctionAdd("PKCS 12", "PKCS #12");
 
             // Cryptography
             // A cryptographic hash function
@@ -44406,6 +44462,7 @@ namespace OverflowHelper.core
             correctionAdd("necessrily", "necessarily");
             correctionAdd("necerarily", "necessarily");
             correctionAdd("neceserily", "necessarily");
+            correctionAdd("necssarily", "necessarily");
             correctionAdd("neceserly", "necessarily");
             correctionAdd("nessarily", "necessarily");
             correctionAdd("neccarily", "necessarily");
@@ -46383,6 +46440,8 @@ namespace OverflowHelper.core
             correctionAdd("DB", "database");
             correctionAdd("Db", "database");
             correctionAdd("dB", "database");
+
+            correctionAdd("Databases", "databases");
 
             correctionAdd("crud", "CRUD");
             correctionAdd("CrUd", "CRUD");
@@ -56864,6 +56923,7 @@ namespace OverflowHelper.core
             correctionAdd("exe's", "EXE files");
             correctionAdd("EXEs", "EXE files");
             correctionAdd("EXES", "EXE files");
+            correctionAdd("exes", "EXE files");
 
             correctionAdd("filepermission", "file permissions");
 
@@ -85391,6 +85451,7 @@ namespace OverflowHelper.core
             correctionAdd("Keychron C0 HE", "Keychron C0 HE 8K (30%) (proprietary keyboard firmware, not open source)");
             correctionAdd("C0 HE 8K", "Keychron C0 HE 8K (30%) (proprietary keyboard firmware, not open source)");
             correctionAdd("C0 HE", "Keychron C0 HE 8K (30%) (proprietary keyboard firmware, not open source)");
+            correctionAdd("c0 he", "Keychron C0 HE 8K (30%) (proprietary keyboard firmware, not open source)");
 
             // A 35-key (35%) wired-only QMK/Via-capable
             // macro pad/game pad with a knob.
@@ -102517,6 +102578,8 @@ namespace OverflowHelper.core
 
             // New name:   Jenkins
             //             https://en.wikipedia.org/wiki/Jenkins_%28software%29
+            //
+            correctionAdd("hudson CI", "Hudson");
             correctionAdd("hudson", "Hudson");
 
             correctionAdd("moq", "Moq");
@@ -103892,8 +103955,9 @@ namespace OverflowHelper.core
             correctionAdd("acl", "ACL");
 
             correctionAdd("x.509", "X.509");
-            correctionAdd("x509", "X.509");
             correctionAdd("x508", "X.509");
+            correctionAdd("x509", "X.509");
+            correctionAdd("X509", "X.509");
 
             correctionAdd("Huaweii", "Huawei");
             correctionAdd("huawei", "Huawei");
@@ -105804,8 +105868,16 @@ namespace OverflowHelper.core
 
             correctionAdd("deam", "deem");
 
+            // The adjective
+            correctionAdd("stuppid", "stupid");
+            correctionAdd("stoopid", "stupid");
+            correctionAdd("stupic", "stupid");
+
             correctionAdd("stoopidest", "stupidest");
             correctionAdd("Stoopidest", "stupidest");
+
+            correctionAdd("Stup", "stupidity");
+            correctionAdd("stup", "stupidity");
 
             correctionAdd("diserve", "deserve");
 
@@ -107164,10 +107236,6 @@ namespace OverflowHelper.core
             correctionAdd("streching", "stretching");
 
             correctionAdd("streched", "stretched");
-
-            correctionAdd("stuppid", "stupid");
-            correctionAdd("stoopid", "stupid");
-            correctionAdd("stupic", "stupid");
 
             correctionAdd("mbed", "Mbed");
             correctionAdd("mBed", "Mbed");
@@ -113820,7 +113888,11 @@ namespace OverflowHelper.core
 
             URL_Add("graphics", "https://en.wiktionary.org/wiki/graphics#Noun");
 
+            URL_Add("stupid", "https://en.wiktionary.org/wiki/stupid#Adjective");
+
             URL_Add("stupidest", "https://en.wiktionary.org/wiki/stupid#Adjective");
+
+            URL_Add("stupidity", "https://en.wiktionary.org/wiki/stupidity#Noun");
 
             URL_Add("superscript", "https://en.wiktionary.org/wiki/superscript#Noun");
 
@@ -117403,8 +117475,6 @@ namespace OverflowHelper.core
             URL_Add("altruist", "https://en.wiktionary.org/wiki/altruist#Noun");
 
             URL_Add("stretching", "https://en.wiktionary.org/wiki/stretch#Verb");
-
-            URL_Add("stupid", "https://en.wiktionary.org/wiki/stupid#Adjective");
 
             URL_Add("EEVBlog", "https://en.wikipedia.org/wiki/David_L._Jones_(video_blogger)#EEVBlog");
 
@@ -123780,14 +123850,6 @@ namespace OverflowHelper.core
 
             URL_Add("Zephyr", "https://en.wikipedia.org/wiki/Zephyr_(operating_system)");
 
-            URL_Add("system administrator", "https://en.wikipedia.org/wiki/System_administrator");
-
-            URL_Add("system administrators", "https://en.wikipedia.org/wiki/System_administrator");
-
-            URL_Add("database administrator", "https://en.wikipedia.org/wiki/Database_administrator");
-
-            URL_Add("database administrators", "https://en.wikipedia.org/wiki/Database_administrator");
-
             URL_Add("Microsoft Learn", "https://en.wikipedia.org/wiki/Microsoft_Learn");
 
             URL_Add("oxymoron", "https://en.wiktionary.org/wiki/oxymoron#Noun");
@@ -128270,6 +128332,8 @@ namespace OverflowHelper.core
 
             URL_Add("year-over-year", "https://en.wiktionary.org/wiki/year-over-year#Adjective");
 
+            URL_Add("three-year", "https://dictionary.cambridge.org/example/english/three-year-term");
+
             URL_Add("yearlong", "https://en.wiktionary.org/wiki/yearlong#Adjective");
 
             URL_Add("New Year", "https://en.wikipedia.org/wiki/New_Year");
@@ -130288,8 +130352,6 @@ namespace OverflowHelper.core
 
             URL_Add("Axis", "https://en.wikipedia.org/wiki/Apache_Axis");
 
-            URL_Add("database normalization", "https://en.wikipedia.org/wiki/Database_normalization");
-
             URL_Add("Karen", "https://en.wiktionary.org/wiki/Karen#Noun");
 
             URL_Add("virtual CAN driver", "https://killerpug.github.io/TheEmbeddedLinuxBook/5-linux/linux-vcan.html");
@@ -130956,6 +131018,10 @@ namespace OverflowHelper.core
 
             URL_Add("self-signed certificates", "https://en.wikipedia.org/wiki/Self-signed_certificate");
 
+            URL_Add("code signing certificate", "https://en.wikipedia.org/wiki/Code_signing#Trusted_identification_using_a_certificate_authority_(CA)");
+
+            URL_Add("codesigning", "https://en.wiktionary.org/wiki/codesign#Verb_2");
+
             URL_Add("Certify The Web", "https://certifytheweb.com/");
 
             URL_Add("Certifi", "https://github.com/certifi/python-certifi");
@@ -130965,6 +131031,16 @@ namespace OverflowHelper.core
             URL_Add("PFX", "https://en.wikipedia.org/wiki/X.509#Certificate_filename_extensions");
 
             URL_Add("DigiCert", "https://en.wikipedia.org/wiki/DigiCert");
+
+            URL_Add("Thawte", "https://en.wikipedia.org/wiki/Thawte");
+
+            URL_Add("MakeCert", "https://learn.microsoft.com/en-us/windows/win32/seccrypto/makecert");
+
+            URL_Add("SignTool", "https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool");
+
+            URL_Add("Certificate Services", "https://learn.microsoft.com/en-us/windows/win32/seccrypto/certificate-services");
+
+            URL_Add("Windows Certificate Store", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/certificate-stores");
 
             URL_Add("Zscaler", "https://en.wikipedia.org/wiki/Zscaler");
 
@@ -131217,6 +131293,8 @@ namespace OverflowHelper.core
             URL_Add("PKCS #7", "https://en.wikipedia.org/wiki/PKCS_7");
 
             URL_Add("PKCS #11", "https://en.wikipedia.org/wiki/PKCS_11");
+
+            URL_Add("PKCS #12", "https://en.wikipedia.org/wiki/PKCS_12");
 
             URL_Add("hardware security module", "https://en.wikipedia.org/wiki/Hardware_security_module");
 
@@ -133282,6 +133360,8 @@ namespace OverflowHelper.core
 
             URL_Add("supported", "https://en.wiktionary.org/wiki/supported#Adjective");
 
+            URL_Add("technical support", "https://en.wikipedia.org/wiki/Technical_support");
+
             URL_Add("ExpectedConditions", "https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/support/ui/ExpectedConditions.html");
 
             URL_Add("Pylance", "https://devblogs.microsoft.com/python/announcing-pylance-fast-feature-rich-language-support-for-python-in-visual-studio-code/");
@@ -135150,14 +135230,26 @@ namespace OverflowHelper.core
 
             URL_Add("supremacism", "https://en.wiktionary.org/wiki/supremacism#Noun");
 
-            URL_Add("NoSQL", "https://en.wikipedia.org/wiki/NoSQL");
+            URL_Add("system administrator", "https://en.wikipedia.org/wiki/System_administrator");
+
+            URL_Add("system administrators", "https://en.wikipedia.org/wiki/System_administrator");
+
+            URL_Add("database administrator", "https://en.wikipedia.org/wiki/Database_administrator");
+
+            URL_Add("database administrators", "https://en.wikipedia.org/wiki/Database_administrator");
 
             // Relational database management system.
             URL_Add("database", "https://en.wikipedia.org/wiki/Relational_database_management_system");
 
+            URL_Add("databases", "https://en.wiktionary.org/wiki/database#Noun");
+
+            URL_Add("database normalization", "https://en.wikipedia.org/wiki/Database_normalization");
+
             URL_Add("full outer join", "https://en.wikipedia.org/wiki/Join_(SQL)#Full_outer_join");
 
             URL_Add("left outer join", "https://en.wikipedia.org/wiki/Join_(SQL)#Left_outer_join");
+
+            URL_Add("NoSQL", "https://en.wikipedia.org/wiki/NoSQL");
 
             URL_Add("SQL", "https://en.wikipedia.org/wiki/SQL");
 
@@ -139396,6 +139488,8 @@ namespace OverflowHelper.core
 
             URL_Add("works like magic", "https://www.merriam-webster.com/dictionary/work%20like%20magic");
 
+            URL_Add("black magic", "https://en.wiktionary.org/wiki/black_magic#Noun");
+
             URL_Add("magic number", "https://en.wikipedia.org/wiki/Magic_number_(programming)");
 
             URL_Add("magic numbers", "https://en.wikipedia.org/wiki/Magic_number_(programming)");
@@ -141209,6 +141303,8 @@ namespace OverflowHelper.core
             URL_Add("bugfix", "https://en.wiktionary.org/wiki/bugfix#Noun");
 
             URL_Add("bug tracker", "https://en.wikipedia.org/wiki/Bug_tracking_system");
+
+            URL_Add("bug reports", "https://en.wikipedia.org/wiki/Bug_tracking_system");
 
             URL_Add("Bugzilla", "https://en.wikipedia.org/wiki/Bugzilla");
 
@@ -152899,6 +152995,9 @@ namespace OverflowHelper.core
             correctionAdd("Template Metaprogramming_", "template metaprogramming_");
             correctionAdd("TMP_", "template metaprogramming_");
 
+            // C++. Windows
+            correctionAdd("Active Template Library_", "ATL_");
+
             correctionAdd("LSP_", "Liskov substitution principle_");
 
             // Alternative URL:
@@ -153024,6 +153123,8 @@ namespace OverflowHelper.core
             correctionAdd("Set up_", "setup_");
             correctionAdd("Setup_", "setup_");
             correctionAdd("seup_", "setup_");
+            correctionAdd("Stup_", "setup_"); // A true typo
+            correctionAdd("stup_", "setup_"); // A true typo
 
             correctionAdd("test set_", "test data set_");
 
@@ -155152,9 +155253,16 @@ namespace OverflowHelper.core
             correctionAdd("Combo keys_", "combo keys_");
             correctionAdd("QMK combos_", "combo keys_");
             correctionAdd("key combos_", "combo keys_");
+            correctionAdd("Key combos_", "combo keys_");
             correctionAdd("combo key_", "combo keys_");
             correctionAdd("combokeys_", "combo keys_");
             correctionAdd("key combo_", "combo keys_");
+            correctionAdd("Key combo_", "combo keys_");
+            correctionAdd("Keycombos_", "combo keys_");
+            correctionAdd("keycombos_", "combo keys_");
+            correctionAdd("Combo key_", "combo keys_");
+            correctionAdd("Keycombo_", "combo keys_");
+            correctionAdd("keycombo_", "combo keys_");
             correctionAdd("Combos_", "combo keys_");
             correctionAdd("combos_", "combo keys_");
             correctionAdd("combo_", "combo keys_");
@@ -165787,6 +165895,9 @@ namespace OverflowHelper.core
             correctionAdd("CA_", "certificate authority_");
             correctionAdd("ca_", "certificate authority_");
 
+            correctionAdd("root CA's_", "root certificate authorities_");
+            correctionAdd("root CAs_", "root certificate authorities_");
+
             // Ethereum (and others?). IDE. Cryptocurrency
             correctionAdd("remix ide_", "Remix IDE_");
             correctionAdd("remix_", "Remix IDE_");
@@ -171806,6 +171917,8 @@ namespace OverflowHelper.core
 
             URL_Add("certificate authority_", "https://en.wikipedia.org/wiki/Certificate_authority");
 
+            URL_Add("root certificate authorities_", "https://en.wiktionary.org/wiki/certificate_authority#Noun");
+
             URL_Add("Common Name_", "https://en.wikipedia.org/wiki/X.509#Certificate_filename_extensions");
 
             URL_Add("lead_", "https://en.wikipedia.org/wiki/Lead_paragraph");
@@ -172127,6 +172240,8 @@ namespace OverflowHelper.core
             URL_Add("dynamic programming_", "https://en.wikipedia.org/wiki/Dynamic_programming");
 
             URL_Add("template metaprogramming_", "https://en.wikipedia.org/wiki/Template_metaprogramming");
+
+            URL_Add("ATL_", "https://en.wikipedia.org/wiki/Active_Template_Library");
 
             URL_Add("Conan_", "https://github.com/conan-io/conan");
 
@@ -172760,8 +172875,6 @@ namespace OverflowHelper.core
 
             URL_Add("Seasoned Advice (Stack Exchange site)_", "https://cooking.stackexchange.com/tour"); // Old (blantantly wroing): https://bitcoin.stackexchange.com/tour
 
-            URL_Add("Database Administrators (Stack Exchange site)_", "https://dba.stackexchange.com/tour");
-
             URL_Add("Biblical Hermeneutics (Stack Exchange site)_", "https://hermeneutics.stackexchange.com/tour");
 
             URL_Add("Motor Vehicle Maintenance & Repair (Stack Exchange site)_", "https://mechanics.stackexchange.com/tour");
@@ -172847,6 +172960,8 @@ namespace OverflowHelper.core
             URL_Add("Cross Validated (Stack Exchange site)_", "https://stats.stackexchange.com/tour");
 
             URL_Add("User Experience (Stack Exchange site)_", "https://ux.stackexchange.com/tour");
+
+            URL_Add("Database Administrators (Stack Exchange site)_", "https://dba.stackexchange.com/tour");
 
             URL_Add("operating_", "https://en.wiktionary.org/wiki/operate#Verb");
 
@@ -181088,6 +181203,8 @@ namespace OverflowHelper.core
 
             correctionAdd("none___", "non___");
 
+            correctionAdd("zero___", "zilch___");
+
             correctionAdd("onle___", "one___");
             correctionAdd("onde___", "one___");
             correctionAdd("once___", "one___"); // An autocorrect "masterpiece"?
@@ -183957,6 +184074,8 @@ namespace OverflowHelper.core
             URL_Add("then___", "https://www.wikihow.com/Use-Than-and-Then");
 
             URL_Add("where___", "https://web.archive.org/web/20151124113514/https://www.wikihow.com/Use-Where,-Were-and-We're"); // Old: <https://www.wikihow.com/Use-Where,-Were-and-We're>
+
+            URL_Add("zilch___", "https://en.wiktionary.org/wiki/zilch#Adjective");
 
         } //addLookupData_alternativeWordSet3()
 
