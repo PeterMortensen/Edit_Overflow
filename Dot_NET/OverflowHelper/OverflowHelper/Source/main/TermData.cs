@@ -2698,6 +2698,7 @@ namespace OverflowHelper.core
             correctionAdd("nodehid", "node-hid");
 
             correctionAdd("webhid", "WebHID");
+            correctionAdd("WebHid", "WebHID");
 
             correctionAdd("webusb", "WebUSB");
 
@@ -25105,6 +25106,8 @@ namespace OverflowHelper.core
             correctionAdd("bose condensate", "Bose-Einstein condensate");
             correctionAdd("BEC", "Bose-Einstein condensate");
 
+            correctionAdd("Special Theory of Relativity", "special relativity");
+            correctionAdd("special theory of relativity", "special relativity");
             correctionAdd("Special Relativity", "special relativity");
 
             correctionAdd("General Theory of Relativity", "general relativity");
@@ -31694,6 +31697,7 @@ namespace OverflowHelper.core
             // Alternative URLs:
             //
             //   <https://www.wikihow.com/Use-Where,-Were-and-We're>
+            //     Though it is effectively broken
             //
             correctionAdd("where", "were"); // A homonym/homophone
             correctionAdd("vere", "were");
@@ -50364,6 +50368,7 @@ namespace OverflowHelper.core
             correctionAdd("responses", "respond");
             correctionAdd("response", "respond");
             correctionAdd("respons", "respond");
+            correctionAdd("responl", "respond");
             correctionAdd("repond", "respond");
 
             correctionAdd("ressponded", "responded");
@@ -63000,6 +63005,7 @@ namespace OverflowHelper.core
             correctionAdd("plugable", "pluggable");
 
             correctionAdd("un plug", "unplug");
+            correctionAdd("unplut", "unplug"); // A true typo
             correctionAdd("unlug", "unplug");
 
             correctionAdd("unpluging", "unplugging");
@@ -133018,66 +133024,6 @@ namespace OverflowHelper.core
 
             URL_Add("requirements.txt", "https://stackoverflow.com/questions/74506852/what-is-the-requirements-txt-what-should-be-in-it");
 
-            URL_Add("thereby", "https://en.wiktionary.org/wiki/thereby#Adverb");
-
-            URL_Add("thereof", "https://en.wiktionary.org/wiki/thereof#Adverb");
-
-            URL_Add("thereafter", "https://en.wiktionary.org/wiki/thereafter#Adverb");
-
-            URL_Add("therefore", "https://en.wiktionary.org/wiki/therefore#Adverb");
-
-            URL_Add("therein", "https://en.wiktionary.org/wiki/therein#Adverb");
-
-            URL_Add("here and there", "https://en.wiktionary.org/wiki/here_and_there#Adverb");
-
-            URL_Add("there’s", "https://en.wiktionary.org/wiki/there%27s#Contraction");
-
-            URL_Add("there are", "https://en.wiktionary.org/wiki/there_are#Phrase");
-
-            URL_Add("being", "https://en.wiktionary.org/wiki/being#Verb"); // Old: https://en.wiktionary.org/wiki/being#Verbs
-
-            URL_Add("isn’t", "https://en.wiktionary.org/wiki/isn't#Verb"); // Old: https://en.wiktionary.org/wiki/isn't#Contraction
-
-            URL_Add("I’ll", "https://en.wiktionary.org/wiki/I%27ll#Contraction");
-
-            URL_Add("I’m", "https://en.wiktionary.org/wiki/I'm#Contraction");
-
-            URL_Add("I’ve", "https://en.wiktionary.org/wiki/I%27ve#Contraction");
-
-            URL_Add("I’ll tell you what", "https://en.wiktionary.org/wiki/tell_you_what#Phrase");
-
-            URL_Add("he’s", "https://en.wiktionary.org/wiki/he%27s#Contraction");
-
-            URL_Add("it’s", "https://en.wiktionary.org/wiki/it's#Contraction");
-
-            URL_Add("it’ll", "https://en.wiktionary.org/wiki/it%27ll#Contraction");
-
-            URL_Add("it’d", "https://en.wiktionary.org/wiki/it'd#Contraction");
-
-            URL_Add("aren’t", "https://en.wiktionary.org/wiki/aren%27t#Contraction");
-
-            URL_Add("didn’t", "https://en.wiktionary.org/wiki/didn't#Contraction");
-
-            URL_Add("was", "https://en.wiktionary.org/wiki/was#Verb");
-
-            URL_Add("wasn’t", "https://en.wiktionary.org/wiki/wasn%27t#Verb");
-
-            URL_Add("weren’t", "https://en.wiktionary.org/wiki/weren%27t#Contraction");
-
-            URL_Add("were", "https://en.wiktionary.org/wiki/were#Verb");
-
-            URL_Add("let’s", "https://en.wiktionary.org/wiki/let%27s#Etymology"); // Old: https://en.wiktionary.org/wiki/let%27s#Contraction
-
-            URL_Add("let me", "https://en.wiktionary.org/wiki/lemme#Contraction");
-
-            URL_Add("that’s", "https://en.wiktionary.org/wiki/that's#Contraction");
-
-            URL_Add("what’s", "https://en.wiktionary.org/wiki/what's#Contraction");
-
-            URL_Add("here’s", "https://en.wiktionary.org/wiki/here%27s#Contraction");
-
-            URL_Add("here’re", "https://en.wiktionary.org/wiki/here%27re#Contraction");
-
             URL_Add("requested", "https://en.wiktionary.org/wiki/request#Verb");
 
             URL_Add("Requests", "https://requests.readthedocs.io/en/latest/"); // Old: https://docs.python-requests.org/en/v2.2.1/user/authentication/
@@ -152430,6 +152376,66 @@ namespace OverflowHelper.core
 
             URL_Add("FUD", "https://en.wikipedia.org/wiki/Fear%2C_uncertainty%2C_and_doubt#Software_producers");
 
+            URL_Add("thereby", "https://en.wiktionary.org/wiki/thereby#Adverb");
+
+            URL_Add("thereof", "https://en.wiktionary.org/wiki/thereof#Adverb");
+
+            URL_Add("thereafter", "https://en.wiktionary.org/wiki/thereafter#Adverb");
+
+            URL_Add("therefore", "https://en.wiktionary.org/wiki/therefore#Adverb");
+
+            URL_Add("therein", "https://en.wiktionary.org/wiki/therein#Adverb");
+
+            URL_Add("here and there", "https://en.wiktionary.org/wiki/here_and_there#Adverb");
+
+            URL_Add("there’s", "https://en.wiktionary.org/wiki/there%27s#Contraction");
+
+            URL_Add("there are", "https://en.wiktionary.org/wiki/there_are#Phrase");
+
+            URL_Add("being", "https://en.wiktionary.org/wiki/being#Verb"); // Old: https://en.wiktionary.org/wiki/being#Verbs
+
+            URL_Add("isn’t", "https://en.wiktionary.org/wiki/isn't#Verb"); // Old: https://en.wiktionary.org/wiki/isn't#Contraction
+
+            URL_Add("I’ll", "https://en.wiktionary.org/wiki/I%27ll#Contraction");
+
+            URL_Add("I’m", "https://en.wiktionary.org/wiki/I'm#Contraction");
+
+            URL_Add("I’ve", "https://en.wiktionary.org/wiki/I%27ve#Contraction");
+
+            URL_Add("I’ll tell you what", "https://en.wiktionary.org/wiki/tell_you_what#Phrase");
+
+            URL_Add("he’s", "https://en.wiktionary.org/wiki/he%27s#Contraction");
+
+            URL_Add("it’s", "https://en.wiktionary.org/wiki/it's#Contraction");
+
+            URL_Add("it’ll", "https://en.wiktionary.org/wiki/it%27ll#Contraction");
+
+            URL_Add("it’d", "https://en.wiktionary.org/wiki/it'd#Contraction");
+
+            URL_Add("let’s", "https://en.wiktionary.org/wiki/let%27s#Etymology"); // Old: https://en.wiktionary.org/wiki/let%27s#Contraction
+
+            URL_Add("let me", "https://en.wiktionary.org/wiki/lemme#Contraction");
+
+            URL_Add("that’s", "https://en.wiktionary.org/wiki/that's#Contraction");
+
+            URL_Add("what’s", "https://en.wiktionary.org/wiki/what's#Contraction");
+
+            URL_Add("here’s", "https://en.wiktionary.org/wiki/here%27s#Contraction");
+
+            URL_Add("here’re", "https://en.wiktionary.org/wiki/here%27re#Contraction");
+
+            URL_Add("aren’t", "https://en.wiktionary.org/wiki/aren%27t#Contraction");
+
+            URL_Add("didn’t", "https://en.wiktionary.org/wiki/didn't#Contraction");
+
+            URL_Add("wasn’t", "https://en.wiktionary.org/wiki/wasn%27t#Verb");
+
+            URL_Add("weren’t", "https://en.wiktionary.org/wiki/weren%27t#Contraction");
+
+            URL_Add("was", "https://en.wiktionary.org/wiki/was#Verb");
+
+            URL_Add("were", "https://en.wiktionary.org/wiki/were#Verb");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -155923,6 +155929,7 @@ namespace OverflowHelper.core
             correctionAdd("keyboar_", "keyboard_");
             correctionAdd("keyword_", "keyboard_");
             correctionAdd("keboard_", "keyboard_");
+            correctionAdd("keybaor_", "keyboard_");
             correctionAdd("keybrd_", "keyboard_");
             correctionAdd("board_", "keyboard_"); // A ***ridiculous*** shorthand
             correctionAdd("baord_", "keyboard_"); // A true typo (of the ***ridiculous*** shorthand)
@@ -162224,6 +162231,7 @@ namespace OverflowHelper.core
             // Alternative URLs:
             //
             //   <https://www.wikihow.com/Use-Where,-Were-and-We're>
+            //     Though it is effectively broken
             //
             correctionAdd("Wehere_", "where_");
             correctionAdd("wehere_", "where_");
@@ -167121,10 +167129,10 @@ namespace OverflowHelper.core
             correctionAdd("bye_", "by_");
             correctionAdd("buy_", "by_");
             correctionAdd("but_", "by_");
+            correctionAdd("my_", "by_"); // A true typo
             correctionAdd("nu_", "by_"); // A true typo! (observed in the wild)
             correctionAdd("bu_", "by_");
             correctionAdd("be_", "by_");
-            correctionAdd("my_", "by_"); // A true typo
 
             correctionAdd("babyy_", "baby_");
             correctionAdd("Babe_", "baby_");
@@ -167642,6 +167650,7 @@ namespace OverflowHelper.core
             correctionAdd("NOT_", "not_");
             correctionAdd("it_", "not_"); // A true (double) typo, with one omission (missing input)
             correctionAdd("no_", "not_");
+            correctionAdd("nt_", "not_");
 
             correctionAdd("obvisouly_", "obviously_");
             correctionAdd("obviouslt_", "obviously_");
@@ -169045,9 +169054,9 @@ namespace OverflowHelper.core
 
             correctionAdd("Then_", "then_");
             correctionAdd("rhen_", "then_");
-            correctionAdd("than_", "then_"); // A homonym/homophone
-            correctionAdd("Than_", "then_");
             correctionAdd("them_", "then_");
+            correctionAdd("Than_", "then_");
+            correctionAdd("than_", "then_"); // A homonym/homophone
             correctionAdd("thn_", "then_");
             correctionAdd("hen_", "then_");
             correctionAdd("Ten_", "then_");
@@ -171975,22 +171984,6 @@ namespace OverflowHelper.core
 
             URL_Add("mega_", "https://en.wiktionary.org/wiki/mega-#Prefix");
 
-            URL_Add("been_", "https://en.wiktionary.org/wiki/been#Verb");
-
-            URL_Add("it is_", "https://en.wiktionary.org/wiki/it's#Contraction");
-
-            URL_Add("they’re_", "https://en.wiktionary.org/wiki/they%27re#Contraction");
-
-            URL_Add("there’re_", "https://en.wiktionary.org/wiki/there're#Contraction");
-
-            URL_Add("we_", "https://en.wiktionary.org/wiki/we#Pronoun");
-
-            URL_Add("we’ll_", "https://en.wiktionary.org/wiki/we%27ll#Contraction");
-
-            URL_Add("who’s_", "https://en.wiktionary.org/wiki/who's#Contraction");
-
-            URL_Add("where_", "https://en.wiktionary.org/wiki/where#Adverb");
-
             URL_Add("summoning_", "https://en.wiktionary.org/wiki/summon#Verb");
 
             URL_Add("assistance_", "https://en.wiktionary.org/wiki/assistance#Noun");
@@ -173858,6 +173851,22 @@ namespace OverflowHelper.core
             URL_Add("unittest_", "https://docs.python.org/3.8/library/unittest.html");
 
             URL_Add("SAT_", "https://en.wikipedia.org/wiki/SAT");
+
+            URL_Add("it is_", "https://en.wiktionary.org/wiki/it's#Contraction");
+
+            URL_Add("they’re_", "https://en.wiktionary.org/wiki/they%27re#Contraction");
+
+            URL_Add("there’re_", "https://en.wiktionary.org/wiki/there're#Contraction");
+
+            URL_Add("we_", "https://en.wiktionary.org/wiki/we#Pronoun");
+
+            URL_Add("we’ll_", "https://en.wiktionary.org/wiki/we%27ll#Contraction");
+
+            URL_Add("who’s_", "https://en.wiktionary.org/wiki/who's#Contraction");
+
+            URL_Add("been_", "https://en.wiktionary.org/wiki/been#Verb");
+
+            URL_Add("where_", "https://en.wiktionary.org/wiki/where#Adverb");
 
         } //addLookupData_alternativeWordSet()
 
@@ -181506,11 +181515,19 @@ namespace OverflowHelper.core
 
             // Mostly for the alternative URL
             // (homonyms: 'than' and 'then')
+            //
+            // It still works as of 2026-11-29.
+            //
             correctionAdd("than___", "then___");
             correctionAdd("Than___", "then___"); // Not strictly necessary (as there is the cross-reference), but it is for a direct lookup.
 
             // Mostly for the alternative URL
             // (homonyms: 'where', 'were', and 'we're')
+            //
+            // Original URL (now effectively broken):
+            //
+            //   <https://www.wikihow.com/Use-Where,-Were-and-We're>
+            //
             correctionAdd("we’re___", "where___");
             correctionAdd("we're___", "where___");
             correctionAdd("were___", "where___");
@@ -183795,16 +183812,6 @@ namespace OverflowHelper.core
 
             URL_Add("USB High Speed___", "https://en.wikipedia.org/wiki/USB#USB_2.0");
 
-            URL_Add("am___", "https://en.wiktionary.org/wiki/am#Verb");
-
-            URL_Add("are___", "https://en.wiktionary.org/wiki/are#Verb");
-
-            URL_Add("where___", "https://www.wikihow.com/Use-Where,-Were-and-We're");
-
-            URL_Add("then___", "https://www.wikihow.com/Use-Than-and-Then");
-
-            URL_Add("I___", "https://en.wikipedia.org/wiki/Capitalization#Pronouns");
-
             URL_Add("power___", "https://en.wiktionary.org/wiki/power#Noun");
 
             URL_Add("probation officer___", "https://en.wikipedia.org/wiki/Probation_and_parole_officer");
@@ -183939,7 +183946,17 @@ namespace OverflowHelper.core
 
             URL_Add("Crohn's disease___", "https://en.wikipedia.org/wiki/Crohn's_disease");
 
+            URL_Add("I___", "https://en.wikipedia.org/wiki/Capitalization#Pronouns");
+
             URL_Add("can’t___", "https://en.wiktionary.org/wiki/can%27t#Verb"); // Old: https://en.wiktionary.org/wiki/can%27t
+
+            URL_Add("am___", "https://en.wiktionary.org/wiki/am#Verb");
+
+            URL_Add("are___", "https://en.wiktionary.org/wiki/are#Verb");
+
+            URL_Add("then___", "https://www.wikihow.com/Use-Than-and-Then");
+
+            URL_Add("where___", "https://web.archive.org/web/20151124113514/https://www.wikihow.com/Use-Where,-Were-and-We're"); // Old: <https://www.wikihow.com/Use-Where,-Were-and-We're>
 
         } //addLookupData_alternativeWordSet3()
 
@@ -186934,6 +186951,11 @@ namespace OverflowHelper.core
 
             // Mostly for the alternative URL (homonyms:
             // "where", "were", and "we're")
+            //
+            // Original URL (now effectively broken):
+            //
+            //   <https://www.wikihow.com/Use-Where,-Were-and-We're>
+            //
             correctionAdd("where_____", "were_____");
 
             // A symptom for defective Hall effect () Keychron
@@ -187002,6 +187024,7 @@ namespace OverflowHelper.core
             correctionAdd("SEE_____", "see_____");
             correctionAdd("See_____", "see_____");
             correctionAdd("sse_____", "see_____");
+            correctionAdd("dee_____", "see_____");
             correctionAdd("se_____", "see_____");
 
             //  "The third-person singular neuter personal pronoun is used
@@ -187866,8 +187889,6 @@ namespace OverflowHelper.core
 
             URL_Add("greater than_____", "https://en.wiktionary.org/wiki/greater_than#Noun");
 
-            URL_Add("were_____", "https://www.wikihow.com/Use-Where,-Were-and-We're");
-
             URL_Add("than_____", "https://www.wikihow.com/Use-Than-and-Then");
 
             URL_Add("Launchpad_____", "https://en.wikipedia.org/wiki/List_of_built-in_macOS_apps#Launchpad");
@@ -187915,6 +187936,8 @@ namespace OverflowHelper.core
             URL_Add("White_____", "https://en.wikipedia.org/wiki/White_and_Black_in_chess");
 
             URL_Add("their_____", "https://www.wikihow.com/Use-There,-Their-and-They%27re");
+
+            URL_Add("were_____", "https://web.archive.org/web/20151124113514/https://www.wikihow.com/Use-Where,-Were-and-We're"); // Old: <https://www.wikihow.com/Use-Where,-Were-and-We're>
 
             URL_Add("&nbsp;K_____", "https://en.wikipedia.org/wiki/Kelvin");
 
@@ -188274,40 +188297,40 @@ namespace OverflowHelper.core
             correctionAdd("Hall sensor______", "par for the course steps for HE (Hall effect switch) keyboards______");
             correctionAdd("HE______", "par for the course steps for HE (Hall effect switch) keyboards______");
 
-            correctionAdd("opn______", "on______");
             correctionAdd("one______", "on______"); // An autocorrect "masterpiece"?
             correctionAdd("onn______", "on______");
             correctionAdd("Onc______", "on______"); // A true typo (involving the space bar (for the next word))
             correctionAdd("onc______", "on______"); // A true typo (involving the space bar (for the next word))
+            correctionAdd("opn______", "on______");
             correctionAdd("ob______", "on______");
+            correctionAdd("oh______", "on______");
             correctionAdd("om______", "on______");
             correctionAdd("On______", "on______");
-            correctionAdd("oh______", "on______");
             correctionAdd("o______", "on______");
 
-            correctionAdd("top______", "to______");
-            correctionAdd("tpo______", "to______");
             correctionAdd("dto______", "to______");
+            correctionAdd("toi______", "to______"); // A true typo
             correctionAdd("tom______", "to______"); // A true typo (involving the space bar. A swap between space and the beginning of the next word (thus it entirely depends on that next word))
             correctionAdd("too______", "to______");
-            correctionAdd("t o______", "to______");
-            correctionAdd("tio______", "to______");
+            correctionAdd("top______", "to______");
             correctionAdd("tot______", "to______"); // A true typo (involving the space bar. A swap between space and the beginning of the next word (thus it entirely depends on that next word))
-            correctionAdd("toi______", "to______"); // A true typo
             correctionAdd("tou______", "to______"); // A true typo (related to typing the next word)
-            correctionAdd("tp______", "to______"); // A true typo
-            correctionAdd("fo______", "to______"); // A true typo
-            correctionAdd("To______", "to______");
-            correctionAdd("yo______", "to______");
-            correctionAdd("ot______", "to______");
-            correctionAdd("tu______", "to______");
+            correctionAdd("tio______", "to______");
+            correctionAdd("tpo______", "to______");
+            correctionAdd("t o______", "to______");
             correctionAdd("do______", "to______");
+            correctionAdd("fo______", "to______"); // A true typo
+            correctionAdd("ot______", "to______");
             correctionAdd("ro______", "to______");
-            correctionAdd("zo______", "to______"); // A true typo using a German keyboard layout
-            correctionAdd("zu______", "to______"); // A typo using a German keyboard layout: A slide by one position (of both keys)
             correctionAdd("so______", "to______");
+            correctionAdd("tp______", "to______"); // A true typo
             correctionAdd("t0______", "to______");
             correctionAdd("ti______", "to______");
+            correctionAdd("To______", "to______");
+            correctionAdd("tu______", "to______");
+            correctionAdd("yo______", "to______");
+            correctionAdd("zo______", "to______"); // A true typo using a German keyboard layout
+            correctionAdd("zu______", "to______"); // A typo using a German keyboard layout: A slide by one position (of both keys)
             correctionAdd("2______", "to______");
             correctionAdd("t______", "to______");
 
@@ -188642,10 +188665,6 @@ namespace OverflowHelper.core
 
             URL_Add("increase the number of macros and increase the space for Via macros______", "https://www.reddit.com/r/macro_pads/comments/1ge7cbi/comment/lu9jlcy/");
 
-            URL_Add("than______", "https://en.wiktionary.org/wiki/than#Conjunction");
-
-            URL_Add("be______", "https://en.wiktionary.org/wiki/be#Verb");
-
             URL_Add("\\______", "https://en.wikipedia.org/wiki/Backslash");
 
             URL_Add("south______", "https://en.wiktionary.org/wiki/south#Noun");
@@ -188659,6 +188678,10 @@ namespace OverflowHelper.core
             URL_Add("&nbsp;°F______", "https://en.wikipedia.org/wiki/Fahrenheit#Definition_and_conversion");
 
             URL_Add("40 °F______", "https://en.wikipedia.org/wiki/Fahrenheit#Definition_and_conversion");
+
+            URL_Add("than______", "https://en.wiktionary.org/wiki/than#Conjunction");
+
+            URL_Add("be______", "https://en.wiktionary.org/wiki/be#Verb");
 
         } //addLookupData_alternativeWordSet6()
 
