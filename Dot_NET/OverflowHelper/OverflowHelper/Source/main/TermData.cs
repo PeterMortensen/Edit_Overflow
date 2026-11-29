@@ -10518,6 +10518,7 @@ namespace OverflowHelper.core
             correctionAdd("posssible", "possible");
             correctionAdd("psossible", "possible");
             correctionAdd("psossoble", "possible");
+            correctionAdd("possibale", "possible");
             correctionAdd("possilbe", "possible");
             correctionAdd("possbile", "possible");
             correctionAdd("psossobl", "possible");
@@ -26045,6 +26046,7 @@ namespace OverflowHelper.core
 
             correctionAdd("elemets", "elements");
             correctionAdd("elments", "elements");
+            correctionAdd("elemnts", "elements");
             correctionAdd("elemts", "elements");
 
             // Chemical element 1
@@ -31846,6 +31848,8 @@ namespace OverflowHelper.core
             correctionAdd("subscriver", "subscriber");
 
             correctionAdd("subs", "subscribers");
+
+            correctionAdd("unsubcribe", "unsubscribe");
 
             // Idiomatic
             correctionAdd("shaved down", "shaved off");
@@ -38484,6 +38488,14 @@ namespace OverflowHelper.core
             correctionAdd("Jazmine", "Jasmine");
 
             // JavaScript
+            correctionAdd("Commonds JS", "CommonJS");
+            correctionAdd("Commonds js", "CommonJS");
+            correctionAdd("commonds JS", "CommonJS");
+            correctionAdd("commonds js", "CommonJS");
+            correctionAdd("Commond JS", "CommonJS");
+            correctionAdd("Commond js", "CommonJS");
+            correctionAdd("commond JS", "CommonJS");
+            correctionAdd("commond js", "CommonJS");
             correctionAdd("Common JS", "CommonJS");
             correctionAdd("common-js", "CommonJS");
             correctionAdd("commonjs", "CommonJS");
@@ -41886,6 +41898,9 @@ namespace OverflowHelper.core
 
             // Also string interpolation
             correctionAdd("Interpolated", "interpolated");
+            correctionAdd("interpoleted", "interpolated");
+            correctionAdd("intrepolated", "interpolated");
+            correctionAdd("intrepoleted", "interpolated");
 
             correctionAdd("itenerate", "iterate");
             correctionAdd("itterate", "iterate");
@@ -53037,6 +53052,7 @@ namespace OverflowHelper.core
             correctionAdd("triger", "trigger");
             correctionAdd("tigger", "trigger");
             correctionAdd("Triger", "trigger");
+            correctionAdd("triggr", "trigger");
 
             correctionAdd("triggeringering", "triggering");
             correctionAdd("triggerring", "triggering");
@@ -61432,6 +61448,7 @@ namespace OverflowHelper.core
             correctionAdd("in-efficient", "inefficient");
             correctionAdd("inefficent", "inefficient");
 
+            correctionAdd("coeffcient", "coefficient");
             correctionAdd("coeffient", "coefficient");
 
             correctionAdd("Pearson product-moment correlation coefficient", "Pearson correlation coefficient");
@@ -74382,6 +74399,7 @@ namespace OverflowHelper.core
             correctionAdd("toast", "pop-up notification");
 
             correctionAdd("notofication", "notification");
+            correctionAdd("notificaiton", "notification");
             correctionAdd("notifiction", "notification");
             correctionAdd("Notifiction", "notification");
             correctionAdd("notfication", "notification");
@@ -83822,6 +83840,13 @@ namespace OverflowHelper.core
 
             // A version of Markdown
             // Note: "Markdown" is in an alternative word set
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.djot.net/>
+            //   <https://djot.net/playground/>
+            //     Djot
+            //   <https://www.youtube.com/watch?v=oVIQ0rR_BF0>
             //
             correctionAdd("Common Mark", "CommonMark");
             correctionAdd("common mark", "CommonMark");
@@ -93943,8 +93968,8 @@ namespace OverflowHelper.core
             //     The Q HE series has 16 (Q16 HE, a 2025
             //     Kickstarter campaign).
             //
-            //   * There doesn't seem to be a Q14 (the highest
-            //     numbered is Q12)
+            //   * There doesn't seem to be a Q14 (the
+            //     highest numbered is Q12)
             //
             // Q14 Pro JSON files for Via:
             //
@@ -93960,6 +93985,8 @@ namespace OverflowHelper.core
             correctionAdd("q14 pro", "Keychron Q14 Pro (100%)");
             correctionAdd("Q14 Pro", "Keychron Q14 Pro (100%)");
             correctionAdd("Q14 pro", "Keychron Q14 Pro (100%)");
+            correctionAdd("Q14", "Keychron Q14 Pro (100%)");
+            correctionAdd("q14", "Keychron Q14 Pro (100%)");
 
             // A 105-key (100%. Not true TKL) crippled wired and
             // wireless (both Bluetooth and '2.4 GHz') Alice
@@ -105252,11 +105279,12 @@ namespace OverflowHelper.core
             correctionAdd("vishy", "Viswanathan Anand");
 
             // Chess
-            correctionAdd("Gukesh D", "Dommaraju Gukesh");
-            correctionAdd("D Gukesh", "Dommaraju Gukesh");
-            correctionAdd("Gukesh", "Dommaraju Gukesh");
-            correctionAdd("gukesh", "Dommaraju Gukesh");
-            correctionAdd("Guker", "Dommaraju Gukesh");
+            correctionAdd("Dommaraju Gukesh", "Gukesh Dommaraju");
+            correctionAdd("Gukesh D", "Gukesh Dommaraju");
+            correctionAdd("D Gukesh", "Gukesh Dommaraju");
+            correctionAdd("Gukesh", "Gukesh Dommaraju");
+            correctionAdd("gukesh", "Gukesh Dommaraju");
+            correctionAdd("Guker", "Gukesh Dommaraju");
 
             // Chess
             correctionAdd("Praggnanandhaa", "Rameshbabu Praggnanandhaa");
@@ -114056,8 +114084,6 @@ namespace OverflowHelper.core
 
             URL_Add("investor", "https://en.wiktionary.org/wiki/investor#Noun");
 
-            URL_Add("describe", "https://en.wiktionary.org/wiki/describe#Verb");
-
             URL_Add("metaprogramming", "https://en.wikipedia.org/wiki/Metaprogramming");
 
             URL_Add("preinstall", "https://en.wiktionary.org/wiki/preinstall#Verb"); // Old: https://en.wiktionary.org/wiki/preinstall
@@ -117922,8 +117948,6 @@ namespace OverflowHelper.core
 
             URL_Add("deprecated", "https://en.wiktionary.org/wiki/deprecate#Verb");
 
-            URL_Add("described", "https://en.wiktionary.org/wiki/described#Verb");
-
             URL_Add("electrical contact cleaner", "https://en.wikipedia.org/wiki/Contact_cleaner");
 
             URL_Add("halfsphere", "https://en.wiktionary.org/wiki/halfsphere#Noun");
@@ -120764,7 +120788,7 @@ namespace OverflowHelper.core
 
             URL_Add("Pyrrhic victory", "https://en.wiktionary.org/wiki/Pyrrhic_victory#Noun");
 
-            URL_Add("Dommaraju Gukesh", "https://en.wikipedia.org/wiki/Gukesh_D");
+            URL_Add("Gukesh Dommaraju", "https://en.wikipedia.org/wiki/Gukesh_D");
 
             URL_Add("autostart", "https://en.wiktionary.org/wiki/autostart#Verb");
 
@@ -129489,8 +129513,6 @@ namespace OverflowHelper.core
             URL_Add("Omarchy", "https://github.com/basecamp/omarchy");
 
             URL_Add("piped", "https://en.wikipedia.org/wiki/Anonymous_pipe#Unix");
-
-            URL_Add("describing", "https://en.wiktionary.org/wiki/describe#Verb");
 
             URL_Add("seem", "https://en.wiktionary.org/wiki/seem#Verb");
 
@@ -140764,6 +140786,12 @@ namespace OverflowHelper.core
 
             URL_Add("Hamming weight", "https://en.wikipedia.org/wiki/Hamming_weight");
 
+            URL_Add("describe", "https://en.wiktionary.org/wiki/describe#Verb");
+
+            URL_Add("described", "https://en.wiktionary.org/wiki/described#Verb");
+
+            URL_Add("describing", "https://en.wiktionary.org/wiki/describe#Verb");
+
             URL_Add("subscribed", "https://en.wiktionary.org/wiki/subscribe#Verb");
 
             URL_Add("subscriber", "https://en.wiktionary.org/wiki/subscriber#Noun");
@@ -140773,6 +140801,10 @@ namespace OverflowHelper.core
             URL_Add("subscription", "https://en.wiktionary.org/wiki/subscription#Noun");
 
             URL_Add("subscriptions", "https://en.wiktionary.org/wiki/subscription#Noun");
+
+            URL_Add("unsubscribe", "https://en.wiktionary.org/wiki/unsubscribe#Verb");
+
+            URL_Add("oversubscribed", "https://en.wiktionary.org/wiki/oversubscribed#Adjective");
 
             URL_Add("publish–subscribe pattern", "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern");
 
@@ -148083,8 +148115,6 @@ namespace OverflowHelper.core
             URL_Add("oversimplification", "https://en.wiktionary.org/wiki/oversimplification#Noun");
 
             URL_Add("overseas", "https://en.wiktionary.org/wiki/overseas#Adjective");
-
-            URL_Add("oversubscribed", "https://en.wiktionary.org/wiki/oversubscribed#Adjective");
 
             URL_Add("overuse", "https://en.wiktionary.org/wiki/overuse#Verb");
 
