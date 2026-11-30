@@ -1688,7 +1688,7 @@ namespace OverflowHelper.core
             correctionAdd("Teachers", "teachers");
 
             // But note it is now ambiguous due to the machine learning
-            // dataset of the same name (see e.g.
+            // data set of the same name (see e.g.
             // <https://huggingface.co/datasets/eli5>)
             correctionAdd("explain to me like I am 10 years old", "explain like I'm five");
             correctionAdd("teach me like I'm five", "explain like I'm five");
@@ -3352,6 +3352,9 @@ namespace OverflowHelper.core
             correctionAdd("lay-person", "layperson");
 
             correctionAdd("Citizen", "citizen");
+            correctionAdd("cit", "citizen");
+
+            correctionAdd("cits", "citizens");
 
             correctionAdd("ombudsman", "ombudsperson");
 
@@ -12054,6 +12057,11 @@ namespace OverflowHelper.core
             correctionAdd("Offbrand", "off-brand");
             correctionAdd("offbrand", "off-brand");
 
+            //
+            // Alternative URLs:
+            //
+            //   <_>
+            //
             correctionAdd("my reseller", "Proshop");
             correctionAdd("proshop", "Proshop");
 
@@ -22044,6 +22052,8 @@ namespace OverflowHelper.core
 
             correctionAdd("International", "international");
             correctionAdd("internation", "international");
+            correctionAdd("Intl", "international");
+            correctionAdd("intl", "international");
 
             correctionAdd("internationaly", "internationally");
 
@@ -22590,6 +22600,9 @@ namespace OverflowHelper.core
             correctionAdd("scottish", "Scottish");
             correctionAdd("scotish", "Scottish");
             correctionAdd("Scotish", "Scottish");
+            correctionAdd("Scotch", "Scottish");
+            correctionAdd("Scots", "Scottish");
+            correctionAdd("scots", "Scottish");
 
             correctionAdd("glasgow", "Glasgow");
 
@@ -22597,6 +22610,8 @@ namespace OverflowHelper.core
             correctionAdd("Loch Ness", "Loch Ness Monster");
 
             correctionAdd("wales", "Wales");
+
+            correctionAdd("welsh", "Welsh");
 
             correctionAdd("british", "British");
             correctionAdd("btish", "British");
@@ -27307,6 +27322,7 @@ namespace OverflowHelper.core
             correctionAdd("personnaly", "personally");
             correctionAdd("Personnaly", "personally");
             correctionAdd("persinally", "personally");
+            correctionAdd("Personally", "personally");
             correctionAdd("Personaly", "personally");
             correctionAdd("personaly", "personally");
 
@@ -45129,6 +45145,11 @@ namespace OverflowHelper.core
             correctionAdd("ILU", "incomplete LU factorization");
 
             // A matrix / statistics thing
+            //
+            // Alternative URLs:
+            //
+            //   <https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html>
+            //
             correctionAdd("Peripheral Components Analysis", "principal component analysis");
             correctionAdd("peripheral components analysis", "principal component analysis");
             correctionAdd("Peripheral Component Analysis", "principal component analysis");
@@ -45539,6 +45560,8 @@ namespace OverflowHelper.core
             // A series of convolutional neural network architectures
             correctionAdd("lenet", "LeNet");
 
+            correctionAdd("deap", "DEAP");
+
             correctionAdd("data-set", "data set");
             correctionAdd("dataset", "data set");
             correctionAdd("Dataset", "data set");
@@ -45557,7 +45580,8 @@ namespace OverflowHelper.core
             correctionAdd("MNST", "MNIST data set");
 
             // A training data set for machine learning
-            correctionAdd("SVHN", "The Street View House Numbers dataset");
+            correctionAdd("The Street View House Numbers dataset", "The Street View House Numbers data set");
+            correctionAdd("SVHN", "The Street View House Numbers data set");
 
             // A training data set for machine learning
             correctionAdd("Auto MPG Dataset", "Auto MPG data set");
@@ -45590,8 +45614,10 @@ namespace OverflowHelper.core
             //
             //     New?: <https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/>
             //
-            correctionAdd("pascal format", "PASCAL VOC Dataset");
-            correctionAdd("voc data set", "PASCAL VOC Dataset");
+            correctionAdd("PASCAL VOC Dataset", "PASCAL VOC data set");
+            correctionAdd("PASCAL VOC dataset", "PASCAL VOC data set");
+            correctionAdd("pascal format", "PASCAL VOC data set");
+            correctionAdd("voc data set", "PASCAL VOC data set");
 
             // A training data set for machine learning. Image data.
             correctionAdd("Lenna image", "Lenna");
@@ -45679,9 +45705,14 @@ namespace OverflowHelper.core
             //
             // Note: "k" should be formatted in italics
             //
+            // Alternative URLs:
+            //
+            //   <https://scikit-learn.org/stable/modules/neighbors.html>
+            //
             correctionAdd("K-nearest neighbors", "k-nearest neighbors algorithm");
             correctionAdd("k-nearest neighbors", "k-nearest neighbors algorithm");
             correctionAdd("k nearest neighbors", "k-nearest neighbors algorithm");
+            correctionAdd("nearest neighbors", "k-nearest neighbors algorithm");
             correctionAdd("k-NN", "k-nearest neighbors algorithm");
             correctionAdd("KNN", "k-nearest neighbors algorithm");
             correctionAdd("knn", "k-nearest neighbors algorithm");
@@ -66301,6 +66332,10 @@ namespace OverflowHelper.core
             correctionAdd("Switchs", "switches");
             correctionAdd("keypads", "switches");
 
+            correctionAdd("Switch opener", "switch opener");
+
+            correctionAdd("Electrical Contact Cleaner", "electrical contact cleaner");
+
             correctionAdd("swithcing", "switching");
             correctionAdd("swicthing", "switching");
             correctionAdd("Swotching", "switching");
@@ -66322,8 +66357,6 @@ namespace OverflowHelper.core
             correctionAdd("switcable", "switchable");
 
             correctionAdd("SwitchySharp", "Proxy SwitchySharp");
-
-            correctionAdd("Electrical Contact Cleaner", "electrical contact cleaner");
 
             // Note: "keyboard" is in an alternative word set
             //
@@ -69955,6 +69988,7 @@ namespace OverflowHelper.core
             //   <https://eurkey.steffen.bruentjen.eu/faq.html#collapse4>
             //
             correctionAdd("EurKEY layout", "EurKEY keyboard layout");
+            correctionAdd("eurkey layout", "EurKEY keyboard layout");
             correctionAdd("eur-keys", "EurKEY keyboard layout");
             correctionAdd("euro-key", "EurKEY keyboard layout");
             correctionAdd("eur keys", "EurKEY keyboard layout");
@@ -70096,6 +70130,7 @@ namespace OverflowHelper.core
             correctionAdd("us internation", "US-International keyboard layout");
             correctionAdd("us intl", "US-International keyboard layout");
             correctionAdd("US intl", "US-International keyboard layout");
+            correctionAdd("US Intl", "US-International keyboard layout");
             correctionAdd("US int", "US-International keyboard layout");
             correctionAdd("us int", "US-International keyboard layout");
             correctionAdd("US Int", "US-International keyboard layout");
@@ -70371,6 +70406,7 @@ namespace OverflowHelper.core
             correctionAdd("ergo split", "split ergonomic mechanical keyboard");
             correctionAdd("Ergo Split", "split ergonomic mechanical keyboard");
             correctionAdd("Ergo split", "split ergonomic mechanical keyboard");
+            correctionAdd("ergo-split", "split ergonomic mechanical keyboard");
             correctionAdd("split ergo", "split ergonomic mechanical keyboard");
             correctionAdd("Split keyb", "split ergonomic mechanical keyboard");
             correctionAdd("split keyb", "split ergonomic mechanical keyboard");
@@ -70614,6 +70650,8 @@ namespace OverflowHelper.core
             correctionAdd("Dvorak", "Dvorak keyboard layout");
             correctionAdd("Drovak", "Dvorak keyboard layout");
             correctionAdd("drovak", "Dvorak keyboard layout"); // "r" and "v" are swapped, but it may not be a real typo
+            correctionAdd("Svorak", "Dvorak keyboard layout");
+            correctionAdd("svorak", "Dvorak keyboard layout");
 
             // Dvorak Simplified Keyboard, French
             //
@@ -70866,6 +70904,19 @@ namespace OverflowHelper.core
 
             // An example for non-US (Swedish). For a split
             // ergonomic mechanical keyboard, 34 keys.
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.reddit.com/r/ErgoMechKeyboards/comments/nrl8ai/the_t34_keyboard_layout/>
+            //     The T-34 keyboard layout
+            //
+            //     The corresponding Reddit post, with 15 comments.
+            //
+            //   <https://www.jonashietala.se/blog/2022/09/06/the_current_t-34_keyboard_layout/>
+            //     The current T-34 keyboard layout
+            //
+            //     An update one year later.
+            //
             correctionAdd("T-34", "T-34 keyboard layout");
 
             // A keyboard layout
@@ -73519,6 +73570,9 @@ namespace OverflowHelper.core
             correctionAdd("GNR 2024", "Great Version Number Reset of 2024");
             correctionAdd("GVNR", "Great Version Number Reset of 2024");
             correctionAdd("GNR", "Great Version Number Reset of 2024");
+
+            // E.g., in chess
+            correctionAdd("Blundered", "blundered");
 
             // Alternative URLs:
             //
@@ -109615,6 +109669,8 @@ namespace OverflowHelper.core
             correctionAdd("vacination", "vaccination");
             correctionAdd("Vacination", "vaccination");
 
+            correctionAdd("innoculated", "inoculated");
+
             // Coronavirus
             correctionAdd("astma", "asthma");
 
@@ -111677,8 +111733,6 @@ namespace OverflowHelper.core
 
             URL_Add("uWSGI", "https://en.wikipedia.org/wiki/UWSGI");
 
-            URL_Add("well-being", "https://en.wiktionary.org/wiki/well-being#Noun");
-
             URL_Add("worry", "https://en.wiktionary.org/wiki/worry#Verb");
 
             URL_Add("Aptana Studio", "https://en.wikipedia.org/wiki/Aptana#Aptana_Studio");
@@ -111953,7 +112007,19 @@ namespace OverflowHelper.core
 
             URL_Add("constant", "https://en.wiktionary.org/wiki/constant#Noun");
 
+            URL_Add("DEAP", "https://en.wikipedia.org/wiki/DEAP_(software)");
+
             URL_Add("data set", "https://en.wiktionary.org/wiki/data_set#Noun");
+
+            URL_Add("data sets", "https://en.wiktionary.org/wiki/data_set#Noun");
+
+            URL_Add("MNIST data set", "https://en.wikipedia.org/wiki/MNIST_database");
+
+            URL_Add("The Street View House Numbers data set", "https://huggingface.co/datasets/randall-lab/svhn");
+
+            URL_Add("Auto MPG data set", "https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research#Systems");
+
+            URL_Add("PASCAL VOC data set", "https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research#Object_detection_and_recognition");
 
             URL_Add("democracy", "https://en.wiktionary.org/wiki/democracy#Noun");
 
@@ -113197,8 +113263,6 @@ namespace OverflowHelper.core
 
             URL_Add("fiancé", "https://en.wiktionary.org/wiki/fianc%C3%A9#Noun");
 
-            URL_Add("Boden's Mate", "https://en.wikipedia.org/wiki/Boden%27s_Mate");
-
             URL_Add("Bspwm", "https://en.wikipedia.org/wiki/Draft:Bspwm");
 
             URL_Add("CICS", "https://en.wikipedia.org/wiki/CICS");
@@ -113623,10 +113687,6 @@ namespace OverflowHelper.core
 
             URL_Add("cut-out", "https://en.wiktionary.org/wiki/cut-out#Noun");
 
-            URL_Add("welfare", "https://en.wiktionary.org/wiki/welfare#Noun");
-
-            URL_Add("Franglais", "https://en.wiktionary.org/wiki/Franglais#Proper_noun");
-
             URL_Add("Lenovo", "https://en.wikipedia.org/wiki/Lenovo");
 
             URL_Add("Qualcomm", "https://en.wikipedia.org/wiki/Qualcomm");
@@ -113866,8 +113926,6 @@ namespace OverflowHelper.core
             URL_Add("Monday", "https://en.wiktionary.org/wiki/Monday#Noun");
 
             URL_Add("baloney", "https://en.wiktionary.org/wiki/baloney#Noun_2");
-
-            URL_Add("no true Scotsman", "https://en.wikipedia.org/wiki/No_true_Scotsman");
 
             URL_Add("pain point", "https://en.wiktionary.org/wiki/pain_point#Noun"); // Old: https://en.wiktionary.org/wiki/pain_point
 
@@ -117577,8 +117635,6 @@ namespace OverflowHelper.core
 
             URL_Add("vmstat", "https://en.wikipedia.org/wiki/Vmstat");
 
-            URL_Add("well-formed", "https://en.wikipedia.org/wiki/Well-formed_element");
-
             URL_Add("IndexOf", "https://docs.microsoft.com/en-us/dotnet/api/system.string.indexof");
 
             URL_Add("Kibana", "https://en.wikipedia.org/wiki/Kibana");
@@ -117692,8 +117748,6 @@ namespace OverflowHelper.core
             URL_Add("EViews", "https://en.wikipedia.org/wiki/EViews");
 
             URL_Add("GFortran", "https://en.wikipedia.org/wiki/GNU_Fortran");
-
-            URL_Add("MNIST data set", "https://en.wikipedia.org/wiki/MNIST_database");
 
             URL_Add("SPSS", "https://en.wikipedia.org/wiki/SPSS");
 
@@ -119937,8 +119991,6 @@ namespace OverflowHelper.core
 
             URL_Add("long-distance", "https://en.wiktionary.org/wiki/long-distance#Adjective");
 
-            URL_Add("well-paid", "https://en.wiktionary.org/wiki/well-paid#Adjective");
-
             URL_Add("4BSD", "https://en.wikipedia.org/wiki/History_of_the_Berkeley_Software_Distribution#4BSD"); // Old: https://en.wikipedia.org/wiki/4.4BSD#4BSD
 
             URL_Add("moot", "https://en.wiktionary.org/wiki/moot#Adjective");
@@ -120226,8 +120278,6 @@ namespace OverflowHelper.core
             URL_Add("hPanel", "https://sourceforge.net/software/product/hPanel/");
 
             URL_Add("probable", "https://en.wiktionary.org/wiki/probable#Adjective");
-
-            URL_Add("well-established", "https://en.wiktionary.org/wiki/well-established#Adjective");
 
             URL_Add("Link Instruments MSO-19", "https://sigrok.org/wiki/Link_Instruments_MSO-19");
 
@@ -120868,8 +120918,6 @@ namespace OverflowHelper.core
             URL_Add("upswell", "https://en.wiktionary.org/wiki/upswell#Noun");
 
             URL_Add("Pyrrhic victory", "https://en.wiktionary.org/wiki/Pyrrhic_victory#Noun");
-
-            URL_Add("Gukesh Dommaraju", "https://en.wikipedia.org/wiki/Gukesh_D");
 
             URL_Add("autostart", "https://en.wiktionary.org/wiki/autostart#Verb");
 
@@ -121831,8 +121879,6 @@ namespace OverflowHelper.core
 
             URL_Add("unbound", "https://en.wiktionary.org/wiki/unbind#Verb");
 
-            URL_Add("well-developed", "https://en.wiktionary.org/wiki/well-developed#Adjective");
-
             URL_Add("xinput", "https://wiki.archlinux.org/title/Xinput");
 
             URL_Add("believed", "https://en.wiktionary.org/wiki/believe#Verb");
@@ -122731,8 +122777,6 @@ namespace OverflowHelper.core
 
             URL_Add("shadowbanning", "https://en.wiktionary.org/wiki/shadowban#Verb");
 
-            URL_Add("data sets", "https://en.wiktionary.org/wiki/data_set#Noun");
-
             URL_Add("Pydroid", "https://play.google.com/store/apps/details?id=ru.iiec.pydroid3");
 
             URL_Add("invert", "https://en.wiktionary.org/wiki/invert#Verb");
@@ -123014,8 +123058,6 @@ namespace OverflowHelper.core
             URL_Add("princess", "https://en.wiktionary.org/wiki/princess#Noun");
 
             URL_Add("outperform", "https://en.wiktionary.org/wiki/outperform#Verb");
-
-            URL_Add("well versed", "https://en.wiktionary.org/wiki/well_versed#Adjective");
 
             URL_Add("coil", "https://en.wiktionary.org/wiki/coil#Noun");
 
@@ -123316,8 +123358,6 @@ namespace OverflowHelper.core
             URL_Add("HyperX", "https://en.wikipedia.org/wiki/Kingston_Technology");
 
             URL_Add("jump-starting", "https://en.wiktionary.org/wiki/jump-start#Verb");
-
-            URL_Add("well-ordered", "https://en.wiktionary.org/wiki/well-ordered#Adjective");
 
             URL_Add("Cockney", "https://en.wiktionary.org/wiki/Cockney#Proper_noun");
 
@@ -125259,8 +125299,6 @@ namespace OverflowHelper.core
 
             URL_Add("Yom Kippur", "https://en.wiktionary.org/wiki/Yom_Kippur#Proper_noun");
 
-            URL_Add("well-made", "https://en.wiktionary.org/wiki/well-made#Adjective");
-
             URL_Add("it is easier to ask forgiveness than it is to get permission", "https://en.wikipedia.org/wiki/EAFP");
 
             URL_Add("progressively", "https://en.wiktionary.org/wiki/progressively#Adverb");
@@ -125825,8 +125863,6 @@ namespace OverflowHelper.core
 
             URL_Add("fx-82MS", "https://en.wikipedia.org/wiki/Casio#Scientific_calculators");
 
-            URL_Add("Welford's algorithm", "https://en.wikipedia.org/wiki/Algorithms_for_calculating_variance#Welford's_online_algorithm");
-
             URL_Add("Casio", "https://en.wikipedia.org/wiki/Casio#Calculators");
 
             URL_Add("calculator", "https://en.wikipedia.org/wiki/Calculator");
@@ -126046,8 +126082,6 @@ namespace OverflowHelper.core
             URL_Add("shop", "https://en.wiktionary.org/wiki/shop#Noun");
 
             URL_Add("shopping", "https://en.wiktionary.org/wiki/shopping#Noun");
-
-            URL_Add("well-documented", "https://en.wiktionary.org/wiki/well-documented#Adjective");
 
             URL_Add("JAR file", "https://en.wikipedia.org/wiki/JAR_%28file_format%29");
 
@@ -127390,12 +127424,6 @@ namespace OverflowHelper.core
             URL_Add("due", "https://en.wiktionary.org/wiki/due#Adjective");
 
             URL_Add("ACPI", "https://en.wikipedia.org/wiki/ACPI");
-
-            URL_Add("welcome", "https://en.wiktionary.org/wiki/welcome#Adjective");
-
-            URL_Add("welcomes", "https://en.wiktionary.org/wiki/welcome#Verb");
-
-            URL_Add("welcomeness", "https://en.wiktionary.org/wiki/welcomeness#Noun");
 
             URL_Add("nonmatching", "https://en.wiktionary.org/wiki/nonmatching#Adjective");
 
@@ -128809,16 +128837,6 @@ namespace OverflowHelper.core
 
             URL_Add("AllTrails", "https://en.wikipedia.org/wiki/AllTrails");
 
-            URL_Add("public", "https://en.wiktionary.org/wiki/public#Adjective");
-
-            URL_Add("nonpublic", "https://en.wiktionary.org/wiki/nonpublic#Adjective");
-
-            URL_Add("publicly", "https://en.wiktionary.org/wiki/publicly#Adverb");
-
-            URL_Add("publication", "https://en.wiktionary.org/wiki/publication#Noun");
-
-            URL_Add("well-publicised", "https://en.wiktionary.org/wiki/well-publicised#Adjective");
-
             URL_Add("Effective C++", "https://en.wikipedia.org/wiki/Scott_Meyers#Publications");
 
             URL_Add("LGPL", "https://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License");
@@ -128834,8 +128852,6 @@ namespace OverflowHelper.core
             URL_Add("fingerprint", "https://en.wikipedia.org/wiki/Public_key_fingerprint");
 
             URL_Add("Programming: Principles and Practice Using C++", "https://en.wikipedia.org/wiki/Bjarne_Stroustrup#Publications");
-
-            URL_Add("well-meaning", "https://en.wiktionary.org/wiki/well-meaning#Adjective");
 
             URL_Add("SPIM", "https://en.wikipedia.org/wiki/SPIM");
 
@@ -132147,7 +132163,7 @@ namespace OverflowHelper.core
 
             URL_Add("MikroTik", "https://en.wikipedia.org/wiki/MikroTik");
 
-            URL_Add("Proshop", "https://da.wikipedia.org/wiki/Proshop");
+            URL_Add("Proshop", "https://www.proshop.dk/Tastatur?b=keychron&f~tastaturer_keyboard-size=100pct&o=1028&p=46900-1000000"); // Old URL: <https://da.wikipedia.org/wiki/Proshop>
 
             URL_Add("Micro Center", "https://en.wikipedia.org/wiki/Micro_Center");
 
@@ -132657,8 +132673,6 @@ namespace OverflowHelper.core
 
             URL_Add("unfounded", "https://en.wiktionary.org/wiki/unfounded#Adjective");
 
-            URL_Add("well-founded", "https://en.wiktionary.org/wiki/well-founded#Adjective");
-
             URL_Add("Finder", "https://en.wikipedia.org/wiki/Finder_(software)");
 
             URL_Add("Find My", "https://en.wikipedia.org/wiki/Find_My");
@@ -132900,8 +132914,6 @@ namespace OverflowHelper.core
             URL_Add("Clubhouse", "https://en.wikipedia.org/wiki/Clubhouse_(app)");
 
             URL_Add("Treehouse", "https://en.wikipedia.org/wiki/Treehouse_(company)");
-
-            URL_Add("The Street View House Numbers dataset", "https://huggingface.co/datasets/randall-lab/svhn");
 
             URL_Add("array slice", "https://en.wikipedia.org/wiki/Array_slicing#1991:_Python");
 
@@ -138920,50 +138932,6 @@ namespace OverflowHelper.core
 
             URL_Add("jewellery", "https://en.wiktionary.org/wiki/jewellery#Noun");
 
-            URL_Add("triple point", "https://en.wikipedia.org/wiki/Triple_point");
-
-            URL_Add("-28.9 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("-23.3 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("-17.7 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("-12.2 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("-6.7 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("-1.1 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("0.0 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("4.4 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("10.0 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("15.6 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("21.1 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("20.0 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("26.7 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("32.2 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("37.8 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("Weller", "https://en.wikipedia.org/wiki/Apex_Tool_Group#Power_tool_brands");
-
-            URL_Add("260 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("310 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("370 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("425 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
-            URL_Add("480 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
-
             URL_Add("hunting", "https://en.wiktionary.org/wiki/hunt#Verb");
 
             URL_Add("witch hunt", "https://en.wiktionary.org/wiki/witch-hunt#Noun");
@@ -144240,6 +144208,12 @@ namespace OverflowHelper.core
 
             URL_Add("Stack Overflow data dump", "https://meta.stackexchange.com/tags/data-dump/info");
 
+            URL_Add("blundered", "https://en.wiktionary.org/wiki/blunder#Verb");
+
+            URL_Add("Gukesh Dommaraju", "https://en.wikipedia.org/wiki/Gukesh_D");
+
+            URL_Add("Boden's Mate", "https://en.wikipedia.org/wiki/Boden%27s_Mate");
+
             URL_Add("French Defence, Exchange Variation", "https://en.wikipedia.org/wiki/French_Defence#Exchange_Variation:_3.exd5_exd5");
 
             URL_Add("French Defence", "https://en.wikipedia.org/wiki/French_Defence");
@@ -144323,8 +144297,6 @@ namespace OverflowHelper.core
             URL_Add("queenside", "https://en.wiktionary.org/wiki/queenside#Noun");
 
             URL_Add("royal", "https://en.wiktionary.org/wiki/royal#Adjective");
-
-            URL_Add("welfare queen", "https://en.wiktionary.org/wiki/welfare_queen#Noun");
 
             URL_Add("GPX", "https://en.wikipedia.org/wiki/GPS_Exchange_Format");
 
@@ -145139,10 +145111,6 @@ namespace OverflowHelper.core
             URL_Add("HKEY_LOCAL_MACHINE", "https://en.wikipedia.org/wiki/Windows_Registry#HKEY_LOCAL_MACHINE_(HKLM)");
 
             URL_Add("HKEY_CURRENT_USER", "https://en.wikipedia.org/wiki/Windows_Registry#HKEY_CURRENT_USER_(HKCU)");
-
-            URL_Add("Auto MPG data set", "https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research#Systems");
-
-            URL_Add("PASCAL VOC Dataset", "https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research#Object_detection_and_recognition");
 
             URL_Add("Lenna", "https://en.wikipedia.org/wiki/Lenna");
 
@@ -146376,524 +146344,6 @@ namespace OverflowHelper.core
 
             URL_Add("it doesn't grow on trees", "https://www.youtube.com/watch?v=GXFrUWJvx44&t=13m32s&list=PLSoD2CcPrumFJREVL6RmMnZP5U7sGYYi2");
 
-            URL_Add("time zone", "https://en.wiktionary.org/wiki/time_zone#Noun");
-
-            URL_Add("time zones", "https://en.wiktionary.org/wiki/time_zone#Noun");
-
-            URL_Add("daylight saving time", "https://en.wikipedia.org/wiki/Daylight_saving_time");
-
-            URL_Add("UTC", "https://en.wikipedia.org/wiki/Coordinated_Universal_Time");
-
-            URL_Add("GMT", "https://en.wikipedia.org/wiki/Greenwich_Mean_Time");
-
-            URL_Add("Central European Time", "https://en.wikipedia.org/wiki/Central_European_Time");
-
-            URL_Add("Central European Summer Time", "https://en.wikipedia.org/wiki/Central_European_Summer_Time");
-
-            URL_Add("EDT", "https://en.wikipedia.org/wiki/Eastern_Time_Zone");
-
-            URL_Add("EST", "https://en.wikipedia.org/wiki/Eastern_Time_Zone");
-
-            URL_Add("Central Standard Time", "https://en.wikipedia.org/wiki/Central_Time_Zone");
-
-            URL_Add("Pacific Standard Time", "https://en.wikipedia.org/wiki/Pacific_Time_Zone");
-
-            URL_Add("Europa Clipper", "https://en.wikipedia.org/wiki/Europa_Clipper");
-
-            URL_Add("European", "https://en.wiktionary.org/wiki/European#Adjective");
-
-            URL_Add("Europe", "https://en.wiktionary.org/wiki/Europe#Proper_noun");
-
-            URL_Add("European Union", "https://en.wiktionary.org/wiki/European_Union#Proper_noun");
-
-            URL_Add("European Union Aviation Safety Agency", "https://en.wikipedia.org/wiki/European_Union_Aviation_Safety_Agency");
-
-            URL_Add("European Space Agency", "https://en.wikipedia.org/wiki/European_Space_Agency");
-
-            URL_Add("Continental Europe", "https://en.wikipedia.org/wiki/Continental_Europe");
-
-            URL_Add("northwest", "https://en.wiktionary.org/wiki/northwest#Noun");
-
-            URL_Add("west", "https://docs.zephyrproject.org/latest/develop/west/build-flash-debug.html#building-west-build");
-
-            URL_Add("east", "https://en.wiktionary.org/wiki/east#Noun");
-
-            URL_Add("Southern", "https://en.wiktionary.org/wiki/Southern#Adjective");
-
-            URL_Add("Western", "https://en.wiktionary.org/wiki/Western#Adjective");
-
-            URL_Add("Southern Hemisphere", "https://en.wiktionary.org/wiki/Southern_Hemisphere#Noun");
-
-            URL_Add("Northern Hemisphere", "https://en.wiktionary.org/wiki/Northern_Hemisphere#Noun");
-
-            URL_Add("Rome", "https://en.wikipedia.org/wiki/Rome");
-
-            URL_Add("all roads lead to Rome", "https://en.wiktionary.org/wiki/all_roads_lead_to_Rome#Proverb");
-
-            URL_Add("Venice", "https://en.wikipedia.org/wiki/Venice");
-
-            URL_Add("UK", "https://en.wiktionary.org/wiki/UK#Adjective");
-
-            URL_Add("Britain", "https://en.wiktionary.org/wiki/Britain#Proper_noun");
-
-            URL_Add("British", "https://en.wiktionary.org/wiki/British#Adjective");
-
-            URL_Add("London", "https://en.wikipedia.org/wiki/London");
-
-            URL_Add("Tory", "https://en.wiktionary.org/wiki/Tory#Noun");
-
-            URL_Add("the Commonwealth", "https://en.wikipedia.org/wiki/Commonwealth_of_Nations");
-
-            URL_Add("Ireland", "https://en.wikipedia.org/wiki/Ireland");
-
-            URL_Add("Irish", "https://en.wiktionary.org/wiki/Irish#Adjective");
-
-            URL_Add("Northern Ireland", "https://en.wikipedia.org/wiki/Northern_Ireland");
-
-            URL_Add("Polish", "https://en.wiktionary.org/wiki/Polish#Adjective");
-
-            URL_Add("Titanic", "https://en.wikipedia.org/wiki/RMS_Titanic");
-
-            URL_Add("Scotland", "https://en.wiktionary.org/wiki/Scotland#Proper_noun");
-
-            URL_Add("Scottish", "https://en.wiktionary.org/wiki/Scottish#Adjective");
-
-            URL_Add("Glasgow", "https://en.wikipedia.org/wiki/Glasgow");
-
-            URL_Add("British Medical Association", "https://en.wikipedia.org/wiki/British_Medical_Association");
-
-            URL_Add("Loch Ness Monster", "https://en.wikipedia.org/wiki/Loch_Ness_Monster");
-
-            URL_Add("Wales", "https://en.wikipedia.org/wiki/Wales");
-
-            URL_Add("Poland", "https://en.wikipedia.org/wiki/Poland");
-
-            URL_Add("złoty", "https://en.wikipedia.org/wiki/Polish_z%C5%82oty#Fourth_z%C5%82oty_(PLN)");
-
-            URL_Add("Chernobyl", "https://en.wikipedia.org/wiki/Chernobyl");
-
-            URL_Add("Ukraine", "https://en.wikipedia.org/wiki/Ukraine");
-
-            URL_Add("Ukrainian", "https://en.wiktionary.org/wiki/Ukrainian#Proper_noun");
-
-            URL_Add("Bakhmut", "https://en.wikipedia.org/wiki/Bakhmut");
-
-            URL_Add("Kherson", "https://en.wikipedia.org/wiki/Kherson");
-
-            URL_Add("Kiev", "https://en.wikipedia.org/wiki/Kiev");
-
-            URL_Add("Vuhledar", "https://en.wikipedia.org/wiki/Battle_of_Vuhledar");
-
-            URL_Add("Crimea", "https://en.wikipedia.org/wiki/Crimea");
-
-            URL_Add("Crimean", "https://en.wiktionary.org/wiki/Crimean#Adjective");
-
-            URL_Add("Belarus", "https://en.wikipedia.org/wiki/Belarus");
-
-            URL_Add("Russia", "https://en.wikipedia.org/wiki/Russia");
-
-            URL_Add("Moscow", "https://en.wikipedia.org/wiki/Moscow");
-
-            URL_Add("Russian", "https://en.wiktionary.org/wiki/Russian#Adjective");
-
-            URL_Add("ruble", "https://en.wiktionary.org/wiki/ruble#Noun");
-
-            URL_Add("mobilised soldiers", "https://en.wiktionary.org/wiki/mobik#Noun");
-
-            URL_Add("colonialism", "https://en.wiktionary.org/wiki/colonialism#Noun");
-
-            URL_Add("colonialist", "https://en.wiktionary.org/wiki/colonialist#Adjective");
-
-            URL_Add("colonies", "https://en.wiktionary.org/wiki/colony#Noun");
-
-            URL_Add("empire", "https://en.wiktionary.org/wiki/empire#Noun");
-
-            URL_Add("Brexit", "https://en.wiktionary.org/wiki/Brexit#Proper_noun");
-
-            URL_Add("soviet", "https://en.wiktionary.org/wiki/soviet#Noun");
-
-            URL_Add("Soviet Union", "https://en.wikipedia.org/wiki/Soviet_Union");
-
-            URL_Add("de-Stalinization", "https://en.wikipedia.org/wiki/De-Stalinization");
-
-            URL_Add("Iron Curtain", "https://en.wikipedia.org/wiki/Iron_Curtain");
-
-            URL_Add("iron fist", "https://en.wiktionary.org/wiki/iron_fist#Noun");
-
-            URL_Add("ironclad", "https://en.wiktionary.org/wiki/ironclad#Adjective");
-
-            URL_Add("Cyrillic", "https://en.wiktionary.org/wiki/Cyrillic#Adjective");
-
-            URL_Add("Bulgaria", "https://en.wikipedia.org/wiki/Bulgaria");
-
-            URL_Add("Bulgarian", "https://en.wiktionary.org/wiki/Bulgarian#Adjective");
-
-            URL_Add("Romania", "https://en.wikipedia.org/wiki/Romania");
-
-            URL_Add("Frankensteining", "https://en.wiktionary.org/wiki/Frankenstein#Verb");
-
-            URL_Add("Frankensteined", "https://en.wiktionary.org/wiki/Frankenstein#Verb");
-
-            URL_Add("Frankensteinish", "https://en.wiktionary.org/wiki/Frankensteinish#Adjective");
-
-            URL_Add("Hungarian", "https://en.wiktionary.org/wiki/Hungarian#Adjective");
-
-            URL_Add("Slovakia", "https://en.wikipedia.org/wiki/Slovakia");
-
-            URL_Add("transatlantic", "https://en.wiktionary.org/wiki/transatlantic#Adjective");
-
-            URL_Add("Turkey", "https://en.wikipedia.org/wiki/Turkey");
-
-            URL_Add("Turkish", "https://en.wiktionary.org/wiki/Turkish#Adjective");
-
-            URL_Add("Chechnya", "https://en.wikipedia.org/wiki/Chechnya");
-
-            URL_Add("Cyprus", "https://en.wikipedia.org/wiki/Cyprus");
-
-            URL_Add("Caucasian", "https://en.wiktionary.org/wiki/Caucasian#Adjective");
-
-            URL_Add("Israel", "https://en.wikipedia.org/wiki/Israel");
-
-            URL_Add("Israelis", "https://en.wiktionary.org/wiki/Israeli#Noun");
-
-            URL_Add("Hebrew", "https://en.wiktionary.org/wiki/Hebrew#Noun");
-
-            URL_Add("Jerusalem", "https://en.wiktionary.org/wiki/Jerusalem#Proper_noun");
-
-            URL_Add("Tel Aviv", "https://en.wikipedia.org/wiki/Tel_Aviv");
-
-            URL_Add("Torah", "https://en.wiktionary.org/wiki/Torah#Proper_noun");
-
-            URL_Add("Palestinian", "https://en.wiktionary.org/wiki/Palestinian#Adjective");
-
-            URL_Add("Gaza Strip", "https://en.wikipedia.org/wiki/Gaza_Strip");
-
-            URL_Add("Bethlehem", "https://en.wikipedia.org/wiki/Bethlehem");
-
-            URL_Add("Dead Sea", "https://en.wiktionary.org/wiki/Dead_Sea#Proper_noun"); // Old: https://en.wiktionary.org/wiki/Dead_Sea
-
-            URL_Add("two-state solution", "https://en.wikipedia.org/wiki/Two-state_solution");
-
-            URL_Add("Iberian Peninsula", "https://en.wikipedia.org/wiki/Iberian_Peninsula");
-
-            URL_Add("Greece", "https://en.wikipedia.org/wiki/Greece");
-
-            URL_Add("Spain", "https://en.wikipedia.org/wiki/Spain");
-
-            URL_Add("Spaniard", "https://en.wiktionary.org/wiki/Spaniard#Noun");
-
-            URL_Add("Gibraltar", "https://en.wikipedia.org/wiki/Gibraltar");
-
-            URL_Add("mosquitos in Valencia (Hans Christian Andersen)", "https://www.andalucia.com/history/people/hans-christian-andersen/spain-travel-1862.htm");
-
-            URL_Add("the Azores", "https://en.wikipedia.org/wiki/Azores");
-
-            URL_Add("Portugal", "https://en.wikipedia.org/wiki/Portugal");
-
-            URL_Add("Morocco", "https://en.wikipedia.org/wiki/Morocco");
-
-            URL_Add("Tanzania", "https://en.wikipedia.org/wiki/Tanzania");
-
-            URL_Add("Kenya", "https://en.wikipedia.org/wiki/Kenya");
-
-            URL_Add("New Delhi", "https://en.wikipedia.org/wiki/New_Delhi");
-
-            URL_Add("India", "https://en.wikipedia.org/wiki/India");
-
-            URL_Add("Sikh", "https://en.wiktionary.org/wiki/Sikh#Adjective");
-
-            URL_Add("Myanmar", "https://en.wikipedia.org/wiki/Myanmar");
-
-            URL_Add("Indonesia", "https://en.wikipedia.org/wiki/Indonesia");
-
-            URL_Add("Indonesian", "https://en.wiktionary.org/wiki/Indonesian#Adjective");
-
-            URL_Add("Pakistan", "https://en.wikipedia.org/wiki/Pakistan");
-
-            URL_Add("Havana", "https://en.wikipedia.org/wiki/Havana");
-
-            URL_Add("Saba", "https://en.wikipedia.org/wiki/Saba_(island)");
-
-            URL_Add("Sint Eustatius", "https://en.wikipedia.org/wiki/Sint_Eustatius");
-
-            URL_Add("Sint Maarten", "https://en.wikipedia.org/wiki/Sint_Maarten");
-
-            URL_Add("Jamaican", "https://en.wiktionary.org/wiki/Jamaican#Adjective");
-
-            URL_Add("The Bahamas", "https://en.wikipedia.org/wiki/The_Bahamas");
-
-            URL_Add("The Caribbean", "https://en.wikipedia.org/wiki/Caribbean");
-
-            URL_Add("Puerto Rico", "https://en.wikipedia.org/wiki/Puerto_Rico");
-
-            URL_Add("Aruba", "https://en.wikipedia.org/wiki/Aruba");
-
-            URL_Add("Bonaire", "https://en.wikipedia.org/wiki/Bonaire");
-
-            URL_Add("Curaçao", "https://en.wikipedia.org/wiki/Cura%C3%A7ao");
-
-            URL_Add("Montreal", "https://en.wikipedia.org/wiki/Montreal");
-
-            URL_Add("North Africans", "https://en.wiktionary.org/wiki/North_African#Noun");
-
-            URL_Add("North Korean", "https://en.wiktionary.org/wiki/North_Korean#Adjective");
-
-            URL_Add("northbridge", "https://en.wikipedia.org/wiki/Northbridge_(computing)");
-
-            URL_Add("Northing", "https://en.wiktionary.org/wiki/northing#Noun");
-
-            URL_Add("Northwind database", "https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/sql/linq/downloading-sample-databases");
-
-            URL_Add("go south", "https://en.wiktionary.org/wiki/go_south#Verb");
-
-            URL_Add("went south", "https://en.wiktionary.org/wiki/go_south#Verb");
-
-            URL_Add("South Korea", "https://en.wikipedia.org/wiki/South_Korea");
-
-            URL_Add("South Africa", "https://en.wikipedia.org/wiki/South_Africa");
-
-            URL_Add("southbridge", "https://en.wikipedia.org/wiki/Southbridge_%28computing%29");
-
-            URL_Add("South Asian", "https://en.wiktionary.org/wiki/South_Asian#Adjective");
-
-            URL_Add("South African", "https://en.wiktionary.org/wiki/South_African#Adjective");
-
-            URL_Add("South Asia", "https://en.wiktionary.org/wiki/South_Asia#Proper_noun");
-
-            URL_Add("Southeast Asia", "https://en.wiktionary.org/wiki/Southeast_Asia#Proper_noun");
-
-            URL_Add("South Atlantic Anomaly", "https://en.wikipedia.org/wiki/South_Atlantic_Anomaly");
-
-            URL_Add("South America", "https://en.wiktionary.org/wiki/South_America#Proper_noun");
-
-            URL_Add("South American", "https://en.wiktionary.org/wiki/South_American#Adjective");
-
-            URL_Add("westerner", "https://en.wiktionary.org/wiki/westerner#Noun");
-
-            URL_Add("Western world", "https://en.wikipedia.org/wiki/Western_world"); // Old: https://en.wiktionary.org/wiki/western_world#Proper_noun
-
-            URL_Add("Western European", "https://en.wiktionary.org/wiki/Western_European#Adjective");
-
-            URL_Add("Western Union", "https://en.wikipedia.org/wiki/Western_Union");
-
-            URL_Add("Wild West", "https://en.wiktionary.org/wiki/Wild_West#Proper_noun");
-
-            URL_Add("Westmere (1st generation)", "https://en.wikipedia.org/wiki/Westmere_(microarchitecture)");
-
-            URL_Add("Western Digital Easystore", "https://en.wikipedia.org/wiki/Western_Digital#WD_brand");
-
-            URL_Add("easting", "https://en.wiktionary.org/wiki/easting#Noun");
-
-            URL_Add("nor'easter", "https://en.wikipedia.org/wiki/Nor'easter");
-
-            URL_Add("East Asia", "https://en.wikipedia.org/wiki/East_Asia");
-
-            URL_Add("East Asian", "https://en.wiktionary.org/wiki/East_Asian#Adjective");
-
-            URL_Add("Far East", "https://en.wiktionary.org/wiki/Far_East#Proper_noun");
-
-            URL_Add("Middle East", "https://en.wiktionary.org/wiki/Middle_East#Proper_noun");
-
-            URL_Add("Middle Eastern", "https://en.wiktionary.org/wiki/Middle_Eastern#Adjective");
-
-            URL_Add("Middle East Airlines", "https://en.wikipedia.org/wiki/Middle_East_Airlines");
-
-            URL_Add("Easter", "https://en.wiktionary.org/wiki/Easter#Noun");
-
-            URL_Add("Easter egg", "https://en.wiktionary.org/wiki/Easter_egg#Noun");
-
-            URL_Add("East Coast of the United States", "https://en.wikipedia.org/wiki/East_Coast_of_the_United_States");
-
-            URL_Add("Eastern European", "https://en.wiktionary.org/wiki/Eastern_European#Adjective");
-
-            URL_Add("Eastern Europe", "https://en.wiktionary.org/wiki/Eastern_Europe#Proper_noun");
-
-            URL_Add("Europe, the Middle East and Africa", "https://en.wikipedia.org/wiki/Europe,_the_Middle_East_and_Africa");
-
-            URL_Add("world domination", "https://en.wikipedia.org/wiki/World_domination");
-
-            URL_Add("NANOGrav", "https://en.wikipedia.org/wiki/North_American_Nanohertz_Observatory_for_Gravitational_Waves");
-
-            URL_Add("Paris", "https://en.wikipedia.org/wiki/Paris");
-
-            URL_Add("Mauritius", "https://en.wikipedia.org/wiki/Mauritius");
-
-            URL_Add("Melbourne", "https://en.wikipedia.org/wiki/Melbourne");
-
-            URL_Add("Adelaide", "https://en.wikipedia.org/wiki/Adelaide");
-
-            URL_Add("Sydney", "https://en.wikipedia.org/wiki/Sydney");
-
-            URL_Add("Arabic", "https://en.wiktionary.org/wiki/Arabic#Adjective");
-
-            URL_Add("Arabian", "https://en.wiktionary.org/wiki/Arabian#Adjective");
-
-            URL_Add("Lebanon", "https://en.wikipedia.org/wiki/Lebanon");
-
-            URL_Add("Saudi Arabia", "https://en.wikipedia.org/wiki/Saudi_Arabia");
-
-            URL_Add("Saudi", "https://en.wiktionary.org/wiki/Saudi#Adjective");
-
-            URL_Add("Osama bin Laden", "https://en.wikipedia.org/wiki/Osama_bin_Laden");
-
-            URL_Add("Qatar", "https://en.wikipedia.org/wiki/Qatar");
-
-            URL_Add("Bahrain", "https://en.wikipedia.org/wiki/Bahrain");
-
-            URL_Add("Dubai", "https://en.wikipedia.org/wiki/Dubai");
-
-            URL_Add("United Arab Emirates", "https://en.wikipedia.org/wiki/United_Arab_Emirates");
-
-            URL_Add("Emirate of Abu Dhabi", "https://en.wikipedia.org/wiki/Emirate_of_Abu_Dhabi");
-
-            URL_Add("Hong Kong", "https://en.wikipedia.org/wiki/Hong_Kong");
-
-            URL_Add("the Philippines", "https://en.wikipedia.org/wiki/Philippines");
-
-            URL_Add("Philippine", "https://en.wiktionary.org/wiki/Philippine#Adjective");
-
-            URL_Add("Mexico", "https://en.wikipedia.org/wiki/Mexico");
-
-            URL_Add("Gulf of Mexico", "https://en.wikipedia.org/wiki/Gulf_of_Mexico");
-
-            URL_Add("African-American", "https://en.wiktionary.org/wiki/African-American#Noun");
-
-            URL_Add("America", "https://en.wiktionary.org/wiki/America#Proper_noun");
-
-            URL_Add("American", "https://en.wiktionary.org/wiki/American#Adjective");
-
-            URL_Add("American Megatrends International", "https://en.wikipedia.org/wiki/American_Megatrends");
-
-            URL_Add("American English", "https://en.wikipedia.org/wiki/American_English");
-
-            URL_Add("British English", "https://en.wikipedia.org/wiki/British_English");
-
-            URL_Add("Bank of America", "https://en.wikipedia.org/wiki/Bank_of_America");
-
-            URL_Add("North American XB-70 Valkyrie", "https://en.wikipedia.org/wiki/North_American_XB-70_Valkyrie");
-
-            URL_Add("North American English", "https://en.wikipedia.org/wiki/North_American_English");
-
-            URL_Add("North Americans", "https://en.wiktionary.org/wiki/North_American#Noun");
-
-            URL_Add("North American", "https://en.wiktionary.org/wiki/North_American#Adjective");
-
-            URL_Add("two-party system", "https://en.wikipedia.org/wiki/Two-party_system");
-
-            URL_Add("United States Congress", "https://en.wikipedia.org/wiki/United_States_Congress");
-
-            URL_Add("United States Air Force", "https://en.wikipedia.org/wiki/United_States_Air_Force");
-
-            URL_Add("United States Department of Justice", "https://en.wikipedia.org/wiki/United_States_Department_of_Justice");
-
-            URL_Add("United States Department of Agriculture", "https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture");
-
-            URL_Add("United States Department of Defense", "https://en.wikipedia.org/wiki/United_States_Department_of_Defense");
-
-            URL_Add("United States Department of Homeland Security", "https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security");
-
-            URL_Add("United States Customs and Border Protection", "https://en.wikipedia.org/wiki/U.S._Customs_and_Border_Protection");
-
-            URL_Add("United States of America Computing Olympiad", "https://en.wikipedia.org/wiki/United_States_of_America_Computing_Olympiad");
-
-            URL_Add("AP United States History", "https://en.wikipedia.org/wiki/AP_United_States_History");
-
-            URL_Add("Texas Instruments", "https://en.wikipedia.org/wiki/Texas_Instruments");
-
-            URL_Add("Tiva", "https://eu.mouser.com/new/texas-instruments/ti-tiva-mcus/");
-
-            URL_Add("Navy SEAL", "https://en.wikipedia.org/wiki/United_States_Navy_SEALs");
-
-            URL_Add("Washington, D.C.", "https://en.wikipedia.org/wiki/Washington%2C_D.C.");
-
-            URL_Add("Washington metropolitan area", "https://en.wikipedia.org/wiki/Washington_metropolitan_area");
-
-            URL_Add("Washington", "https://en.wikipedia.org/wiki/Washington,_D.C.");
-
-            URL_Add("The Washington Post", "https://en.wikipedia.org/wiki/The_Washington_Post");
-
-            URL_Add("Alabama, United States", "https://en.wikipedia.org/wiki/Alabama");
-
-            URL_Add("Alaska, United States", "https://en.wikipedia.org/wiki/Alaska");
-
-            URL_Add("Arizona, United States", "https://en.wikipedia.org/wiki/Arizona");
-
-            URL_Add("California, United States", "https://en.wikipedia.org/wiki/California");
-
-            URL_Add("Southern California", "https://en.wikipedia.org/wiki/Southern_California");
-
-            URL_Add("Hotel California", "https://en.wikipedia.org/wiki/Hotel_California#Themes_and_interpretations");
-
-            URL_Add("Colorado, United States", "https://en.wikipedia.org/wiki/Colorado");
-
-            URL_Add("Florida, United States", "https://en.wikipedia.org/wiki/Florida");
-
-            URL_Add("Hawaii, United States", "https://en.wikipedia.org/wiki/Hawaii");
-
-            URL_Add("Kentucky, United States", "https://en.wikipedia.org/wiki/Kentucky");
-
-            URL_Add("Michigan, United States", "https://en.wikipedia.org/wiki/Michigan");
-
-            URL_Add("Minnesota, United States", "https://en.wikipedia.org/wiki/Minnesota");
-
-            URL_Add("Mississippi, United States", "https://en.wikipedia.org/wiki/Mississippi");
-
-            URL_Add("New Mexico, United States", "https://en.wikipedia.org/wiki/New_Mexico");
-
-            URL_Add("North Carolina, United States", "https://en.wikipedia.org/wiki/North_Carolina");
-
-            URL_Add("Oklahoma, United States", "https://en.wikipedia.org/wiki/Oklahoma");
-
-            URL_Add("South Carolina, United States", "https://en.wikipedia.org/wiki/South_Carolina");
-
-            URL_Add("Tennessee, United States", "https://en.wikipedia.org/wiki/Tennessee");
-
-            URL_Add("Texas, United States", "https://en.wikipedia.org/wiki/Texas");
-
-            URL_Add("West Virginia, United States", "https://en.wikipedia.org/wiki/West_Virginia");
-
-            URL_Add("Louisiana, United States", "https://en.wikipedia.org/wiki/Louisiana");
-
-            URL_Add("Vermont, United States", "https://en.wikipedia.org/wiki/Vermont");
-
-            URL_Add("Wisconsin, United States", "https://en.wikipedia.org/wiki/Wisconsin");
-
-            URL_Add("gymnasium", "https://en.wiktionary.org/wiki/gymnasium#Noun");
-
-            URL_Add("university", "https://en.wiktionary.org/wiki/university#Noun");
-
-            URL_Add("universities", "https://en.wiktionary.org/wiki/university#Noun");
-
-            URL_Add("California Institute of Technology", "https://en.wikipedia.org/wiki/California_Institute_of_Technology");
-
-            URL_Add("University of California, Berkeley", "https://en.wikipedia.org/wiki/University_of_California%2C_Berkeley");
-
-            URL_Add("University of Illinois Urbana-Champaign", "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign");
-
-            URL_Add("Tufts University", "https://en.wikipedia.org/wiki/Tufts_University");
-
-            URL_Add("Ohio State University", "https://en.wikipedia.org/wiki/Ohio_State_University");
-
-            URL_Add("Pennsylvania State University", "https://en.wikipedia.org/wiki/Pennsylvania_State_University");
-
-            URL_Add("Cornell University", "https://en.wikipedia.org/wiki/Cornell_University");
-
-            URL_Add("Carnegie Mellon University", "https://en.wikipedia.org/wiki/Carnegie_Mellon_University");
-
-            URL_Add("Ivy League", "https://en.wiktionary.org/wiki/Ivy_League#Proper_noun");
-
-            URL_Add("Princeton", "https://en.wikipedia.org/wiki/Princeton_University");
-
-            URL_Add("Harvard University", "https://en.wikipedia.org/wiki/Harvard_University");
-
-            URL_Add("Yale University", "https://en.wikipedia.org/wiki/Yale_University");
-
-            URL_Add("Lovely Professional University", "https://en.wikipedia.org/wiki/Lovely_Professional_University");
-
-            URL_Add("sites-available", "https://geek-university.com/apache/sites-available-directory/");
-
-            URL_Add("H-4 visa", "https://en.wikipedia.org/wiki/H-4_visa");
-
             URL_Add("italicising", "https://en.wiktionary.org/wiki/italicise#Verb");
 
             URL_Add("foreground", "https://en.wiktionary.org/wiki/foreground#Noun");
@@ -147218,20 +146668,6 @@ namespace OverflowHelper.core
 
             URL_Add("judicious use of obnoxious lists", "https://meta.stackexchange.com/questions/17204/six-simple-tips-to-get-stack-overflow-reputation-fast/17205#17205");
 
-            URL_Add("predefined", "https://en.wiktionary.org/wiki/predefined#Adjective");
-
-            URL_Add("predefine", "https://en.wiktionary.org/wiki/predefine#Verb");
-
-            URL_Add("predefines", "https://en.wiktionary.org/wiki/predefine#Verb");
-
-            URL_Add("undefined", "https://en.wiktionary.org/wiki/undefined#Adjective");
-
-            URL_Add("undefined behaviour", "https://en.wikipedia.org/wiki/Undefined_behavior");
-
-            URL_Add("well-defined", "https://en.wiktionary.org/wiki/well-defined#Adjective");
-
-            URL_Add("ill-defined", "https://en.wiktionary.org/wiki/ill-defined#Adjective");
-
             URL_Add("Tom Clancy's The Division 2", "https://en.wikipedia.org/wiki/Tom_Clancy%27s_The_Division_2");
 
             URL_Add("Call of Duty: Black Ops 6", "https://en.wikipedia.org/wiki/Call_of_Duty:_Black_Ops_6");
@@ -147277,10 +146713,6 @@ namespace OverflowHelper.core
             URL_Add("zero-ohm resistor", "https://en.wikipedia.org/wiki/Zero-ohm_link");
 
             URL_Add("NTC thermistor", "https://en.wikipedia.org/wiki/Thermistor#NTC_(negative_temperature_coefficient)");
-
-            URL_Add("well-received", "https://en.wiktionary.org/wiki/well-received#Adjective");
-
-            URL_Add("superheterodyne receiver", "https://en.wikipedia.org/wiki/Superheterodyne_receiver");
 
             URL_Add("area under curve", "https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Further_interpretations");
 
@@ -149521,78 +148953,6 @@ namespace OverflowHelper.core
             URL_Add("favoured", "https://en.wiktionary.org/wiki/favoured#Adjective");
 
             URL_Add("favourably", "https://en.wiktionary.org/wiki/favourably#Adverb");
-
-            URL_Add("know", "https://en.wiktionary.org/wiki/know#Verb");
-
-            URL_Add("knew", "https://en.wiktionary.org/wiki/know#Verb");
-
-            URL_Add("known", "https://en.wiktionary.org/wiki/known#Adjective");
-
-            URL_Add("all-knowing", "https://en.wiktionary.org/wiki/all-knowing#Adjective");
-
-            URL_Add("well-known", "https://en.wiktionary.org/wiki/well-known#Adjective");
-
-            URL_Add("well-known text", "https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry");
-
-            URL_Add("less-known", "https://en.wiktionary.org/wiki/less-known#Adjective");
-
-            URL_Add("lesser-known", "https://en.wiktionary.org/wiki/lesser-known#Adjective");
-
-            URL_Add("unknown", "https://en.wiktionary.org/wiki/unknown#Adjective");
-
-            URL_Add("unknowingly", "https://en.wiktionary.org/wiki/unknowingly#Adverb");
-
-            URL_Add("unbeknownst", "https://en.wiktionary.org/wiki/unbeknownst#Adverb");
-
-            URL_Add("as-yet-unknown", "https://en.wiktionary.org/wiki/as-yet-unknown#Adjective");
-
-            URL_Add("I know", "https://en.wiktionary.org/wiki/I_know#Phrase");
-
-            URL_Add("you know", "https://en.wiktionary.org/wiki/you_know#Interjection");
-
-            URL_Add("don't know", "https://en.wiktionary.org/wiki/I_don%27t_know#Phrase");
-
-            URL_Add("God knows", "https://en.wiktionary.org/wiki/God_knows#Phrase");
-
-            URL_Add("God only knows", "https://en.wiktionary.org/wiki/God_only_knows#Phrase");
-
-            URL_Add("you know what I mean", "https://en.wiktionary.org/wiki/YKWIM#Phrase");
-
-            URL_Add("if you know, you know", "https://en.wiktionary.org/wiki/IYKYK#Phrase");
-
-            URL_Add("let you know", "https://en.wiktionary.org/wiki/let_know#Verb");
-
-            URL_Add("if you didn't know", "https://en.wiktionary.org/wiki/IYDK#Phrase");
-
-            URL_Add("as far as I know", "https://en.wiktionary.org/wiki/AFAIK#Adverb"); // Old: https://en.wiktionary.org/wiki/AFAIK
-
-            URL_Add("Well, you know, that's just like, your opinion, man", "https://www.youtube.com/watch?v=V0aDEvmf5u0&t=2m43s");
-
-            URL_Add("know your customer", "https://en.wikipedia.org/wiki/Know_your_customer");
-
-            URL_Add("On the Internet, nobody knows you’re a dog", "https://en.wikipedia.org/wiki/On_the_Internet%2C_nobody_knows_you're_a_dog");
-
-            URL_Add("know-how", "https://en.wiktionary.org/wiki/know-how#Noun");
-
-            URL_Add("knowledge", "https://en.wiktionary.org/wiki/knowledge#Noun");
-
-            URL_Add("knowledgeable", "https://en.wiktionary.org/wiki/knowledgeable#Adjective");
-
-            URL_Add("knowledge transfer", "https://en.wikipedia.org/wiki/Knowledge_transfer");
-
-            URL_Add("knowledge base", "https://en.wiktionary.org/wiki/knowledge_base#Noun");
-
-            URL_Add("zero-knowledge proof", "https://en.wikipedia.org/wiki/Zero-knowledge_proof");
-
-            URL_Add("zk-SNARK", "https://en.wikipedia.org/wiki/Non-interactive_zero-knowledge_proof");
-
-            URL_Add("acknowledge", "https://en.wiktionary.org/wiki/acknowledge#Verb");
-
-            URL_Add("acknowledges", "https://en.wiktionary.org/wiki/acknowledge#Verb");
-
-            URL_Add("acknowledging", "https://en.wiktionary.org/wiki/acknowledge#Verb");
-
-            URL_Add("acknowledged", "https://en.wiktionary.org/wiki/acknowledged#Adjective");
 
             URL_Add("RTF", "https://en.wikipedia.org/wiki/Rich_Text_Format");
 
@@ -152565,6 +151925,714 @@ namespace OverflowHelper.core
 
             URL_Add("companywide", "https://en.wiktionary.org/wiki/companywide#Adjective");
 
+            URL_Add("citizens", "https://en.wiktionary.org/wiki/citizen#Noun");
+
+            URL_Add("inoculated", "https://en.wiktionary.org/wiki/inoculate#Verb");
+
+            URL_Add("switch opener", "https://www.youtube.com/watch?v=88tnUYbxaIs&t=58s");
+
+            URL_Add("public", "https://en.wiktionary.org/wiki/public#Adjective");
+
+            URL_Add("nonpublic", "https://en.wiktionary.org/wiki/nonpublic#Adjective");
+
+            URL_Add("publicly", "https://en.wiktionary.org/wiki/publicly#Adverb");
+
+            URL_Add("publication", "https://en.wiktionary.org/wiki/publication#Noun");
+
+            URL_Add("triple point", "https://en.wikipedia.org/wiki/Triple_point");
+
+            URL_Add("-28.9 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("-23.3 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("-17.7 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("-12.2 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("-6.7 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("-1.1 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("0.0 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("4.4 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("10.0 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("15.6 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("21.1 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("20.0 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("26.7 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("32.2 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("37.8 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("260 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("310 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("370 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("425 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("480 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("time zone", "https://en.wiktionary.org/wiki/time_zone#Noun");
+
+            URL_Add("time zones", "https://en.wiktionary.org/wiki/time_zone#Noun");
+
+            URL_Add("daylight saving time", "https://en.wikipedia.org/wiki/Daylight_saving_time");
+
+            URL_Add("UTC", "https://en.wikipedia.org/wiki/Coordinated_Universal_Time");
+
+            URL_Add("GMT", "https://en.wikipedia.org/wiki/Greenwich_Mean_Time");
+
+            URL_Add("Central European Time", "https://en.wikipedia.org/wiki/Central_European_Time");
+
+            URL_Add("Central European Summer Time", "https://en.wikipedia.org/wiki/Central_European_Summer_Time");
+
+            URL_Add("EDT", "https://en.wikipedia.org/wiki/Eastern_Time_Zone");
+
+            URL_Add("EST", "https://en.wikipedia.org/wiki/Eastern_Time_Zone");
+
+            URL_Add("Central Standard Time", "https://en.wikipedia.org/wiki/Central_Time_Zone");
+
+            URL_Add("Pacific Standard Time", "https://en.wikipedia.org/wiki/Pacific_Time_Zone");
+
+            URL_Add("Europa Clipper", "https://en.wikipedia.org/wiki/Europa_Clipper");
+
+            URL_Add("European", "https://en.wiktionary.org/wiki/European#Adjective");
+
+            URL_Add("Europe", "https://en.wiktionary.org/wiki/Europe#Proper_noun");
+
+            URL_Add("European Union", "https://en.wiktionary.org/wiki/European_Union#Proper_noun");
+
+            URL_Add("European Union Aviation Safety Agency", "https://en.wikipedia.org/wiki/European_Union_Aviation_Safety_Agency");
+
+            URL_Add("European Space Agency", "https://en.wikipedia.org/wiki/European_Space_Agency");
+
+            URL_Add("Continental Europe", "https://en.wikipedia.org/wiki/Continental_Europe");
+
+            URL_Add("northwest", "https://en.wiktionary.org/wiki/northwest#Noun");
+
+            URL_Add("west", "https://docs.zephyrproject.org/latest/develop/west/build-flash-debug.html#building-west-build");
+
+            URL_Add("east", "https://en.wiktionary.org/wiki/east#Noun");
+
+            URL_Add("Southern", "https://en.wiktionary.org/wiki/Southern#Adjective");
+
+            URL_Add("Western", "https://en.wiktionary.org/wiki/Western#Adjective");
+
+            URL_Add("Southern Hemisphere", "https://en.wiktionary.org/wiki/Southern_Hemisphere#Noun");
+
+            URL_Add("Northern Hemisphere", "https://en.wiktionary.org/wiki/Northern_Hemisphere#Noun");
+
+            URL_Add("Rome", "https://en.wikipedia.org/wiki/Rome");
+
+            URL_Add("all roads lead to Rome", "https://en.wiktionary.org/wiki/all_roads_lead_to_Rome#Proverb");
+
+            URL_Add("Venice", "https://en.wikipedia.org/wiki/Venice");
+
+            URL_Add("UK", "https://en.wiktionary.org/wiki/UK#Adjective");
+
+            URL_Add("Britain", "https://en.wiktionary.org/wiki/Britain#Proper_noun");
+
+            URL_Add("British", "https://en.wiktionary.org/wiki/British#Adjective");
+
+            URL_Add("London", "https://en.wikipedia.org/wiki/London");
+
+            URL_Add("Tory", "https://en.wiktionary.org/wiki/Tory#Noun");
+
+            URL_Add("the Commonwealth", "https://en.wikipedia.org/wiki/Commonwealth_of_Nations");
+
+            URL_Add("Ireland", "https://en.wikipedia.org/wiki/Ireland");
+
+            URL_Add("Irish", "https://en.wiktionary.org/wiki/Irish#Adjective");
+
+            URL_Add("Northern Ireland", "https://en.wikipedia.org/wiki/Northern_Ireland");
+
+            URL_Add("Polish", "https://en.wiktionary.org/wiki/Polish#Adjective");
+
+            URL_Add("Titanic", "https://en.wikipedia.org/wiki/RMS_Titanic");
+
+            URL_Add("know", "https://en.wiktionary.org/wiki/know#Verb");
+
+            URL_Add("knew", "https://en.wiktionary.org/wiki/know#Verb");
+
+            URL_Add("known", "https://en.wiktionary.org/wiki/known#Adjective");
+
+            URL_Add("all-knowing", "https://en.wiktionary.org/wiki/all-knowing#Adjective");
+
+            URL_Add("less-known", "https://en.wiktionary.org/wiki/less-known#Adjective");
+
+            URL_Add("lesser-known", "https://en.wiktionary.org/wiki/lesser-known#Adjective");
+
+            URL_Add("unknown", "https://en.wiktionary.org/wiki/unknown#Adjective");
+
+            URL_Add("unknowingly", "https://en.wiktionary.org/wiki/unknowingly#Adverb");
+
+            URL_Add("unbeknownst", "https://en.wiktionary.org/wiki/unbeknownst#Adverb");
+
+            URL_Add("as-yet-unknown", "https://en.wiktionary.org/wiki/as-yet-unknown#Adjective");
+
+            URL_Add("I know", "https://en.wiktionary.org/wiki/I_know#Phrase");
+
+            URL_Add("you know", "https://en.wiktionary.org/wiki/you_know#Interjection");
+
+            URL_Add("don't know", "https://en.wiktionary.org/wiki/I_don%27t_know#Phrase");
+
+            URL_Add("God knows", "https://en.wiktionary.org/wiki/God_knows#Phrase");
+
+            URL_Add("God only knows", "https://en.wiktionary.org/wiki/God_only_knows#Phrase");
+
+            URL_Add("you know what I mean", "https://en.wiktionary.org/wiki/YKWIM#Phrase");
+
+            URL_Add("if you know, you know", "https://en.wiktionary.org/wiki/IYKYK#Phrase");
+
+            URL_Add("let you know", "https://en.wiktionary.org/wiki/let_know#Verb");
+
+            URL_Add("if you didn't know", "https://en.wiktionary.org/wiki/IYDK#Phrase");
+
+            URL_Add("as far as I know", "https://en.wiktionary.org/wiki/AFAIK#Adverb"); // Old: https://en.wiktionary.org/wiki/AFAIK
+
+            URL_Add("know your customer", "https://en.wikipedia.org/wiki/Know_your_customer");
+
+            URL_Add("On the Internet, nobody knows you’re a dog", "https://en.wikipedia.org/wiki/On_the_Internet%2C_nobody_knows_you're_a_dog");
+
+            URL_Add("know-how", "https://en.wiktionary.org/wiki/know-how#Noun");
+
+            URL_Add("knowledge", "https://en.wiktionary.org/wiki/knowledge#Noun");
+
+            URL_Add("knowledgeable", "https://en.wiktionary.org/wiki/knowledgeable#Adjective");
+
+            URL_Add("knowledge transfer", "https://en.wikipedia.org/wiki/Knowledge_transfer");
+
+            URL_Add("knowledge base", "https://en.wiktionary.org/wiki/knowledge_base#Noun");
+
+            URL_Add("zero-knowledge proof", "https://en.wikipedia.org/wiki/Zero-knowledge_proof");
+
+            URL_Add("zk-SNARK", "https://en.wikipedia.org/wiki/Non-interactive_zero-knowledge_proof");
+
+            URL_Add("acknowledge", "https://en.wiktionary.org/wiki/acknowledge#Verb");
+
+            URL_Add("acknowledges", "https://en.wiktionary.org/wiki/acknowledge#Verb");
+
+            URL_Add("acknowledging", "https://en.wiktionary.org/wiki/acknowledge#Verb");
+
+            URL_Add("acknowledged", "https://en.wiktionary.org/wiki/acknowledged#Adjective");
+
+            URL_Add("welfare", "https://en.wiktionary.org/wiki/welfare#Noun");
+
+            URL_Add("welfare queen", "https://en.wiktionary.org/wiki/welfare_queen#Noun");
+
+            URL_Add("well-paid", "https://en.wiktionary.org/wiki/well-paid#Adjective");
+
+            URL_Add("well-made", "https://en.wiktionary.org/wiki/well-made#Adjective");
+
+            URL_Add("well-known", "https://en.wiktionary.org/wiki/well-known#Adjective");
+
+            URL_Add("well-being", "https://en.wiktionary.org/wiki/well-being#Noun");
+
+            URL_Add("well-formed", "https://en.wikipedia.org/wiki/Well-formed_element");
+
+            URL_Add("well versed", "https://en.wiktionary.org/wiki/well_versed#Adjective");
+
+            URL_Add("well-ordered", "https://en.wiktionary.org/wiki/well-ordered#Adjective");
+
+            URL_Add("well-defined", "https://en.wiktionary.org/wiki/well-defined#Adjective");
+
+            URL_Add("well-meaning", "https://en.wiktionary.org/wiki/well-meaning#Adjective");
+
+            URL_Add("well-founded", "https://en.wiktionary.org/wiki/well-founded#Adjective");
+
+            URL_Add("well-received", "https://en.wiktionary.org/wiki/well-received#Adjective");
+
+            URL_Add("well-developed", "https://en.wiktionary.org/wiki/well-developed#Adjective");
+
+            URL_Add("well-documented", "https://en.wiktionary.org/wiki/well-documented#Adjective");
+
+            URL_Add("well-known text", "https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry");
+
+            URL_Add("well-publicised", "https://en.wiktionary.org/wiki/well-publicised#Adjective");
+
+            URL_Add("well-established", "https://en.wiktionary.org/wiki/well-established#Adjective");
+
+            URL_Add("Welford's algorithm", "https://en.wikipedia.org/wiki/Algorithms_for_calculating_variance#Welford's_online_algorithm");
+
+            URL_Add("Well, you know, that's just like, your opinion, man", "https://www.youtube.com/watch?v=V0aDEvmf5u0&t=2m43s");
+
+            URL_Add("Weller", "https://en.wikipedia.org/wiki/Apex_Tool_Group#Power_tool_brands");
+
+            URL_Add("welcome", "https://en.wiktionary.org/wiki/welcome#Adjective");
+
+            URL_Add("welcomes", "https://en.wiktionary.org/wiki/welcome#Verb");
+
+            URL_Add("welcomeness", "https://en.wiktionary.org/wiki/welcomeness#Noun");
+
+            URL_Add("mobilised soldiers", "https://en.wiktionary.org/wiki/mobik#Noun");
+
+            URL_Add("colonialism", "https://en.wiktionary.org/wiki/colonialism#Noun");
+
+            URL_Add("colonialist", "https://en.wiktionary.org/wiki/colonialist#Adjective");
+
+            URL_Add("colonies", "https://en.wiktionary.org/wiki/colony#Noun");
+
+            URL_Add("empire", "https://en.wiktionary.org/wiki/empire#Noun");
+
+            URL_Add("northbridge", "https://en.wikipedia.org/wiki/Northbridge_(computing)");
+
+            URL_Add("Northing", "https://en.wiktionary.org/wiki/northing#Noun");
+
+            URL_Add("Northwind database", "https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/sql/linq/downloading-sample-databases");
+
+            URL_Add("Iron Curtain", "https://en.wikipedia.org/wiki/Iron_Curtain");
+
+            URL_Add("iron fist", "https://en.wiktionary.org/wiki/iron_fist#Noun");
+
+            URL_Add("ironclad", "https://en.wiktionary.org/wiki/ironclad#Adjective");
+
+            URL_Add("transatlantic", "https://en.wiktionary.org/wiki/transatlantic#Adjective");
+
+            URL_Add("go south", "https://en.wiktionary.org/wiki/go_south#Verb");
+
+            URL_Add("went south", "https://en.wiktionary.org/wiki/go_south#Verb");
+
+            URL_Add("Wales", "https://en.wikipedia.org/wiki/Wales");
+
+            URL_Add("Welsh", "https://en.wiktionary.org/wiki/Welsh#Adjective");
+
+            URL_Add("Glasgow", "https://en.wikipedia.org/wiki/Glasgow");
+
+            URL_Add("Scotland", "https://en.wiktionary.org/wiki/Scotland#Proper_noun");
+
+            URL_Add("Scottish", "https://en.wiktionary.org/wiki/Scottish#Adjective");
+
+            URL_Add("Loch Ness Monster", "https://en.wikipedia.org/wiki/Loch_Ness_Monster");
+
+            URL_Add("no true Scotsman", "https://en.wikipedia.org/wiki/No_true_Scotsman");
+
+            URL_Add("British Medical Association", "https://en.wikipedia.org/wiki/British_Medical_Association");
+
+            URL_Add("Poland", "https://en.wikipedia.org/wiki/Poland");
+
+            URL_Add("Franglais", "https://en.wiktionary.org/wiki/Franglais#Proper_noun");
+
+            URL_Add("złoty", "https://en.wikipedia.org/wiki/Polish_z%C5%82oty#Fourth_z%C5%82oty_(PLN)");
+
+            URL_Add("Chernobyl", "https://en.wikipedia.org/wiki/Chernobyl");
+
+            URL_Add("Ukraine", "https://en.wikipedia.org/wiki/Ukraine");
+
+            URL_Add("Ukrainian", "https://en.wiktionary.org/wiki/Ukrainian#Proper_noun");
+
+            URL_Add("Bakhmut", "https://en.wikipedia.org/wiki/Bakhmut");
+
+            URL_Add("Kherson", "https://en.wikipedia.org/wiki/Kherson");
+
+            URL_Add("Kiev", "https://en.wikipedia.org/wiki/Kiev");
+
+            URL_Add("Vuhledar", "https://en.wikipedia.org/wiki/Battle_of_Vuhledar");
+
+            URL_Add("Crimea", "https://en.wikipedia.org/wiki/Crimea");
+
+            URL_Add("Crimean", "https://en.wiktionary.org/wiki/Crimean#Adjective");
+
+            URL_Add("Belarus", "https://en.wikipedia.org/wiki/Belarus");
+
+            URL_Add("Russia", "https://en.wikipedia.org/wiki/Russia");
+
+            URL_Add("Moscow", "https://en.wikipedia.org/wiki/Moscow");
+
+            URL_Add("Russian", "https://en.wiktionary.org/wiki/Russian#Adjective");
+
+            URL_Add("ruble", "https://en.wiktionary.org/wiki/ruble#Noun");
+
+            URL_Add("Brexit", "https://en.wiktionary.org/wiki/Brexit#Proper_noun");
+
+            URL_Add("soviet", "https://en.wiktionary.org/wiki/soviet#Noun");
+
+            URL_Add("Soviet Union", "https://en.wikipedia.org/wiki/Soviet_Union");
+
+            URL_Add("de-Stalinization", "https://en.wikipedia.org/wiki/De-Stalinization");
+
+            URL_Add("Cyrillic", "https://en.wiktionary.org/wiki/Cyrillic#Adjective");
+
+            URL_Add("Bulgaria", "https://en.wikipedia.org/wiki/Bulgaria");
+
+            URL_Add("Bulgarian", "https://en.wiktionary.org/wiki/Bulgarian#Adjective");
+
+            URL_Add("Romania", "https://en.wikipedia.org/wiki/Romania");
+
+            URL_Add("Frankensteining", "https://en.wiktionary.org/wiki/Frankenstein#Verb");
+
+            URL_Add("Frankensteined", "https://en.wiktionary.org/wiki/Frankenstein#Verb");
+
+            URL_Add("Frankensteinish", "https://en.wiktionary.org/wiki/Frankensteinish#Adjective");
+
+            URL_Add("Hungarian", "https://en.wiktionary.org/wiki/Hungarian#Adjective");
+
+            URL_Add("Slovakia", "https://en.wikipedia.org/wiki/Slovakia");
+
+            URL_Add("Turkey", "https://en.wikipedia.org/wiki/Turkey");
+
+            URL_Add("Turkish", "https://en.wiktionary.org/wiki/Turkish#Adjective");
+
+            URL_Add("Chechnya", "https://en.wikipedia.org/wiki/Chechnya");
+
+            URL_Add("Cyprus", "https://en.wikipedia.org/wiki/Cyprus");
+
+            URL_Add("Caucasian", "https://en.wiktionary.org/wiki/Caucasian#Adjective");
+
+            URL_Add("Israel", "https://en.wikipedia.org/wiki/Israel");
+
+            URL_Add("Israelis", "https://en.wiktionary.org/wiki/Israeli#Noun");
+
+            URL_Add("Hebrew", "https://en.wiktionary.org/wiki/Hebrew#Noun");
+
+            URL_Add("Jerusalem", "https://en.wiktionary.org/wiki/Jerusalem#Proper_noun");
+
+            URL_Add("Tel Aviv", "https://en.wikipedia.org/wiki/Tel_Aviv");
+
+            URL_Add("Torah", "https://en.wiktionary.org/wiki/Torah#Proper_noun");
+
+            URL_Add("Palestinian", "https://en.wiktionary.org/wiki/Palestinian#Adjective");
+
+            URL_Add("Gaza Strip", "https://en.wikipedia.org/wiki/Gaza_Strip");
+
+            URL_Add("Bethlehem", "https://en.wikipedia.org/wiki/Bethlehem");
+
+            URL_Add("Dead Sea", "https://en.wiktionary.org/wiki/Dead_Sea#Proper_noun"); // Old: https://en.wiktionary.org/wiki/Dead_Sea
+
+            URL_Add("two-state solution", "https://en.wikipedia.org/wiki/Two-state_solution");
+
+            URL_Add("Iberian Peninsula", "https://en.wikipedia.org/wiki/Iberian_Peninsula");
+
+            URL_Add("Greece", "https://en.wikipedia.org/wiki/Greece");
+
+            URL_Add("Spain", "https://en.wikipedia.org/wiki/Spain");
+
+            URL_Add("Spaniard", "https://en.wiktionary.org/wiki/Spaniard#Noun");
+
+            URL_Add("Gibraltar", "https://en.wikipedia.org/wiki/Gibraltar");
+
+            URL_Add("mosquitos in Valencia (Hans Christian Andersen)", "https://www.andalucia.com/history/people/hans-christian-andersen/spain-travel-1862.htm");
+
+            URL_Add("the Azores", "https://en.wikipedia.org/wiki/Azores");
+
+            URL_Add("Portugal", "https://en.wikipedia.org/wiki/Portugal");
+
+            URL_Add("Morocco", "https://en.wikipedia.org/wiki/Morocco");
+
+            URL_Add("Tanzania", "https://en.wikipedia.org/wiki/Tanzania");
+
+            URL_Add("Kenya", "https://en.wikipedia.org/wiki/Kenya");
+
+            URL_Add("New Delhi", "https://en.wikipedia.org/wiki/New_Delhi");
+
+            URL_Add("India", "https://en.wikipedia.org/wiki/India");
+
+            URL_Add("Sikh", "https://en.wiktionary.org/wiki/Sikh#Adjective");
+
+            URL_Add("Myanmar", "https://en.wikipedia.org/wiki/Myanmar");
+
+            URL_Add("Indonesia", "https://en.wikipedia.org/wiki/Indonesia");
+
+            URL_Add("Indonesian", "https://en.wiktionary.org/wiki/Indonesian#Adjective");
+
+            URL_Add("Pakistan", "https://en.wikipedia.org/wiki/Pakistan");
+
+            URL_Add("Havana", "https://en.wikipedia.org/wiki/Havana");
+
+            URL_Add("Saba", "https://en.wikipedia.org/wiki/Saba_(island)");
+
+            URL_Add("Sint Eustatius", "https://en.wikipedia.org/wiki/Sint_Eustatius");
+
+            URL_Add("Sint Maarten", "https://en.wikipedia.org/wiki/Sint_Maarten");
+
+            URL_Add("Jamaican", "https://en.wiktionary.org/wiki/Jamaican#Adjective");
+
+            URL_Add("The Bahamas", "https://en.wikipedia.org/wiki/The_Bahamas");
+
+            URL_Add("The Caribbean", "https://en.wikipedia.org/wiki/Caribbean");
+
+            URL_Add("Puerto Rico", "https://en.wikipedia.org/wiki/Puerto_Rico");
+
+            URL_Add("Aruba", "https://en.wikipedia.org/wiki/Aruba");
+
+            URL_Add("Bonaire", "https://en.wikipedia.org/wiki/Bonaire");
+
+            URL_Add("Curaçao", "https://en.wikipedia.org/wiki/Cura%C3%A7ao");
+
+            URL_Add("Montreal", "https://en.wikipedia.org/wiki/Montreal");
+
+            URL_Add("North Africans", "https://en.wiktionary.org/wiki/North_African#Noun");
+
+            URL_Add("North Korean", "https://en.wiktionary.org/wiki/North_Korean#Adjective");
+
+            URL_Add("South Korea", "https://en.wikipedia.org/wiki/South_Korea");
+
+            URL_Add("South Africa", "https://en.wikipedia.org/wiki/South_Africa");
+
+            URL_Add("southbridge", "https://en.wikipedia.org/wiki/Southbridge_%28computing%29");
+
+            URL_Add("South Asian", "https://en.wiktionary.org/wiki/South_Asian#Adjective");
+
+            URL_Add("South African", "https://en.wiktionary.org/wiki/South_African#Adjective");
+
+            URL_Add("South Asia", "https://en.wiktionary.org/wiki/South_Asia#Proper_noun");
+
+            URL_Add("Southeast Asia", "https://en.wiktionary.org/wiki/Southeast_Asia#Proper_noun");
+
+            URL_Add("South Atlantic Anomaly", "https://en.wikipedia.org/wiki/South_Atlantic_Anomaly");
+
+            URL_Add("South America", "https://en.wiktionary.org/wiki/South_America#Proper_noun");
+
+            URL_Add("South American", "https://en.wiktionary.org/wiki/South_American#Adjective");
+
+            URL_Add("westerner", "https://en.wiktionary.org/wiki/westerner#Noun");
+
+            URL_Add("Western world", "https://en.wikipedia.org/wiki/Western_world"); // Old: https://en.wiktionary.org/wiki/western_world#Proper_noun
+
+            URL_Add("Western European", "https://en.wiktionary.org/wiki/Western_European#Adjective");
+
+            URL_Add("Western Union", "https://en.wikipedia.org/wiki/Western_Union");
+
+            URL_Add("Wild West", "https://en.wiktionary.org/wiki/Wild_West#Proper_noun");
+
+            URL_Add("Westmere (1st generation)", "https://en.wikipedia.org/wiki/Westmere_(microarchitecture)");
+
+            URL_Add("Western Digital Easystore", "https://en.wikipedia.org/wiki/Western_Digital#WD_brand");
+
+            URL_Add("easting", "https://en.wiktionary.org/wiki/easting#Noun");
+
+            URL_Add("nor'easter", "https://en.wikipedia.org/wiki/Nor'easter");
+
+            URL_Add("East Asia", "https://en.wikipedia.org/wiki/East_Asia");
+
+            URL_Add("East Asian", "https://en.wiktionary.org/wiki/East_Asian#Adjective");
+
+            URL_Add("Far East", "https://en.wiktionary.org/wiki/Far_East#Proper_noun");
+
+            URL_Add("Middle East", "https://en.wiktionary.org/wiki/Middle_East#Proper_noun");
+
+            URL_Add("Middle Eastern", "https://en.wiktionary.org/wiki/Middle_Eastern#Adjective");
+
+            URL_Add("Middle East Airlines", "https://en.wikipedia.org/wiki/Middle_East_Airlines");
+
+            URL_Add("Easter", "https://en.wiktionary.org/wiki/Easter#Noun");
+
+            URL_Add("Easter egg", "https://en.wiktionary.org/wiki/Easter_egg#Noun");
+
+            URL_Add("East Coast of the United States", "https://en.wikipedia.org/wiki/East_Coast_of_the_United_States");
+
+            URL_Add("Eastern European", "https://en.wiktionary.org/wiki/Eastern_European#Adjective");
+
+            URL_Add("Eastern Europe", "https://en.wiktionary.org/wiki/Eastern_Europe#Proper_noun");
+
+            URL_Add("Europe, the Middle East and Africa", "https://en.wikipedia.org/wiki/Europe,_the_Middle_East_and_Africa");
+
+            URL_Add("world domination", "https://en.wikipedia.org/wiki/World_domination");
+
+            URL_Add("NANOGrav", "https://en.wikipedia.org/wiki/North_American_Nanohertz_Observatory_for_Gravitational_Waves");
+
+            URL_Add("Paris", "https://en.wikipedia.org/wiki/Paris");
+
+            URL_Add("Mauritius", "https://en.wikipedia.org/wiki/Mauritius");
+
+            URL_Add("Melbourne", "https://en.wikipedia.org/wiki/Melbourne");
+
+            URL_Add("Adelaide", "https://en.wikipedia.org/wiki/Adelaide");
+
+            URL_Add("Sydney", "https://en.wikipedia.org/wiki/Sydney");
+
+            URL_Add("Arabic", "https://en.wiktionary.org/wiki/Arabic#Adjective");
+
+            URL_Add("Arabian", "https://en.wiktionary.org/wiki/Arabian#Adjective");
+
+            URL_Add("Lebanon", "https://en.wikipedia.org/wiki/Lebanon");
+
+            URL_Add("Saudi Arabia", "https://en.wikipedia.org/wiki/Saudi_Arabia");
+
+            URL_Add("Saudi", "https://en.wiktionary.org/wiki/Saudi#Adjective");
+
+            URL_Add("Osama bin Laden", "https://en.wikipedia.org/wiki/Osama_bin_Laden");
+
+            URL_Add("Qatar", "https://en.wikipedia.org/wiki/Qatar");
+
+            URL_Add("Bahrain", "https://en.wikipedia.org/wiki/Bahrain");
+
+            URL_Add("Dubai", "https://en.wikipedia.org/wiki/Dubai");
+
+            URL_Add("United Arab Emirates", "https://en.wikipedia.org/wiki/United_Arab_Emirates");
+
+            URL_Add("Emirate of Abu Dhabi", "https://en.wikipedia.org/wiki/Emirate_of_Abu_Dhabi");
+
+            URL_Add("Hong Kong", "https://en.wikipedia.org/wiki/Hong_Kong");
+
+            URL_Add("the Philippines", "https://en.wikipedia.org/wiki/Philippines");
+
+            URL_Add("Philippine", "https://en.wiktionary.org/wiki/Philippine#Adjective");
+
+            URL_Add("Mexico", "https://en.wikipedia.org/wiki/Mexico");
+
+            URL_Add("Gulf of Mexico", "https://en.wikipedia.org/wiki/Gulf_of_Mexico");
+
+            URL_Add("African-American", "https://en.wiktionary.org/wiki/African-American#Noun");
+
+            URL_Add("America", "https://en.wiktionary.org/wiki/America#Proper_noun");
+
+            URL_Add("American", "https://en.wiktionary.org/wiki/American#Adjective");
+
+            URL_Add("American Megatrends International", "https://en.wikipedia.org/wiki/American_Megatrends");
+
+            URL_Add("American English", "https://en.wikipedia.org/wiki/American_English");
+
+            URL_Add("British English", "https://en.wikipedia.org/wiki/British_English");
+
+            URL_Add("Bank of America", "https://en.wikipedia.org/wiki/Bank_of_America");
+
+            URL_Add("North American XB-70 Valkyrie", "https://en.wikipedia.org/wiki/North_American_XB-70_Valkyrie");
+
+            URL_Add("North American English", "https://en.wikipedia.org/wiki/North_American_English");
+
+            URL_Add("North Americans", "https://en.wiktionary.org/wiki/North_American#Noun");
+
+            URL_Add("North American", "https://en.wiktionary.org/wiki/North_American#Adjective");
+
+            URL_Add("two-party system", "https://en.wikipedia.org/wiki/Two-party_system");
+
+            URL_Add("United States Congress", "https://en.wikipedia.org/wiki/United_States_Congress");
+
+            URL_Add("United States Air Force", "https://en.wikipedia.org/wiki/United_States_Air_Force");
+
+            URL_Add("United States Department of Justice", "https://en.wikipedia.org/wiki/United_States_Department_of_Justice");
+
+            URL_Add("United States Department of Agriculture", "https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture");
+
+            URL_Add("United States Department of Defense", "https://en.wikipedia.org/wiki/United_States_Department_of_Defense");
+
+            URL_Add("United States Department of Homeland Security", "https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security");
+
+            URL_Add("United States Customs and Border Protection", "https://en.wikipedia.org/wiki/U.S._Customs_and_Border_Protection");
+
+            URL_Add("United States of America Computing Olympiad", "https://en.wikipedia.org/wiki/United_States_of_America_Computing_Olympiad");
+
+            URL_Add("AP United States History", "https://en.wikipedia.org/wiki/AP_United_States_History");
+
+            URL_Add("Texas Instruments", "https://en.wikipedia.org/wiki/Texas_Instruments");
+
+            URL_Add("Tiva", "https://eu.mouser.com/new/texas-instruments/ti-tiva-mcus/");
+
+            URL_Add("Navy SEAL", "https://en.wikipedia.org/wiki/United_States_Navy_SEALs");
+
+            URL_Add("Washington, D.C.", "https://en.wikipedia.org/wiki/Washington%2C_D.C.");
+
+            URL_Add("Washington metropolitan area", "https://en.wikipedia.org/wiki/Washington_metropolitan_area");
+
+            URL_Add("Washington", "https://en.wikipedia.org/wiki/Washington,_D.C.");
+
+            URL_Add("The Washington Post", "https://en.wikipedia.org/wiki/The_Washington_Post");
+
+            URL_Add("Alabama, United States", "https://en.wikipedia.org/wiki/Alabama");
+
+            URL_Add("Alaska, United States", "https://en.wikipedia.org/wiki/Alaska");
+
+            URL_Add("Arizona, United States", "https://en.wikipedia.org/wiki/Arizona");
+
+            URL_Add("California, United States", "https://en.wikipedia.org/wiki/California");
+
+            URL_Add("Southern California", "https://en.wikipedia.org/wiki/Southern_California");
+
+            URL_Add("Hotel California", "https://en.wikipedia.org/wiki/Hotel_California#Themes_and_interpretations");
+
+            URL_Add("Colorado, United States", "https://en.wikipedia.org/wiki/Colorado");
+
+            URL_Add("Florida, United States", "https://en.wikipedia.org/wiki/Florida");
+
+            URL_Add("Hawaii, United States", "https://en.wikipedia.org/wiki/Hawaii");
+
+            URL_Add("Kentucky, United States", "https://en.wikipedia.org/wiki/Kentucky");
+
+            URL_Add("Michigan, United States", "https://en.wikipedia.org/wiki/Michigan");
+
+            URL_Add("Minnesota, United States", "https://en.wikipedia.org/wiki/Minnesota");
+
+            URL_Add("Mississippi, United States", "https://en.wikipedia.org/wiki/Mississippi");
+
+            URL_Add("New Mexico, United States", "https://en.wikipedia.org/wiki/New_Mexico");
+
+            URL_Add("North Carolina, United States", "https://en.wikipedia.org/wiki/North_Carolina");
+
+            URL_Add("Oklahoma, United States", "https://en.wikipedia.org/wiki/Oklahoma");
+
+            URL_Add("South Carolina, United States", "https://en.wikipedia.org/wiki/South_Carolina");
+
+            URL_Add("Tennessee, United States", "https://en.wikipedia.org/wiki/Tennessee");
+
+            URL_Add("Texas, United States", "https://en.wikipedia.org/wiki/Texas");
+
+            URL_Add("West Virginia, United States", "https://en.wikipedia.org/wiki/West_Virginia");
+
+            URL_Add("Louisiana, United States", "https://en.wikipedia.org/wiki/Louisiana");
+
+            URL_Add("Vermont, United States", "https://en.wikipedia.org/wiki/Vermont");
+
+            URL_Add("Wisconsin, United States", "https://en.wikipedia.org/wiki/Wisconsin");
+
+            URL_Add("gymnasium", "https://en.wiktionary.org/wiki/gymnasium#Noun");
+
+            URL_Add("university", "https://en.wiktionary.org/wiki/university#Noun");
+
+            URL_Add("universities", "https://en.wiktionary.org/wiki/university#Noun");
+
+            URL_Add("California Institute of Technology", "https://en.wikipedia.org/wiki/California_Institute_of_Technology");
+
+            URL_Add("University of California, Berkeley", "https://en.wikipedia.org/wiki/University_of_California%2C_Berkeley");
+
+            URL_Add("University of Illinois Urbana-Champaign", "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign");
+
+            URL_Add("Tufts University", "https://en.wikipedia.org/wiki/Tufts_University");
+
+            URL_Add("Ohio State University", "https://en.wikipedia.org/wiki/Ohio_State_University");
+
+            URL_Add("Pennsylvania State University", "https://en.wikipedia.org/wiki/Pennsylvania_State_University");
+
+            URL_Add("Cornell University", "https://en.wikipedia.org/wiki/Cornell_University");
+
+            URL_Add("Carnegie Mellon University", "https://en.wikipedia.org/wiki/Carnegie_Mellon_University");
+
+            URL_Add("Ivy League", "https://en.wiktionary.org/wiki/Ivy_League#Proper_noun");
+
+            URL_Add("Princeton", "https://en.wikipedia.org/wiki/Princeton_University");
+
+            URL_Add("Harvard University", "https://en.wikipedia.org/wiki/Harvard_University");
+
+            URL_Add("Yale University", "https://en.wikipedia.org/wiki/Yale_University");
+
+            URL_Add("Lovely Professional University", "https://en.wikipedia.org/wiki/Lovely_Professional_University");
+
+            URL_Add("sites-available", "https://geek-university.com/apache/sites-available-directory/");
+
+            URL_Add("H-4 visa", "https://en.wikipedia.org/wiki/H-4_visa");
+
+            URL_Add("predefined", "https://en.wiktionary.org/wiki/predefined#Adjective");
+
+            URL_Add("predefine", "https://en.wiktionary.org/wiki/predefine#Verb");
+
+            URL_Add("predefines", "https://en.wiktionary.org/wiki/predefine#Verb");
+
+            URL_Add("undefined", "https://en.wiktionary.org/wiki/undefined#Adjective");
+
+            URL_Add("undefined behaviour", "https://en.wikipedia.org/wiki/Undefined_behavior");
+
+            URL_Add("ill-defined", "https://en.wiktionary.org/wiki/ill-defined#Adjective");
+
+            URL_Add("superheterodyne receiver", "https://en.wikipedia.org/wiki/Superheterodyne_receiver");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -152709,6 +152777,7 @@ namespace OverflowHelper.core
             correctionAdd("Ni–MH_", "NiMH_");
             correctionAdd("Ni-MH_", "NiMH_");
             correctionAdd("Ni-Mh_", "NiMH_");
+            correctionAdd("ni-mh_", "NiMH_");
             correctionAdd("nimh_", "NiMH_");
             correctionAdd("NiMh_", "NiMH_");
             correctionAdd("NiH_", "NiMH_");
@@ -153927,9 +153996,14 @@ namespace OverflowHelper.core
             // And "kernel" does ***not***
             // refer to the Linux kernel...
             //
+            // Alternative URLs:
+            //
+            //   <https://scikit-learn.org/stable/modules/density.html>
+            //
             correctionAdd("kernel density estimation_", "KDE_");
             correctionAdd("Kernel Density Estimation_", "KDE_");
             correctionAdd("Kernel Density Estimates_", "KDE_");
+            correctionAdd("density estimation_", "KDE_");
             correctionAdd("kde_", "KDE_");
 
             // Both embedded systems and general-purpose operating system
@@ -164546,6 +164620,10 @@ namespace OverflowHelper.core
             //
             correctionAdd("inputted_", "imputed_");
 
+            // Alternative URLs:
+            //
+            //   <https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html>
+            //
             correctionAdd("discriminant function analysis_", "linear discriminant analysis_");
             correctionAdd("normal discriminant analysis_", "linear discriminant analysis_");
             correctionAdd("Linear Discriminant Analysis_", "linear discriminant analysis_");
@@ -179677,8 +179755,6 @@ namespace OverflowHelper.core
 
             URL_Add("data science__", "https://en.wikipedia.org/wiki/Data_science");
 
-            URL_Add("well__", "https://en.wiktionary.org/wiki/well#Adjective");
-
             URL_Add("ever__", "https://en.wiktionary.org/wiki/ever#Adverb");
 
             URL_Add("past__", "https://en.wiktionary.org/wiki/past#Adverb");
@@ -180812,6 +180888,8 @@ namespace OverflowHelper.core
             URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
 
             URL_Add("Elasticsearch__", "https://en.wikipedia.org/wiki/Elasticsearch");
+
+            URL_Add("well__", "https://en.wiktionary.org/wiki/well#Adjective");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -184379,15 +184457,16 @@ namespace OverflowHelper.core
             correctionAdd("dor____", "for____"); // A true typo
             correctionAdd("For____", "for____");
             correctionAdd("FOr____", "for____");
-            correctionAdd("für____", "for____");
-            correctionAdd("fur____", "for____");
-            correctionAdd("Fir____", "for____");
-            correctionAdd("fir____", "for____");
-            correctionAdd("fro____", "for____");
             correctionAdd("Foe____", "for____");
             correctionAdd("foe____", "for____");
             correctionAdd("Fot____", "for____");
             correctionAdd("fot____", "for____");
+            correctionAdd("für____", "for____");
+            correctionAdd("fur____", "for____");
+            correctionAdd("får____", "for____");
+            correctionAdd("Fir____", "for____");
+            correctionAdd("fir____", "for____");
+            correctionAdd("fro____", "for____"); // A true typo
             correctionAdd("por____", "for____");
             correctionAdd("sor____", "for____");
             correctionAdd("gor____", "for____");
