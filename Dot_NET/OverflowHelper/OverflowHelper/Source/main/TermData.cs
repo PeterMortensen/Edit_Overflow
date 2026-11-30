@@ -9414,6 +9414,7 @@ namespace OverflowHelper.core
             correctionAdd("extrac", "extract");
 
             correctionAdd("extractiong", "extracting"); // A true typo
+            correctionAdd("extarcting", "extracting"); // A true typo
 
             correctionAdd("extrated", "extracted");
 
@@ -12057,10 +12058,9 @@ namespace OverflowHelper.core
             correctionAdd("Offbrand", "off-brand");
             correctionAdd("offbrand", "off-brand");
 
-            //
             // Alternative URLs:
             //
-            //   <_>
+            //   <https://da.wikipedia.org/wiki/Proshop>
             //
             correctionAdd("my reseller", "Proshop");
             correctionAdd("proshop", "Proshop");
@@ -22601,8 +22601,8 @@ namespace OverflowHelper.core
             correctionAdd("scotish", "Scottish");
             correctionAdd("Scotish", "Scottish");
             correctionAdd("Scotch", "Scottish");
-            correctionAdd("Scots", "Scottish");
-            correctionAdd("scots", "Scottish");
+            correctionAdd("Scots", "Scottish"); // Is not incorrect
+            correctionAdd("scots", "Scottish"); // A misspelling (case) of the not incorrect 'Scots'
 
             correctionAdd("glasgow", "Glasgow");
 
@@ -44315,6 +44315,7 @@ namespace OverflowHelper.core
             correctionAdd("diffezent", "different");
             correctionAdd("diiferent", "different");
             correctionAdd("diffrenet", "different");
+            correctionAdd("difftrent", "different"); // A true typo (multiple, incl. a swap)
             correctionAdd("diffrent", "different");
             correctionAdd("diferent", "different");
             correctionAdd("differnt", "different");
@@ -45078,6 +45079,7 @@ namespace OverflowHelper.core
             correctionAdd("mactrix", "matrix");
             correctionAdd("Matrix", "matrix");
             correctionAdd("matric", "matrix"); // A true typo
+            correctionAdd("matix", "matrix");
 
             correctionAdd("matricies", "matrices");
             correctionAdd("matrixes", "matrices");
@@ -45563,6 +45565,7 @@ namespace OverflowHelper.core
             correctionAdd("deap", "DEAP");
 
             correctionAdd("data-set", "data set");
+            correctionAdd("data det", "data set"); // A true typo
             correctionAdd("dataset", "data set");
             correctionAdd("Dataset", "data set");
             correctionAdd("datset", "data set");
@@ -70650,8 +70653,8 @@ namespace OverflowHelper.core
             correctionAdd("Dvorak", "Dvorak keyboard layout");
             correctionAdd("Drovak", "Dvorak keyboard layout");
             correctionAdd("drovak", "Dvorak keyboard layout"); // "r" and "v" are swapped, but it may not be a real typo
-            correctionAdd("Svorak", "Dvorak keyboard layout");
-            correctionAdd("svorak", "Dvorak keyboard layout");
+            correctionAdd("Svorak", "Dvorak keyboard layout"); // A true typo
+            correctionAdd("svorak", "Dvorak keyboard layout"); // A true typo (and a misspelling (case))
 
             // Dvorak Simplified Keyboard, French
             //
