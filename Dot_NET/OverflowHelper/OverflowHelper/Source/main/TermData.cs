@@ -19555,6 +19555,7 @@ namespace OverflowHelper.core
             correctionAdd("fount", "found");
             correctionAdd("faund", "found");
             correctionAdd("founf", "found");
+            correctionAdd("fould", "found");
             correctionAdd("foud", "found");
             correctionAdd("fund", "found");
 
@@ -34042,9 +34043,14 @@ namespace OverflowHelper.core
             correctionAdd("parms", "parameters");
             correctionAdd("prams", "parameters");
 
+            // The verb
             correctionAdd("laod", "load");
             correctionAdd("Load", "load");
 
+            // The verb
+            correctionAdd("loades", "loads");
+
+            // Verb
             correctionAdd("loafding", "loading");
             correctionAdd("londing", "loading");
             correctionAdd("loding", "loading");
@@ -42797,6 +42803,11 @@ namespace OverflowHelper.core
             // x86-specific
             correctionAdd("General Protection Fault", "general protection fault");
             correctionAdd("GPF", "general protection fault");
+
+            // Debugging software for mobile app development
+            correctionAdd("crashltytics", "Crashlytics"); // Partly a true typo ("T" / "Y", extra)
+            correctionAdd("Crashltytics", "Crashlytics"); // A true typo
+            correctionAdd("crashlytics", "Crashlytics");
 
             // A canonical Stack Overflow question for
             // "Error: Stray \xxx" in C/C++
@@ -65012,6 +65023,7 @@ namespace OverflowHelper.core
             correctionAdd("repalce", "replace");
             correctionAdd("Relpace", "replace");
             correctionAdd("relpace", "replace");
+            correctionAdd("replcae", "replace"); // A true typo
             correctionAdd("Repace", "replace");
             correctionAdd("repace", "replace");
             correctionAdd("relace", "replace");
@@ -73159,6 +73171,7 @@ namespace OverflowHelper.core
             correctionAdd("deadkey", "dead key");
 
             correctionAdd("keycloak", "Keycloak");
+            correctionAdd("keyclock", "Keycloak");
             correctionAdd("keyloak", "Keycloak");
 
             // Mac
@@ -83723,12 +83736,14 @@ namespace OverflowHelper.core
             correctionAdd("fujitsu", "Fujitsu");
             correctionAdd("Fujisy", "Fujitsu");
 
-            // Note:
+            // Notes:
             //
-            //   'Zero', not 'Pico'. It is a normal Raspberry Pi
-            //   (scaled down). It is ***not*** to be confused
-            //   with the Raspberry Pi Pico (a microcontroller
-            //   board).
+            //   1. 'Zero', not 'Pico'. It is a normal Raspberry Pi
+            //      (scaled down). It is ***not*** to be confused
+            //      with the Raspberry Pi Pico (a microcontroller
+            //      board).
+            //
+            //   2. "Raspberry Pi" is in an alternative word set
             //
             correctionAdd("raspberry pi zero", "Raspberry Pi Zero");
             correctionAdd("raspberrypi zero", "Raspberry Pi Zero");
@@ -83742,6 +83757,7 @@ namespace OverflowHelper.core
             correctionAdd("pi pico 2 w", "Raspberry Pi Pico W");
             correctionAdd("RP Pico W", "Raspberry Pi Pico W");
             correctionAdd("pi pico w", "Raspberry Pi Pico W");
+            correctionAdd("Pi Pico W", "Raspberry Pi Pico W");
             correctionAdd("pico-w", "Raspberry Pi Pico W");
             correctionAdd("pico w", "Raspberry Pi Pico W");
             correctionAdd("Pico W", "Raspberry Pi Pico W");
@@ -98401,8 +98417,12 @@ namespace OverflowHelper.core
             correctionAdd("Googlefu", "Google-fu");
             correctionAdd("GoogleFu", "Google-fu");
 
+            correctionAdd("Apps Script", "Google Apps Script");
+            correctionAdd("apps script", "Google Apps Script");
             correctionAdd("app Script", "Google Apps Script");
+            correctionAdd("appsscript", "Google Apps Script");
             correctionAdd("appScript", "Google Apps Script");
+            correctionAdd("appscript", "Google Apps Script");
             correctionAdd("GAS", "Google Apps Script");
 
             correctionAdd("Google Workspaces", "G Suite");
@@ -100581,6 +100601,7 @@ namespace OverflowHelper.core
             correctionAdd("Antd", "Ant Design");
             correctionAdd("antd", "Ant Design");
 
+            correctionAdd("teadious", "tedious");
             correctionAdd("tidious", "tedious");
             correctionAdd("tedius", "tedious");
 
@@ -132396,6 +132417,8 @@ namespace OverflowHelper.core
 
             URL_Add("general protection fault", "https://en.wikipedia.org/wiki/General_protection_fault");
 
+            URL_Add("Crashlytics", "https://en.wikipedia.org/wiki/Crashlytics");
+
             URL_Add("circumvent", "https://en.wiktionary.org/wiki/circumvent#Verb");
 
             URL_Add("circumvention", "https://en.wiktionary.org/wiki/circumvention#Noun");
@@ -140457,6 +140480,8 @@ namespace OverflowHelper.core
 
             URL_Add("load", "https://en.wiktionary.org/wiki/load#Verb");
 
+            URL_Add("loads", "https://en.wiktionary.org/wiki/load#Verb");
+
             URL_Add("loading", "https://en.wiktionary.org/wiki/load#Verb");
 
             URL_Add("loaded", "https://en.wiktionary.org/wiki/load#Verb");
@@ -141177,7 +141202,79 @@ namespace OverflowHelper.core
 
             URL_Add("Raspberry Pi Compute Module 4", "https://www.raspberrypi.com/products/compute-module-4/");
 
+            URL_Add("Raspberry Pi OS", "https://en.wikipedia.org/wiki/Raspberry_Pi_OS");
+
+            URL_Add("Raspbian", "https://en.wikipedia.org/wiki/Raspberry_Pi#Software"); // Was https://en.wikipedia.org/wiki/Raspbian
+
+            URL_Add("Raspbian 10 (Buster)", "https://en.wikipedia.org/wiki/Raspberry_Pi_OS#Release_history"); // Old: https://en.wikipedia.org/wiki/Raspbian#Version_history
+
+            URL_Add("Raspbmc", "https://en.wikipedia.org/wiki/List_of_software_based_on_XBMC#Raspbmc");
+
             URL_Add("NOOBS", "https://github.com/raspberrypi/noobs");
+
+            URL_Add("Linux framebuffer", "https://en.wikipedia.org/wiki/Linux_framebuffer");
+
+            URL_Add("framebuffer", "https://en.wikipedia.org/wiki/Framebuffer");
+
+            URL_Add("Linuxen", "https://en.wiktionary.org/wiki/Linuxen#Noun");
+
+            URL_Add("Linux distribution", "https://en.wikipedia.org/wiki/Linux_distribution");
+
+            URL_Add("Linux distributions", "https://en.wikipedia.org/wiki/Linux_distribution");
+
+            URL_Add("DistroWatch", "https://en.wikipedia.org/wiki/DistroWatch");
+
+            URL_Add("distro-hopping", "https://en.wiktionary.org/wiki/distro-hopping#Noun");
+
+            URL_Add("Bryan Lunduke", "https://www.youtube.com/user/BryanLunduke/videos");
+
+            URL_Add("Linux Journal", "https://en.wikipedia.org/wiki/Linux_Journal");
+
+            URL_Add("Linux Foundation", "https://en.wikipedia.org/wiki/Linux_Foundation");
+
+            URL_Add("Linux Mint Debian Edition", "https://en.wikipedia.org/wiki/Linux_Mint#LMDE"); // Old: <https://en.wikipedia.org/wiki/Linux_Mint#Linux_Mint_Debian_Edition>
+
+            URL_Add("Linux Mint 13 (Maya)", "https://en.wikipedia.org/wiki/Linux_Mint#Releases");
+
+            URL_Add("Debian 14 (Forky)", "https://en.wikipedia.org/wiki/Debian_release_version_history#Debian_14_(Forky)");
+
+            URL_Add("Linux Mint 18.1 (Serena)", "https://en.wikipedia.org/wiki/Linux_Mint#Release_history");
+
+            URL_Add("Linux Mint 18.2 (Sonya)", "https://en.wikipedia.org/wiki/Linux_Mint#Releases");
+
+            URL_Add("Debian", "https://en.wikipedia.org/wiki/Debian");
+
+            URL_Add("Debian Stable", "https://en.wikipedia.org/wiki/Debian#Forks_and_derivatives");
+
+            URL_Add("Debian Unstable", "https://en.wikipedia.org/wiki/Debian_version_history#Naming_convention");
+
+            URL_Add("Debian Free Software Guidelines", "https://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines");
+
+            URL_Add("Debian 4.0 (Etch)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_4.0_(Etch)");
+
+            URL_Add("Debian 5.0 (Lenny)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_5.0_(Lenny)");
+
+            URL_Add("Debian 6.0 (Squeeze)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_6.0_(Squeeze)");
+
+            URL_Add("Debian 7 (Wheezy)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_7_(Wheezy)");
+
+            URL_Add("Debian 9 (Stretch)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_9_(Stretch)");
+
+            URL_Add("Debian 10 (Buster)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_10_(Buster)");
+
+            URL_Add("Debian 11 (Bullseye)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_11_(Bullseye)");
+
+            URL_Add("Debian 12 (Bookworm)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_12_(Bookworm)");
+
+            URL_Add("BunsenLabs (Debian Linux-based)", "https://en.wikipedia.org/wiki/CrunchBang_Linux#BunsenLabs");
+
+            URL_Add("Linux Lite", "https://en.wikipedia.org/wiki/Linux_Lite");
+
+            URL_Add("Linuxfx", "https://pt.wikipedia.org/wiki/LinuxFX");
+
+            URL_Add("Linux From Scratch", "https://en.wikipedia.org/wiki/Linux_From_Scratch");
+
+            URL_Add("Void Linux", "https://en.wikipedia.org/wiki/Void_Linux");
 
             URL_Add("Xiaomi", "https://en.wikipedia.org/wiki/Xiaomi");
 
@@ -144672,78 +144769,6 @@ namespace OverflowHelper.core
             URL_Add("Nvidia GeForce RTX 5090", "https://en.wikipedia.org/wiki/GeForce_RTX_50_series#Desktop");
 
             URL_Add("FreeDOS", "https://en.wikipedia.org/wiki/FreeDOS");
-
-            URL_Add("Linux framebuffer", "https://en.wikipedia.org/wiki/Linux_framebuffer");
-
-            URL_Add("framebuffer", "https://en.wikipedia.org/wiki/Framebuffer");
-
-            URL_Add("Linuxen", "https://en.wiktionary.org/wiki/Linuxen#Noun");
-
-            URL_Add("Linux distribution", "https://en.wikipedia.org/wiki/Linux_distribution");
-
-            URL_Add("Linux distributions", "https://en.wikipedia.org/wiki/Linux_distribution");
-
-            URL_Add("DistroWatch", "https://en.wikipedia.org/wiki/DistroWatch");
-
-            URL_Add("distro-hopping", "https://en.wiktionary.org/wiki/distro-hopping#Noun");
-
-            URL_Add("Bryan Lunduke", "https://www.youtube.com/user/BryanLunduke/videos");
-
-            URL_Add("Linux Journal", "https://en.wikipedia.org/wiki/Linux_Journal");
-
-            URL_Add("Linux Foundation", "https://en.wikipedia.org/wiki/Linux_Foundation");
-
-            URL_Add("Linux Mint Debian Edition", "https://en.wikipedia.org/wiki/Linux_Mint#LMDE"); // Old: <https://en.wikipedia.org/wiki/Linux_Mint#Linux_Mint_Debian_Edition>
-
-            URL_Add("Linux Mint 13 (Maya)", "https://en.wikipedia.org/wiki/Linux_Mint#Releases");
-
-            URL_Add("Debian 14 (Forky)", "https://en.wikipedia.org/wiki/Debian_release_version_history#Debian_14_(Forky)");
-
-            URL_Add("Linux Mint 18.1 (Serena)", "https://en.wikipedia.org/wiki/Linux_Mint#Release_history");
-
-            URL_Add("Linux Mint 18.2 (Sonya)", "https://en.wikipedia.org/wiki/Linux_Mint#Releases");
-
-            URL_Add("Raspbian", "https://en.wikipedia.org/wiki/Raspberry_Pi#Software"); // Was https://en.wikipedia.org/wiki/Raspbian
-
-            URL_Add("Raspberry Pi OS", "https://en.wikipedia.org/wiki/Raspberry_Pi_OS");
-
-            URL_Add("Debian", "https://en.wikipedia.org/wiki/Debian");
-
-            URL_Add("Debian Stable", "https://en.wikipedia.org/wiki/Debian#Forks_and_derivatives");
-
-            URL_Add("Debian Unstable", "https://en.wikipedia.org/wiki/Debian_version_history#Naming_convention");
-
-            URL_Add("Debian Free Software Guidelines", "https://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines");
-
-            URL_Add("Debian 4.0 (Etch)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_4.0_(Etch)");
-
-            URL_Add("Debian 5.0 (Lenny)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_5.0_(Lenny)");
-
-            URL_Add("Debian 6.0 (Squeeze)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_6.0_(Squeeze)");
-
-            URL_Add("Debian 7 (Wheezy)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_7_(Wheezy)");
-
-            URL_Add("Debian 9 (Stretch)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_9_(Stretch)");
-
-            URL_Add("Debian 10 (Buster)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_10_(Buster)");
-
-            URL_Add("Raspbian 10 (Buster)", "https://en.wikipedia.org/wiki/Raspberry_Pi_OS#Release_history"); // Old: https://en.wikipedia.org/wiki/Raspbian#Version_history
-
-            URL_Add("Debian 11 (Bullseye)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_11_(Bullseye)");
-
-            URL_Add("Debian 12 (Bookworm)", "https://en.wikipedia.org/wiki/Debian_version_history#Debian_12_(Bookworm)");
-
-            URL_Add("Raspbmc", "https://en.wikipedia.org/wiki/List_of_software_based_on_XBMC#Raspbmc");
-
-            URL_Add("BunsenLabs (Debian Linux-based)", "https://en.wikipedia.org/wiki/CrunchBang_Linux#BunsenLabs");
-
-            URL_Add("Linux Lite", "https://en.wikipedia.org/wiki/Linux_Lite");
-
-            URL_Add("Linuxfx", "https://pt.wikipedia.org/wiki/LinuxFX");
-
-            URL_Add("Linux From Scratch", "https://en.wikipedia.org/wiki/Linux_From_Scratch");
-
-            URL_Add("Void Linux", "https://en.wikipedia.org/wiki/Void_Linux");
 
             URL_Add("$HOME/.zshrc file", "https://wiki.debian.org/Zsh#Configuration");
 
@@ -153608,13 +153633,75 @@ namespace OverflowHelper.core
             correctionAdd("Antigravity_", "Google Antigravity_");
             correctionAdd("antigravity_", "Google Antigravity_");
 
+            // Alternative URL:
+            //
+            //   <https://testsigma.com/blog/css-breakpoints/#What_are_CSS_breakpoints>
+            //
+            correctionAdd("breakpoint_", "CSS breakpoint_");
+
+            correctionAdd("MASK_", "mask_"); // CSS
+
+            correctionAdd("askes_", "asks_"); // Likely a true typo
+
+            // For example,
+            //
+            //   <http://www.catb.org/~esr/faqs/smart-questions.html>
+            //     How to ask questions the smart way
+            //
+            //     Also at:
+            //
+            //       <https://github.com/selfteaching/How-To-Ask-Questions-The-Smart-Way/blob/master/How-To-Ask-Questions-The-Smart-Way.md#introduction>
+            //
+            //     See also "Jon Skeet".
+            //
+            correctionAdd("Eric Steven Raymond_", "Eric S. Raymond (ESR)_");
+            correctionAdd("eric s. raymond_", "Eric S. Raymond (ESR)_");
+            correctionAdd("eric s raymond_", "Eric S. Raymond (ESR)_");
+            correctionAdd("eric raymond_", "Eric S. Raymond (ESR)_");
+            correctionAdd("ESR_", "Eric S. Raymond (ESR)_");
+            correctionAdd("esr_", "Eric S. Raymond (ESR)_");
+
+            // Note: Only works as HTTP (the HTTPS version hangs)
+            //
+            // The original essay, not the book.
+            // But this essay does not contain the part
+            // about forking open source (that is in
+            // "")
+            //
+            //   "Every good work of software starts by scratching
+            //    a developer's personal itch."
+            //
+            //   "Good programmers know what to write. Great ones know
+            //    what to rewrite (and reuse)."
+            //
+            //   "When you lose interest in a program, your last duty
+            //    to it is to hand it o to a competent successor."
+            //
+            //   "Smart data structures and dumb code works
+            //    a lot better than the other way around."
+            //
+            //   <https://monoskop.org/images/e/e0/Raymond_Eric_S_The_Cathedral_and_the_Bazaar_rev_ed.pdf>
+            //     Mentions the GCC/EGCS split
+            //
+            //     "There is strong social pressure against forking projects."
+            //       In "Homesteading the noosphere"
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.willpatrick.co.uk/notes/the-cathedral-and-the-bazaar-eric-raymond>
+            //     "Forking is the duplication of an open source
+            //      project to take it off in a different direction.
+            //      There is a strong social pressure not to do this"
+            //
+            correctionAdd("Bazaar_", "The Cathedral and the Bazaar_");
+
+            correctionAdd("mux_", "multiplex_");
+
             correctionAdd("mutli_", "multi_");
 
             // The noun
             correctionAdd("multiplum_", "multiple_");
             correctionAdd("multiples_", "multiple_"); // For the cross-reference
-
-            correctionAdd("mux_", "multiplex_");
 
             correctionAdd("multi-tasking_", "multitasking_");
 
@@ -154157,6 +154244,8 @@ namespace OverflowHelper.core
             correctionAdd("pi_", "Raspberry Pi_");
             correctionAdd("Pi_", "Raspberry Pi_");
             correctionAdd("RP_", "Raspberry Pi_");
+            correctionAdd("Rp_", "Raspberry Pi_");
+            correctionAdd("rp_", "Raspberry Pi_");
 
             // Raspberry Pi (like "shield" for Arduino)
             //
@@ -159704,14 +159793,6 @@ namespace OverflowHelper.core
 
             correctionAdd("L2_", "Lagrange point L2_");
 
-            // Alternative URL:
-            //
-            //   <https://testsigma.com/blog/css-breakpoints/#What_are_CSS_breakpoints>
-            //
-            correctionAdd("breakpoint_", "CSS breakpoint_");
-
-            correctionAdd("MASK_", "mask_"); // CSS
-
             correctionAdd("ccode_", "code_");
             correctionAdd("coce_", "code_");
             correctionAdd("Coce_", "code_");
@@ -164795,58 +164876,6 @@ namespace OverflowHelper.core
             correctionAdd("identify_", "identity_");
             correctionAdd("idendity_", "identity_");
 
-            // For example,
-            //
-            //   <http://www.catb.org/~esr/faqs/smart-questions.html>
-            //     How to ask questions the smart way
-            //
-            //     Also at:
-            //
-            //       <https://github.com/selfteaching/How-To-Ask-Questions-The-Smart-Way/blob/master/How-To-Ask-Questions-The-Smart-Way.md#introduction>
-            //
-            //     See also "Jon Skeet".
-            //
-            correctionAdd("Eric Steven Raymond_", "Eric S. Raymond (ESR)_");
-            correctionAdd("eric s. raymond_", "Eric S. Raymond (ESR)_");
-            correctionAdd("eric s raymond_", "Eric S. Raymond (ESR)_");
-            correctionAdd("eric raymond_", "Eric S. Raymond (ESR)_");
-            correctionAdd("ESR_", "Eric S. Raymond (ESR)_");
-            correctionAdd("esr_", "Eric S. Raymond (ESR)_");
-
-            // Note: Only works as HTTP (the HTTPS version hangs)
-            //
-            // The original essay, not the book.
-            // But this essay does not contain the part
-            // about forking open source (that is in
-            // "")
-            //
-            //   "Every good work of software starts by scratching
-            //    a developer's personal itch."
-            //
-            //   "Good programmers know what to write. Great ones know
-            //    what to rewrite (and reuse)."
-            //
-            //   "When you lose interest in a program, your last duty
-            //    to it is to hand it o to a competent successor."
-            //
-            //   "Smart data structures and dumb code works
-            //    a lot better than the other way around."
-            //
-            //   <https://monoskop.org/images/e/e0/Raymond_Eric_S_The_Cathedral_and_the_Bazaar_rev_ed.pdf>
-            //     Mentions the GCC/EGCS split
-            //
-            //     "There is strong social pressure against forking projects."
-            //       In "Homesteading the noosphere"
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.willpatrick.co.uk/notes/the-cathedral-and-the-bazaar-eric-raymond>
-            //     "Forking is the duplication of an open source
-            //      project to take it off in a different direction.
-            //      There is a strong social pressure not to do this"
-            //
-            correctionAdd("Bazaar_", "The Cathedral and the Bazaar_");
-
             // Not a typo...
             // A Winnie-the-Pooh character and an anthropomorphic toy tiger
             //
@@ -166468,11 +166497,6 @@ namespace OverflowHelper.core
             correctionAdd("go_", "Go (tag wiki)_");
             correctionAdd("Go_", "Go (tag wiki)_");
 
-            correctionAdd("[tag:haskell]_", "Haskell (tag wiki)_");
-            correctionAdd("tag:haskell_", "Haskell (tag wiki)_");
-            correctionAdd("haskell_", "Haskell (tag wiki)_");
-            correctionAdd("Haskell_", "Haskell (tag wiki)_");
-
             correctionAdd("[tag:swift]_", "Swift (tag wiki)_");
             correctionAdd("tag:swift_", "Swift (tag wiki)_");
             correctionAdd("swift_", "Swift (tag wiki)_");
@@ -166677,45 +166701,6 @@ namespace OverflowHelper.core
             correctionAdd("javascript_", "JavaScript (tag wiki)_");
             correctionAdd("JavaScript_", "JavaScript (tag wiki)_");
 
-            correctionAdd("[tag:pip]_", "pip (tag wiki)_");
-            correctionAdd("tag:pip_", "pip (tag wiki)_");
-            correctionAdd("pip_", "pip (tag wiki)_");
-
-            correctionAdd("[tag:pypy]_", "PyPy (tag wiki)_");
-            correctionAdd("tag:pypy_", "PyPy (tag wiki)_");
-            correctionAdd("pypy_", "PyPy (tag wiki)_");
-            correctionAdd("PyPy_", "PyPy (tag wiki)_");
-
-            correctionAdd("[tag:numpy]_", "NumPy (tag wiki)_");
-            correctionAdd("tag:numpy_", "NumPy (tag wiki)_");
-            correctionAdd("numpy_", "NumPy (tag wiki)_");
-            correctionAdd("NumPy_", "NumPy (tag wiki)_");
-
-            correctionAdd("[tag:scipy]_", "SciPy (tag wiki)_");
-            correctionAdd("tag:scipy_", "SciPy (tag wiki)_");
-            correctionAdd("scipy_", "SciPy (tag wiki)_");
-            correctionAdd("SciPy_", "SciPy (tag wiki)_");
-
-            correctionAdd("[tag:sympy]_", "SymPy (tag wiki)_");
-            correctionAdd("tag:sympy_", "SymPy (tag wiki)_");
-            correctionAdd("sympy_", "SymPy (tag wiki)_");
-            correctionAdd("SymPy_", "SymPy (tag wiki)_");
-
-            correctionAdd("[tag:flask]_", "Flask (tag wiki)_");
-            correctionAdd("tag:flask_", "Flask (tag wiki)_");
-            correctionAdd("flask_", "Flask (tag wiki)_");
-            correctionAdd("Flask_", "Flask (tag wiki)_");
-
-            correctionAdd("[tag:pandas]_", "Pandas (tag wiki)_");
-            correctionAdd("tag:pandas_", "Pandas (tag wiki)_");
-            correctionAdd("pandas_", "Pandas (tag wiki)_");
-            correctionAdd("Pandas_", "Pandas (tag wiki)_");
-
-            correctionAdd("[tag:tensorflow]_", "TensorFlow (tag wiki)_");
-            correctionAdd("tag:tensorflow_", "TensorFlow (tag wiki)_");
-            correctionAdd("tensorflow_", "TensorFlow (tag wiki)_");
-            correctionAdd("TensorFlow_", "TensorFlow (tag wiki)_");
-
             correctionAdd("[tag:mysql]_", "MySQL (tag wiki)_");
             correctionAdd("tag:mysql_", "MySQL (tag wiki)_");
             correctionAdd("mysql_", "MySQL (tag wiki)_");
@@ -166838,27 +166823,6 @@ namespace OverflowHelper.core
             correctionAdd("webrtc_", "WebRTC (tag wiki)_");
             correctionAdd("WebRTC_", "WebRTC (tag wiki)_");
 
-            correctionAdd("[tag:cpython]_", "CPython (tag wiki)_");
-            correctionAdd("tag:cpython_", "CPython (tag wiki)_");
-            correctionAdd("cpython_", "CPython (tag wiki)_");
-            correctionAdd("CPython_", "CPython (tag wiki)_");
-
-            correctionAdd("[tag:jython]_", "Jython (tag wiki)_");
-            correctionAdd("tag:jython_", "Jython (tag wiki)_");
-            correctionAdd("jython_", "Jython (tag wiki)_");
-            correctionAdd("Jython_", "Jython (tag wiki)_");
-
-            // Alternative URLs:
-            //
-            //   <https://sopython.com/canon/>
-            //
-            correctionAdd("[tag:python]_", "Python (tag wiki)_");
-            correctionAdd("[tag:Python]_", "Python (tag wiki)_");
-            correctionAdd("tag:Python_", "Python (tag wiki)_");
-            correctionAdd("tag:python_", "Python (tag wiki)_");
-            correctionAdd("python_", "Python (tag wiki)_");
-            correctionAdd("Python_", "Python (tag wiki)_");
-
             correctionAdd("[tag:xregexp]_", "XRegExp (tag wiki)_");
             correctionAdd("tag:xregexp_", "XRegExp (tag wiki)_");
             correctionAdd("xregexp_", "XRegExp (tag wiki)_");
@@ -166867,31 +166831,6 @@ namespace OverflowHelper.core
             correctionAdd("regular expression_", "regular expression (tag wiki)_");
             correctionAdd("[tag:regex]_", "regular expression (tag wiki)_");
             correctionAdd("regex_", "regular expression (tag wiki)_");
-
-            correctionAdd("[tag:python-2.x]_", "Python 2.x (tag wiki)_");
-            correctionAdd("tag:python-2.x_", "Python 2.x (tag wiki)_");
-            correctionAdd("Python 2.x_", "Python 2.x (tag wiki)_");
-            correctionAdd("python-2.x_", "Python 2.x (tag wiki)_");
-
-            correctionAdd("[tag:python-2.7]_", "Python 2.7 (tag wiki)_");
-            correctionAdd("tag:python-2.7_", "Python 2.7 (tag wiki)_");
-            correctionAdd("python-2.7_", "Python 2.7 (tag wiki)_");
-            correctionAdd("Python 2.7_", "Python 2.7 (tag wiki)_");
-
-            correctionAdd("[tag:python-3.x]_", "Python 3.x (tag wiki)_");
-            correctionAdd("tag:python-3.x_", "Python 3.x (tag wiki)_");
-            correctionAdd("python-3.x_", "Python 3.x (tag wiki)_");
-            correctionAdd("Python 3.x_", "Python 3.x (tag wiki)_");
-
-            correctionAdd("[tag:python-3.5]_", "Python 3.5 (tag wiki)_");
-            correctionAdd("tag:python-3.5_", "Python 3.5 (tag wiki)_");
-            correctionAdd("python-3.5_", "Python 3.5 (tag wiki)_");
-            correctionAdd("Python 3.5_", "Python 3.5 (tag wiki)_");
-
-            correctionAdd("[tag:python-3.6]_", "Python 3.6 (tag wiki)_");
-            correctionAdd("tag:python-3.6_", "Python 3.6 (tag wiki)_");
-            correctionAdd("python-3.6_", "Python 3.6 (tag wiki)_");
-            correctionAdd("Python 3.6_", "Python 3.6 (tag wiki)_");
 
             correctionAdd("[tag:css]_", "CSS (tag wiki)_");
             correctionAdd("[tag:CSS]_", "CSS (tag wiki)_");
@@ -166958,6 +166897,96 @@ namespace OverflowHelper.core
 
             correctionAdd("[tag:r]_", "R (tag wiki)_");
             correctionAdd("tag:r_", "R (tag wiki)_");
+
+            correctionAdd("[tag:python-2.x]_", "Python 2.x (tag wiki)_");
+            correctionAdd("tag:python-2.x_", "Python 2.x (tag wiki)_");
+            correctionAdd("Python 2.x_", "Python 2.x (tag wiki)_");
+            correctionAdd("python-2.x_", "Python 2.x (tag wiki)_");
+
+            correctionAdd("[tag:python-2.7]_", "Python 2.7 (tag wiki)_");
+            correctionAdd("tag:python-2.7_", "Python 2.7 (tag wiki)_");
+            correctionAdd("python-2.7_", "Python 2.7 (tag wiki)_");
+            correctionAdd("Python 2.7_", "Python 2.7 (tag wiki)_");
+
+            correctionAdd("[tag:python-3.x]_", "Python 3.x (tag wiki)_");
+            correctionAdd("tag:python-3.x_", "Python 3.x (tag wiki)_");
+            correctionAdd("python-3.x_", "Python 3.x (tag wiki)_");
+            correctionAdd("Python 3.x_", "Python 3.x (tag wiki)_");
+
+            correctionAdd("[tag:python-3.5]_", "Python 3.5 (tag wiki)_");
+            correctionAdd("tag:python-3.5_", "Python 3.5 (tag wiki)_");
+            correctionAdd("python-3.5_", "Python 3.5 (tag wiki)_");
+            correctionAdd("Python 3.5_", "Python 3.5 (tag wiki)_");
+
+            correctionAdd("[tag:python-3.6]_", "Python 3.6 (tag wiki)_");
+            correctionAdd("tag:python-3.6_", "Python 3.6 (tag wiki)_");
+            correctionAdd("python-3.6_", "Python 3.6 (tag wiki)_");
+            correctionAdd("Python 3.6_", "Python 3.6 (tag wiki)_");
+
+            correctionAdd("[tag:pip]_", "pip (tag wiki)_");
+            correctionAdd("tag:pip_", "pip (tag wiki)_");
+            correctionAdd("pip_", "pip (tag wiki)_");
+
+            correctionAdd("[tag:pypy]_", "PyPy (tag wiki)_");
+            correctionAdd("tag:pypy_", "PyPy (tag wiki)_");
+            correctionAdd("pypy_", "PyPy (tag wiki)_");
+            correctionAdd("PyPy_", "PyPy (tag wiki)_");
+
+            correctionAdd("[tag:numpy]_", "NumPy (tag wiki)_");
+            correctionAdd("tag:numpy_", "NumPy (tag wiki)_");
+            correctionAdd("numpy_", "NumPy (tag wiki)_");
+            correctionAdd("NumPy_", "NumPy (tag wiki)_");
+
+            correctionAdd("[tag:scipy]_", "SciPy (tag wiki)_");
+            correctionAdd("tag:scipy_", "SciPy (tag wiki)_");
+            correctionAdd("scipy_", "SciPy (tag wiki)_");
+            correctionAdd("SciPy_", "SciPy (tag wiki)_");
+
+            correctionAdd("[tag:sympy]_", "SymPy (tag wiki)_");
+            correctionAdd("tag:sympy_", "SymPy (tag wiki)_");
+            correctionAdd("sympy_", "SymPy (tag wiki)_");
+            correctionAdd("SymPy_", "SymPy (tag wiki)_");
+
+            correctionAdd("[tag:pandas]_", "Pandas (tag wiki)_");
+            correctionAdd("tag:pandas_", "Pandas (tag wiki)_");
+            correctionAdd("pandas_", "Pandas (tag wiki)_");
+            correctionAdd("Pandas_", "Pandas (tag wiki)_");
+
+            correctionAdd("[tag:tensorflow]_", "TensorFlow (tag wiki)_");
+            correctionAdd("tag:tensorflow_", "TensorFlow (tag wiki)_");
+            correctionAdd("tensorflow_", "TensorFlow (tag wiki)_");
+            correctionAdd("TensorFlow_", "TensorFlow (tag wiki)_");
+
+            correctionAdd("[tag:cpython]_", "CPython (tag wiki)_");
+            correctionAdd("tag:cpython_", "CPython (tag wiki)_");
+            correctionAdd("cpython_", "CPython (tag wiki)_");
+            correctionAdd("CPython_", "CPython (tag wiki)_");
+
+            correctionAdd("[tag:jython]_", "Jython (tag wiki)_");
+            correctionAdd("tag:jython_", "Jython (tag wiki)_");
+            correctionAdd("jython_", "Jython (tag wiki)_");
+            correctionAdd("Jython_", "Jython (tag wiki)_");
+
+            // Alternative URLs:
+            //
+            //   <https://sopython.com/canon/>
+            //
+            correctionAdd("[tag:python]_", "Python (tag wiki)_");
+            correctionAdd("[tag:Python]_", "Python (tag wiki)_");
+            correctionAdd("tag:Python_", "Python (tag wiki)_");
+            correctionAdd("tag:python_", "Python (tag wiki)_");
+            correctionAdd("python_", "Python (tag wiki)_");
+            correctionAdd("Python_", "Python (tag wiki)_");
+
+            correctionAdd("[tag:flask]_", "Flask (tag wiki)_");
+            correctionAdd("tag:flask_", "Flask (tag wiki)_");
+            correctionAdd("flask_", "Flask (tag wiki)_");
+            correctionAdd("Flask_", "Flask (tag wiki)_");
+
+            correctionAdd("[tag:haskell]_", "Haskell (tag wiki)_");
+            correctionAdd("tag:haskell_", "Haskell (tag wiki)_");
+            correctionAdd("haskell_", "Haskell (tag wiki)_");
+            correctionAdd("Haskell_", "Haskell (tag wiki)_");
 
             //// Wrong URL... It should be:
             //
@@ -173299,10 +173328,6 @@ namespace OverflowHelper.core
 
             URL_Add("ATM_", "https://en.wikipedia.org/wiki/Automated_teller_machine");
 
-            URL_Add("Raspberry Pi_", "https://en.wikipedia.org/wiki/Raspberry_Pi");
-
-            URL_Add("hardware attached on top_", "https://raspberrytips.com/glossary/hat/");
-
             URL_Add("RGB lighting_", "https://docs.qmk.fm/features/rgblight#rgb-lighting");
 
             URL_Add("layers_", "https://en.wiktionary.org/wiki/layer#Noun");
@@ -174160,6 +174185,12 @@ namespace OverflowHelper.core
             URL_Add("Windows Explorer_", "https://en.wikipedia.org/wiki/File_Explorer"); // Old: https://en.wikipedia.org/wiki/Windows_Explorer
 
             URL_Add("Virtual PC_", "https://en.wikipedia.org/wiki/Windows_Virtual_PC");
+
+            URL_Add("asks_", "https://en.wiktionary.org/wiki/ask#Verb");
+
+            URL_Add("Raspberry Pi_", "https://en.wikipedia.org/wiki/Raspberry_Pi");
+
+            URL_Add("hardware attached on top_", "https://raspberrytips.com/glossary/hat/");
 
         } //addLookupData_alternativeWordSet()
 
@@ -176257,30 +176288,31 @@ namespace OverflowHelper.core
             correctionAdd("Rasp Pico__", "Raspberry Pi Pico__");
             correctionAdd("rasp pico__", "Raspberry Pi Pico__");
             correctionAdd("RPi Pico__", "Raspberry Pi Pico__");
-            correctionAdd("rpi pico__", "Raspberry Pi Pico__");
             correctionAdd("Rpi Pico__", "Raspberry Pi Pico__");
             correctionAdd("Rpi pico__", "Raspberry Pi Pico__");
             correctionAdd("RPI Pico__", "Raspberry Pi Pico__");
             correctionAdd("RPI-Pico__", "Raspberry Pi Pico__");
             correctionAdd("rpi-pico__", "Raspberry Pi Pico__");
+            correctionAdd("rpi pico__", "Raspberry Pi Pico__");
             correctionAdd("pie pico__", "Raspberry Pi Pico__");
             correctionAdd("Pi Pico__", "Raspberry Pi Pico__");
             correctionAdd("pi pico__", "Raspberry Pi Pico__");
             correctionAdd("pi Pico__", "Raspberry Pi Pico__");
-            correctionAdd("RP Pico__", "Raspberry Pi Pico__");
             correctionAdd("PI PICO__", "Raspberry Pi Pico__");
             correctionAdd("Pi pico__", "Raspberry Pi Pico__");
-            correctionAdd("rp pico__", "Raspberry Pi Pico__");
             correctionAdd("PICO PI__", "Raspberry Pi Pico__");
             correctionAdd("pico pi__", "Raspberry Pi Pico__");
             correctionAdd("Pico Pi__", "Raspberry Pi Pico__");
+            correctionAdd("Pi-Pico__", "Raspberry Pi Pico__");
+            correctionAdd("rp pico__", "Raspberry Pi Pico__");
+            correctionAdd("RP Pico__", "Raspberry Pi Pico__");
             correctionAdd("RPi2040__", "Raspberry Pi Pico__");
+            correctionAdd("RP2040__", "Raspberry Pi Pico__"); // For the cross-reference (RP2040 is the microcontroller, not the board)
             correctionAdd("peco__", "Raspberry Pi Pico__");
             correctionAdd("pick__", "Raspberry Pi Pico__"); // A true typo of "Pico"
             correctionAdd("PICO__", "Raspberry Pi Pico__");
             correctionAdd("pico__", "Raspberry Pi Pico__");
             correctionAdd("Pico__", "Raspberry Pi Pico__");
-            correctionAdd("RP2040__", "Raspberry Pi Pico__"); // For the cross-reference (RP2040 is the microcontroller, not the board)
 
             // Linux. A YouTuber
             correctionAdd("Distro Tube__", "Derek Taylor__");
@@ -180400,10 +180432,6 @@ namespace OverflowHelper.core
 
             URL_Add("IF__", "https://en.wikipedia.org/wiki/Intermediate_frequency");
 
-            URL_Add("microprocessor__", "https://en.wikipedia.org/wiki/Microprocessor");
-
-            URL_Add("Raspberry Pi Pico__", "https://en.wikipedia.org/wiki/Raspberry_Pi#Pico_series"); // Old: <https://en.wikipedia.org/wiki/Raspberry_Pi#Raspberry_Pi_Pico>. Even older: https://en.wikipedia.org/wiki/Raspberry_Pi#Generations
-
             URL_Add("ColdFusion__", "https://en.wikipedia.org/wiki/Adobe_ColdFusion"); // Old: https://en.wikipedia.org/wiki/ColdFusion
 
             URL_Add("Old Testament__", "https://en.wikipedia.org/wiki/Old_Testament");
@@ -180957,6 +180985,10 @@ namespace OverflowHelper.core
             URL_Add("Elasticsearch__", "https://en.wikipedia.org/wiki/Elasticsearch");
 
             URL_Add("well__", "https://en.wiktionary.org/wiki/well#Adjective");
+
+            URL_Add("microprocessor__", "https://en.wikipedia.org/wiki/Microprocessor");
+
+            URL_Add("Raspberry Pi Pico__", "https://en.wikipedia.org/wiki/Raspberry_Pi#Pico_series"); // Old: <https://en.wikipedia.org/wiki/Raspberry_Pi#Raspberry_Pi_Pico>. Even older: https://en.wikipedia.org/wiki/Raspberry_Pi#Generations
 
         } //addLookupData_alternativeWordSet2()
 
@@ -182119,10 +182151,6 @@ namespace OverflowHelper.core
             correctionAdd("project management___", "Project Management (Stack Exchange site)___");
             correctionAdd("Project Management___", "Project Management (Stack Exchange site)___"); // Sort of identity mapping
 
-            correctionAdd("Raspberry Pi SE___", "Raspberry Pi (Stack Exchange site)___");
-            correctionAdd("RaspberryPi.SE___", "Raspberry Pi (Stack Exchange site)___");
-            correctionAdd("Raspberry Pi___", "Raspberry Pi (Stack Exchange site)___"); // Sort of identity mapping
-
             correctionAdd("crypto.stackexchange___", "Cryptography (Stack Exchange site)___");
             correctionAdd("Cryptography___", "Cryptography (Stack Exchange site)___"); // Sort of identity mapping
             correctionAdd("cryptography___", "Cryptography (Stack Exchange site)___");
@@ -182160,6 +182188,10 @@ namespace OverflowHelper.core
             correctionAdd("Literature___", "Literature (Stack Exchange site)___");
             correctionAdd("Lit___", "Literature (Stack Exchange site)___");
             correctionAdd("lit___", "Literature (Stack Exchange site)___");
+
+            correctionAdd("Raspberry Pi SE___", "Raspberry Pi (Stack Exchange site)___");
+            correctionAdd("RaspberryPi.SE___", "Raspberry Pi (Stack Exchange site)___");
+            correctionAdd("Raspberry Pi___", "Raspberry Pi (Stack Exchange site)___"); // Sort of identity mapping
 
             correctionAdd("Immunoprecipitation___", "immunoprecipitation___");
             correctionAdd("IP___", "immunoprecipitation___");
@@ -184107,9 +184139,9 @@ namespace OverflowHelper.core
 
             URL_Add("Cryptography (Stack Exchange site)___", "https://crypto.stackexchange.com/tour");
 
-            URL_Add("Raspberry Pi (Stack Exchange site)___", "https://raspberrypi.stackexchange.com/tour");
-
             URL_Add("Literature (Stack Exchange site)___", "https://literature.stackexchange.com/tour");
+
+            URL_Add("Raspberry Pi (Stack Exchange site)___", "https://raspberrypi.stackexchange.com/tour");
 
             URL_Add("sort___", "https://en.wiktionary.org/wiki/sort#Verb");
 
@@ -188771,6 +188803,7 @@ namespace OverflowHelper.core
             correctionAdd("postscript______", "PostScript______");
             correctionAdd("ps______", "PostScript______");
             correctionAdd("PS______", "PostScript______");
+            correctionAdd("Ps______", "PostScript______");
 
             // A keyboard configuration command-line tool, an
             // alternative to Via
