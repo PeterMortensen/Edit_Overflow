@@ -6306,6 +6306,8 @@ namespace OverflowHelper.core
             correctionAdd("workikng", "working");
             correctionAdd("workring", "working");
             correctionAdd("waorking", "working");
+            correctionAdd("Workingg", "working");
+            correctionAdd("workingg", "working");
             correctionAdd("work'in", "working");
             correctionAdd("workong", "working");
             correctionAdd("wroking", "working");
@@ -17605,6 +17607,13 @@ namespace OverflowHelper.core
             correctionAdd("transfomations", "transformations");
             correctionAdd("Transfomations", "transformations");
 
+            correctionAdd("api", "API");
+            correctionAdd("Api", "API");
+            correctionAdd("aPI", "API");
+            correctionAdd("APi", "API");
+
+            correctionAdd("apis", "APIs");
+
             correctionAdd("anyhoo", "anyhow");
             correctionAdd("Anyhoo", "anyhow");
             correctionAdd("Anyhow", "anyhow");
@@ -21400,7 +21409,7 @@ namespace OverflowHelper.core
             correctionAdd("Gi", "&nbsp;GB");
             correctionAdd("Gb", "&nbsp;GB");
             correctionAdd("gb", "&nbsp;GB"); // Assuming bytes, not bits...
-            correctionAdd("GB", "&nbsp;GB"); // For convenience
+            correctionAdd("GB", "&nbsp;GB"); // For     convenience
             correctionAdd("gigabyte", "&nbsp;GB"); // The official expanded name
 
             // A unit
@@ -35869,6 +35878,7 @@ namespace OverflowHelper.core
             correctionAdd("nothign", "nothing");
             correctionAdd("nuthing", "nothing");
             correctionAdd("nothind", "nothing");
+            correctionAdd("notting", "nothing");
             correctionAdd("noting", "nothing");
             correctionAdd("nothin", "nothing");
             correctionAdd("nuthin", "nothing");
@@ -49074,6 +49084,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("continiously", "continuously");
             correctionAdd("contunuously", "continuously");
+            correctionAdd("continuosuly", "continuously");
             correctionAdd("continously", "continuously");
             correctionAdd("continuosly", "continuously");
 
@@ -56896,6 +56907,8 @@ namespace OverflowHelper.core
             correctionAdd("escpected", "expected");
             correctionAdd("exepected", "expected");
             correctionAdd("expeteced", "expected");
+            correctionAdd("Excpected", "expected");
+            correctionAdd("excpected", "expected");
             correctionAdd("espected", "expected");
             correctionAdd("ecpected", "expected");
             correctionAdd("extected", "expected");
@@ -66395,6 +66408,7 @@ namespace OverflowHelper.core
             correctionAdd("switxhes", "switches"); // A true typo
             correctionAdd("swotches", "switches");
             correctionAdd("swichtes", "switches"); // A true typo
+            correctionAdd("dwitches", "switches"); // A true typo
             correctionAdd("witches", "switches");
             correctionAdd("switchs", "switches");
             correctionAdd("switces", "switches");
@@ -77976,6 +77990,8 @@ namespace OverflowHelper.core
             correctionAdd("inconvenius", "inconvenience");
 
             correctionAdd("inconviniences", "inconveniences");
+
+            correctionAdd("for convenience sake", "for the sake of convenience");
 
             // Microsoft Access (file format)
             correctionAdd("mdb", "MDB");
@@ -102859,24 +102875,19 @@ namespace OverflowHelper.core
             //correctionAdd("nginx", "nginx");
             correctionAdd("Nginx", "nginx");
             correctionAdd("NGINX", "nginx");
-            correctionAdd("ngix", "nginx");
             correctionAdd("NginX", "nginx");
             correctionAdd("ngnix", "nginx");
             correctionAdd("NGinx", "nginx");
+            correctionAdd("ngix", "nginx");
 
-            correctionAdd("api", "API");
-            correctionAdd("Api", "API");
-            correctionAdd("aPI", "API");
-            correctionAdd("APi", "API");
-
-            correctionAdd("ocurr", "occur");
             correctionAdd("occure", "occur");
-            correctionAdd("ocur", "occur");
             correctionAdd("occour", "occur");
+            correctionAdd("ocurr", "occur");
+            correctionAdd("ocur", "occur");
 
+            correctionAdd("occurres", "occurs");
             correctionAdd("occures", "occurs");
             correctionAdd("occurrs", "occurs");
-            correctionAdd("occurres", "occurs");
             correctionAdd("occours", "occurs");
             correctionAdd("occcurs", "occurs");
 
@@ -105010,6 +105021,7 @@ namespace OverflowHelper.core
 
             correctionAdd("FIDE World Championship 2026", "World Chess Championship 2026");
             correctionAdd("world championship 2026", "World Chess Championship 2026");
+            correctionAdd("Championship 2026", "World Chess Championship 2026");
 
             // Chess. A chess engine
             correctionAdd("Alpha Zero", "AlphaZero");
@@ -113036,6 +113048,12 @@ namespace OverflowHelper.core
 
             URL_Add("convenience", "https://en.wiktionary.org/wiki/convenience#Noun");
 
+            URL_Add("inconvenience", "https://en.wiktionary.org/wiki/inconvenience#Noun");
+
+            URL_Add("inconveniences", "https://en.wiktionary.org/wiki/inconvenience#Noun");
+
+            URL_Add("for the sake of convenience", "https://en.wiktionary.org/wiki/for_the_sake_of#Prepositional_phrase");
+
             URL_Add("cover-up", "https://en.wiktionary.org/wiki/cover-up#Noun");
 
             URL_Add("entrepreneurship", "https://en.wiktionary.org/wiki/entrepreneurship#Noun");
@@ -117497,8 +117515,6 @@ namespace OverflowHelper.core
             URL_Add("Artix Linux", "https://en.wikipedia.org/wiki/Artix_Linux");
 
             URL_Add("Protestant", "https://en.wiktionary.org/wiki/Protestant#Adjective");
-
-            URL_Add("inconvenience", "https://en.wiktionary.org/wiki/inconvenience#Noun");
 
             URL_Add("Alcubierre drive", "https://en.wikipedia.org/wiki/Alcubierre_drive");
 
@@ -123321,8 +123337,6 @@ namespace OverflowHelper.core
             URL_Add("nonanswers", "https://en.wiktionary.org/wiki/nonanswer#Noun");
 
             URL_Add("10FastFingers", "https://www.youtube.com/watch?v=1ArVtCQqQRE");
-
-            URL_Add("inconveniences", "https://en.wiktionary.org/wiki/inconvenience#Noun");
 
             URL_Add("at a later date", "https://www.merriam-webster.com/dictionary/at%20a%20later/future%20date");
 
@@ -137834,6 +137848,8 @@ namespace OverflowHelper.core
             URL_Add("SPI", "https://en.wikipedia.org/wiki/Serial_Peripheral_Interface"); // Old: https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus
 
             URL_Add("API", "https://en.wikipedia.org/wiki/Application_programming_interface");
+
+            URL_Add("APIs", "https://en.wiktionary.org/wiki/API#Noun");
 
             URL_Add("USB HID", "https://en.wikipedia.org/wiki/Human_interface_device");
 
@@ -174622,6 +174638,7 @@ namespace OverflowHelper.core
             correctionAdd("cann__", "can__");
             correctionAdd("cane__", "can__");
             correctionAdd("ccan__", "can__");
+            correctionAdd("cxan__", "can__");
             correctionAdd("cab__", "can__");
             correctionAdd("Can__", "can__");
             correctionAdd("cam__", "can__");
