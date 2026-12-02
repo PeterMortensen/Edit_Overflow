@@ -48334,10 +48334,10 @@ namespace OverflowHelper.core
             correctionAdd("tortoise SVN", "TortoiseSVN");
             correctionAdd("tortoise svn", "TortoiseSVN");
             correctionAdd("Tortoise-SVN", "TortoiseSVN");
-            correctionAdd("TORTOISE SVN", "TortoiseSVN");
             correctionAdd("torotoisesvn", "TortoiseSVN");
             correctionAdd("svn tortoise", "TortoiseSVN");
             correctionAdd("Tortiose SVN", "TortoiseSVN");
+            correctionAdd("TORTOISE SVN", "TortoiseSVN");
             correctionAdd("Tortoisesvn", "TortoiseSVN");
             correctionAdd("tortoiseSVN", "TortoiseSVN");
             correctionAdd("tortoisesvn", "TortoiseSVN");
@@ -64083,9 +64083,17 @@ namespace OverflowHelper.core
 
             correctionAdd("prestine", "pristine");
 
+            correctionAdd("clains", "claims");
+
+            correctionAdd("clamming", "claiming");
+
+            correctionAdd("claied", "claimed");
+
             correctionAdd("selfregulating", "self-regulating");
 
             correctionAdd("self proclaimed", "self-proclaimed");
+
+            correctionAdd("Conjecture", "conjecture");
 
             correctionAdd("certianly", "certainly");
             correctionAdd("certanly", "certainly");
@@ -73958,6 +73966,7 @@ namespace OverflowHelper.core
             correctionAdd("nodepad++", "Notepad++");
             correctionAdd("Nodepad++", "Notepad++");
             correctionAdd("notePad++", "Notepad++");
+            correctionAdd("Notepad+", "Notepad++");
             correctionAdd("NP++", "Notepad++"); // A shortcut so it is still possible to lookup...
             correctionAdd("Np++", "Notepad++");
             correctionAdd("npp", "Notepad++"); // A shortcut so it is still possible to lookup...
@@ -78500,6 +78509,7 @@ namespace OverflowHelper.core
             correctionAdd("controlls", "controls");
             correctionAdd("controles", "controls");
             correctionAdd("Controls", "controls");
+            correctionAdd("conrtols", "controls"); // A true typo
 
             correctionAdd("controllabe", "controllable");
 
@@ -106378,6 +106388,12 @@ namespace OverflowHelper.core
             correctionAdd("joe", "Joe's Own Editor");
             correctionAdd("JOE", "Joe's Own Editor");
 
+            correctionAdd("Programmer's Text Editor", "Programmer's File Editor");
+            correctionAdd("Programmers Text Editor", "Programmer's File Editor");
+            correctionAdd("PFE", "Programmer's File Editor");
+
+            correctionAdd("Cot Editor", "CotEditor");
+
             correctionAdd("Nobjective", "NObjective");
 
             correctionAdd("Objective J", "Objective-J");
@@ -107162,12 +107178,6 @@ namespace OverflowHelper.core
 
             correctionAdd("parquet", "Parquet");
 
-            correctionAdd("clains", "claims");
-
-            correctionAdd("clamming", "claiming");
-
-            correctionAdd("claied", "claimed");
-
             correctionAdd("baffels", "baffles");
 
             correctionAdd("buffled", "baffled");
@@ -107748,8 +107758,6 @@ namespace OverflowHelper.core
             correctionAdd("squigly", "squiggly");
 
             correctionAdd("campute", "compute");
-
-            correctionAdd("Cot Editor", "CotEditor");
 
             correctionAdd("flame bait", "flamebait");
 
@@ -114725,6 +114733,10 @@ namespace OverflowHelper.core
 
             URL_Add("Joe's Own Editor", "https://en.wikipedia.org/wiki/Joe's_Own_Editor");
 
+            URL_Add("Programmer's File Editor", "https://en.wikipedia.org/wiki/Programmer%27s_File_Editor");
+
+            URL_Add("CotEditor", "https://www.findbestopensource.com/tagged/editor?fq=MacOS");
+
             URL_Add("all of you", "https://en.wiktionary.org/wiki/you_all#Pronoun");
 
             URL_Add("introduced", "https://en.wiktionary.org/wiki/introduce#Verb");
@@ -115470,8 +115482,6 @@ namespace OverflowHelper.core
             URL_Add("Law of Demeter", "https://en.wikipedia.org/wiki/Law_of_Demeter");
 
             URL_Add("Microsoft UI Automation", "https://en.wikipedia.org/wiki/Microsoft_UI_Automation");
-
-            URL_Add("disclaimer", "https://en.wiktionary.org/wiki/disclaimer#Noun");
 
             URL_Add("jqUnit", "https://docs.fluidproject.org/infusion/development/jqunit");
 
@@ -118867,7 +118877,17 @@ namespace OverflowHelper.core
 
             URL_Add("seafarer", "https://en.wiktionary.org/wiki/seafarer#Noun");
 
+            URL_Add("claims", "https://en.wiktionary.org/wiki/claim#Verb");
+
+            URL_Add("claiming", "https://en.wiktionary.org/wiki/claim#Verb");
+
+            URL_Add("claimed", "https://en.wiktionary.org/wiki/claim#Verb");
+
+            URL_Add("disclaimer", "https://en.wiktionary.org/wiki/disclaimer#Noun");
+
             URL_Add("self-proclaimed", "https://en.wiktionary.org/wiki/self-proclaimed#Adjective");
+
+            URL_Add("conjecture", "https://en.wiktionary.org/wiki/conjecture#Noun");
 
             URL_Add("Sitecore", "https://en.wikipedia.org/wiki/Sitecore");
 
@@ -124566,12 +124586,6 @@ namespace OverflowHelper.core
             URL_Add("naughty", "https://en.wiktionary.org/wiki/naughty#Adjective");
 
             URL_Add("typoed", "https://en.wiktionary.org/wiki/typo#Verb");
-
-            URL_Add("claims", "https://en.wiktionary.org/wiki/claim#Verb");
-
-            URL_Add("claiming", "https://en.wiktionary.org/wiki/claim#Verb");
-
-            URL_Add("claimed", "https://en.wiktionary.org/wiki/claim#Verb");
 
             URL_Add("backslashes", "https://en.wiktionary.org/wiki/backslash#Noun");
 
@@ -134446,8 +134460,6 @@ namespace OverflowHelper.core
             URL_Add("PrestaShop", "https://en.wikipedia.org/wiki/PrestaShop");
 
             URL_Add("NonStop SQL", "https://en.wikipedia.org/wiki/NonStop_SQL");
-
-            URL_Add("CotEditor", "https://www.findbestopensource.com/tagged/editor?fq=MacOS");
 
             URL_Add("oneAPI Threading Building Blocks", "https://en.wikipedia.org/wiki/Threading_Building_Blocks");
 
@@ -157294,8 +157306,8 @@ namespace OverflowHelper.core
             correctionAdd("Break/Pause_", "Pause key_");
             correctionAdd("PAUSE/BREAK_", "Pause key_");
             correctionAdd("break key_", "Pause key_");
-            correctionAdd("PAUISE_", "Pause key_");
             correctionAdd("pauise_", "Pause key_");
+            correctionAdd("PAUISE_", "Pause key_");
             correctionAdd("pause_", "Pause key_");
             correctionAdd("BREAK_", "Pause key_");
             correctionAdd("Break_", "Pause key_");
@@ -160848,8 +160860,8 @@ namespace OverflowHelper.core
             correctionAdd("raise1_", "Dygma Raise (60%)_");
             correctionAdd("raise2_", "Dygma Raise (60%)_"); // Not 100% correct
             correctionAdd("raise_", "Dygma Raise (60%)_");
-            correctionAdd("RAISE_", "Dygma Raise (60%)_");
             correctionAdd("Raise_", "Dygma Raise (60%)_");
+            correctionAdd("RAISE_", "Dygma Raise (60%)_");
 
             // A 68-key (65%. Not true TKL) severely crippled
             // low-profile Alice layout (a la Microsoft Natural
@@ -163986,6 +163998,8 @@ namespace OverflowHelper.core
             correctionAdd("PowerShell ise_", "PowerShell ISE_");
             correctionAdd("Powershell ISE_", "PowerShell ISE_");
             correctionAdd("powershell ISE_", "PowerShell ISE_");
+            correctionAdd("Windows ISE_", "PowerShell ISE_");
+            correctionAdd("windows ise_", "PowerShell ISE_");
             correctionAdd("ise_", "PowerShell ISE_");
             correctionAdd("ISE_", "PowerShell ISE_");
 
@@ -188790,6 +188804,10 @@ namespace OverflowHelper.core
             correctionAdd("Idaho______", "Idaho, United States______");
             correctionAdd("ID______", "Idaho, United States______");
 
+            // A United States state
+            correctionAdd("Georgia______", "Georgia, United States______");
+            correctionAdd("GA______", "Georgia, United States______");
+
             correctionAdd("South______", "south______");
             correctionAdd("s______", "south______");
             correctionAdd("S______", "south______");
@@ -188981,6 +188999,8 @@ namespace OverflowHelper.core
             URL_Add("Internet Explorer 11______", "https://en.wikipedia.org/wiki/Internet_Explorer_11#Internet_Explorer_11");
 
             URL_Add("Idaho, United States______", "https://en.wikipedia.org/wiki/Idaho");
+
+            URL_Add("Georgia, United States______", "https://en.wikipedia.org/wiki/Georgia_(U.S._state)");
 
             URL_Add("key bindings______", "https://en.wiktionary.org/wiki/key_binding#Noun");
 
