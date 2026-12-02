@@ -2177,6 +2177,3375 @@ namespace OverflowHelper.core
             correctionAdd("disinfo", "disinformation");
             correctionAdd("Disinfo", "disinformation");
 
+            correctionAdd("tech writing", "technical writing");
+
+            correctionAdd("technologiy", "technology");
+            correctionAdd("techonology", "technology");
+            correctionAdd("tecnologie", "technology");
+            correctionAdd("Technology", "technology");
+            correctionAdd("technlogie", "technology");
+            correctionAdd("technoogiy", "technology");
+            correctionAdd("techonogiy", "technology");
+            correctionAdd("tecnhology", "technology");
+            correctionAdd("technlogy", "technology");
+            correctionAdd("tecnology", "technology");
+            correctionAdd("Tecnology", "technology");
+            correctionAdd("techology", "technology");
+            correctionAdd("tech", "technology");
+            correctionAdd("Tach", "technology");
+            correctionAdd("tach", "technology");
+            correctionAdd("Tech", "technology");
+
+            correctionAdd("techologies", "technologies");
+            correctionAdd("tecnologies", "technologies");
+
+            correctionAdd("Technological", "technological");
+
+            correctionAdd("technichal", "technical");
+            correctionAdd("techincal", "technical");
+            correctionAdd("technial", "technical");
+            correctionAdd("tecnical", "technical");
+            correctionAdd("techical", "technical");
+
+            correctionAdd("non-technical", "nontechnical");
+            correctionAdd("non technical", "nontechnical");
+            correctionAdd("non tech", "nontechnical");
+
+            correctionAdd("tecnhically", "technically");
+            correctionAdd("TEKNICHALLY", "technically");
+            correctionAdd("tecnichally", "technically");
+            correctionAdd("teknichally", "technically");
+            correctionAdd("technicaly", "technically");
+            correctionAdd("tecnically", "technically");
+            correctionAdd("teknically", "technically");
+            correctionAdd("techically", "technically");
+
+            correctionAdd("technical depts", "technical debt");
+            correctionAdd("Technical Debt", "technical debt");
+            correctionAdd("technical dept", "technical debt");
+            correctionAdd("tech debt", "technical debt");
+            correctionAdd("Tech Debt", "technical debt");
+
+            correctionAdd("Technological Singularity", "technological singularity");
+            correctionAdd("technical singularity", "technological singularity");
+
+            // A computer and technology trade show (consumer electronics show)
+            //
+            // In May, in Taipei, Taiwan
+            correctionAdd("COMPUTEX", "Computex");
+
+            // A consumer electronics trade show
+            //
+            // In January, in Las Vegas
+            correctionAdd("Consumer Electronics Show", "CES");
+
+            correctionAdd("Electronics", "electronics");
+            correctionAdd("elec", "electronics");
+
+            correctionAdd("electonic", "electronic");
+            correctionAdd("Electonic", "electronic");
+
+            correctionAdd("counterfeit", "counterfeit components");
+
+            // E.g., electronics
+            correctionAdd("receptible", "receptacle");
+
+            // A YouTuber. Electronics (and sometimes debunking)
+            correctionAdd("EEVblog", "David L. Jones");
+
+            // Electronics. Analogue.
+            correctionAdd("Bob Peace", "Bob Pease");
+
+            // A YouTuber. Low-level electronics, often PC-related
+            correctionAdd("Ben eater", "Ben Eater");
+
+            correctionAdd("adafruit", "Adafruit");
+            correctionAdd("ADAFRUIT", "Adafruit");
+
+            correctionAdd("AWG", "arbitrary waveform generator");
+
+            // Electronics
+            correctionAdd("semi-conductor", "semiconductor");
+            correctionAdd("semi conductor", "semiconductor");
+
+            // Electronics
+            correctionAdd("diodle", "diode");
+            correctionAdd("diaper", "diode"); // A documented case of an autocorrect "masterpiece"...
+            correctionAdd("Diode", "diode");
+            correctionAdd("diod", "diode");
+
+            // Electronics
+            correctionAdd("dioades", "diodes");
+            correctionAdd("Diodes", "diodes");
+            correctionAdd("diods", "diodes");
+            correctionAdd("DIODS", "diodes");
+            correctionAdd("Diods", "diodes");
+
+            // Electronics
+            correctionAdd("pn junction", "p-n junction");
+
+            // Electronics
+            correctionAdd("zener diode", "Zener diode");
+            correctionAdd("Z-diode", "Zener diode"); // Expansion
+            correctionAdd("z-diode", "Zener diode"); // Expansion
+            correctionAdd("zender", "Zener diode"); // Probably a typo
+            correctionAdd("zener", "Zener diode");
+            correctionAdd("Zener", "Zener diode"); // Expansion
+
+            // Electronics
+            correctionAdd("chua diode", "Chua's diode");
+
+            correctionAdd("SOD", "Small Outline Diode");
+
+            correctionAdd("SOD 123", "SOD-123");
+
+            // A diode. Electronics
+            correctionAdd("1n4001", "1N4001");
+
+            // A diode. Electronics
+            correctionAdd("1n4148", "1N4148");
+            correctionAdd("4148", "1N4148");
+
+            // Electronics
+            correctionAdd("resister", "resistor");
+            correctionAdd("Resistor", "resistor");
+            correctionAdd("resitor", "resistor");
+
+            correctionAdd("resisters", "resistors");
+
+            correctionAdd("negative-temperature-coefficient thermistor", "NTC thermistor");
+            correctionAdd("negative temperature coefficient", "NTC thermistor");
+            correctionAdd("negative-temperature-coefficient", "NTC thermistor");
+            correctionAdd("thermistor", "NTC thermistor");
+            correctionAdd("NTC", "NTC thermistor");
+
+            // Electronics
+            correctionAdd("Ohmn's law", "Ohm's law");
+            correctionAdd("ohm's laws", "Ohm's law");
+            correctionAdd("Ohm’s Law", "Ohm's law");
+            correctionAdd("Ohm's Law", "Ohm's law");
+            correctionAdd("Ohm’s law", "Ohm's law");
+            correctionAdd("ohm's law", "Ohm's law");
+            correctionAdd("ohms laws", "Ohm's law");
+            correctionAdd("ohm’s law", "Ohm's law");
+            correctionAdd("Ohms law", "Ohm's law");
+            correctionAdd("ohms law", "Ohm's law");
+            correctionAdd("Ohm law", "Ohm's law");
+            correctionAdd("ohm law", "Ohm's law");
+
+            correctionAdd("Ohmic", "ohmic");
+
+            // Electronics
+            correctionAdd("zero-ohm resistors", "zero-ohm resistor"); // Not 100% correct - plural.
+            correctionAdd("zero-ohm link", "zero-ohm resistor");
+            correctionAdd("null resistor", "zero-ohm resistor");
+
+            correctionAdd("impendance", "impedance");
+            correctionAdd("impedanse", "impedance");
+
+            correctionAdd("Potientiometers", "potentiometer");
+            correctionAdd("potientiometers", "potentiometer");
+            correctionAdd("potentiometers", "potentiometer"); // Not 100% correct - plural.
+            correctionAdd("Potientiometer", "potentiometer");
+            correctionAdd("potientiometer", "potentiometer");
+            correctionAdd("potenciometer", "potentiometer");
+            correctionAdd("pot", "potentiometer");
+
+            // Electronics
+            correctionAdd("pull up resistor", "pull-up resistor");
+            correctionAdd("pullup resistor", "pull-up resistor");
+            correctionAdd("pull resistor", "pull-up resistor");
+            correctionAdd("drag resistor", "pull-up resistor");
+            correctionAdd("pull-resistor", "pull-up resistor");
+            correctionAdd("pull up", "pull-up resistor");
+            correctionAdd("pull-up", "pull-up resistor");
+            correctionAdd("Pull-up", "pull-up resistor");
+            correctionAdd("pullup", "pull-up resistor");
+            correctionAdd("PU", "pull-up resistor");
+
+            // Electronics
+            correctionAdd("pullup resistors", "pull-up resistors");
+            correctionAdd("drag resistors", "pull-up resistors");
+            correctionAdd("puii resistors", "pull-up resistors");
+            correctionAdd("pull resistors", "pull-up resistors");
+            correctionAdd("pull-ups", "pull-up resistors");
+            correctionAdd("pullups", "pull-up resistors");
+            correctionAdd("PUs", "pull-up resistors");
+
+            // Electronics
+            correctionAdd("Pull-down resistors", "pull-down resistor");
+            correctionAdd("pull down resistor", "pull-down resistor");
+            correctionAdd("Pulldown resistors", "pull-down resistor");
+            correctionAdd("pulldown resistors", "pull-down resistor");
+            correctionAdd("pulldown", "pull-down resistor");
+            correctionAdd("PD", "pull-down resistor");
+
+            // Electronics
+            correctionAdd("equivalent series resistance", "ESR");
+            correctionAdd("Esr", "ESR");
+            correctionAdd("esr", "ESR");
+
+            // Electronics
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/resistance#Noun>
+            //
+            correctionAdd("Restistance", "resistance");
+            correctionAdd("restistance", "resistance");
+            correctionAdd("resistence", "resistance");
+            correctionAdd("R", "resistance");
+
+            correctionAdd("Dielectric", "dielectric");
+
+            correctionAdd("Reactance", "reactance");
+
+            // Electronics
+            correctionAdd("capacitior", "capacitor");
+            correctionAdd("capasitor", "capacitor");
+            correctionAdd("Capacitor", "capacitor");
+            correctionAdd("capactior", "capacitor");
+            correctionAdd("capatitor", "capacitor");
+            correctionAdd("Capcitor", "capacitor");
+            correctionAdd("capcitor", "capacitor");
+            correctionAdd("Cap", "capacitor");
+            correctionAdd("cap", "capacitor");
+
+            correctionAdd("capactiors", "capacitors");
+            correctionAdd("Capacitors", "capacitors");
+            correctionAdd("Capcitors", "capacitors"); // Not 100% correct - case.
+            correctionAdd("capcitors", "capacitors");
+            correctionAdd("caps", "capacitors");
+            correctionAdd("Caps", "capacitors");
+
+            // Electronics
+            correctionAdd("Capacitance", "capacitance");
+
+            // Electronics
+            correctionAdd("capacitative", "capacitive");
+            correctionAdd("cappacitive", "capacitive");
+
+            // Electronics
+            correctionAdd("electrolytics", "electrolytic capacitor");
+
+            // Electronics
+            correctionAdd("Tantalum capacitor", "tantalum capacitor");
+            correctionAdd("Tantelum", "tantalum capacitor");
+            correctionAdd("tantelum", "tantalum capacitor");
+            correctionAdd("tantalum", "tantalum capacitor");
+            correctionAdd("Tant", "tantalum capacitor");
+
+            correctionAdd("ceramical", "ceramic");
+            correctionAdd("Ceramic", "ceramic");
+
+            correctionAdd("Electrolytic", "electrolytic");
+
+            correctionAdd("NP0", "NP0 capacitor");
+            correctionAdd("NPO", "NP0 capacitor");
+
+            // Capacitors (electronics)
+            correctionAdd("Niticon", "Nichicon");
+
+            // Electronics
+            // For example, ceramic oscillators
+            //
+            correctionAdd("murata", "Murata");
+
+            correctionAdd("Coulomb-potential", "Coulomb potential");
+
+            correctionAdd("Dip switch", "DIP switch");
+            correctionAdd("dip switch", "DIP switch");
+            correctionAdd("DIP", "DIP switch");
+
+            correctionAdd("Inductor", "inductor");
+
+            correctionAdd("Inductance", "inductance");
+
+            correctionAdd("Ferrite", "ferrite");
+            correctionAdd("ferite", "ferrite");
+
+            // The electronical/electronic thing
+            correctionAdd("trasformer", "transformer");
+
+            // The electronical/electronic thing
+            correctionAdd("Autotransformer", "autotransformer");
+            correctionAdd("variac", "autotransformer");
+
+            // Transformers
+            correctionAdd("centre tapped", "centre-tapped");
+
+            // Electronics. Relays and motors
+            //
+            // Note: "relay" is in an alternative word set
+            //
+            correctionAdd("back emf", "back-EMF");
+            correctionAdd("back-emf", "back-EMF");
+            correctionAdd("back EMF", "back-EMF");
+
+            correctionAdd("Solenoid", "solenoid");
+
+            correctionAdd("EMF", "emf");
+
+            correctionAdd("solid state switch", "solid-state relay");
+            correctionAdd("solid state relay", "solid-state relay");
+
+            correctionAdd("coild", "coil");
+
+            correctionAdd("fly-back diode", "flyback diode");
+
+            correctionAdd("p–n diodes", "p–n diode");
+            correctionAdd("p-n diode", "p–n diode");
+            correctionAdd("PN diode", "p–n diode");
+
+            // Electronics
+            correctionAdd("Schottky diode", "Schottky");
+            correctionAdd("Schottkey", "Schottky");
+            correctionAdd("schottky", "Schottky");
+            correctionAdd("SCHOTTKY", "Schottky");
+            correctionAdd("schotsky", "Schottky");
+            correctionAdd("Schotsky", "Schottky");
+            correctionAdd("Schotski", "Schottky");
+            correctionAdd("shottky", "Schottky");
+            correctionAdd("Schosky", "Schottky");
+            correctionAdd("Schotky", "Schottky");
+            correctionAdd("schotky", "Schottky");
+            correctionAdd("shotky", "Schottky");
+
+            correctionAdd("Shockley formula", "Shockley diode equation");
+
+            // Electronics
+            correctionAdd("wheatstone bridge", "Wheatstone bridge");
+            correctionAdd("whetstone", "Wheatstone bridge");
+
+            correctionAdd("full wave bridge rectifier", "full-wave rectifier");
+            correctionAdd("Full bridge rectifier", "full-wave rectifier");
+            correctionAdd("full wave rectifier", "full-wave rectifier");
+            correctionAdd("full wave", "full-wave rectifier");
+
+            // Duplicate of "full-wave rectifier"?
+            correctionAdd("rectifier bridge", "bridge rectifier");
+            correctionAdd("diode bridge", "bridge rectifier");
+            correctionAdd("rectifier", "bridge rectifier");
+            correctionAdd("Bridge rectifier", "bridge rectifier");
+
+            correctionAdd("half wave", "half-wave rectifier");
+            correctionAdd("half-wave", "half-wave rectifier");
+
+            // Electronics
+            correctionAdd("VSWR", "voltage standing wave ratio");
+
+            correctionAdd("Wave equation", "wave equation");
+
+            correctionAdd("wavepacket", "wave packet");
+
+            // Electronics
+            correctionAdd("Anode", "anode");
+
+            correctionAdd("chathode", "cathode");
+            correctionAdd("kathode", "cathode");
+            correctionAdd("cahode", "cathode");
+
+            correctionAdd("cuircuit", "circuit");
+            correctionAdd("Circuit", "circuit");
+            correctionAdd("circult", "circuit");
+            correctionAdd("curcuit", "circuit");
+            correctionAdd("cicuit", "circuit");
+            correctionAdd("ciruit", "circuit");
+            correctionAdd("Circut", "circuit");
+            correctionAdd("circut", "circuit");
+
+            correctionAdd("curcirtry", "circuitry");
+            correctionAdd("curcuitry", "circuitry");
+            correctionAdd("circurtry", "circuitry");
+            correctionAdd("circitry", "circuitry");
+            correctionAdd("circutry", "circuitry");
+
+            // Electronics
+            correctionAdd("circuitdiagram", "circuit diagram");
+            correctionAdd("schemactics", "circuit diagram");
+            correctionAdd("schematics", "circuit diagram");
+            correctionAdd("schematic", "circuit diagram");
+            correctionAdd("schamatic", "circuit diagram");
+            correctionAdd("Shematics", "circuit diagram");
+            correctionAdd("shematics", "circuit diagram");
+            correctionAdd("schamtic", "circuit diagram");
+            correctionAdd("schemtic", "circuit diagram");
+
+            // Electronics
+            correctionAdd("fritzing", "Fritzing");
+
+            // Electronics
+            correctionAdd("board", "PCB");
+            correctionAdd("PCbs", "PCB"); // Not 100% correct - plural.
+            correctionAdd("pcb", "PCB");
+            correctionAdd("pbc", "PCB");
+            correctionAdd("PCb", "PCB");
+            correctionAdd("PCP", "PCB");
+            correctionAdd("pci", "PCB"); // An autocorrect "masterpiece"?
+            correctionAdd("PCV", "PCB");
+            correctionAdd("PBC", "PCB");
+            correctionAdd("PCF", "PCB"); // Likely a true typo
+
+            correctionAdd("breakoutboard", "breakout board");
+
+            correctionAdd("daughter board", "daughterboard");
+            correctionAdd("Daughter Board", "daughterboard");
+            correctionAdd("daughter PCB", "daughterboard");
+            correctionAdd("daughtercard", "daughterboard");
+            correctionAdd("child-board", "daughterboard");
+
+            // PCB. Electronics
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Via_(electronics)>
+            //
+            correctionAdd("tenting", "via tenting");
+
+            // PCB
+            correctionAdd("Stencil", "stencil");
+
+            // PCB
+            correctionAdd("autirouters", "autorouters");
+
+            // A PCB service
+            correctionAdd("jlcpcb.com", "JLCPCB");
+            correctionAdd("jlcpcb", "JLCPCB");
+            correctionAdd("Jlcpcb", "JLCPCB");
+            correctionAdd("JLPCB", "JLCPCB");
+            correctionAdd("Jlpcb", "JLCPCB");
+            correctionAdd("JLC", "JLCPCB");
+
+            // A PCB service
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.hackster.io/infoelectorials/my-full-review-and-experience-with-pcbway-6fa353>
+            //   <https://www.pcbway.com/why.html>
+            //   <https://www.electronics-lab.com/making-first-printed-circuit-board-getting-started-pcbway-part-1/>
+            //   <https://embeddedcomputing.com/technology/analog-and-power/pcbs-components/pcbway-more-than-pcb-manufacturing>
+            //     Sponsored...
+            //
+            correctionAdd("pcbways", "PCBWay");
+            correctionAdd("pcbway", "PCBWay");
+
+            correctionAdd("soldier", "solder"); // PCB
+            correctionAdd("soldee", "solder");
+            correctionAdd("sauter", "solder");
+            correctionAdd("sauder", "solder");
+
+            // Alternative URLs
+            //
+            //   <https://www.youtube.com/watch?v=J5Sb21qbpEQ&list=PL2862BF3631A5C1AA&index=2>
+            //     A tutorial. By EEVBlog.
+            //
+            //   <https://www.youtube.com/watch?v=RA2OHv3bEF8>
+            //     A tutorial. Shorter, but without much explanation.
+            //
+            //   <https://docs.keeb.supply/basics/soldering/solder-advice/>
+            //     Soldering advice. Oriented towards mechanical keyboards.
+            //     But it is all text...
+            //
+            correctionAdd("soldiering", "soldering");
+            correctionAdd("Soldering", "soldering");
+            correctionAdd("saudering", "soldering");
+            correctionAdd("sildering", "soldering");
+            correctionAdd("sautering", "soldering");
+
+            correctionAdd("soldiered", "soldered");
+            correctionAdd("sautered", "soldered");
+            correctionAdd("saudered", "soldered");
+            correctionAdd("soldert", "soldered");
+
+            correctionAdd("per-soldered", "pre-soldered");
+            correctionAdd("per-saudered", "pre-soldered");
+            correctionAdd("per-sautered", "pre-soldered");
+
+            correctionAdd("Resoldering", "resoldering");
+            correctionAdd("resaudering", "resoldering");
+            correctionAdd("resautering", "resoldering");
+
+            correctionAdd("Resolder", "resolder");
+            correctionAdd("resauder", "resolder");
+            correctionAdd("resauter", "resolder");
+
+            correctionAdd("desolderate", "desolder");
+            correctionAdd("disolder", "desolder");
+            correctionAdd("dosolder", "desolder");
+            correctionAdd("desauder", "desolder");
+            correctionAdd("desauter", "desolder");
+
+            correctionAdd("Desoldering", "desoldering");
+            correctionAdd("desoldeting", "desoldering");
+            correctionAdd("desaudering", "desoldering");
+            correctionAdd("desautering", "desoldering");
+
+            correctionAdd("shoulder joints", "solder joints"); // An autocorrect "masterpiece"?
+            correctionAdd("shoulder joint", "solder joints"); // An autocorrect "masterpiece"?
+            correctionAdd("sauder joints", "solder joints");
+            correctionAdd("sauter joints", "solder joints");
+            correctionAdd("solders", "solder joints");
+
+            correctionAdd("colder solder joints", "cold solder joints");
+            correctionAdd("Cold solder joints", "cold solder joints");
+            correctionAdd("cold sauder joints", "cold solder joints");
+            correctionAdd("cold sauter joints", "cold solder joints");
+            correctionAdd("cold solder joint", "cold solder joints");
+            correctionAdd("cold solderjoints", "cold solder joints");
+            correctionAdd("bad solder joints", "cold solder joints");
+            correctionAdd("bad solder joint", "cold solder joints");
+            correctionAdd("cold soldering", "cold solder joints");
+
+            correctionAdd("Solder paste", "solder paste");
+            correctionAdd("sauder paste", "solder paste");
+            correctionAdd("sauter paste", "solder paste");
+
+            // A soldering iron brand
+            correctionAdd("weller", "Weller");
+
+            // Electronics
+            correctionAdd("Restriction of Hazardous Substances Directive", "RoHS");
+
+            correctionAdd("tweeters", "tweezers");
+            correctionAdd("tweesers", "tweezers");
+            correctionAdd("tweeser", "tweezers"); // Not 100% correct - singular.
+            correctionAdd("twisers", "tweezers");
+            correctionAdd("twiser", "tweezers"); // Not 100% correct - singular.
+
+            // Electronics
+            correctionAdd("through-hole construction", "through-hole technology");
+            correctionAdd("through hole", "through-hole technology");
+            correctionAdd("THT", "through-hole technology");
+            correctionAdd("tht", "through-hole technology");
+
+            // Electronics
+            correctionAdd("smd", "SMD");
+
+            // Electronics
+            correctionAdd("Pick'n'place machine", "pick-and-place machine");
+
+            // PCB
+            correctionAdd("gerber", "Gerber");
+            correctionAdd("Garber", "Gerber");
+
+            // CAD/EDA: Schematics and PCB.
+            // Is open source.
+            correctionAdd("KiiCad", "KiCad");
+            correctionAdd("kicad", "KiCad");
+            correctionAdd("Kicad", "KiCad");
+            correctionAdd("KICAD", "KiCad");
+            correctionAdd("KiCAD", "KiCad");
+
+            // PCB software
+            // CAD/EDA: Schematics and PCB
+            // Is proprietary.
+            correctionAdd("Proteus", "Proteus Design Suite");
+            correctionAdd("proteus", "Proteus Design Suite");
+
+            // CAD/EDA: Schematics and PCB
+            // Is proprietary.
+            correctionAdd("Altium designer", "Altium Designer");
+
+            // Electronics, especially embedded systems
+            correctionAdd("Brick", "brick");
+
+            correctionAdd("Bricks", "bricks");
+
+            correctionAdd("Bricked", "bricked");
+
+            correctionAdd("Bricking", "bricking");
+            correctionAdd("Brikcing", "bricking");
+            correctionAdd("brikcing", "bricking");
+
+            // Should probably be moved to a Keychron-specific place...
+            correctionAdd("Don't brick", "Don't brick your keyboard's Bluetooth/'2.4 GHz' module");
+
+            // For example, mechanical keyboards
+            // E.g., burnt charge controller (was repaired)
+            //
+            correctionAdd("burnt component", "burnt components");
+
+            correctionAdd("fired", "fried");
+
+            correctionAdd("Magic smoke", "magic smoke");
+
+            correctionAdd("b0rked", "borked");
+            correctionAdd("borkt", "borked");
+
+            correctionAdd("computer assisted", "computer-assisted");
+
+            correctionAdd("computer aided", "computer-aided");
+
+            correctionAdd("cad", "computer-aided design");
+            correctionAdd("CAD", "computer-aided design");
+
+            correctionAdd("3d printing", "3D printing");
+            correctionAdd("3d printed", "3D printing");
+            correctionAdd("3d Printed", "3D printing");
+            correctionAdd("3d print", "3D printing");
+            correctionAdd("3D print", "3D printing");
+            correctionAdd("3d p", "3D printing");
+            correctionAdd("3dp", "3D printing");
+
+            correctionAdd("3D Printed", "3D printed");
+
+            correctionAdd("3d sprinter", "3D printer"); // !!!!!
+            correctionAdd("3d printer", "3D printer");
+
+            // 3D printing
+            correctionAdd("fillament", "filament");
+            correctionAdd("filliment", "filament");
+            correctionAdd("Fillament", "filament");
+            correctionAdd("filamdnt", "filament");
+            correctionAdd("filamnet", "filament"); // A true typo
+
+            // 3D printing
+            correctionAdd("fused deposition modeling", "fused filament fabrication");
+            correctionAdd("Fused Deposition Modeling", "fused filament fabrication");
+            correctionAdd("fdm", "fused filament fabrication");
+            correctionAdd("FFF", "fused filament fabrication");
+            correctionAdd("FDM", "fused filament fabrication");
+
+            // 3D printing
+            correctionAdd("Multi Jet Fusion", "multi jet fusion");
+            correctionAdd("MJF", "multi jet fusion");
+
+            // 3D printing
+            correctionAdd("thingiverse", "Thingiverse");
+
+            // 3D printing
+            correctionAdd("simplify 3d", "Simplify3D");
+
+            correctionAdd("micro switch", "miniature snap-action switch");
+            correctionAdd("Micro Switch", "miniature snap-action switch");
+            correctionAdd("microswitch", "miniature snap-action switch");
+
+            // Electronics
+            correctionAdd("reed switches", "reed switch");
+            correctionAdd("Reed switch", "reed switch");
+
+            correctionAdd("switch cleaner", "contact cleaner");
+
+            correctionAdd("concact", "contact");
+            correctionAdd("Connact", "contact");
+            correctionAdd("connact", "contact");
+            correctionAdd("comtact", "contact"); // A true typo
+
+            correctionAdd("Concacted", "contacted");
+            correctionAdd("concacted", "contacted");
+
+            correctionAdd("contactys", "contacts");
+
+            correctionAdd("contact-less", "contactless");
+
+            correctionAdd("Perf Board", "perfboard");
+            correctionAdd("perf board", "perfboard");
+            correctionAdd("Purfboard", "perfboard");
+            correctionAdd("purfboard", "perfboard");
+
+            // Electronics
+            correctionAdd("bread board", "breadboard");
+            correctionAdd("Breadboard", "breadboard");
+            correctionAdd("breadbord", "breadboard");
+            correctionAdd("Breadbord", "breadboard");
+
+            correctionAdd("ac", "AC");
+
+            // Electronics
+            correctionAdd("dc", "DC");
+            correctionAdd("Dc", "DC");
+
+            correctionAdd("root-mean sequare", "root mean square");
+            correctionAdd("rms", "root mean square");
+            correctionAdd("RMS", "root mean square");
+
+            correctionAdd("MAE", "mean absolute error");
+
+            correctionAdd("root mean square deviation", "root mean square error");
+            correctionAdd("RMSD", "root mean square error");
+            correctionAdd("RMSE", "root mean square error");
+
+            correctionAdd("peak to peak", "peak-to-peak");
+            correctionAdd("pk-pk", "peak-to-peak");
+            correctionAdd("p-p", "peak-to-peak");
+
+            correctionAdd("variasion", "variation");
+            correctionAdd("variaton", "variation");
+            correctionAdd("varition", "variation");
+
+            correctionAdd("veriations", "variations");
+
+            correctionAdd("variabiilty", "variability");
+
+            correctionAdd("Variance", "variance");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/ground#Noun>
+            //
+            correctionAdd("the deck", "GND");
+            correctionAdd("Ground", "GND");
+            correctionAdd("ground", "GND");
+            correctionAdd("GRND", "GND");
+            correctionAdd("Gnd", "GND");
+            correctionAdd("gnd", "GND");
+
+            correctionAdd("cavle", "cable");
+            correctionAdd("cabel", "cable");
+            correctionAdd("Cabel", "cable");
+            correctionAdd("Cable", "cable");
+            correctionAdd("cabe", "cable");
+
+            correctionAdd("cambles", "cables");
+
+            correctionAdd("strain relieve", "cable strain relief");
+            correctionAdd("strain relief", "cable strain relief");
+
+            correctionAdd("iluminated", "illuminated");
+
+            // A unit for illuminance (light)
+            correctionAdd("Lux", "lux");
+            correctionAdd("lx", "lux"); // The symbol
+
+            correctionAdd("PV", "photovoltaics"); // Conflict with PulseView
+
+            // Electronics
+            correctionAdd("photoresistor", "light-dependent resistor");
+            correctionAdd("LDR", "light-dependent resistor");
+
+            correctionAdd("photo diode", "photodiode");
+            correctionAdd("Photodiode", "photodiode");
+            correctionAdd("PhotoDiode", "photodiode");
+
+            correctionAdd("photo transistor", "phototransistor");
+            correctionAdd("Photo Transistor", "phototransistor");
+
+            correctionAdd("optical isolator", "optocoupler");
+            correctionAdd("opto-isolator", "optocoupler");
+            correctionAdd("opto coupler", "optocoupler");
+            correctionAdd("photocoupler", "optocoupler");
+            correctionAdd("Optocoupler", "optocoupler");
+
+            correctionAdd("Optics", "optics");
+
+            correctionAdd("Fiber", "fiber");
+
+            correctionAdd("fiber optic cable", "fiber-optic cable");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Antenna_(radio)>
+            //
+            correctionAdd("antennae", "antenna");
+
+            correctionAdd("Yagi–Uda antenna", "Yagi antenna");
+            correctionAdd("Yagy antenna", "Yagi antenna");
+            correctionAdd("yagi antenna", "Yagi antenna");
+            correctionAdd("yagi", "Yagi antenna");
+            correctionAdd("yogi", "Yagi antenna");
+
+            correctionAdd("quarter wave length", "quarter-wave monopole antenna");
+            correctionAdd("quarter wavelength", "quarter-wave monopole antenna");
+
+            // The noun. Electronics
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Short_circuit#Examples>
+            //
+            correctionAdd("short cirquit", "short circuit");
+            correctionAdd("Short-cirquit", "short circuit");
+            correctionAdd("short-cirquit", "short circuit");
+            correctionAdd("Short Circuit", "short circuit");
+            correctionAdd("short city", "short circuit");
+
+            // The verb
+            correctionAdd("short-circuits", "short circuits");
+            correctionAdd("SHORT-CIRCUITS", "short circuits");
+
+            correctionAdd("short-circuiting", "short circuiting");
+            correctionAdd("short curcuiting", "short circuiting");
+            correctionAdd("shortcircuiting", "short circuiting");
+            correctionAdd("Shortcircuiting", "short circuiting");
+
+            correctionAdd("short-circuited", "short circuited");
+            correctionAdd("shortcircuited", "short circuited");
+
+            // Electronics
+            correctionAdd("Transistor", "transistor");
+            correctionAdd("transitor", "transistor");
+
+            // Electronics
+            correctionAdd("TO220", "TO-220");
+
+            // Electronics
+            correctionAdd("BJT", "bipolar junction transistor");
+            correctionAdd("bip", "bipolar junction transistor");
+            correctionAdd("bjt", "bipolar junction transistor");
+
+            correctionAdd("npn", "NPN");
+
+            correctionAdd("Collector", "collector");
+
+            // BJT
+            correctionAdd("hfe", "DC current gain");
+            correctionAdd("hFE", "DC current gain");
+            correctionAdd("Hfe", "DC current gain");
+            correctionAdd("hFe", "DC current gain");
+
+            // Electronics. BJT
+            correctionAdd("Ebbers Moll", "Ebers–Moll model");
+            correctionAdd("Ebers-Moll", "Ebers–Moll model");
+
+            // Typically "quiescent current" (electronics)
+            correctionAdd("quiescnet", "quiescent");
+
+            // Electronics. BJTs.
+            correctionAdd("quiet point", "quiescent point");
+
+            // A BJT transistor. Electronics.
+            correctionAdd("2n2222", "2N2222");
+
+            // A BJT transistor. Electronics.
+            //
+            // Declared to be a jellybean component by Mr. EEVBlog in 2024;
+            // see <https://www.youtube.com/watch?v=XYdmX8w8xwI>
+            //
+            correctionAdd("3904", "2N3904");
+
+            // A power BJT transistor. Electronics.
+            //
+            // Declared to be a jellybean component by Mr. EEVBlog in 2024;
+            // see <https://www.youtube.com/watch?v=XYdmX8w8xwI>
+            //
+            correctionAdd("2n3055", "2N3055");
+
+            correctionAdd("2N7000", "2N7000 (MOSFET)");
+
+            // Electronics. BJT.
+            correctionAdd("emitter follower", "common collector");
+            correctionAdd("Common Collector", "common collector");
+
+            // Electronics. BJT.
+            correctionAdd("collector follower", "common-emitter amplifier");
+
+            // Electronics. BJT.
+            correctionAdd("Common Emitter", "common emitter");
+
+            // Electronics. A kind of diode
+            correctionAdd("diacs", "DIAC");
+            correctionAdd("diac", "DIAC");
+            correctionAdd("Diac", "DIAC");
+
+            // Electronics
+            correctionAdd("silicon-controlled rectifier", "thyristor");
+            correctionAdd("Thyristor", "thyristor");
+            correctionAdd("SCR", "thyristor");
+
+            // Electronics
+            //
+            // For 'triode for alternating current'
+            correctionAdd("traics", "TRIAC");
+            correctionAdd("triacs", "TRIAC");
+            correctionAdd("triac", "TRIAC");
+            correctionAdd("traic", "TRIAC");
+
+            // Electronics
+            correctionAdd("igbt", "IGBT");
+
+            correctionAdd("Darlington", "Darlington transistor");
+
+            // Electronics. BJT
+            correctionAdd("Early Effect", "Early effect");
+
+            // A digital temperature sensor from
+            // Dallas Semiconductors, now Maxim(?).
+            //
+            // Alternative URLs:
+            //
+            //   <http://wiki.sunfounder.cc/index.php?title=DS18B20_Temperature_Sensor_Module>
+            //   <https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/overview>
+            //   <https://www.adafruit.com/product/374>
+            //   <https://www.adafruit.com/product/381>
+            //
+            correctionAdd("ds18b20", "DS18B20");
+
+            // Electronics
+            //
+            // Sample sensors: SS49E and DRV5056
+            //
+            // Keychron K HE and Q HE series:
+            //
+            //   South pole facing downward (uncommon)
+            //
+            correctionAdd("Hall effect sensor", "Hall sensor");
+            correctionAdd("Hall effect switch", "Hall sensor");
+            correctionAdd("Halle effects", "Hall sensor");
+            correctionAdd("Halle effect", "Hall sensor");
+            correctionAdd("Hall effects", "Hall sensor");
+            correctionAdd("hall sensor", "Hall sensor");
+            correctionAdd("Hall effect", "Hall sensor");
+            correctionAdd("HALL effect", "Hall sensor");
+            correctionAdd("hall effect", "Hall sensor");
+            correctionAdd("Hall Effect", "Hall sensor");
+            correctionAdd("hall-effect", "Hall sensor");
+            correctionAdd("Halo effect", "Hall sensor");
+            correctionAdd("Hall-Effect", "Hall sensor");
+            correctionAdd("Magnetic Sw", "Hall sensor");
+            correctionAdd("HAL effect", "Hall sensor");
+            correctionAdd("halleffect", "Hall sensor");
+            correctionAdd("Hall efect", "Hall sensor");
+            correctionAdd("Hall", "Hall sensor");
+            correctionAdd("hall", "Hall sensor");
+            correctionAdd("HAL", "Hall sensor");
+            correctionAdd("Hal", "Hall sensor");
+            correctionAdd("HE", "Hall sensor");
+            correctionAdd("he", "Hall sensor");
+
+            // In particular for Keychron HE keyboards, e.g., K2 HE
+            correctionAdd("key chatter", "stuck key syndrome"); // For the cross-reference
+            correctionAdd("SKS", "stuck key syndrome");
+
+            correctionAdd("magentostatic", "magnetostatic");
+
+            // E.g., used in the Keychron Lemokey L5 HE 8K
+            //
+            // Alternative URLs:
+            //
+            //   <https://mechanicalkeyboards.com/blogs/mk-101/tmr-vs-hall-effect-magnetic-switches-what-you-need-to-know>
+            //     Hall sensor vs. TMR
+            //
+            //     Is it generated by simulated intelligence? A lot of
+            //     the arguments do not appear to make any sense. For
+            //     example, measuring a voltage does not inherently
+            //     consume more power (on the contrary).
+            //
+            correctionAdd("Tunneling Magnetoresistance", "tunnel magnetoresistance");
+            correctionAdd("tunneling magnetoresistance", "tunnel magnetoresistance");
+            correctionAdd("TMR", "tunnel magnetoresistance");
+            correctionAdd("tmr", "tunnel magnetoresistance");
+
+            correctionAdd("ttl", "TTL");
+
+            // Electronics
+            correctionAdd("Fet", "FET");
+            correctionAdd("fet", "FET");
+
+            correctionAdd("Drain", "drain");
+
+            // Electronics
+            correctionAdd("Open Drain", "open drain");
+            correctionAdd("open-drain", "open drain");
+
+            correctionAdd("j fets", "JFET"); // Not 100% correct - plural.
+            correctionAdd("J Fets", "JFET"); // Not 100% correct - plural.
+            correctionAdd("jfets", "JFET"); // Not 100% correct - plural.
+            correctionAdd("JFets", "JFET"); // Not 100% correct - plural.
+            correctionAdd("JFETs", "JFET"); // Not 100% correct - plural.
+            correctionAdd("jfet", "JFET");
+
+            correctionAdd("mosfet", "MOSFET");
+            correctionAdd("Mosfet", "MOSFET");
+
+            correctionAdd("P Channel mosfet", "p-channel MOSFET");
+            correctionAdd("P-Channel", "p-channel MOSFET");
+            correctionAdd("Pch FET", "p-channel MOSFET");
+            correctionAdd("PMosfet", "p-channel MOSFET");
+            correctionAdd("P-mos", "p-channel MOSFET");
+            correctionAdd("P mos", "p-channel MOSFET");
+            correctionAdd("P MOS", "p-channel MOSFET");
+            correctionAdd("PMOS", "p-channel MOSFET");
+            correctionAdd("pMOS", "p-channel MOSFET");
+
+            correctionAdd("N-channel MOSFET", "n-channel MOSFET");
+            correctionAdd("N-Channel MOSFET", "n-channel MOSFET");
+            correctionAdd("N channel MOSFET", "n-channel MOSFET");
+            correctionAdd("n-ch mosfet", "n-channel MOSFET");
+            correctionAdd("N channel", "n-channel MOSFET");
+            correctionAdd("N-Channel", "n-channel MOSFET");
+            correctionAdd("N-Chinnel", "n-channel MOSFET"); // In a datasheet! For example, for 2SK30A, <https://www.youtube.com/watch?v=E5bBgf3bhOQ&t=2m18s>
+            correctionAdd("Nch", "n-channel MOSFET");
+
+            correctionAdd("nmos", "NMOS");
+            correctionAdd("nMOS", "NMOS");
+
+            correctionAdd("cemos", "CMOS");
+            correctionAdd("cmos", "CMOS");
+
+            // Alternative URLs:
+            //
+            //   <https://www.tti.com/content/dam/ttiinc/manufacturers/nexperia/pdf/Nexperia_document_whitepaper_FloatingInputs.pdf>
+            //     Addressing floating inputs in digital systems
+            //
+            //   <https://e2e.ti.com/support/logic-group/logic/f/logic-forum/945198/faq-what-is-a-floating-input-or-floating-node>
+            //     What is a floating input or floating node?
+            //
+            //   <https://www.ti.com/lit/an/scba004e/scba004e.pdf?ts=1744356036092&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FSN74HC595>
+            //     Implications of Slow or Floating CMOS Inputs
+            //
+            //   <https://electronics.stackexchange.com/questions/37696>
+            //     General "rule of thumb" for unused IC pins
+            //
+            correctionAdd("floating input", "floating inputs");
+            correctionAdd("floating", "floating inputs");
+
+            correctionAdd("tri-state", "three-state");
+            correctionAdd("3-state", "three-state");
+
+            // Logic circuits, TTL or CMOS
+            correctionAdd("hi-Z", "high impedance"); // Official shorthand/jargon
+            correctionAdd("HiZ", "high impedance");
+
+            correctionAdd("characteristic impendance", "characteristic impedance");
+
+            correctionAdd("Peltier", "Peltier element");
+
+            // Electronics. A YouTube channel.
+            correctionAdd("eevblog", "EEVBlog");
+            correctionAdd("EEVBLog", "EEVBlog");
+            correctionAdd("EEBlog", "EEVBlog");
+
+            // Electronics. YouTuber.
+            correctionAdd("Jeri Elsworth", "Jeri Ellsworth");
+
+            // A YouTuber. Electronics
+            correctionAdd("FranBlanche", "Fran Blanche");
+
+            correctionAdd("Jumper", "jumper"); // Electronics
+
+            // Electronics
+            correctionAdd("baker clamp", "Baker clamp");
+
+            correctionAdd("Class A", "Class A amplifier");
+
+            // Electronics. Adjustable linear regulator
+            correctionAdd("tl431", "TL431");
+
+            correctionAdd("led", "LED");
+            correctionAdd("Led", "LED");
+
+            correctionAdd("led's", "LEDs");
+            correctionAdd("LED's", "LEDs");
+            correctionAdd("leds", "LEDs");
+
+            correctionAdd("LED-lightstrip", "LED strip light");
+            correctionAdd("LED lightstrip", "LED strip light");
+
+            // Addressable LED strips
+            correctionAdd("ws281x", "WS281X");
+
+            // Addressable LED strips
+            correctionAdd("WS2812b", "WS2812B");
+
+            correctionAdd("OLEDs", "OLED"); // Not 100% correct - plural.
+            correctionAdd("oled", "OLED");
+            correctionAdd("Oled", "OLED");
+
+            correctionAdd("On Screen Display", "on-screen display");
+            correctionAdd("On-Screen Display", "on-screen display");
+            correctionAdd("OSD", "on-screen display");
+
+            correctionAdd("Digital Electronics", "digital electronics");
+
+            correctionAdd("shiftet", "shifted");
+
+            correctionAdd("shift registers", "shift register");
+            correctionAdd("Shift Register", "shift register");
+            correctionAdd("Shift Reigster", "shift register");
+            correctionAdd("shift reigster", "shift register");
+
+            // The adjective. The verb is "hard-wired".
+            correctionAdd("hard wired", "hardwired");
+
+            correctionAdd("nand", "NAND");
+
+            correctionAdd("NOR-gate", "NOR gate");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Logical_disjunction>
+            //
+            correctionAdd("OR-gate", "OR gate");
+            correctionAdd("OR", "OR gate");
+            correctionAdd("or", "OR gate");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Logical_conjunction>
+            //
+            correctionAdd("AND-gate", "AND gate");
+            correctionAdd("AND", "AND gate");
+            correctionAdd("and", "AND gate");
+
+            // Electronics
+            correctionAdd("Monostable Multivibrator", "monostable multivibrator");
+            correctionAdd("mono stable", "monostable multivibrator");
+            correctionAdd("monstable", "monostable multivibrator");
+            correctionAdd("monoshot", "monostable multivibrator");
+
+            // Electronics
+            correctionAdd("7400", "7400-series integrated circuits");
+
+            correctionAdd("74121", "74121 (monostable multivibrator)");
+
+            // A shift register. Also used for keyboard matrix scanning
+            //
+            // Related: entry "MCP25050"
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.reddit.com/r/Keychron/comments/1f6k7fo/comment/ll2q5bh/>
+            //   <https://www.reddit.com/r/olkb/comments/1fcxwge/comment/lmd2nav/>
+            //   <https://www.ti.com/lit/ds/symlink/sn74hc595.pdf>
+            //   <https://www.learningaboutelectronics.com/images/74HC595-shift-register-pinout.png>
+            //     Pinout (as an image)
+            //
+            //   <https://www.learningaboutelectronics.com/Articles/Cascade-shift-registers.php>
+            //     How to cascade shift registers
+            //
+            //     With a real diagram (not Fritzing):
+            //
+            //       <https://www.learningaboutelectronics.com/images/Cascaded-shift-register-circuit.png>
+            //
+            //    <https://www.makerguides.com/interfacing-serial-in-parallel-out-shift-register-74hc595-with-arduino/>
+            //      More Arduino outputs with the 74HC595 shift register
+            //
+            //      Detailed description.
+            //
+            correctionAdd("74HC495", "74HC595");
+            correctionAdd("74HC795", "74HC595");
+            correctionAdd("74795", "74HC595");
+            correctionAdd("HC595", "74HC595");
+            correctionAdd("495", "74HC595");
+            correctionAdd("595", "74HC595");
+
+            correctionAdd("pina", "pins"); // A true typo
+
+            correctionAdd("pin compatibility", "pin-compatible");
+            correctionAdd("pin compatible", "pin-compatible");
+
+            // Related to embedded systems and microcontrollers
+            // Note: The URL does not work as HTTPS...
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/General-purpose_input/output>
+            //
+            // Note: "I/O" is in an alternative word set
+            //
+            correctionAdd("gpio", "GPIO");
+            correctionAdd("GPs", "GPIO");
+            correctionAdd("I/O", "GPIO");
+            correctionAdd("GP", "GPIO");
+
+            // A chip. It is a cheap way to get more I/O ports (compared
+            // to getting a microcontroller with more I/O ports). But it
+            // will be slower in most cases, as a serial bus is used.
+            //
+            // We need a better reference, e.g., one
+            // that explains what it is...
+            //
+            correctionAdd("IO Expander", "I/O expander");
+            correctionAdd("Io expander", "I/O expander");
+
+            correctionAdd("none blocking", "nonblocking");
+            correctionAdd("non-blocking", "nonblocking");
+            correctionAdd("non blocking", "nonblocking");
+            correctionAdd("Non blocking", "nonblocking");
+            correctionAdd("Non Blocking", "nonblocking");
+
+            // The specific Java thing (for this entry)
+            correctionAdd("NIO", "non-blocking I/O");
+            correctionAdd("nio", "non-blocking I/O");
+
+            // FPGA. Embedded processor architecture. Altera
+            correctionAdd("NIOS II", "Nios II");
+
+            correctionAdd("I/O bounded", "I/O bound");
+            correctionAdd("I/O-bounded", "I/O bound");
+            correctionAdd("IO bounded", "I/O bound");
+            correctionAdd("IO-bounded", "I/O bound");
+            correctionAdd("I/O-bound", "I/O bound");
+            correctionAdd("IO bound", "I/O bound");
+            correctionAdd("IO-bound", "I/O bound");
+
+            correctionAdd("I/O completion port", "input/output completion port");
+            correctionAdd("completion port", "input/output completion port");
+            correctionAdd("Completion Port", "input/output completion port");
+            correctionAdd("iocp", "input/output completion port");
+            correctionAdd("IOCP", "input/output completion port");
+
+            correctionAdd("\\o/", "o/");
+            correctionAdd("O/", "o/");
+
+            // Synchronous serial communication
+            correctionAdd("spi", "SPI");
+            correctionAdd("Spi", "SPI");
+
+            correctionAdd("Quad-SPI", "Queued Serial Peripheral Interface");
+            correctionAdd("quad-SPI", "Queued Serial Peripheral Interface");
+            correctionAdd("qspi", "Queued Serial Peripheral Interface");
+            correctionAdd("QSPI", "Queued Serial Peripheral Interface");
+            correctionAdd("Qspi", "Queued Serial Peripheral Interface");
+
+            // Electronics
+            correctionAdd("I<sup>2</sup>C", "I²C");
+            correctionAdd("i 2c", "I²C");
+            correctionAdd("ic2", "I²C"); // A true typo
+            correctionAdd("IC2", "I²C"); // A true typo
+            correctionAdd("i2c", "I²C");
+            correctionAdd("i2C", "I²C");
+            correctionAdd("I2c", "I²C");
+            correctionAdd("I2C", "I²C");
+
+            // Electronics
+            correctionAdd("I2S", "I²S");
+
+            // A serial protocol. Similar in I²C.
+            correctionAdd("One-Wire protocol", "1-Wire");
+            correctionAdd("1-Wire protocol", "1-Wire");
+            correctionAdd("One Wire Bus", "1-Wire");
+            correctionAdd("Single Wire", "1-Wire");
+            correctionAdd("Single-Wire", "1-Wire");
+            correctionAdd("single wire", "1-Wire");
+            correctionAdd("single-wire", "1-Wire");
+            correctionAdd("One-Wire", "1-Wire");
+            correctionAdd("one wire", "1-Wire");
+            correctionAdd("one-wire", "1-Wire");
+            correctionAdd("One Wire", "1-Wire");
+            correctionAdd("OneWire", "1-Wire");
+            correctionAdd("1-wire", "1-Wire");
+
+            correctionAdd("fuill-duplex", "full-duplex");
+            correctionAdd("Full-Duplex", "full-duplex");
+            correctionAdd("FDX", "full-duplex");
+
+            // Electronics. Embedded systems / software
+            // Microcontrollers
+            correctionAdd("icsp", "in-circuit serial programming");
+            correctionAdd("ICSP", "in-circuit serial programming");
+
+            // Electronics
+            correctionAdd("application-specific integrated circuit", "ASIC");
+            correctionAdd("Application-Specific Integrated Circuit", "ASIC");
+            correctionAdd("ASICs", "ASIC");
+            correctionAdd("asic", "ASIC");
+            correctionAdd("ASIX", "ASIC"); // A true typo
+
+            // Electronics
+            correctionAdd("system-on-chip", "system on a chip");
+            correctionAdd("system-on-a-chip", "system on a chip");
+            correctionAdd("SoCs", "system on a chip"); // Not 100% correct - plural.
+            correctionAdd("SoC", "system on a chip");
+
+            // Electronics
+            correctionAdd("SOIC", "small outline integrated circuit");
+
+            // Electronics
+            correctionAdd("Field Programmable Gate Array", "FPGA");
+            correctionAdd("field-programmable gate array", "FPGA");
+            correctionAdd("fpga", "FPGA");
+            correctionAdd("Fpga", "FPGA");
+
+            correctionAdd("Gate Array", "gate array");
+
+            // Electronics. FPGA.
+            correctionAdd("vhdl", "VHDL");
+
+            // Electronics. FPGA.
+            correctionAdd("verilog", "Verilog");
+
+            correctionAdd("System Verilog", "SystemVerilog");
+            correctionAdd("system verilog", "SystemVerilog");
+            correctionAdd("system Verilog", "SystemVerilog");
+            correctionAdd("systemverilog", "SystemVerilog");
+
+            correctionAdd("Hardware Description Language", "hardware description language");
+            correctionAdd("HDL", "hardware description language");
+            correctionAdd("hdl", "hardware description language");
+
+            // FPGA
+            correctionAdd("altera", "Altera");
+
+            // FPGA
+            correctionAdd("xilinx", "Xilinx");
+            correctionAdd("Xilin", "Xilinx");
+
+            // FPGA
+            correctionAdd("zynq7000", "Zynq-7000");
+
+            // FPGA
+            correctionAdd("quartus", "Quartus");
+
+            // FPGA
+            correctionAdd("Microblaze", "MicroBlaze");
+
+            // Electronics
+            correctionAdd("complex programmable logic device", "CPLD");
+            correctionAdd("cpld", "CPLD");
+
+            // Related to FPGA (electronics. VHDL. Verilog)
+            correctionAdd("vunit", "VUnit");
+
+            // Related to FPGA (electronics. VHDL. Verilog)
+            correctionAdd("modelsim", "ModelSim");
+            correctionAdd("Modelsim", "ModelSim");
+
+            // FPGA
+            correctionAdd("Vivado", "Xilinx Vivado");
+
+            correctionAdd("volt meter", "voltmeter");
+            correctionAdd("volt-meter", "voltmeter");
+            correctionAdd("Voltmeter", "voltmeter");
+
+            correctionAdd("ampere meter", "ammeter");
+            correctionAdd("Amperemeter", "ammeter");
+            correctionAdd("amperemeter", "ammeter");
+            correctionAdd("Ammeter", "ammeter");
+
+            correctionAdd("ohmeter", "ohmmeter");
+
+            // Note: "multimeter" is in an alternative word set
+            //
+            correctionAdd("digital multimeters", "digital multimeter");
+            correctionAdd("digital multimedia", "digital multimeter");
+            correctionAdd("multimeter", "digital multimeter");
+            correctionAdd("mult", "digital multimeter");
+            correctionAdd("DMMs", "digital multimeter");
+            correctionAdd("dmms", "digital multimeter");
+            correctionAdd("dmm", "digital multimeter");
+            correctionAdd("DMM", "digital multimeter");
+
+            // Related to measurement of current (e.g.,
+            // by a digital multimeter)
+            correctionAdd("Burden voltage", "burden voltage");
+
+            // A multimeter mode
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.wikihow.com/Test-Continuity-with-a-Multimeter>
+            //   <https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-for-continuity>
+            //
+            correctionAdd("continiuty mode", "continuity mode");
+            correctionAdd("continueity", "continuity mode");
+            correctionAdd("continuity", "continuity mode");
+            correctionAdd("continiuty", "continuity mode");
+            correctionAdd("tone out", "continuity mode");
+
+            // A multimeter mode
+            correctionAdd("diode mode", "diode test mode");
+
+            // A multimeter brand
+            correctionAdd("fluke", "Fluke");
+            correctionAdd("FLuke", "Fluke");
+
+            // Electronics
+            correctionAdd("oscilliscope", "oscilloscope");
+            correctionAdd("osciliscope", "oscilloscope");
+            correctionAdd("Osciloscope", "oscilloscope");
+            correctionAdd("osciloscope", "oscilloscope");
+            correctionAdd("oscillosope", "oscilloscope");
+            correctionAdd("o-scope", "oscilloscope");
+            correctionAdd("o'scope", "oscilloscope");
+            correctionAdd("O-scope", "oscilloscope");
+            correctionAdd("scope", "oscilloscope");
+            correctionAdd("osc", "oscilloscope");
+            correctionAdd("Osc", "oscilloscope");
+
+            correctionAdd("DSO", "digital storage oscilloscope");
+
+            // An oscilloscope manufacturer
+            correctionAdd("Tektronics", "Tektronix");
+            correctionAdd("Tektroniux", "Tektronix");
+            correctionAdd("Textroniux", "Tektronix");
+            correctionAdd("tektronix", "Tektronix");
+            correctionAdd("Textronix", "Tektronix");
+            correctionAdd("TEKTRONIX", "Tektronix");
+            correctionAdd("Tek", "Tektronix");
+            correctionAdd("tek", "Tektronix");
+
+            // An oscilloscope manufacturer. Electronics.
+            correctionAdd("Rohde Scharz", "Rohde & Schwarz");
+
+            correctionAdd("rise time", "risetime"); // Electronics
+
+            // Electronics
+            correctionAdd("logic signal analyzers", "logic analyser");
+            correctionAdd("logic signal analyzer", "logic analyser");
+            correctionAdd("logisch analyzer", "logic analyser");
+            correctionAdd("Logic Analyzer", "logic analyser");
+            correctionAdd("Logic analyzer", "logic analyser");
+            correctionAdd("logic analyzer", "logic analyser");
+            correctionAdd("Logic Analyser", "logic analyser");
+            correctionAdd("LA", "logic analyser");
+
+            // Electronics. A logic analyser.
+            correctionAdd("link-mso19", "Link Instruments MSO-19");
+            correctionAdd("MSO-19.2", "Link Instruments MSO-19");
+            correctionAdd("mso-19", "Link Instruments MSO-19");
+
+            // Electronics. A logic analyser.
+            correctionAdd("selae logic analyzer", "Saleae logic analyzer");
+            correctionAdd("Saleae Logic", "Saleae logic analyzer");
+            correctionAdd("Saleae", "Saleae logic analyzer");
+            correctionAdd("saleae", "Saleae logic analyzer");
+            correctionAdd("selae", "Saleae logic analyzer");
+            correctionAdd("salea", "Saleae logic analyzer");
+
+            // Logic analyser software
+            correctionAdd("sigrock", "Sigrok");
+            correctionAdd("sigrok", "Sigrok");
+            correctionAdd("Sigrog", "Sigrok");
+            correctionAdd("SigRok", "Sigrok");
+
+            // GUI interface for Sigrok. Logic analyser software
+            correctionAdd("pulseviiew", "PulseView");
+            correctionAdd("Pulse view", "PulseView");
+            correctionAdd("pulseview", "PulseView");
+            correctionAdd("Pulseview", "PulseView");
+
+            // Sigrok. Just an example of a pull request on GitHub.
+            correctionAdd("PR 181", "PR 181 (Sigrok)");
+
+            // Electronics
+            correctionAdd("Spectrum Analyser", "spectrum analyser");
+
+            // Electronics
+            correctionAdd("voltange", "voltage");
+            correctionAdd("Volatage", "voltage");
+            correctionAdd("volatage", "voltage");
+            correctionAdd("Voltage", "voltage");
+            correctionAdd("coltage", "voltage");
+            correctionAdd("voltaje", "voltage");
+            correctionAdd("votlage", "voltage");
+            correctionAdd("voltag", "voltage");
+            correctionAdd("voltge", "voltage");
+            correctionAdd("U", "voltage");
+
+            correctionAdd("ULV", "ultra-low-voltage");
+
+            correctionAdd("hight voltage", "high voltage");
+            correctionAdd("high-voltage", "high voltage");
+            correctionAdd("HV", "high voltage");
+
+            correctionAdd("VCVS", "voltage-controlled voltage source");
+
+            correctionAdd("volt divider", "voltage divider");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/overvoltage#Noun>
+            //
+            correctionAdd("over-voltage", "overvoltage");
+            correctionAdd("over voltage", "overvoltage");
+            correctionAdd("overvolt", "overvoltage");
+
+            correctionAdd("OVP", "overvoltage protection");
+
+            correctionAdd("Voltage regulator", "voltage regulator");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Overcurrent>
+            //
+            correctionAdd("over-current", "overcurrent");
+            correctionAdd("Over current", "overcurrent");
+            correctionAdd("over current", "overcurrent");
+
+            // Electronics
+            //
+            // Note: "current" (electronics) is in an alternative word set
+            //
+            correctionAdd("Current Density", "current density");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Leakage_(electronics)>
+            //
+            correctionAdd("leak current", "leakage current");
+
+            // Electronics
+            //
+            // Note: "current" (electronics) is in an alternative word set
+            //
+            correctionAdd("CCCS", "current-controlled current source");
+
+            // Electronics
+            correctionAdd("CCVS", "current-controlled voltage source");
+
+            // Electronics
+            correctionAdd("Op Amps", "operational amplifier"); // Plural thing
+            correctionAdd("op-amp", "operational amplifier"); // Expansion
+            correctionAdd("op amp", "operational amplifier");
+            correctionAdd("Op amp", "operational amplifier");
+            correctionAdd("Op Amp", "operational amplifier"); // The official shorthand is "op-amp" - <https://en.wiktionary.org/wiki/op-amp#English>
+            correctionAdd("OPAmps", "operational amplifier"); // Not 100% correct - plural.
+            correctionAdd("OP-AMP", "operational amplifier");
+            correctionAdd("OP-Amp", "operational amplifier");
+            correctionAdd("OP Amp", "operational amplifier");
+            correctionAdd("OP amp", "operational amplifier");
+            correctionAdd("Op-Amp", "operational amplifier");
+            correctionAdd("opamp", "operational amplifier");
+            correctionAdd("OpAmp", "operational amplifier");
+            correctionAdd("Opamp", "operational amplifier");
+            correctionAdd("OPAmp", "operational amplifier");
+            correctionAdd("opAmp", "operational amplifier");
+            correctionAdd("opmap", "operational amplifier");
+            correctionAdd("OPamp", "operational amplifier");
+            correctionAdd("OA", "operational amplifier"); // Expansion
+
+            correctionAdd("unity gain", "unity gain amplifier");
+
+            correctionAdd("OTA", "operational transconductance amplifier");
+
+            // Abbr. "TIA"
+            correctionAdd("current-to-voltage amplifier", "transimpedance amplifier");
+            correctionAdd("Current-to-voltage converter", "transimpedance amplifier");
+            correctionAdd("current-to-voltage converter", "transimpedance amplifier");
+            correctionAdd("Transimpedance Amplifier", "transimpedance amplifier");
+            correctionAdd("Transimpedance amplifier", "transimpedance amplifier");
+            correctionAdd("I to V amplifier", "transimpedance amplifier");
+            correctionAdd("I-to-V amplifier", "transimpedance amplifier");
+            correctionAdd("Transimpedance", "transimpedance amplifier");
+            correctionAdd("transimpedance", "transimpedance amplifier");
+            correctionAdd("Trans Z", "transimpedance amplifier");
+            correctionAdd("trans Z", "transimpedance amplifier");
+            correctionAdd("Tans Z", "transimpedance amplifier");
+            correctionAdd("TIA", "transimpedance amplifier");
+
+            correctionAdd("Ampere's Law", "Ampère's law");
+
+            // Verb
+            correctionAdd("over heats", "overheats");
+            correctionAdd("over-heats", "overheats");
+
+            // Electronics. Also CPU
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Heat_sink>
+            //
+            correctionAdd("heatsink", "heat sink");
+            correctionAdd("Heatsink", "heat sink");
+
+            // Electronics. Also CPU
+            correctionAdd("heatsinks", "heat sinks");
+
+            correctionAdd("thermal past", "thermal paste");
+            correctionAdd("Thermal past", "thermal paste");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Computer_fan#Case_fan>
+            //
+            correctionAdd("casefan", "case fan");
+
+            correctionAdd("oscilate", "oscillate");
+
+            // The adjective
+            correctionAdd("oscillilating", "oscillating");
+            correctionAdd("oscilating", "oscillating");
+
+            correctionAdd("oscilation", "oscillation");
+
+            correctionAdd("oscilliator", "oscillator");
+            correctionAdd("ocsilator", "oscillator");
+            correctionAdd("oscilator", "oscillator");
+
+            correctionAdd("oscilators", "oscillators");
+
+            correctionAdd("oscommerce", "OsCommerce");
+
+            correctionAdd("DBm", "dBm");
+
+            correctionAdd("freqeuency", "frequency");
+            correctionAdd("Frequence", "frequency");
+            correctionAdd("frequence", "frequency");
+            correctionAdd("Frequency", "frequency");
+            correctionAdd("frequancy", "frequency");
+            correctionAdd("frequecy", "frequency");
+            correctionAdd("frequncy", "frequency");
+            correctionAdd("freq", "frequency");
+            correctionAdd("Freq", "frequency");
+            correctionAdd("frq", "frequency");
+
+            correctionAdd("frequencys", "frequencies");
+
+            correctionAdd("frequenctly", "frequently");
+            correctionAdd("frequencyly", "frequently");
+            correctionAdd("frequiently", "frequently");
+            correctionAdd("frequenrly", "frequently");
+
+            correctionAdd("non frequiently", "infrequently");
+            correctionAdd("non frequently", "infrequently");
+            correctionAdd("nonfrequently", "infrequently");
+
+            correctionAdd("Shannon's information theory", "information theory");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem>
+            //
+            correctionAdd("Nyquist sampling theorem", "Nyquist frequency"); // Not 100% correct
+            correctionAdd("Nyquiost", "Nyquist frequency");
+            correctionAdd("Nyquist", "Nyquist frequency");
+            correctionAdd("nyquist", "Nyquist frequency");
+
+            correctionAdd("cut frequency", "cutoff frequency");
+
+            correctionAdd("bandwitch", "bandwidth");
+            correctionAdd("bandwith", "bandwidth");
+            correctionAdd("badwidth", "bandwidth");
+            correctionAdd("Bandwith", "bandwidth");
+            correctionAdd("BW", "bandwidth");
+
+            correctionAdd("slewrate", "slew rate");
+
+            // Alternative URLs:
+            //
+            //   <https://idioms.thefreedictionary.com/a+slew+of+(something)>
+            //
+            correctionAdd("slew", "a slew of");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Radio_spectrum#Bands>
+            //
+            correctionAdd("Frequency Band", "frequency band");
+
+            correctionAdd("bode plot", "Bode plot");
+
+            // The verb
+            correctionAdd("filer", "filter");
+
+            // The noun
+            correctionAdd("filtes", "filters");
+
+            correctionAdd("filering", "filtering");
+
+            correctionAdd("non filtered", "nonfiltered");
+
+            // Electronics
+            correctionAdd("low pass filter", "low-pass filter");
+            correctionAdd("Low Pass Filter", "low-pass filter");
+            correctionAdd("lowpass filter", "low-pass filter");
+            correctionAdd("low pass", "low-pass filter");
+            correctionAdd("low-pass", "low-pass filter");
+            correctionAdd("lowpass", "low-pass filter");
+            correctionAdd("LPF", "low-pass filter");
+
+            correctionAdd("Butterworth", "Butterworth filter");
+            correctionAdd("butter", "Butterworth filter");
+
+            // Electronics
+            correctionAdd("pi network filter", "π-network filter");
+            correctionAdd("pi_network filter", "π-network filter");
+            correctionAdd("pi filter", "π-network filter");
+            correctionAdd("pi-filter", "π-network filter");
+            correctionAdd("π filter", "π-network filter");
+
+            correctionAdd("high pass filter", "high-pass filter");
+            correctionAdd("highpass filter", "high-pass filter");
+            correctionAdd("high pass", "high-pass filter");
+            correctionAdd("high-pass", "high-pass filter");
+
+            correctionAdd("Sallen-Key filter", "Sallen–Key filter");
+            correctionAdd("Sallen Key", "Sallen–Key filter");
+            correctionAdd("Sallen-Key", "Sallen–Key filter");
+
+            correctionAdd("Band Pass Filter", "band-pass filter");
+            correctionAdd("bandpass filter", "band-pass filter");
+            correctionAdd("Bandpass filter", "band-pass filter");
+            correctionAdd("BPF", "band-pass filter");
+
+            correctionAdd("kalman filter", "Kalman filter");
+            correctionAdd("kalman", "Kalman filter");
+
+            // Signal processing. Filters.
+            correctionAdd("iir", "IIR");
+
+            // Signal processing. Filters.
+            correctionAdd("FIR", "finite impulse response");
+
+            // Note: "moving average" is in an alternative word set
+            correctionAdd("SMA", "simple moving average");
+
+            correctionAdd("weighted average", "weighted moving average");
+            correctionAdd("wma", "weighted moving average");
+            correctionAdd("WMA", "weighted moving average");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Exponential_smoothing>
+            //
+            correctionAdd("EMA", "exponential moving average");
+
+            correctionAdd("SARIMA", "seasonal autoregressive integrated moving average");
+
+            correctionAdd("OFDM", "orthogonal frequency-division multiplexing");
+
+            correctionAdd("OFDMA", "orthogonal frequency-division multiple access");
+
+            correctionAdd("Chassis", "chassis");
+            correctionAdd("chasiss", "chassis");
+            correctionAdd("chassi", "chassis");
+            correctionAdd("chasse", "chassis");
+            correctionAdd("chasis", "chassis");
+
+            correctionAdd("backblape", "backplane");
+
+            correctionAdd("jackson", "Jackson");
+
+            correctionAdd("phone jack", "jack plug");
+            correctionAdd("audio jack", "jack plug");
+            correctionAdd("jack", "jack plug");
+
+            correctionAdd("3.5mm jack", "3.5 mm jack");
+
+            correctionAdd("connetctor", "connector");
+            correctionAdd("conmector", "connector");
+            correctionAdd("connecter", "connector");
+            correctionAdd("conector", "connector");
+            correctionAdd("connecor", "connector");
+
+            correctionAdd("Connecteurs", "connectors");
+            correctionAdd("connecteurs", "connectors");
+            correctionAdd("conenctors", "connectors");
+
+            correctionAdd("speakon connector", "Speakon connector");
+
+            correctionAdd("du-pont connector", "Dupont connector");
+            correctionAdd("dupont connector", "Dupont connector");
+            correctionAdd("du-pont cable", "Dupont connector");
+
+            correctionAdd("Molex", "Molex connector");
+            correctionAdd("molex", "Molex connector");
+
+            correctionAdd("flat flex connector", "flexible flat cable");
+            correctionAdd("Flat Flex Connector", "flexible flat cable");
+            correctionAdd("flatflex connector", "flexible flat cable");
+            correctionAdd("Flat Flex Cable", "flexible flat cable");
+            correctionAdd("flat flex cable", "flexible flat cable");
+            correctionAdd("flatflex", "flexible flat cable");
+            correctionAdd("FFCs", "flexible flat cable");
+            correctionAdd("FFC", "flexible flat cable");
+
+            // Electronics
+            correctionAdd("pin out", "pinout");
+
+            // Electronics
+            correctionAdd("Seven Segment display", "seven-segment LED display");
+            correctionAdd("seven segment display", "seven-segment LED display");
+            correctionAdd("7 segment LED display", "seven-segment LED display");
+            correctionAdd("7-segment LED display", "seven-segment LED display");
+            correctionAdd("seven-segment display", "seven-segment LED display");
+            correctionAdd("7-segment display", "seven-segment LED display");
+            correctionAdd("7-Segment Display", "seven-segment LED display");
+            correctionAdd("seven-segment", "seven-segment LED display");
+            correctionAdd("seven segment", "seven-segment LED display");
+            correctionAdd("7 segment", "seven-segment LED display");
+            correctionAdd("7-segment", "seven-segment LED display");
+            correctionAdd("7-Segment", "seven-segment LED display");
+            correctionAdd("7segment", "seven-segment LED display");
+            correctionAdd("7seg", "seven-segment LED display");
+
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=TEBy-_Klhr8>
+            //     A detailed description of how it works, with
+            //     close-ups
+            //
+            correctionAdd("Vacuum Fluorescent Display", "vacuum fluorescent display");
+            correctionAdd("Vacuum fluorescent display", "vacuum fluorescent display");
+            correctionAdd("VFD", "vacuum fluorescent display");
+            correctionAdd("vfd", "vacuum fluorescent display");
+
+            // Electronics
+            correctionAdd("Thevenin equivalent", "Thévenin's theorem");
+            correctionAdd("Thevenin's theorem", "Thévenin's theorem");
+            correctionAdd("Thevenin", "Thévenin's theorem");
+
+            // Electronics
+            //
+            // Note: There some ambiguity when not qualified
+            //       by "circuit". Itt depends on context.
+            //       E.g., there are other areas where it
+            //       refers to, e.g., black-body radiation.
+            //
+            correctionAdd("Kirchhoff Circuit Laws", "Kirchhoff circuit laws");
+            correctionAdd("Kirchhoff's laws", "Kirchhoff circuit laws");
+            correctionAdd("Kirchhoff's law", "Kirchhoff circuit laws");
+            correctionAdd("Kirchhoff rules", "Kirchhoff circuit laws");
+            correctionAdd("Kirchoff's Law", "Kirchhoff circuit laws");
+            correctionAdd("Kirchoff's law", "Kirchhoff circuit laws");
+            correctionAdd("Kirchhoffs Law", "Kirchhoff circuit laws");
+            correctionAdd("Kirchhoff law", "Kirchhoff circuit laws");
+            correctionAdd("Kirkoff Law", "Kirchhoff circuit laws");
+            correctionAdd("Kirchhoff's", "Kirchhoff circuit laws");
+            correctionAdd("kirchhoff's", "Kirchhoff circuit laws");
+            correctionAdd("Kirchoff's", "Kirchhoff circuit laws");
+            correctionAdd("Kirchhoffs", "Kirchhoff circuit laws");
+            correctionAdd("kirchhoffs", "Kirchhoff circuit laws");
+            correctionAdd("kirchhoff", "Kirchhoff circuit laws");
+            correctionAdd("kirkhhoff", "Kirchhoff circuit laws");
+            correctionAdd("Kirkoff's", "Kirchhoff circuit laws");
+            correctionAdd("kirkoff's", "Kirchhoff circuit laws");
+            correctionAdd("Kirchoffs", "Kirchhoff circuit laws");
+            correctionAdd("kirchoffs", "Kirchhoff circuit laws");
+            correctionAdd("Kirchoff", "Kirchhoff circuit laws");
+            correctionAdd("kirchoff", "Kirchhoff circuit laws");
+            correctionAdd("Kirkhoff", "Kirchhoff circuit laws");
+            correctionAdd("kirkhoff", "Kirchhoff circuit laws");
+            correctionAdd("Kirkoffs", "Kirchhoff circuit laws");
+            correctionAdd("kirkoffs", "Kirchhoff circuit laws");
+            correctionAdd("Kirkoff", "Kirchhoff circuit laws");
+            correctionAdd("kirchof", "Kirchhoff circuit laws");
+            correctionAdd("kirkoff", "Kirchhoff circuit laws");
+            correctionAdd("KCL", "Kirchhoff circuit laws");
+            correctionAdd("kcl", "Kirchhoff circuit laws");
+
+            correctionAdd("kvl", "Kirchhoff's voltage law");
+            correctionAdd("KVL", "Kirchhoff's voltage law");
+
+            correctionAdd("cage's", "cages");
+
+            correctionAdd("faraday cage", "Faraday cage");
+
+            correctionAdd("Faraday's law", "Faraday's law of induction");
+            correctionAdd("Faraday's Law", "Faraday's law of induction");
+            correctionAdd("faraday law", "Faraday's law of induction");
+
+            // Electronics
+            correctionAdd("snubber", "snub circuit");
+            correctionAdd("Snubber", "snub circuit");
+
+            // Electronics
+            correctionAdd("TVS", "Transient voltage suppressor");
+            correctionAdd("tvs", "Transient voltage suppressor");
+
+            correctionAdd("tvs electronics", "TVS Electronics");
+
+            correctionAdd("Paul Horowitz and Winfield Hill", "The Art of Electronics");
+            correctionAdd("Art of Electronics", "The Art of Electronics");
+            correctionAdd("H&H", "The Art of Electronics");
+
+            // Electronics
+            correctionAdd("Vellema", "Velleman");
+
+            // A current measurement device. Electronics.
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.joulescope.com/pages/downloads>
+            //   <https://www.youtube.com/watch?v=M3Yn-CEpzGA>
+            //     Explains how it is actually used.
+            //
+            correctionAdd("JouleScope", "Joulescope");
+
+            // Related to electronics (testing)
+            correctionAdd("pogo pin", "pogo");
+            correctionAdd("POGO", "pogo");
+
+            // An electronic testing company (and name of a product?)
+            correctionAdd("Pearson Vue", "Pearson VUE");
+
+            correctionAdd("rewire", "Rewire");
+
+            correctionAdd("vires", "wires");
+
+            correctionAdd("wirering", "wiring");
+
+            correctionAdd("re-wiring", "rewiring");
+
+            // Incl. for mechanical keyboards
+            //
+            // Alternative URLs:
+            //
+            //   <https://geekhack.org/index.php?topic=87689.0>
+            //
+            correctionAdd("hand-wirering", "hand-wiring");
+            correctionAdd("Hand-Wiring", "hand-wiring");
+            correctionAdd("hand wiring", "hand-wiring");
+            correctionAdd("handwiring", "hand-wiring");
+
+            // Electronics
+            correctionAdd("bodge wires", "bodge wire");
+            correctionAdd("Bodge wires", "bodge wire");
+            correctionAdd("botch wire", "bodge wire");
+            correctionAdd("bogde wire", "bodge wire");
+            correctionAdd("Bodge wire", "bodge wire");
+
+            correctionAdd("binnary", "binary");
+            correctionAdd("binairy", "binary");
+            correctionAdd("ninary", "binary");
+            correctionAdd("Binary", "binary");
+            correctionAdd("bynary", "binary");
+            correctionAdd("Binay", "binary");
+            correctionAdd("bin", "binary");
+
+            correctionAdd("nonbinaries", "non-binaries");
+
+            correctionAdd("boolean", "Boolean");
+            correctionAdd("boolian", "Boolean");
+            correctionAdd("boolena", "Boolean");
+            correctionAdd("bolean", "Boolean");
+            correctionAdd("bool", "Boolean");
+            correctionAdd("Bool", "Boolean");
+
+            correctionAdd("booleans", "Booleans");
+
+            correctionAdd("De Morgan's law", "De Morgan's laws");
+            correctionAdd("De Morgans laws", "De Morgan's laws");
+            correctionAdd("de morgan", "De Morgan's laws");
+
+            // Boolean
+            correctionAdd("Short-cirquit evaluation", "short-circuit evaluation");
+
+            correctionAdd("circuitlab", "CircuitLab");
+
+            correctionAdd("ground fault circuit interrupter", "residual-current device");
+            correctionAdd("Residual-current device", "residual-current device");
+            correctionAdd("GFCI", "residual-current device");
+            correctionAdd("RCD", "residual-current device");
+
+            correctionAdd("Electrical Ground Rod", "ground rod");
+
+            // Electronics. Sensor.
+            correctionAdd("strain gage", "strain gauge");
+
+            correctionAdd("gaue", "gauge");
+            correctionAdd("guage", "gauge");
+            correctionAdd("Guage", "gauge");
+
+            // Electronics
+            correctionAdd("Programmable Logic Devices", "programmable logic device");
+            correctionAdd("pld", "programmable logic device");
+            correctionAdd("PLD", "programmable logic device");
+
+            // Electronics
+            correctionAdd("ee_prom", "EEPROM");
+            correctionAdd("EE_prom", "EEPROM");
+            correctionAdd("eeeprom", "EEPROM");
+            correctionAdd("EEprom", "EEPROM");
+            correctionAdd("eeProm", "EEPROM");
+            correctionAdd("Ephrom", "EEPROM");
+            correctionAdd("EERPOM", "EEPROM");
+            correctionAdd("eeprom", "EEPROM");
+
+            // Electronics
+            correctionAdd("eprom", "EPROM");
+            correctionAdd("Eprom", "EPROM");
+
+            correctionAdd("single ended", "single-ended");
+            correctionAdd("singleEnded", "single-ended");
+
+            // Alternative URLs:
+            //
+            //   <https://deskthority.net/wiki/hysteresis>
+            //     In a mechanical keyboard context (switches)
+            //
+            //     The 'deskthority.net' reference is now broken (blank page).
+            //     Candidate site for the wiki: <https://wiki.themk.org>
+            //
+            //   <https://blog.amarsagoo.info/2008/05/science-of-keyboard-design.html>
+            //     In a mechanical keyboard context (switches). E.g.,
+            //     "plenty of modern keyboards seem to have no
+            //      hysteresis built into their switches. I get
+            //      duplicated letters more than occasionally"
+            //
+            //     Or does only apply to low-profile scissor switches?
+            //
+            //   <https://www.reddit.com/r/Keychron/comments/1hrxkia/comment/m51ipf3/>
+            //     Or maybe it is just two Reddit
+            //     users trolling each other?
+            //
+            correctionAdd("hystireris", "hysteresis");
+            correctionAdd("Hysteresis", "hysteresis");
+            correctionAdd("hystereris", "hysteresis");
+
+            // Electronics
+            correctionAdd("Comparator", "comparator");
+
+            correctionAdd("trigget", "trigger");
+            correctionAdd("triger", "trigger");
+            correctionAdd("tigger", "trigger");
+            correctionAdd("Triger", "trigger");
+            correctionAdd("triggr", "trigger");
+
+            correctionAdd("triggeringering", "triggering");
+            correctionAdd("triggerring", "triggering");
+            correctionAdd("trigerring", "triggering");
+            correctionAdd("trigering", "triggering");
+            correctionAdd("trigging", "triggering");
+
+            correctionAdd("triggerred", "triggered");
+            correctionAdd("triiggered", "triggered");
+            correctionAdd("trigerred", "triggered");
+            correctionAdd("triggerd", "triggered");
+            correctionAdd("tiggered", "triggered");
+            correctionAdd("trigered", "triggered");
+            correctionAdd("trigged", "triggered");
+            correctionAdd("tigered", "triggered");
+
+            correctionAdd("re-trigger", "retrigger");
+
+            correctionAdd("schmnitt trigger", "Schmitt trigger");
+            correctionAdd("Schmidt trigger", "Schmitt trigger");
+            correctionAdd("schmitt trigger", "Schmitt trigger");
+            correctionAdd("Schmitt Trigger", "Schmitt trigger");
+            correctionAdd("schmitd trigger", "Schmitt trigger");
+            correctionAdd("schmidt trigger", "Schmitt trigger");
+            correctionAdd("schmitttrigger", "Schmitt trigger");
+            correctionAdd("Schitt trigger", "Schmitt trigger");
+            correctionAdd("scmitt trigger", "Schmitt trigger");
+            correctionAdd("Scmitt trigger", "Schmitt trigger");
+            correctionAdd("Schmidt", "Schmitt trigger");
+            correctionAdd("Schmiit", "Schmitt trigger");
+
+            // An operational amplifier
+            //
+            // Note: In the correct term, "μ" is U+03BC (μ GREEK SMALL LETTER MU).
+            //
+            correctionAdd("UA-741", "μA741");
+            correctionAdd("UA 741", "μA741");
+            correctionAdd("uA741", "μA741");
+            correctionAdd("ua741", "μA741");
+            correctionAdd("LM741", "μA741");
+            correctionAdd("lm741", "μA741");
+            correctionAdd("741", "μA741");
+
+            correctionAdd("DSP", "digital signal processing");
+            correctionAdd("dsp", "digital signal processing");
+
+            correctionAdd("phase locked loop", "phase-locked loop");
+            correctionAdd("Phase Locked Loop", "phase-locked loop");
+            correctionAdd("PLL", "phase-locked loop");
+            correctionAdd("pll", "phase-locked loop");
+
+            correctionAdd("velo", "Velo"); // A web development thing
+
+            correctionAdd("Velocity", "velocity");
+            correctionAdd("velociy", "velocity");
+
+            correctionAdd("Group Velocity", "group velocity");
+
+            correctionAdd("Phase Velocity", "phase velocity");
+
+            correctionAdd("3-phase", "three-phase");
+
+            // Related to Apache Velocity
+            correctionAdd("Velocity template language", "Velocity Template Language");
+            correctionAdd("VTL", "Velocity Template Language");
+
+            // Electronics. Simulation.
+            correctionAdd("Spice", "SPICE");
+            correctionAdd("spice", "SPICE");
+
+            // Electronics. Simulation.
+            correctionAdd("hspice", "HSPICE");
+
+            // Electronics. Simulation.
+            correctionAdd("ltspice", "LTspice");
+            correctionAdd("LtSpice", "LTspice");
+            correctionAdd("LTSpice", "LTspice");
+            correctionAdd("LTSPICE", "LTspice");
+
+            // Electronics
+            correctionAdd("analog-to-digital converter", "ADC");
+            correctionAdd("A/D conversion", "ADC");
+            correctionAdd("A/D converter", "ADC");
+            correctionAdd("A-to-D", "ADC");
+            correctionAdd("A/D", "ADC");
+            correctionAdd("adc", "ADC");
+
+            // Electronics. ADC
+            correctionAdd("EOC", "end of conversion");
+
+            correctionAdd("dac", "DAC");
+
+            // Electronics
+            correctionAdd("AMS", "analog-mixed-signal");
+            correctionAdd("ams", "analog-mixed-signal");
+
+            correctionAdd("Harmonic Oscillator", "harmonic oscillator");
+
+            // Electronics
+            correctionAdd("ceramic oscillator", "ceramic resonator");
+
+            // Used in crystal oscillators
+            correctionAdd("crystal oscillator", "quartz crystal");
+            correctionAdd("christals", "quartz crystal"); // Not 100% correct (plural)
+            correctionAdd("christal", "quartz crystal");
+            correctionAdd("crystal", "quartz crystal");
+            correctionAdd("quartz", "quartz crystal");
+            correctionAdd("quarts", "quartz crystal");
+            correctionAdd("XTAL", "quartz crystal");
+            correctionAdd("xtal", "quartz crystal");
+
+            // Clock and oscillator frequency stability
+            correctionAdd("AVAR", "Allan variance");
+
+            // Clock and oscillator frequency stability
+            correctionAdd("sigma-tau", "Allan deviation");
+            correctionAdd("ADEV", "Allan deviation");
+
+            // A type of crystal oscillator
+            correctionAdd("tcxo", "TCXO");
+
+            // A type of crystal oscillator
+            correctionAdd("oven controlled crystal oscillator", "oven-controlled crystal oscillator");
+            correctionAdd("ovenized oscillators", "oven-controlled crystal oscillator");
+            correctionAdd("OCXO", "oven-controlled crystal oscillator");
+
+            correctionAdd("Piezzo", "piezo");
+            correctionAdd("piezzo", "piezo");
+            correctionAdd("buzzer", "piezo");
+            correctionAdd("peizo", "piezo"); // A true typo
+            correctionAdd("pizo", "piezo");
+
+            correctionAdd("frequency modulation", "FM");
+            correctionAdd("fm", "FM");
+
+            correctionAdd("AM modulation", "amplitude modulation");
+
+            correctionAdd("pulse width", "pulsewidth");
+
+            correctionAdd("Pulse Width Modulation", "PWM");
+            correctionAdd("pulse width modulation", "PWM");
+            correctionAdd("pwm", "PWM");
+
+            correctionAdd("PCM", "pulse-code modulation");
+            correctionAdd("pcm", "pulse-code modulation");
+
+            correctionAdd("pulse-density modulation", "PDM");
+            correctionAdd("pdm", "PDM");
+
+            correctionAdd("Duty cycle", "duty cycle");
+
+            correctionAdd("hf", "HF");
+
+            correctionAdd("vhf", "VHF");
+
+            correctionAdd("walkie talkie", "walkie-talkie");
+
+            // Electronics. RF. Radio.
+            correctionAdd("4-QAM", "quadriphase phase-shift keying");
+            correctionAdd("4-PSK", "quadriphase phase-shift keying");
+            correctionAdd("QPSK", "quadriphase phase-shift keying");
+
+            // Electronics. RF. Radio.
+            correctionAdd("sub-carrier", "subcarrier");
+
+            // Electronics. RF. Radio.
+            correctionAdd("local osc", "local oscillator (LO)");
+
+            // Radio
+            correctionAdd("Superheterodyne Receiver", "superheterodyne receiver");
+
+            correctionAdd("SDR", "software-defined radio");
+
+            // Electronics
+            correctionAdd("lumped-parameter model", "lumped-element model");
+            correctionAdd("lumped-component model", "lumped-element model");
+            correctionAdd("lumped element model", "lumped-element model");
+            correctionAdd("Lumped-Element Model", "lumped-element model");
+
+            // Electronics
+            correctionAdd("Telegrapher's equations", "telegrapher’s equations");
+            correctionAdd("telegrapher's equations", "telegrapher’s equations");
+            correctionAdd("telegraph equations", "telegrapher’s equations");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Analogue_electronics>
+            //
+            correctionAdd("analougue", "analogue");
+            correctionAdd("analogoue", "analogue");
+            correctionAdd("Analogue", "analogue");
+            correctionAdd("ANANLOG", "analogue");
+            correctionAdd("ananlog", "analogue");
+            correctionAdd("analog", "analogue");
+            correctionAdd("anlage", "analogue");
+
+            correctionAdd("analagous", "analogous");
+
+            correctionAdd("digitial", "digital");
+            correctionAdd("Digital", "digital");
+
+            // Electronics
+            correctionAdd("555", "555 timer IC");
+
+            // Electronics
+            correctionAdd("brown-out", "brownout");
+            correctionAdd("bronw-out", "brownout");
+
+            // Electronics
+            correctionAdd("Picoscope", "PicoScope");
+
+            // Electronics
+            correctionAdd("Joule Thief", "Joule thief");
+
+            correctionAdd("Ham Radio", "ham radio");
+            correctionAdd("HAM radio", "ham radio");
+
+            // RF. Ham radio
+            correctionAdd("cw", "CW");
+
+            // Radio. RF.
+            correctionAdd("hackrf", "HackRF");
+
+            // Radio. RF.
+            //
+            // Not to be confused with "LoRA" (the AI thing)
+            //
+            correctionAdd("Lora", "LoRa");
+            correctionAdd("lora", "LoRa");
+            correctionAdd("LORA", "LoRa");
+            correctionAdd("LoRA", "LoRa"); // Mostly for the cross-reference
+
+            // A network protocol (using LoRa (not
+            // to be confused with LoRA))
+            //
+            correctionAdd("lorawan", "LoRaWAN");
+            correctionAdd("loraWan", "LoRaWAN");
+            correctionAdd("LoraWAN", "LoRaWAN");
+            correctionAdd("lorwan", "LoRaWAN");
+
+            // LoRa (radio. RF)
+            //
+            correctionAdd("Spreading Factor", "spreading factor");
+
+            // RF. 144 MHz to 148 MHz.
+            correctionAdd("2 meter band", "2-meter band");
+            correctionAdd("2m", "2-meter band");
+
+            correctionAdd("rfid", "RFID");
+
+            correctionAdd("wimax", "WiMAX");
+
+            // An electronics component supplier
+            //
+            // Presumably, it is now "DigiKey"...
+            correctionAdd("digikey", "Digi-Key");
+            correctionAdd("Digikey", "Digi-Key");
+            correctionAdd("DigiKey", "Digi-Key");
+
+            // An electronics component supplier
+            correctionAdd("Mauser", "Mouser Electronics");
+            correctionAdd("Mouser", "Mouser Electronics");
+
+            // An electronics component supplier
+            // Helmholt Elektronik, Struer
+            correctionAdd("Elextra", "ELEXTRA.dk");
+            correctionAdd("elextra.dk", "ELEXTRA.dk");
+
+            correctionAdd("Micro Controller Unit", "microcontroller");
+            correctionAdd("mictrocontroller", "microcontroller"); // Misspelling
+            correctionAdd("microncontroller", "microcontroller");
+            correctionAdd("microcontrooller", "microcontroller");
+            correctionAdd("micro-controller", "microcontroller");
+            correctionAdd("Micro-Controller", "microcontroller");
+            correctionAdd("Micro-controller", "microcontroller");
+            correctionAdd("micro controller", "microcontroller");
+            correctionAdd("Micro Controller", "microcontroller");
+            correctionAdd("Micro controller", "microcontroller");
+            correctionAdd("Microcontroller", "microcontroller"); // Depends on context...
+            correctionAdd("microController", "microcontroller");
+            correctionAdd("MicroController", "microcontroller");
+            correctionAdd("microcontroler", "microcontroller");
+            correctionAdd("Microcontoller", "microcontroller");
+            correctionAdd("microcontoller", "microcontroller");
+            correctionAdd("microconroller", "microcontroller");
+            correctionAdd("microntroller", "microcontroller"); // Misspelling
+            correctionAdd("microctroller", "microcontroller");
+            correctionAdd("uController", "microcontroller");
+            correctionAdd("ucontroller", "microcontroller"); // Expansion
+            correctionAdd("mController", "microcontroller");
+            correctionAdd("µController", "microcontroller");
+            correctionAdd("µcontroller", "microcontroller");
+            correctionAdd("μController", "microcontroller"); // A different "μ"...
+            correctionAdd("μcontroller", "microcontroller"); // A different "μ"...
+            correctionAdd("uContoller", "microcontroller");
+            correctionAdd("mControler", "microcontroller");
+            correctionAdd("controller", "microcontroller");
+            correctionAdd("micro", "microcontroller");
+            correctionAdd("mcu", "microcontroller"); // Expansion
+            correctionAdd("MCu", "microcontroller");
+            correctionAdd("Mcu", "microcontroller");
+            correctionAdd("MCU", "microcontroller"); // Expansion
+            correctionAdd("mc", "microcontroller");
+            correctionAdd("uC", "microcontroller"); // Expansion
+            correctionAdd("μc", "microcontroller"); // Note: "μ" is U+03BC (μ GREEK SMALL LETTER MU).
+            correctionAdd("µC", "microcontroller"); // Note: Not the same "µ" as above... "µ" is U+00B5 (µ MICRO SIGN (seaer)).
+            correctionAdd("uc", "microcontroller"); // Expansion
+            correctionAdd("UC", "microcontroller");
+            correctionAdd("MC", "microcontroller");
+
+            correctionAdd("micro controllers", "microcontrollers");
+            correctionAdd("mictrocontrollers", "microcontrollers");
+            correctionAdd("microncontrollers", "microcontrollers");
+            correctionAdd("micro-controllers", "microcontrollers");
+            correctionAdd("Micro-Controllers", "microcontrollers");
+            correctionAdd("micorcontrollers", "microcontrollers");
+            correctionAdd("Microcontrollers", "microcontrollers");
+            correctionAdd("µControllers", "microcontrollers");
+            correctionAdd("µcontrollers", "microcontrollers");
+            correctionAdd("μControllers", "microcontrollers"); // A different "μ"...
+            correctionAdd("μcontrollers", "microcontrollers"); // A different "μ"...
+            correctionAdd("mControlers", "microcontrollers");
+            correctionAdd("micros", "microcontrollers");
+            correctionAdd("MCU's", "microcontrollers");
+            correctionAdd("MCUs", "microcontrollers");
+            correctionAdd("mcus", "microcontrollers");
+            correctionAdd("Mcus", "microcontrollers");
+            correctionAdd("uCs", "microcontrollers");
+            correctionAdd("mcs", "microcontrollers");
+
+            correctionAdd("pre-scalar", "prescaler");
+            correctionAdd("prescaller", "prescaler");
+            correctionAdd("PRESCALLER", "prescaler");
+            correctionAdd("pre-scaler", "prescaler");
+            correctionAdd("preScaller", "prescaler");
+            correctionAdd("Prescalar", "prescaler");
+            correctionAdd("prescalar", "prescaler");
+            correctionAdd("prescalor", "prescaler");
+            correctionAdd("Prescaler", "prescaler");
+            correctionAdd("PRESCALER", "prescaler");
+            correctionAdd("pre-scale", "prescaler");
+            correctionAdd("prescaker", "prescaler"); // A true typo
+            correctionAdd("PRESCALAR", "prescaler");
+            correctionAdd("Rrescalar", "prescaler");
+            correctionAdd("rrescalar", "prescaler");
+            correctionAdd("prescale", "prescaler");
+            correctionAdd("presclar", "prescaler");
+            correctionAdd("prescalr", "prescaler");
+
+            correctionAdd("prescalars", "prescalers");
+            correctionAdd("Prescalers", "prescalers");
+
+            correctionAdd("input-capture", "input capture");
+            correctionAdd("Input Capture", "input capture");
+
+            // Microcontrollers. Electronics
+            correctionAdd("PICs", "PIC"); // Not 100% correct (plural)
+            correctionAdd("pic", "PIC");
+            correctionAdd("Pic", "PIC");
+
+            // Microcontroller
+            correctionAdd("MCS-51", "8051");
+
+            // Microcontrollers. Electronics. Embedded systems. Debugging. Testing.
+            correctionAdd("jtag", "JTAG");
+            correctionAdd("Jtag", "JTAG");
+
+            correctionAdd("SWJ", "Serial Wire JTAG");
+
+            correctionAdd("chip set", "chipset");
+
+            correctionAdd("chip maker", "chipmaker");
+
+            // A chipmaker, e.g., microcontrollers
+            correctionAdd("MicroChip", "Microchip");
+            correctionAdd("microchip", "Microchip");
+
+            // A chipmaker, e.g., microcontrollers
+            correctionAdd("Attmel", "Atmel");
+            correctionAdd("atmel", "Atmel");
+            correctionAdd("ATMEL", "Atmel");
+
+            correctionAdd("avr", "AVR");
+            correctionAdd("Avr", "AVR");
+
+            // AVR. It isn't a real hardware register, but an alias
+            //      for R31/R30, used with accessiing program memory
+            //      (in flash)
+            correctionAdd("Z-Register", "Z pointer register");
+            correctionAdd("z-register", "Z pointer register");
+            correctionAdd("Z register", "Z pointer register");
+            correctionAdd("Z", "Z pointer register");
+            correctionAdd("z", "Z pointer register");
+
+            // An AVR instruction
+            // Reading program memory (in flash)
+            correctionAdd("lpm", "LPM");
+
+            // AVR microcontrollers. Timers
+            //
+            // Old broken URL: <http://www.atmel.com/Images/Atmel-2505-Setup-and-Use-of-AVR-Timers_ApplicationNote_AVR130.pdf>
+            //
+            correctionAdd("AVR130", "AVR130: Setup and use of AVR timers");
+            correctionAdd("avr130", "AVR130: Setup and use of AVR timers");
+
+            // AVR. Timers
+            //
+            // We need a better reference...
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.instructables.com/AVR-Microcontroller-LEDs-Flasher-Using-Timer-Timer/>
+            //   <https://www.exploreembedded.com/wiki/AVR_Timer_programming>
+            //
+            correctionAdd("CTC", "Clear timer on Compare");
+            correctionAdd("ctc", "Clear timer on Compare");
+
+            // An Internet forum
+            correctionAdd("AVR freaks", "AVR Freaks");
+            correctionAdd("AvrFreaks", "AVR Freaks");
+
+            // A GUI for it is "AVRDUDESS"
+            correctionAdd("avr-dude", "AVRDUDE");
+            correctionAdd("AVR Dude", "AVRDUDE");
+            correctionAdd("avrdude", "AVRDUDE");
+            correctionAdd("AVRDude", "AVRDUDE");
+
+            // Electronics. AVR. Embedded systems / software
+            // Microcontrollers. In-circuit programming.
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=SgV6_Y_sg4k&t=10m20s>
+            //   <https://onlinedocs.microchip.com/pr/GUID-F626284A-58F0-4C25-A6F3-0EA5054F3E2B-en-US-6/GUID-D25E0E3F-4FC2-454B-8A2D-C52EAA4EBE81.html>
+            //
+            correctionAdd("updi", "UPDI");
+
+            correctionAdd("Atmel studio", "Atmel Studio");
+
+            // But the link is now broken...
+            correctionAdd("AVR STUDIO", "AVR Studio");
+            correctionAdd("avr studio", "AVR Studio");
+            correctionAdd("AVR studio", "AVR Studio");
+            correctionAdd("avrstudio", "AVR Studio");
+            correctionAdd("AVRstudio", "AVR Studio");
+
+            correctionAdd("winavr", "WinAVR");
+
+            correctionAdd("ATTINY", "ATtiny");
+            correctionAdd("attiny", "ATtiny");
+            correctionAdd("Attiny", "ATtiny");
+            correctionAdd("ATTiny", "ATtiny");
+
+            correctionAdd("attiny10", "ATtiny10");
+            correctionAdd("ATTiny10", "ATtiny10");
+
+            correctionAdd("ATTINY-12", "ATtiny12");
+
+            correctionAdd("attiny13", "ATtiny13");
+
+            correctionAdd("attiny13a", "ATtiny13A");
+
+            correctionAdd("attiny45", "ATtiny45");
+            correctionAdd("t45", "ATtiny45"); // Identifier in AVRDUDE
+
+            correctionAdd("ATTiny48", "ATtiny48");
+
+            correctionAdd("AtTiny85", "ATtiny85");
+            correctionAdd("ATTiny85", "ATtiny85");
+            correctionAdd("Attiny85", "ATtiny85");
+            correctionAdd("ATTINY85", "ATtiny85");
+            correctionAdd("tiny85", "ATtiny85");
+            correctionAdd("tiny95", "ATtiny85");
+
+            correctionAdd("tiny 88", "ATtiny88");
+
+            // Alternative URL (but it redirects):
+            //
+            //   <https://www.microchip.com/wwwproducts/en/ATmega8>
+            //
+            correctionAdd("ATMEGA8", "ATmega8");
+            correctionAdd("atmega8", "ATmega8");
+            correctionAdd("Atmega8", "ATmega8");
+            correctionAdd("Atmeta8", "ATmega8"); // A true typo
+            correctionAdd("m8", "ATmega8"); // Identifier in AVRDUDE
+
+            correctionAdd("ATMEGA16", "ATmega16");
+            correctionAdd("Atmega16", "ATmega16");
+
+            correctionAdd("Atmega16U2", "ATmega16U2");
+            correctionAdd("ATMEGA16U2", "ATmega16U2");
+            correctionAdd("ATmega16u2", "ATmega16U2");
+            correctionAdd("u2", "ATmega16U2");
+
+            correctionAdd("AVR-Atmega32a", "ATmega32A");
+            correctionAdd("atmega 32a", "ATmega32A");
+            correctionAdd("Atmega32A", "ATmega32A");
+            correctionAdd("Atmega32a", "ATmega32A");
+
+            // Datasheet:
+            //
+            //   <https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf>
+            //
+            correctionAdd("the outdated microcontroller", "ATmega32U4");
+            correctionAdd("outdated microcontroller", "ATmega32U4");
+            correctionAdd("Atmega 32u4", "ATmega32U4");
+            correctionAdd("ATmega 32u4", "ATmega32U4");
+            correctionAdd("ATmega 32U4", "ATmega32U4");
+            correctionAdd("atmega 32u4", "ATmega32U4");
+            correctionAdd("ATMEGA32U4", "ATmega32U4");
+            correctionAdd("AtMega32U4", "ATmega32U4");
+            correctionAdd("ATMega32u4", "ATmega32U4");
+            correctionAdd("atmega32u4", "ATmega32U4");
+            correctionAdd("ATmega32u4", "ATmega32U4");
+            correctionAdd("Atmega32U4", "ATmega32U4");
+            correctionAdd("Atmega32u4", "ATmega32U4");
+            correctionAdd("ATMega32U4", "ATmega32U4");
+            correctionAdd("ATMEGA32u4", "ATmega32U4");
+            correctionAdd("AtMEGA32u4", "ATmega32U4");
+            correctionAdd("atMega32U4", "ATmega32U4");
+            correctionAdd("atmega32U4", "ATmega32U4");
+            correctionAdd("atMega32u4", "ATmega32U4");
+            correctionAdd("MEGA32U4", "ATmega32U4");
+            correctionAdd("ATMegas", "ATmega32U4"); // Not 100% correct, but the most likely for mechanical keyboards.
+            correctionAdd("ATmegas", "ATmega32U4"); // Not 100% correct, but the most likely for mechanical keyboards.
+            correctionAdd("at32u4", "ATmega32U4");
+            correctionAdd("32u4", "ATmega32U4");
+            correctionAdd("32U4", "ATmega32U4");
+            correctionAdd("AT32", "ATmega32U4");
+            correctionAdd("at32", "ATmega32U4");
+            correctionAdd("32U2", "ATmega32U4"); // A "U2" would be ATmega16U2 (16, not 32)...
+            correctionAdd("u32", "ATmega32U4");
+            correctionAdd("32U", "ATmega32U4");
+            correctionAdd("32u", "ATmega32U4");
+            correctionAdd("u4", "ATmega32U4");
+
+            correctionAdd("ATMEGA 32", "ATmega32");
+            correctionAdd("ATMEGA32", "ATmega32");
+            correctionAdd("ATMega32", "ATmega32");
+            correctionAdd("atmega32", "ATmega32");
+
+            correctionAdd("ATMEGA64", "ATmega64");
+
+            correctionAdd("atmega88", "ATmega88");
+            correctionAdd("Atmega88", "ATmega88");
+
+            correctionAdd("ATMEGA 128", "ATmega128");
+            correctionAdd("ATMega128", "ATmega128");
+            correctionAdd("ATMEGA128", "ATmega128");
+            correctionAdd("atmega128", "ATmega128");
+            correctionAdd("Atmega128", "ATmega128");
+            correctionAdd("128", "ATmega128");
+
+            correctionAdd("AtMega328PU", "ATmega328");
+            correctionAdd("Atmega 328", "ATmega328");
+            correctionAdd("atmega 328", "ATmega328");
+            correctionAdd("atmega328", "ATmega328");
+            correctionAdd("ATMega328", "ATmega328");
+            correctionAdd("ATMEGA328", "ATmega328");
+            correctionAdd("AtMega328", "ATmega328");
+            correctionAdd("Atmega328", "ATmega328");
+            correctionAdd("328", "ATmega328"); // Does this work??
+
+            // A duplicate of "ATmega328"?
+            correctionAdd("Atmega 328p", "ATmega328P");
+            correctionAdd("atmega 328p", "ATmega328P");
+            correctionAdd("ATmega 328p", "ATmega328P");
+            correctionAdd("ATmega 328P", "ATmega328P");
+            correctionAdd("ATMEGA 328p", "ATmega328P");
+            correctionAdd("ATmega-328p", "ATmega328P");
+            correctionAdd("ATmega-328P", "ATmega328P");
+            correctionAdd("Atmega 328P", "ATmega328P");
+            correctionAdd("ATMEGA 328P", "ATmega328P");
+            correctionAdd("ATMEGA328p", "ATmega328P");
+            correctionAdd("Atmega328p", "ATmega328P");
+            correctionAdd("Atmega328P", "ATmega328P");
+            correctionAdd("atmega328p", "ATmega328P");
+            correctionAdd("atmega328P", "ATmega328P");
+            correctionAdd("ATmega328p", "ATmega328P");
+            correctionAdd("Atmega-328", "ATmega328P");
+            correctionAdd("ATmega-328", "ATmega328P");
+            correctionAdd("ATMega328P", "ATmega328P");
+            correctionAdd("ATMega328p", "ATmega328P");
+            correctionAdd("atMega328", "ATmega328P");
+            correctionAdd("ATmeta328", "ATmega328P");
+            correctionAdd("atmega28p", "ATmega328P"); // Partly a typo: Missing "3" (missing input)
+            correctionAdd("atmega32p", "ATmega328P");
+            correctionAdd("m328p", "ATmega328P"); // Identifier in AVRDUDE
+            correctionAdd("328p", "ATmega328P");
+            correctionAdd("328P", "ATmega328P");
+
+            correctionAdd("atmega2560", "ATmega2560");
+
+            // An ATmega328P evaluation kit
+            correctionAdd("Xplained mini", "Xplained Mini");
+
+            // An AVR microcontroller with a CAN bus controller
+            correctionAdd("AT90can32", "AT90CAN32");
+
+            // An AVR microcontroller with a CAN bus controller
+            correctionAdd("AT90can64", "AT90CAN64");
+
+            // An AVR microcontroller with a CAN bus controller
+            correctionAdd("AT90can128", "AT90CAN128");
+
+            // An AVR microcontroller family
+            correctionAdd("XMega", "XMEGA");
+
+            correctionAdd("atsam", "Atmel SAM");
+            correctionAdd("ATSAM", "Atmel SAM");
+            correctionAdd("Atmel Smart ARM Microcontrollers", "Atmel SAM");
+            correctionAdd("SAM", "Atmel SAM");
+
+            // Alternative URLs:
+            //
+            //   <https://chipsalliance.github.io/Cores-VeeR-EL2/html/main/docs_rendered/html/memory-map.html#memory-types>
+            //   <https://www.cs.cornell.edu/courses/cs3410/2025sp/lectures/10-riscv_memory_control_flow.pdf>
+            //
+            correctionAdd("risk five", "RISC-V");
+            correctionAdd("risk-five", "RISC-V");
+            correctionAdd("RISC V", "RISC-V");
+            correctionAdd("risc v", "RISC-V");
+            correctionAdd("risc-v", "RISC-V");
+            correctionAdd("Risc V", "RISC-V");
+            correctionAdd("Risc-V", "RISC-V");
+            correctionAdd("RISCV", "RISC-V");
+            correctionAdd("riscv", "RISC-V");
+            correctionAdd("RiscV", "RISC-V");
+
+            // RISC-V. For example, in the HPM5321ICB used in
+            //         the Keychron Lemokey L5 HE 8K keyboard
+            //         (32 bit. 1 MB flash, 128 KB ILM, and 128KB DLM)):
+            //
+            //           <https://jlcpcb.com/partdetail/JLCPCBAssembly-HPM5321ICB1/C9900140783>
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.andestech.com/wp-content/uploads/Andes-RISC-V-Processor-IP-Solutions_20210128_John-Shih.pdf>
+            //
+            //     DLM and ILM are mentioned on page 11
+            //
+            correctionAdd("Data Local Memory", "data local memory");
+            correctionAdd("DLM", "data local memory");
+
+            // RISC-V. See the notes for "data local memory".
+            //
+            correctionAdd("Instruction Local Memory", "instruction local memory");
+            correctionAdd("ILM", "instruction local memory");
+
+            correctionAdd("arm", "ARM");
+            correctionAdd("Arm", "ARM");
+
+            // ARM
+            correctionAdd("Scalable Vector Extension", "SVE");
+            correctionAdd("sve", "SVE");
+
+            correctionAdd("cortex-a7", "ARM Cortex-A7");
+
+            correctionAdd("ARM Cortex A8", "ARM Cortex-A8");
+            correctionAdd("Cortex A8", "ARM Cortex-A8");
+            correctionAdd("Cortex-A8", "ARM Cortex-A8");
+
+            correctionAdd("ARM cortex-a9", "ARM Cortex-A9");
+            correctionAdd("Cortex M-A9", "ARM Cortex-A9");
+            correctionAdd("cortex-a9", "ARM Cortex-A9");
+            correctionAdd("Cortex A9", "ARM Cortex-A9");
+            correctionAdd("Cortex-A9", "ARM Cortex-A9");
+
+            correctionAdd("Cortex-A15", "ARM Cortex-A15");
+
+            // Note: "Cortex-M3" and "Cortex-M4" are in an alternative word set
+            correctionAdd("ARM Cortex M", "ARM Cortex-M"); // Not 100% correct.
+            correctionAdd("ARM cortex-m", "ARM Cortex-M");
+            correctionAdd("ARM-cortex M", "ARM Cortex-M");
+            correctionAdd("ARM Cortex", "ARM Cortex-M");
+            correctionAdd("Arm Cortex", "ARM Cortex-M");
+            correctionAdd("arm cortex", "ARM Cortex-M");
+            correctionAdd("Cortex-Mx", "ARM Cortex-M"); // "x" for Cortex-M0, Cortex-M3, Cortex-M4, Cortex-M7, etc.
+            correctionAdd("Cortex-MX", "ARM Cortex-M"); // "x" for Cortex-M0, Cortex-M3, Cortex-M4, Cortex-M7, etc.
+            correctionAdd("cortex-m", "ARM Cortex-M");
+            correctionAdd("Cortex-m", "ARM Cortex-M");
+            correctionAdd("Cortex M", "ARM Cortex-M");
+            correctionAdd("CORTEX-M", "ARM Cortex-M");
+            correctionAdd("cortex M", "ARM Cortex-M");
+            correctionAdd("cortex-M", "ARM Cortex-M");
+            correctionAdd("Cortex-M", "ARM Cortex-M");
+            correctionAdd("Cortext", "ARM Cortex-M");
+            correctionAdd("Cortex", "ARM Cortex-M");
+            correctionAdd("CORTEX", "ARM Cortex-M");
+            correctionAdd("cortex", "ARM Cortex-M");
+
+            // Note: "Cortex-M3" and "Cortex-M4" are in an alternative word set
+            correctionAdd("ARM-Cortex-M0", "ARM Cortex-M0");
+            correctionAdd("Cortex M0", "ARM Cortex-M0");
+            correctionAdd("cortex-m0", "ARM Cortex-M0");
+            correctionAdd("Cortex-M0", "ARM Cortex-M0");
+            correctionAdd("M0", "ARM Cortex-M0");
+
+            correctionAdd("ARM Cortex M0+", "ARM Cortex-M0+");
+            correctionAdd("ARM M0+", "ARM Cortex-M0+");
+
+            correctionAdd("Cortex M7", "ARM Cortex-M7");
+            correctionAdd("cortex m7", "ARM Cortex-M7");
+            correctionAdd("cortex-m7", "ARM Cortex-M7");
+            correctionAdd("Cortex-M7", "ARM Cortex-M7");
+            correctionAdd("M7", "ARM Cortex-M7");
+            correctionAdd("m7", "ARM Cortex-M7");
+
+            // Duplicate?
+            correctionAdd("ARM 7", "ARM7");
+
+            correctionAdd("armv7-m", "ARMv7");
+            correctionAdd("armhf", "ARMv7");
+            correctionAdd("armv7", "ARMv7");
+
+            correctionAdd("armv8", "ARMv8");
+
+            // ARM. Is not obsolete (superceded by AAPCS)
+            //
+            // We need a better reference...
+            //
+            // Alternative URLs:
+            //
+            //   <https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.4corn.co.uk%2Farticles%2Fwebsites%2Fwww95%2Facorn%2Flibrary%2Fref%2Fapcs.html&rut=91bd399a9b9d025953cc153b06d732e2240893e576184fe23464ca6c9e3bf2d4>
+            //     Is it legitimate?
+            //
+            //   <https://student.cs.uwaterloo.ca/~cs452/docs/rpi4b/aapcs64.pdf>
+            //     It seems to be AAPCS instead
+            //
+            correctionAdd("ARM Procedure Call Standard", "APCS");
+            correctionAdd("apcs", "APCS");
+
+            // The reference seems to be broken now...
+            //
+            correctionAdd("Bootsel", "BOOTSEL");
+            correctionAdd("BOOLSEL", "BOOTSEL");
+
+            correctionAdd("Embeddeed", "embedded");
+            correctionAdd("embeddeed", "embedded");
+            correctionAdd("emebedded", "embedded");
+            correctionAdd("emdedded", "embedded");
+            correctionAdd("ebmedded", "embedded");
+            correctionAdd("imbedded", "embedded");
+            correctionAdd("embewded", "embedded");
+            correctionAdd("Embedded", "embedded");
+            correctionAdd("Embeeded", "embedded");
+            correctionAdd("embeeded", "embedded");
+            correctionAdd("inbedded", "embedded");
+            correctionAdd("emdeeded", "embedded");
+            correctionAdd("embeded", "embedded");
+            correctionAdd("Embeded", "embedded");
+            correctionAdd("embed", "embedded");
+
+            correctionAdd("Embedded system", "embedded system");
+
+            correctionAdd("Embedded Systems", "embedded systems");
+            correctionAdd("Embedded systems", "embedded systems");
+
+            correctionAdd("embeding", "embedding");
+
+            // A podcast
+            correctionAdd("embedded fm", "Embedded FM");
+
+            // Embedded systems
+            correctionAdd("watch dog", "watchdog timer");
+            correctionAdd("Watch Dog", "watchdog timer");
+            correctionAdd("WatchDog", "watchdog timer");
+            correctionAdd("watchdog", "watchdog timer");
+            correctionAdd("WATCHDOG", "watchdog timer");
+            correctionAdd("WachDog", "watchdog timer");
+            correctionAdd("WDT", "watchdog timer");
+
+            // Embedded systems. STM32 (ARM microcontrollers)
+            correctionAdd("Independent Watchdog", "IWDG");
+
+            // Embedded systems
+            correctionAdd("Board Support Package", "board support package");
+            correctionAdd("board-support package", "board support package");
+            correctionAdd("BSP", "board support package");
+            correctionAdd("Bsp", "board support package");
+            correctionAdd("bsp", "board support package");
+
+            // Embedded systems
+            correctionAdd("contiki", "Contiki");
+
+            correctionAdd("non embedded", "nonembedded");
+            correctionAdd("non embed", "nonembedded");
+
+            // The debugger for embedded systems... For "Open On-Chip Debugger"
+            //
+            // Alternative URL:
+            //
+            //   <https://openocd.org/pages/about.html>
+            //
+            correctionAdd("openocd", "OpenOCD");
+            correctionAdd("openOCD", "OpenOCD");
+            correctionAdd("openosd", "OpenOCD");
+            correctionAdd("openOcd", "OpenOCD");
+            correctionAdd("Openocd", "OpenOCD");
+            correctionAdd("OPENOCD", "OpenOCD");
+
+            // Company with products for embedded software development
+            correctionAdd("segger", "Segger");
+            correctionAdd("Seggar", "Segger");
+            correctionAdd("SEGGER", "Segger");
+
+            // Segger. An RTOS
+            correctionAdd("EmbOS", "embOS");
+
+            correctionAdd("Mikroelektronika", "MikroElektronika");
+            correctionAdd("Mikro Elektronika", "MikroElektronika");
+            correctionAdd("MIKROE", "MikroElektronika");
+            correctionAdd("Mikroe", "MikroElektronika");
+
+            correctionAdd("mikrotik", "MikroTik");
+
+            // A C compiler from MikroElektronika for embedded systems
+            // Note: "k" in mikro
+            correctionAdd("Mikroe C", "mikroC");
+            correctionAdd("MicroC", "mikroC");
+
+            // An IDE for embedded systems
+            correctionAdd("mplab", "MPLAB");
+
+            // An IDE for embedded systems
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide>
+            //
+            correctionAdd("MPLAB-X-IDE", "MPLAB X IDE");
+            correctionAdd("MPLABX IDE", "MPLAB X IDE");
+            correctionAdd("MPLAB X", "MPLAB X IDE");
+            correctionAdd("MPLABX", "MPLAB X IDE");
+            correctionAdd("MPLABx", "MPLAB X IDE");
+
+            // C/C++ compilers, e.g., for STMicroelectronics C166/ST10
+            correctionAdd("Tasking", "TASKING");
+
+            // Embedded systems
+            correctionAdd("quectel", "Quectel");
+
+            correctionAdd("stm8", "STM8");
+
+            // Note: "STMicroelectronics" / "ST" is in an alternative word set
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/STM32#Part_number_decoding>
+            //     STM32 part number decoding
+            //
+            //   <https://stackoverflow.com/questions/67648556/how-much-flash-memory-is-there-in-the-microcontroller/79997157#79997157>
+            //     Allegedly, there is a read-only register
+            //     with the actual flash memory size.
+            //
+            //     See also:
+            //
+            //       <https://stackoverflow.com/questions/67431388>
+            //
+            correctionAdd("stm 32", "STM32");
+            correctionAdd("stm32", "STM32");
+            correctionAdd("Stm32", "STM32");
+            correctionAdd("SMT32", "STM32");
+            correctionAdd("STM", "STM32");
+
+            // Alternative URLs:
+            //
+            //   <https://www.st.com/en/microcontrollers-microprocessors/stm32f4-series.html>
+            //
+            correctionAdd("STM32F4", "STM32 F4");
+            correctionAdd("stm32f4", "STM32 F4");
+            correctionAdd("Stm32f4", "STM32 F4");
+
+            correctionAdd("stm32h753", "STM32H753");
+
+            correctionAdd("STM32F103C8", "STM32F103"); // Not 100% correct
+            correctionAdd("stm32f103c8", "STM32F103"); // Not 100% correct
+            correctionAdd("STM32F103E", "STM32F103");
+            correctionAdd("stm32f103", "STM32F103");
+            correctionAdd("stm32f10", "STM32F103"); // Not 100% correct
+            correctionAdd("STM32F03", "STM32F103");
+            correctionAdd("stm32f1", "STM32F103"); // Not 100% correct
+
+            correctionAdd("stm32l432", "STM32L432");
+            correctionAdd("L432", "STM32L432");
+
+            // Alternative URLs:
+            //
+            //   <https://github.com/stm32duino>
+            //
+            correctionAdd("stm32duino", "STM32duino");
+
+            // An STM32 (ARM) development board
+            //
+            // Alternative URLs:
+            //
+            //   <https://github.com/keirf/greaseweazle/wiki/STM32-Fakes>
+            //     Some have fake chips
+            //
+            //     See also:
+            //
+            //       <https://hackaday.com/2021/06/23/test-your-blue-pill-board-for-a-genuine-stm32f103c8-mcu/>
+            //         Test your ‘Blue Pill’ board for a genuine STM32F103C8 MCU
+            //
+            //         Is based on Mecrisp Stellaris Forth!
+            //
+            // Alternative URLs:
+            //
+            //   <https://geekhack.org/index.php?topic=97862.0>
+            //     QMK for bluepill (STM32F103C8T6). 2018-10-23
+            //
+            correctionAdd("STM32F103C8T6", "Blue Pill");
+            correctionAdd("STM32F103CBT6", "Blue Pill"); // Probably a misspelling of STM32F103C8T6
+            correctionAdd("blue pill", "Blue Pill");
+            correctionAdd("blue-pill", "Blue Pill");
+            correctionAdd("Blue pill", "Blue Pill");
+            correctionAdd("BluePill", "Blue Pill");
+            correctionAdd("Bluepill", "Blue Pill");
+            correctionAdd("bluepill", "Blue Pill");
+            correctionAdd("Bluepil", "Blue Pill");
+
+            // An STM32 (ARM) development board.
+            //
+            // A microcontroller board based on STM32F401 or
+            // STM32F411. Or what?? The reference says STM32F103C8T6...
+            // But <https://stm32world.com/wiki/Black_Pill> says
+            // STM32F401 or STM32F411.
+            //
+            // Though our reference contains <STM32F103C8T6-Black-Pill>...
+            // Is STM32F103 in fact Blue Pill, not Black Pill???
+            //
+            // And STM32F402 (used in Keychron keyboards) is allegedly
+            // a Chinese version of the STM32F401:
+            //
+            //       <https://github.com/qmk/qmk_firmware/pull/24899>
+            //
+            // Alternative URLs:
+            //
+            //   <https://stm32world.com/wiki/Black_Pill>
+            //
+            //     STM32F401:  256 KB flash (presumably)
+            //
+            //     STM32F411:  512 KB flash
+            //
+            //     2026-02-09: Timed out... But worked when reloading.
+            //
+            //   <https://blog.adafruit.com/2021/03/05/new-product-stm32f411-blackpill-development-board/>
+            //     STM32F411CEU6: 512 KB flash. 128 KB RAM.
+            //
+            //   <https://eu.mouser.com/new/dfrobot/dfrobot-stm32f411-blackpill-board/>
+            //     STM32F411CEU6: 512 KB flash. 128 KB RAM.
+            //
+            //   <https://www.adafruit.com/product/4877>
+            //
+            // Alleged gotcha: The bootloader may not work,
+            // depending on the temperature...:
+            //
+            //   <https://docs.qmk.fm/platformdev_blackpill_f4x1#bootloader-issues>
+            //
+            correctionAdd("black pill", "Black Pill");
+            correctionAdd("blackpills", "Black Pill");
+            correctionAdd("blacpills", "Black Pill");
+            correctionAdd("STM32F401", "Black Pill");
+            correctionAdd("STM32F411", "Black Pill");
+            correctionAdd("stm32f401", "Black Pill");
+            correctionAdd("BlackPill", "Black Pill");
+            correctionAdd("Blackpill", "Black Pill");
+            correctionAdd("blackpill", "Black Pill");
+            correctionAdd("Blacpill", "Black Pill");
+
+            correctionAdd("WeAct blackpill", "WeAct Black Pill");
+            correctionAdd("WeAct", "WeAct Black Pill");
+
+            correctionAdd("esp8266", "ESP8266");
+
+            // An I/O pin for flashing STM32 microcontrollers
+            //
+            // We need a better reference...
+            //
+            // Alternative URLs:
+            //
+            //   <https://i.imgur.com/Xo6sD4r.jpeg>
+            //     Near "U6", lower right
+            //
+            correctionAdd("swdio", "SWDIO");
+
+            // A chip vendor / designer (fabless), e.g., of
+            // microcontrollers used in, for example, some
+            // Keychron keyboards
+            //
+            // The microcontrollers are based on ARM Cortex-M3.
+            //
+            // And the "leaves" in the "Products" and "Application"
+            // tree are empty (no text at all), for example,
+            //
+            //   <https://www.westberrytech.com/application_show.php?id=12&classID=1>
+            //     "Application" -> "Computer & Gaming" -> "Gaming Keyboard"
+            //
+            // Note: The reference is by a third party,
+            //       ***not*** user "WestberryTech"
+            //
+            // Alternative URLs:
+            //
+            //   <https://github.com/Keychron/qmk_firmware/issues/386#issuecomment-2956304666>
+            //
+            //     Set up of the Keychron K10 V2, including gotchas.
+            //
+            //     'dfu-util' does not work; 'wb32-dfu-updater_cli' does:
+            //
+            //       <https://github.com/WestberryTech/wb32-dfu-updater>
+            //
+            //     Flash mode USB identity: 0x342D/0xDFA0
+            //
+            //   <https://www.westberrytech.com/about.php?id=1>
+            //      Very poor English, with Indian spaces, poor grammar,
+            //      and spelling mistakes, like "enviorment".
+            //
+            //   <https://github.com/emolitor/WestberryTech-WB32>
+            //     "pin-compatible STM32F10x alternatives ...
+            //      keyboards from GMMK, Akko, MonsGeek, Neo,
+            //      Shortcut Studio"
+            //
+            //     "This repository consolidates about a year of reverse
+            //      engineering, hardware testing, and driver development
+            //      into a single reference."
+            //
+            //   <https://github.com/emolitor/WestberryTech-WB32/blob/main/docs/chip-overview.md>
+            //     "The gaming keyboard market has become Westberry's
+            //      primary commercial segment"
+            //
+            //     "WB32F3G71xx  Newer variant  Advanced applications"
+            //
+            //     "QMK firmware  Official support for WB32FQ95xx and WB32F3G71xx"
+            //
+            //       Some of Keychron's keyboards use the WB32F3G71,
+            //       probably the WB32F3G71RCT6 variant.
+            //
+            //   <https://www.reddit.com/r/Keychron/comments/1qsx84d/comment/oiodfgw/>
+            //   <https://westberrytechnology.com/>
+            //     "Low-power microcontroller ... ARM Cortex-M3"
+            //
+            //     "Powered by QMK". "Born by gaming" What???
+            //
+            //   <https://github.com/WestberryTech/wb32-dfu-updater>
+            //     wb32-dfu-updater_cli. By user "WestberryTech"
+            //
+            //   <https://www.hqonline.com/product-detail/32-bit-mcu-microcontrollers-westberry-wb32f103rbt6-2500378906>
+            //     WB32F103RBT6 (not WB32F3G71RCT6)
+            //
+            //     But still only "up to":
+            //
+            //       Up to 128 KB flash memory
+            //       Up to 28 KB SRAM
+            //
+            correctionAdd("WB", "Westberry");
+
+            correctionAdd("a lesser microcontroller", "WB32F3G71RCT6 is a lesser microcontroller in practice");
+            correctionAdd("lesser microcontroller", "WB32F3G71RCT6 is a lesser microcontroller in practice");
+            correctionAdd("WB32F3G71", "WB32F3G71RCT6 is a lesser microcontroller in practice");
+
+            // STM32 microcontrollers
+            correctionAdd("LSI", "LSI clock");
+
+            // STM32 microcontrollers
+            //
+            // Alternative URLs:
+            //
+            //   <https://embetronicx.com/tutorials/microcontrollers/stm32/vectored-interrupt-controller-nested-vectored-interrupt-controller-vic-nvic/>
+            //     Vectored interrupt controller and nested vectored
+            //     interrupt controller (VIC and NVIC)
+            //
+            correctionAdd("Nested Vectored Interrupt Controller", "nested vectored interrupt controller");
+            correctionAdd("nvic", "nested vectored interrupt controller");
+            correctionAdd("NVIC", "nested vectored interrupt controller");
+
+            correctionAdd("RM0008", "RM0008 Reference manual: STM32F101xx, STM32F102xx, STM32F103xx, STM32F105xx and STM32F107xx advanced ARM-based 32-bit microcontrollers");
+
+            correctionAdd("Application Note AN2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
+            correctionAdd("application note AN2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
+            correctionAdd("application note 2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
+            correctionAdd("STM32 App Note 2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
+            correctionAdd("AN2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
+
+            // A type of ARM Cortex-M exception
+            //
+            // Alternative URLs:
+            //
+            //   <https://interrupt.memfault.com/blog/cortex-m-hardfault-debug>
+            //     How to debug a HardFault on an ARM Cortex-M MCU
+            //
+            //   <https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/04-Demos/Others/Debugging-Hard-Faults-On-Cortex-M-Microcontrollers>
+            //     Debugging HardFault and other exceptions on ARM Cortex-M3 and ARM Cortex-M4 microcontrollers
+            //
+            //     2025-08 (update date).
+            //
+            //   <https://kb.segger.com/Cortex-M_Fault>
+            //     Cortex-M Fault
+            //
+            //     Though it doesn't explain what HardFault is.
+            //
+            //   <https://blog.feabhas.com/2013/02/developing-a-generic-hard-fault-handler-for-arm-cortex-m3cortex-m4/>
+            //     Developing a generic HardFault handler for ARM Cortex-M3/Cortex-M4
+            //
+            //   <https://interrupt.memfault.com/blog/arm-cortex-m-exceptions-and-nvic>
+            //     A practical guide to ARM Cortex-M exception handling
+            //
+            //     2019-09-04
+            //
+            //   <https://tonyfu97.github.io/ARM-Cortex-M4/12_fault_handling_and_analysis/>
+            //     12. Fault handling and analysis on ARM Cortex-Mx
+            //
+            //   <https://community.st.com/t5/stm32-mcus/how-to-debug-a-hardfault-on-an-arm-cortex-m-stm32/ta-p/672235>
+            //     How to debug a HardFault on an Arm® Cortex-M STM32
+            //
+            //   <https://www.programmersought.com/article/32157408384/>
+            //     STM32 HardFault debugging notes
+            //
+            //   <https://interrupt.memfault.com/blog/cortex-m-hardfault-debug>
+            //     How to debug a HardFault on an ARM Cortex-M MCU
+            //
+            //   <https://blog.nathantsoi.com/article/stm32-hardfault-debugging/#what-if-its-not-a-hard-fault>
+            //     STM32 HardFault debugging
+            //
+            correctionAdd("Hard fault", "HardFault");
+            correctionAdd("Hard Fault", "HardFault");
+            correctionAdd("hard fault", "HardFault");
+            correctionAdd("Hardfault", "HardFault");
+            correctionAdd("hardfault", "HardFault");
+
+            // AlgoBuilder is highly ambigious, but here it is
+            // for embedded systems (microcontrollers.
+            // STMicroelectronics AKA ST)
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.st.com/en/development-tools/algobuilder.html>
+            //     But as is typical of STMicroelectronics, it is broken
+            //
+            //       "Secure Connection Failed. The connection to www.st.com
+            //        was interrupted while the page was loading."
+            //
+            correctionAdd("Algobuilder", "AlgoBuilder");
+
+            correctionAdd("dev-board", "development board");
+
+            correctionAdd("Beagle Board", "BeagleBoard");
+            correctionAdd("BEAGLE-BOARD", "BeagleBoard");
+            correctionAdd("beagle board", "BeagleBoard");
+            correctionAdd("Beagle board", "BeagleBoard");
+            correctionAdd("beagleboard", "BeagleBoard");
+            correctionAdd("Beagleboard", "BeagleBoard");
+
+            correctionAdd("Beagle Bone", "BeagleBone");
+            correctionAdd("Beagle bone", "BeagleBone");
+            correctionAdd("beagle bone", "BeagleBone");
+            correctionAdd("beagle-bone", "BeagleBone");
+            correctionAdd("Beaglebone", "BeagleBone");
+            correctionAdd("beaglebone", "BeagleBone");
+            correctionAdd("BB", "BeagleBone");
+
+            correctionAdd("Beagleboard black", "BeagleBone Black");
+            correctionAdd("Beagle bone black", "BeagleBone Black");
+            correctionAdd("Beagle Bone Black", "BeagleBone Black");
+            correctionAdd("beagle bone black", "BeagleBone Black");
+            correctionAdd("Beagleboard Black", "BeagleBone Black");
+            correctionAdd("Beaglebone Black", "BeagleBone Black");
+            correctionAdd("Beaglebone black", "BeagleBone Black");
+            correctionAdd("beaglebone Black", "BeagleBone Black");
+            correctionAdd("BeagleBone black", "BeagleBone Black");
+            correctionAdd("beaglebone black", "BeagleBone Black");
+            correctionAdd("BBB", "BeagleBone Black");
+
+            // BeagleBone Black. Physical extension board, like
+            // Arduino's shield and Raspberry Pi's hat.
+            //
+            // Alternative URLs:
+            //
+            //   <https://docs.beagleboard.org/boards/beaglebone/black/ch08.html>
+            //
+            correctionAdd("cape", "Cape");
+
+            // The native IDE for BeagleBone Black
+            correctionAdd("Cloud9", "Cloud9 IDE");
+            correctionAdd("cloud9", "Cloud9 IDE");
+
+            // Only on BeagleBone Black?
+            correctionAdd("programmable real-time unit", "PRU");
+            correctionAdd("Programmable Real Time Unit", "PRU");
+
+            // A suite of development boards for STM32 (ARM)
+            correctionAdd("STMicroelectronics Nucleo", "ST Nucleo");
+            correctionAdd("STMicroelectronics nucleo", "ST Nucleo");
+            correctionAdd("ST nucleo", "ST Nucleo");
+            correctionAdd("st nucleo", "ST Nucleo");
+            correctionAdd("nucleo", "ST Nucleo");
+            correctionAdd("NUCLEO", "ST Nucleo");
+            correctionAdd("Nucleo", "ST Nucleo");
+            correctionAdd("nulceo", "ST Nucleo");
+
+            // Note: "Discovery Kit" is in an alternative word set
+            //
+            // An STMicroelectronics 'Discovery' kit
+            // with the STM32F469NI microcontroller
+            correctionAdd("stm32f469i-disco", "32F469IDISCOVERY");
+
+            // ARM/STM32. Flashing and debugging.
+            correctionAdd("ST Link", "ST-LINK");
+            correctionAdd("st Link", "ST-LINK");
+            correctionAdd("St Link", "ST-LINK");
+            correctionAdd("st-link", "ST-LINK");
+            correctionAdd("ST link", "ST-LINK");
+            correctionAdd("ST-link", "ST-LINK");
+            correctionAdd("ST-Link", "ST-LINK");
+            correctionAdd("St-link", "ST-LINK");
+            correctionAdd("St link", "ST-LINK");
+            correctionAdd("St-Link", "ST-LINK");
+            correctionAdd("ST LINK", "ST-LINK");
+            correctionAdd("stlink", "ST-LINK");
+            correctionAdd("StLink", "ST-LINK");
+            correctionAdd("Stlink", "ST-LINK");
+            correctionAdd("STLink", "ST-LINK");
+            correctionAdd("STLINK", "ST-LINK");
+            correctionAdd("STlink", "ST-LINK");
+
+            // An ARM microcontroller development board. Based on the STM32F415.
+            //
+            // Alternative URL: <https://1bitsquared.com/products/1bitsy>
+            //
+            correctionAdd("teenie-tiny", "1Bitsy"); // For the cross-reference
+            correctionAdd("1bitsy", "1Bitsy");
+            correctionAdd("1BitSy", "1Bitsy");
+
+            // A type of ARM processor
+            correctionAdd("Cavium Thunder X", "ThunderX (Cavium)");
+            correctionAdd("Cavium ThunderX", "ThunderX (Cavium)");
+            correctionAdd("Thunder X", "ThunderX (Cavium)");
+            correctionAdd("ThunderX", "ThunderX (Cavium)");
+            correctionAdd("Cavium", "ThunderX (Cavium)");
+
+            // Note: "STMicroelectronics" is in an alternative word set
+            //
+            correctionAdd("STM32Cube MX", "STM32CubeMX");
+            correctionAdd("stm32cubemx", "STM32CubeMX");
+            correctionAdd("stm32CUBEMX", "STM32CubeMX");
+            correctionAdd("STM32cubemx", "STM32CubeMX");
+            correctionAdd("STM cube mx", "STM32CubeMX");
+            correctionAdd("STM32cubeMX", "STM32CubeMX");
+            correctionAdd("STM32 cube", "STM32CubeMX");
+            correctionAdd("STM32Cube", "STM32CubeMX");
+            correctionAdd("STMCubeMX", "STM32CubeMX");
+            correctionAdd("STM32CUBE", "STM32CubeMX");
+            correctionAdd("stmcuemx", "STM32CubeMX");
+            correctionAdd("Cube MX", "STM32CubeMX");
+            correctionAdd("cube mx", "STM32CubeMX");
+            correctionAdd("STMCube", "STM32CubeMX");
+            correctionAdd("CubeMX", "STM32CubeMX");
+            correctionAdd("CubeMx", "STM32CubeMX");
+            correctionAdd("cubeMX", "STM32CubeMX");
+            correctionAdd("CUBEMX", "STM32CubeMX");
+            correctionAdd("cubemx", "STM32CubeMX");
+            correctionAdd("cube", "STM32CubeMX");
+            correctionAdd("Cube", "STM32CubeMX");
+
+            // Alternative URL:
+            //   <https://www.st.com/en/development-tools/stm32cubeide.html>)
+            //
+            correctionAdd("STM32 Cube IDE", "STM32CubeIDE");
+            correctionAdd("STM32 cube ide", "STM32CubeIDE");
+            correctionAdd("STM32 CUBE IDE", "STM32CubeIDE");
+            correctionAdd("stm32 cube ide", "STM32CubeIDE");
+            correctionAdd("STM32Cube IDE", "STM32CubeIDE");
+            correctionAdd("STM32 CubeIDE", "STM32CubeIDE");
+            correctionAdd("stm32cubeIDE", "STM32CubeIDE");
+            correctionAdd("STM32cubeIDE", "STM32CubeIDE");
+            correctionAdd("STM32CubeIde", "STM32CubeIDE");
+            correctionAdd("stm32cubeide", "STM32CubeIDE");
+            correctionAdd("STM32 CubIDE", "STM32CubeIDE");
+            correctionAdd("stm32CubeIDE", "STM32CubeIDE");
+            correctionAdd("STMCubeIDE", "STM32CubeIDE");
+            correctionAdd("STM32cube", "STM32CubeIDE");
+            correctionAdd("Cube-IDE", "STM32CubeIDE");
+            correctionAdd("Cube IDE", "STM32CubeIDE");
+            correctionAdd("cube ide", "STM32CubeIDE");
+            correctionAdd("cube IDE", "STM32CubeIDE");
+            correctionAdd("CubeIDE", "STM32CubeIDE");
+
+            correctionAdd("stmcube programmer", "STM32CubeProgrammer");
+            correctionAdd("stmcubeprogrammer", "STM32CubeProgrammer");
+            correctionAdd("stm32programmer", "STM32CubeProgrammer");
+            correctionAdd("CubeProgrammer", "STM32CubeProgrammer");
+
+            // A C library from STMicroelectronics (ST). For displays
+            // in embedded systems. The reference is
+            // application note AN4323.
+            //
+            // An ST-specific version of SEGGER's emWin
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.st.com/en/partner-products-and-services/segger-emwin.html>
+            //
+            //   <https://mazsola.iit.uni-miskolc.hu/~drdani/docs_arm/st/stm32cube/DM00089670_getstart_stemwin.pdf>
+            //     Is a copy of AN4323.
+            //
+            //   <https://www.st.com/resource/en/application_note/an4323-getting-started-with-stemwin-library-stmicroelectronics.pdf>
+            //     As is typical for STMicroelectronics, it often doesn't work.
+            //
+            correctionAdd("StemWin", "STemWin");
+            correctionAdd("stemwin", "STemWin");
+
+            // IC (integrated circuit) and calculator manufacturer
+            correctionAdd("texas instruments", "Texas Instruments");
+            correctionAdd("Texas instruments", "Texas Instruments");
+            correctionAdd("TI", "Texas Instruments");
+
+            // A Texas Instruments microcontroller series
+            correctionAdd("TIVA", "Tiva");
+            correctionAdd("tiva", "Tiva");
+
+            // IC (integrated circuit) manufacturer
+            correctionAdd("freescale", "Freescale");
+            correctionAdd("Feescale", "Freescale");
+
+            // IC (integrated circuit) manufacturer
+            correctionAdd("analog devices", "Analog Devices");
+
+            correctionAdd("folat", "float");
+
+            // Floating-point numbers
+            correctionAdd("IEEE754", "IEEE 754");
+            correctionAdd("IEEE", "IEEE 754");
+
+            correctionAdd("fixedpoint", "fixed-point");
+
+            correctionAdd("floating point number", "floating-point number");
+            correctionAdd("Floating point number", "floating-point number");
+            correctionAdd("float-point number", "floating-point number");
+            correctionAdd("floatting point", "floating-point number");
+            correctionAdd("floating point", "floating-point number");
+            correctionAdd("floating-pint", "floating-point number");
+            correctionAdd("float number", "floating-point number");
+            correctionAdd("flaot", "floating-point number");
+
+            correctionAdd("float numbers", "floating-point numbers");
+            correctionAdd("flaots", "floating-point numbers");
+            correctionAdd("floats", "floating-point numbers");
+
+            correctionAdd("double-precision floating point", "double-precision floating-point format");
+
+            correctionAdd("Not-a-Number", "NaN");
+            correctionAdd("not a number", "NaN");
+            correctionAdd("nan", "NaN");
+            correctionAdd("Nan", "NaN");
+
+            correctionAdd("gigaFLOPS", "GFLOPS");
+            correctionAdd("gflops", "GFLOPS");
+            correctionAdd("gflop", "GFLOPS");
+
+            // A library. Incl. floating-point number rounding
+            correctionAdd("core-math", "CORE-MATH");
+
+            // A library. Incl. floating-point number rounding
+            correctionAdd("rlibm", "RLIBM");
+
+            // Numerical. Floating point. Fortran.
+            correctionAdd("Blas", "BLAS");
+            correctionAdd("blas", "BLAS");
+
+            // Numerical. Floating point
+            correctionAdd("openblas", "OpenBLAS");
+
+            // Similar to BLAS
+            correctionAdd("blis", "BLIS");
+
             correctionAdd("reliefed", "relieved");
             correctionAdd("releaved", "relieved");
 
@@ -12820,6 +16189,7 @@ namespace OverflowHelper.core
             correctionAdd("sowetimes", "sometimes");
             correctionAdd("somoetime", "sometimes");
             correctionAdd("soemtimes", "sometimes"); // A true typo
+            correctionAdd("someitmes", "sometimes"); // A true typo
             correctionAdd("sometime", "sometimes");
             correctionAdd("someties", "sometimes");
             correctionAdd("Somtimes", "sometimes");
@@ -14206,6 +17576,35 @@ namespace OverflowHelper.core
             correctionAdd("switc", "switch");
             correctionAdd("witch", "switch");
 
+            correctionAdd("Transcribed", "transcribed");
+
+            correctionAdd("transcritpt", "transcript");
+            correctionAdd("Transcritpt", "transcript");
+
+            // The noun
+            correctionAdd("Transfrom", "transform");
+            correctionAdd("transfrom", "transform");
+            correctionAdd("transforn", "transform");
+            correctionAdd("TRANSFORN", "transform");
+            correctionAdd("tranform", "transform");
+            correctionAdd("trasform", "transform");
+            correctionAdd("transorm", "transform");
+
+            // The verb
+            correctionAdd("transaforms", "transforms");
+
+            // The verb
+            correctionAdd("tranforming", "transforming");
+
+            // The adjective
+            correctionAdd("transformeable", "transformable");
+
+            // The noun
+            correctionAdd("tranformation", "transformation");
+
+            correctionAdd("transfomations", "transformations");
+            correctionAdd("Transfomations", "transformations");
+
             correctionAdd("anyhoo", "anyhow");
             correctionAdd("Anyhoo", "anyhow");
             correctionAdd("Anyhow", "anyhow");
@@ -15021,10 +18420,20 @@ namespace OverflowHelper.core
             correctionAdd("cisc", "CISC");
 
             // A type of CPU / CPU instruction set
+            //
+            // Note: ***Not*** the performance measure. It is
+            //       in an alternative word set
+            //
             correctionAdd("Mips", "MIPS");
             correctionAdd("mips", "MIPS");
             correctionAdd("Misp", "MIPS");
             correctionAdd("misp", "MIPS");
+
+            // A MIPS processor (CPU)
+            correctionAdd("R10000", "MIPS R10000");
+
+            // The performance measure
+            correctionAdd("bogo", "BogoMips");
 
             // CPU. Instruction set.
             correctionAdd("sse2", "SSE2");
@@ -15337,9 +18746,6 @@ namespace OverflowHelper.core
 
             // A CPU (Intel)
             correctionAdd("i9-13900K", "Core i9-13900K");
-
-            // A MIPS processor (CPU)
-            correctionAdd("R10000", "MIPS R10000");
 
             // A MIPS processor (CPU) simulator
             correctionAdd("spim", "SPIM");
@@ -23751,6 +27157,7 @@ namespace OverflowHelper.core
             correctionAdd("Socialism", "socialism");
 
             correctionAdd("captial", "capital");
+            correctionAdd("Capital", "capital");
 
             correctionAdd("Capitalism", "capitalism");
 
@@ -30226,16 +33633,16 @@ namespace OverflowHelper.core
             correctionAdd("documentations", "documentation");
             correctionAdd("docummentation", "documentation");
             correctionAdd("documnentation", "documentation");
+            correctionAdd("Documentation", "documentation");
             correctionAdd("doucmentation", "documentation");
-            correctionAdd("socumentation", "documentation");
             correctionAdd("documentaions", "documentation");
             correctionAdd("documentatiin", "documentation"); // A true typo
-            correctionAdd("Documentation", "documentation");
             correctionAdd("documentaiton", "documentation");
             correctionAdd("documantation", "documentation");
             correctionAdd("documnetation", "documentation");
             correctionAdd("ducumennation", "documentation"); // Misspelling.
             correctionAdd("documenattion", "documentation");
+            correctionAdd("socumentation", "documentation"); // A true typo
             correctionAdd("documentaion", "documentation");
             correctionAdd("documenttion", "documentation");
             correctionAdd("documetation", "documentation");
@@ -42042,12 +45449,6 @@ namespace OverflowHelper.core
             correctionAdd("ConvertTo-JSON", "ConvertTo-Json");
 
             // Of PowerShell...
-            correctionAdd("start-transcript", "Start-Transcript");
-
-            // Of PowerShell...
-            correctionAdd("stop-transcript", "Stop-Transcript");
-
-            // Of PowerShell...
             correctionAdd("start-job", "Start-Job");
             correctionAdd("sajb", "Start-Job"); // A (standard) alias (corresponding to Unix)
 
@@ -42147,6 +45548,12 @@ namespace OverflowHelper.core
 
             // Of PowerShell...
             correctionAdd("install-package", "Install-Package");
+
+            // Of PowerShell...
+            correctionAdd("start-transcript", "Start-Transcript");
+
+            // Of PowerShell...
+            correctionAdd("stop-transcript", "Stop-Transcript");
 
             // Windows
             correctionAdd("RegEdit.exe", "RegEdit");
@@ -51210,3374 +54617,6 @@ namespace OverflowHelper.core
             correctionAdd("fat fingered", "fat-fingered");
             correctionAdd("fatfingered", "fat-fingered");
 
-            correctionAdd("tech writing", "technical writing");
-
-            correctionAdd("technologiy", "technology");
-            correctionAdd("techonology", "technology");
-            correctionAdd("tecnologie", "technology");
-            correctionAdd("Technology", "technology");
-            correctionAdd("technlogie", "technology");
-            correctionAdd("technoogiy", "technology");
-            correctionAdd("techonogiy", "technology");
-            correctionAdd("tecnhology", "technology");
-            correctionAdd("technlogy", "technology");
-            correctionAdd("tecnology", "technology");
-            correctionAdd("Tecnology", "technology");
-            correctionAdd("techology", "technology");
-            correctionAdd("tech", "technology");
-            correctionAdd("Tach", "technology");
-            correctionAdd("tach", "technology");
-            correctionAdd("Tech", "technology");
-
-            correctionAdd("techologies", "technologies");
-            correctionAdd("tecnologies", "technologies");
-
-            correctionAdd("Technological", "technological");
-
-            correctionAdd("technichal", "technical");
-            correctionAdd("techincal", "technical");
-            correctionAdd("technial", "technical");
-            correctionAdd("tecnical", "technical");
-            correctionAdd("techical", "technical");
-
-            correctionAdd("non-technical", "nontechnical");
-            correctionAdd("non technical", "nontechnical");
-            correctionAdd("non tech", "nontechnical");
-
-            correctionAdd("tecnhically", "technically");
-            correctionAdd("TEKNICHALLY", "technically");
-            correctionAdd("tecnichally", "technically");
-            correctionAdd("teknichally", "technically");
-            correctionAdd("technicaly", "technically");
-            correctionAdd("tecnically", "technically");
-            correctionAdd("teknically", "technically");
-            correctionAdd("techically", "technically");
-
-            correctionAdd("technical depts", "technical debt");
-            correctionAdd("Technical Debt", "technical debt");
-            correctionAdd("technical dept", "technical debt");
-            correctionAdd("tech debt", "technical debt");
-            correctionAdd("Tech Debt", "technical debt");
-
-            correctionAdd("Technological Singularity", "technological singularity");
-            correctionAdd("technical singularity", "technological singularity");
-
-            // A computer and technology trade show (consumer electronics show)
-            //
-            // In May, in Taipei, Taiwan
-            correctionAdd("COMPUTEX", "Computex");
-
-            // A consumer electronics trade show
-            //
-            // In January, in Las Vegas
-            correctionAdd("Consumer Electronics Show", "CES");
-
-            correctionAdd("Electronics", "electronics");
-            correctionAdd("elec", "electronics");
-
-            correctionAdd("electonic", "electronic");
-            correctionAdd("Electonic", "electronic");
-
-            correctionAdd("counterfeit", "counterfeit components");
-
-            // E.g., electronics
-            correctionAdd("receptible", "receptacle");
-
-            // A YouTuber. Electronics (and sometimes debunking)
-            correctionAdd("EEVblog", "David L. Jones");
-
-            // Electronics. Analogue.
-            correctionAdd("Bob Peace", "Bob Pease");
-
-            // A YouTuber. Low-level electronics, often PC-related
-            correctionAdd("Ben eater", "Ben Eater");
-
-            correctionAdd("adafruit", "Adafruit");
-            correctionAdd("ADAFRUIT", "Adafruit");
-
-            correctionAdd("AWG", "arbitrary waveform generator");
-
-            // Electronics
-            correctionAdd("semi-conductor", "semiconductor");
-            correctionAdd("semi conductor", "semiconductor");
-
-            // Electronics
-            correctionAdd("diodle", "diode");
-            correctionAdd("diaper", "diode"); // A documented case of an autocorrect "masterpiece"...
-            correctionAdd("Diode", "diode");
-            correctionAdd("diod", "diode");
-
-            // Electronics
-            correctionAdd("dioades", "diodes");
-            correctionAdd("Diodes", "diodes");
-            correctionAdd("diods", "diodes");
-            correctionAdd("DIODS", "diodes");
-            correctionAdd("Diods", "diodes");
-
-            // Electronics
-            correctionAdd("pn junction", "p-n junction");
-
-            // Electronics
-            correctionAdd("zener diode", "Zener diode");
-            correctionAdd("Z-diode", "Zener diode"); // Expansion
-            correctionAdd("z-diode", "Zener diode"); // Expansion
-            correctionAdd("zender", "Zener diode"); // Probably a typo
-            correctionAdd("zener", "Zener diode");
-            correctionAdd("Zener", "Zener diode"); // Expansion
-
-            // Electronics
-            correctionAdd("chua diode", "Chua's diode");
-
-            correctionAdd("SOD", "Small Outline Diode");
-
-            correctionAdd("SOD 123", "SOD-123");
-
-            // A diode. Electronics
-            correctionAdd("1n4001", "1N4001");
-
-            // A diode. Electronics
-            correctionAdd("1n4148", "1N4148");
-            correctionAdd("4148", "1N4148");
-
-            // Electronics
-            correctionAdd("resister", "resistor");
-            correctionAdd("Resistor", "resistor");
-            correctionAdd("resitor", "resistor");
-
-            correctionAdd("resisters", "resistors");
-
-            correctionAdd("negative-temperature-coefficient thermistor", "NTC thermistor");
-            correctionAdd("negative temperature coefficient", "NTC thermistor");
-            correctionAdd("negative-temperature-coefficient", "NTC thermistor");
-            correctionAdd("thermistor", "NTC thermistor");
-            correctionAdd("NTC", "NTC thermistor");
-
-            // Electronics
-            correctionAdd("Ohmn's law", "Ohm's law");
-            correctionAdd("ohm's laws", "Ohm's law");
-            correctionAdd("Ohm’s Law", "Ohm's law");
-            correctionAdd("Ohm's Law", "Ohm's law");
-            correctionAdd("Ohm’s law", "Ohm's law");
-            correctionAdd("ohm's law", "Ohm's law");
-            correctionAdd("ohms laws", "Ohm's law");
-            correctionAdd("ohm’s law", "Ohm's law");
-            correctionAdd("Ohms law", "Ohm's law");
-            correctionAdd("ohms law", "Ohm's law");
-            correctionAdd("Ohm law", "Ohm's law");
-            correctionAdd("ohm law", "Ohm's law");
-
-            correctionAdd("Ohmic", "ohmic");
-
-            // Electronics
-            correctionAdd("zero-ohm resistors", "zero-ohm resistor"); // Not 100% correct - plural.
-            correctionAdd("zero-ohm link", "zero-ohm resistor");
-            correctionAdd("null resistor", "zero-ohm resistor");
-
-            correctionAdd("impendance", "impedance");
-            correctionAdd("impedanse", "impedance");
-
-            correctionAdd("Potientiometers", "potentiometer");
-            correctionAdd("potientiometers", "potentiometer");
-            correctionAdd("potentiometers", "potentiometer"); // Not 100% correct - plural.
-            correctionAdd("Potientiometer", "potentiometer");
-            correctionAdd("potientiometer", "potentiometer");
-            correctionAdd("potenciometer", "potentiometer");
-            correctionAdd("pot", "potentiometer");
-
-            // Electronics
-            correctionAdd("pull up resistor", "pull-up resistor");
-            correctionAdd("pullup resistor", "pull-up resistor");
-            correctionAdd("pull resistor", "pull-up resistor");
-            correctionAdd("drag resistor", "pull-up resistor");
-            correctionAdd("pull-resistor", "pull-up resistor");
-            correctionAdd("pull up", "pull-up resistor");
-            correctionAdd("pull-up", "pull-up resistor");
-            correctionAdd("Pull-up", "pull-up resistor");
-            correctionAdd("pullup", "pull-up resistor");
-            correctionAdd("PU", "pull-up resistor");
-
-            // Electronics
-            correctionAdd("pullup resistors", "pull-up resistors");
-            correctionAdd("drag resistors", "pull-up resistors");
-            correctionAdd("puii resistors", "pull-up resistors");
-            correctionAdd("pull resistors", "pull-up resistors");
-            correctionAdd("pull-ups", "pull-up resistors");
-            correctionAdd("pullups", "pull-up resistors");
-            correctionAdd("PUs", "pull-up resistors");
-
-            // Electronics
-            correctionAdd("Pull-down resistors", "pull-down resistor");
-            correctionAdd("pull down resistor", "pull-down resistor");
-            correctionAdd("Pulldown resistors", "pull-down resistor");
-            correctionAdd("pulldown resistors", "pull-down resistor");
-            correctionAdd("pulldown", "pull-down resistor");
-            correctionAdd("PD", "pull-down resistor");
-
-            // Electronics
-            correctionAdd("equivalent series resistance", "ESR");
-            correctionAdd("Esr", "ESR");
-            correctionAdd("esr", "ESR");
-
-            // Electronics
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wiktionary.org/wiki/resistance#Noun>
-            //
-            correctionAdd("Restistance", "resistance");
-            correctionAdd("restistance", "resistance");
-            correctionAdd("resistence", "resistance");
-            correctionAdd("R", "resistance");
-
-            correctionAdd("Dielectric", "dielectric");
-
-            correctionAdd("Reactance", "reactance");
-
-            // Electronics
-            correctionAdd("capacitior", "capacitor");
-            correctionAdd("capasitor", "capacitor");
-            correctionAdd("Capacitor", "capacitor");
-            correctionAdd("capactior", "capacitor");
-            correctionAdd("capatitor", "capacitor");
-            correctionAdd("Capcitor", "capacitor");
-            correctionAdd("capcitor", "capacitor");
-            correctionAdd("Cap", "capacitor");
-            correctionAdd("cap", "capacitor");
-
-            correctionAdd("capactiors", "capacitors");
-            correctionAdd("Capacitors", "capacitors");
-            correctionAdd("Capcitors", "capacitors"); // Not 100% correct - case.
-            correctionAdd("capcitors", "capacitors");
-            correctionAdd("caps", "capacitors");
-            correctionAdd("Caps", "capacitors");
-
-            // Electronics
-            correctionAdd("Capacitance", "capacitance");
-
-            // Electronics
-            correctionAdd("capacitative", "capacitive");
-            correctionAdd("cappacitive", "capacitive");
-
-            // Electronics
-            correctionAdd("electrolytics", "electrolytic capacitor");
-
-            // Electronics
-            correctionAdd("Tantalum capacitor", "tantalum capacitor");
-            correctionAdd("Tantelum", "tantalum capacitor");
-            correctionAdd("tantelum", "tantalum capacitor");
-            correctionAdd("tantalum", "tantalum capacitor");
-            correctionAdd("Tant", "tantalum capacitor");
-
-            correctionAdd("ceramical", "ceramic");
-            correctionAdd("Ceramic", "ceramic");
-
-            correctionAdd("Electrolytic", "electrolytic");
-
-            correctionAdd("NP0", "NP0 capacitor");
-            correctionAdd("NPO", "NP0 capacitor");
-
-            // Capacitors (electronics)
-            correctionAdd("Niticon", "Nichicon");
-
-            // Electronics
-            // For example, ceramic oscillators
-            //
-            correctionAdd("murata", "Murata");
-
-            correctionAdd("Coulomb-potential", "Coulomb potential");
-
-            correctionAdd("Dip switch", "DIP switch");
-            correctionAdd("dip switch", "DIP switch");
-            correctionAdd("DIP", "DIP switch");
-
-            correctionAdd("Inductor", "inductor");
-
-            correctionAdd("Inductance", "inductance");
-
-            correctionAdd("Ferrite", "ferrite");
-            correctionAdd("ferite", "ferrite");
-
-            // The electronical/electronic thing
-            correctionAdd("trasformer", "transformer");
-
-            // The electronical/electronic thing
-            correctionAdd("Autotransformer", "autotransformer");
-            correctionAdd("variac", "autotransformer");
-
-            // Transformers
-            correctionAdd("centre tapped", "centre-tapped");
-
-            // Electronics. Relays and motors
-            //
-            // Note: "relay" is in an alternative word set
-            //
-            correctionAdd("back emf", "back-EMF");
-            correctionAdd("back-emf", "back-EMF");
-            correctionAdd("back EMF", "back-EMF");
-
-            correctionAdd("Solenoid", "solenoid");
-
-            correctionAdd("EMF", "emf");
-
-            correctionAdd("solid state switch", "solid-state relay");
-            correctionAdd("solid state relay", "solid-state relay");
-
-            correctionAdd("coild", "coil");
-
-            correctionAdd("fly-back diode", "flyback diode");
-
-            correctionAdd("p–n diodes", "p–n diode");
-            correctionAdd("p-n diode", "p–n diode");
-            correctionAdd("PN diode", "p–n diode");
-
-            // Electronics
-            correctionAdd("Schottky diode", "Schottky");
-            correctionAdd("Schottkey", "Schottky");
-            correctionAdd("schottky", "Schottky");
-            correctionAdd("SCHOTTKY", "Schottky");
-            correctionAdd("schotsky", "Schottky");
-            correctionAdd("Schotsky", "Schottky");
-            correctionAdd("Schotski", "Schottky");
-            correctionAdd("shottky", "Schottky");
-            correctionAdd("Schosky", "Schottky");
-            correctionAdd("Schotky", "Schottky");
-            correctionAdd("schotky", "Schottky");
-            correctionAdd("shotky", "Schottky");
-
-            correctionAdd("Shockley formula", "Shockley diode equation");
-
-            // Electronics
-            correctionAdd("wheatstone bridge", "Wheatstone bridge");
-            correctionAdd("whetstone", "Wheatstone bridge");
-
-            correctionAdd("full wave bridge rectifier", "full-wave rectifier");
-            correctionAdd("Full bridge rectifier", "full-wave rectifier");
-            correctionAdd("full wave rectifier", "full-wave rectifier");
-            correctionAdd("full wave", "full-wave rectifier");
-
-            // Duplicate of "full-wave rectifier"?
-            correctionAdd("rectifier bridge", "bridge rectifier");
-            correctionAdd("diode bridge", "bridge rectifier");
-            correctionAdd("rectifier", "bridge rectifier");
-            correctionAdd("Bridge rectifier", "bridge rectifier");
-
-            correctionAdd("half wave", "half-wave rectifier");
-            correctionAdd("half-wave", "half-wave rectifier");
-
-            // Electronics
-            correctionAdd("VSWR", "voltage standing wave ratio");
-
-            correctionAdd("Wave equation", "wave equation");
-
-            correctionAdd("wavepacket", "wave packet");
-
-            // Electronics
-            correctionAdd("Anode", "anode");
-
-            correctionAdd("chathode", "cathode");
-            correctionAdd("kathode", "cathode");
-            correctionAdd("cahode", "cathode");
-
-            correctionAdd("cuircuit", "circuit");
-            correctionAdd("Circuit", "circuit");
-            correctionAdd("circult", "circuit");
-            correctionAdd("curcuit", "circuit");
-            correctionAdd("cicuit", "circuit");
-            correctionAdd("ciruit", "circuit");
-            correctionAdd("Circut", "circuit");
-            correctionAdd("circut", "circuit");
-
-            correctionAdd("curcirtry", "circuitry");
-            correctionAdd("curcuitry", "circuitry");
-            correctionAdd("circurtry", "circuitry");
-            correctionAdd("circitry", "circuitry");
-            correctionAdd("circutry", "circuitry");
-
-            // Electronics
-            correctionAdd("circuitdiagram", "circuit diagram");
-            correctionAdd("schemactics", "circuit diagram");
-            correctionAdd("schematics", "circuit diagram");
-            correctionAdd("schematic", "circuit diagram");
-            correctionAdd("schamatic", "circuit diagram");
-            correctionAdd("Shematics", "circuit diagram");
-            correctionAdd("shematics", "circuit diagram");
-            correctionAdd("schamtic", "circuit diagram");
-            correctionAdd("schemtic", "circuit diagram");
-
-            // Electronics
-            correctionAdd("fritzing", "Fritzing");
-
-            // Electronics
-            correctionAdd("board", "PCB");
-            correctionAdd("PCbs", "PCB"); // Not 100% correct - plural.
-            correctionAdd("pcb", "PCB");
-            correctionAdd("pbc", "PCB");
-            correctionAdd("PCb", "PCB");
-            correctionAdd("PCP", "PCB");
-            correctionAdd("pci", "PCB"); // An autocorrect "masterpiece"?
-            correctionAdd("PCV", "PCB");
-            correctionAdd("PBC", "PCB");
-            correctionAdd("PCF", "PCB"); // Likely a true typo
-
-            correctionAdd("breakoutboard", "breakout board");
-
-            correctionAdd("daughter board", "daughterboard");
-            correctionAdd("Daughter Board", "daughterboard");
-            correctionAdd("daughter PCB", "daughterboard");
-            correctionAdd("daughtercard", "daughterboard");
-            correctionAdd("child-board", "daughterboard");
-
-            // PCB. Electronics
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Via_(electronics)>
-            //
-            correctionAdd("tenting", "via tenting");
-
-            // PCB
-            correctionAdd("Stencil", "stencil");
-
-            // PCB
-            correctionAdd("autirouters", "autorouters");
-
-            // A PCB service
-            correctionAdd("jlcpcb.com", "JLCPCB");
-            correctionAdd("jlcpcb", "JLCPCB");
-            correctionAdd("Jlcpcb", "JLCPCB");
-            correctionAdd("JLPCB", "JLCPCB");
-            correctionAdd("Jlpcb", "JLCPCB");
-            correctionAdd("JLC", "JLCPCB");
-
-            // A PCB service
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.hackster.io/infoelectorials/my-full-review-and-experience-with-pcbway-6fa353>
-            //   <https://www.pcbway.com/why.html>
-            //   <https://www.electronics-lab.com/making-first-printed-circuit-board-getting-started-pcbway-part-1/>
-            //   <https://embeddedcomputing.com/technology/analog-and-power/pcbs-components/pcbway-more-than-pcb-manufacturing>
-            //     Sponsored...
-            //
-            correctionAdd("pcbways", "PCBWay");
-            correctionAdd("pcbway", "PCBWay");
-
-            correctionAdd("soldier", "solder"); // PCB
-            correctionAdd("soldee", "solder");
-            correctionAdd("sauter", "solder");
-            correctionAdd("sauder", "solder");
-
-            // Alternative URLs
-            //
-            //   <https://www.youtube.com/watch?v=J5Sb21qbpEQ&list=PL2862BF3631A5C1AA&index=2>
-            //     A tutorial. By EEVBlog.
-            //
-            //   <https://www.youtube.com/watch?v=RA2OHv3bEF8>
-            //     A tutorial. Shorter, but without much explanation.
-            //
-            //   <https://docs.keeb.supply/basics/soldering/solder-advice/>
-            //     Soldering advice. Oriented towards mechanical keyboards.
-            //     But it is all text...
-            //
-            correctionAdd("soldiering", "soldering");
-            correctionAdd("Soldering", "soldering");
-            correctionAdd("saudering", "soldering");
-            correctionAdd("sildering", "soldering");
-            correctionAdd("sautering", "soldering");
-
-            correctionAdd("soldiered", "soldered");
-            correctionAdd("sautered", "soldered");
-            correctionAdd("saudered", "soldered");
-            correctionAdd("soldert", "soldered");
-
-            correctionAdd("per-soldered", "pre-soldered");
-            correctionAdd("per-saudered", "pre-soldered");
-            correctionAdd("per-sautered", "pre-soldered");
-
-            correctionAdd("Resoldering", "resoldering");
-            correctionAdd("resaudering", "resoldering");
-            correctionAdd("resautering", "resoldering");
-
-            correctionAdd("Resolder", "resolder");
-            correctionAdd("resauder", "resolder");
-            correctionAdd("resauter", "resolder");
-
-            correctionAdd("desolderate", "desolder");
-            correctionAdd("disolder", "desolder");
-            correctionAdd("dosolder", "desolder");
-            correctionAdd("desauder", "desolder");
-            correctionAdd("desauter", "desolder");
-
-            correctionAdd("Desoldering", "desoldering");
-            correctionAdd("desoldeting", "desoldering");
-            correctionAdd("desaudering", "desoldering");
-            correctionAdd("desautering", "desoldering");
-
-            correctionAdd("shoulder joints", "solder joints"); // An autocorrect "masterpiece"?
-            correctionAdd("shoulder joint", "solder joints"); // An autocorrect "masterpiece"?
-            correctionAdd("sauder joints", "solder joints");
-            correctionAdd("sauter joints", "solder joints");
-            correctionAdd("solders", "solder joints");
-
-            correctionAdd("colder solder joints", "cold solder joints");
-            correctionAdd("Cold solder joints", "cold solder joints");
-            correctionAdd("cold sauder joints", "cold solder joints");
-            correctionAdd("cold sauter joints", "cold solder joints");
-            correctionAdd("cold solder joint", "cold solder joints");
-            correctionAdd("cold solderjoints", "cold solder joints");
-            correctionAdd("bad solder joints", "cold solder joints");
-            correctionAdd("bad solder joint", "cold solder joints");
-            correctionAdd("cold soldering", "cold solder joints");
-
-            correctionAdd("Solder paste", "solder paste");
-            correctionAdd("sauder paste", "solder paste");
-            correctionAdd("sauter paste", "solder paste");
-
-            // A soldering iron brand
-            correctionAdd("weller", "Weller");
-
-            // Electronics
-            correctionAdd("Restriction of Hazardous Substances Directive", "RoHS");
-
-            correctionAdd("tweeters", "tweezers");
-            correctionAdd("tweesers", "tweezers");
-            correctionAdd("tweeser", "tweezers"); // Not 100% correct - singular.
-            correctionAdd("twisers", "tweezers");
-            correctionAdd("twiser", "tweezers"); // Not 100% correct - singular.
-
-            // Electronics
-            correctionAdd("through-hole construction", "through-hole technology");
-            correctionAdd("through hole", "through-hole technology");
-            correctionAdd("THT", "through-hole technology");
-            correctionAdd("tht", "through-hole technology");
-
-            // Electronics
-            correctionAdd("smd", "SMD");
-
-            // Electronics
-            correctionAdd("Pick'n'place machine", "pick-and-place machine");
-
-            // PCB
-            correctionAdd("gerber", "Gerber");
-            correctionAdd("Garber", "Gerber");
-
-            // CAD/EDA: Schematics and PCB.
-            // Is open source.
-            correctionAdd("KiiCad", "KiCad");
-            correctionAdd("kicad", "KiCad");
-            correctionAdd("Kicad", "KiCad");
-            correctionAdd("KICAD", "KiCad");
-            correctionAdd("KiCAD", "KiCad");
-
-            // PCB software
-            // CAD/EDA: Schematics and PCB
-            // Is proprietary.
-            correctionAdd("Proteus", "Proteus Design Suite");
-            correctionAdd("proteus", "Proteus Design Suite");
-
-            // CAD/EDA: Schematics and PCB
-            // Is proprietary.
-            correctionAdd("Altium designer", "Altium Designer");
-
-            // Electronics, especially embedded systems
-            correctionAdd("Brick", "brick");
-
-            correctionAdd("Bricks", "bricks");
-
-            correctionAdd("Bricked", "bricked");
-
-            correctionAdd("Bricking", "bricking");
-            correctionAdd("Brikcing", "bricking");
-            correctionAdd("brikcing", "bricking");
-
-            // Should probably be moved to a Keychron-specific place...
-            correctionAdd("Don't brick", "Don't brick your keyboard's Bluetooth/'2.4 GHz' module");
-
-            // For example, mechanical keyboards
-            // E.g., burnt charge controller (was repaired)
-            //
-            correctionAdd("burnt component", "burnt components");
-
-            correctionAdd("fired", "fried");
-
-            correctionAdd("Magic smoke", "magic smoke");
-
-            correctionAdd("b0rked", "borked");
-            correctionAdd("borkt", "borked");
-
-            correctionAdd("computer assisted", "computer-assisted");
-
-            correctionAdd("computer aided", "computer-aided");
-
-            correctionAdd("cad", "computer-aided design");
-            correctionAdd("CAD", "computer-aided design");
-
-            correctionAdd("3d printing", "3D printing");
-            correctionAdd("3d printed", "3D printing");
-            correctionAdd("3d Printed", "3D printing");
-            correctionAdd("3d print", "3D printing");
-            correctionAdd("3D print", "3D printing");
-            correctionAdd("3d p", "3D printing");
-            correctionAdd("3dp", "3D printing");
-
-            correctionAdd("3D Printed", "3D printed");
-
-            correctionAdd("3d sprinter", "3D printer"); // !!!!!
-            correctionAdd("3d printer", "3D printer");
-
-            // 3D printing
-            correctionAdd("fillament", "filament");
-            correctionAdd("filliment", "filament");
-            correctionAdd("Fillament", "filament");
-            correctionAdd("filamdnt", "filament");
-            correctionAdd("filamnet", "filament"); // A true typo
-
-            // 3D printing
-            correctionAdd("fused deposition modeling", "fused filament fabrication");
-            correctionAdd("Fused Deposition Modeling", "fused filament fabrication");
-            correctionAdd("fdm", "fused filament fabrication");
-            correctionAdd("FFF", "fused filament fabrication");
-            correctionAdd("FDM", "fused filament fabrication");
-
-            // 3D printing
-            correctionAdd("Multi Jet Fusion", "multi jet fusion");
-            correctionAdd("MJF", "multi jet fusion");
-
-            // 3D printing
-            correctionAdd("thingiverse", "Thingiverse");
-
-            // 3D printing
-            correctionAdd("simplify 3d", "Simplify3D");
-
-            correctionAdd("micro switch", "miniature snap-action switch");
-            correctionAdd("Micro Switch", "miniature snap-action switch");
-            correctionAdd("microswitch", "miniature snap-action switch");
-
-            // Electronics
-            correctionAdd("reed switches", "reed switch");
-            correctionAdd("Reed switch", "reed switch");
-
-            correctionAdd("switch cleaner", "contact cleaner");
-
-            correctionAdd("concact", "contact");
-            correctionAdd("Connact", "contact");
-            correctionAdd("connact", "contact");
-            correctionAdd("comtact", "contact"); // A true typo
-
-            correctionAdd("Concacted", "contacted");
-            correctionAdd("concacted", "contacted");
-
-            correctionAdd("contactys", "contacts");
-
-            correctionAdd("contact-less", "contactless");
-
-            correctionAdd("Perf Board", "perfboard");
-            correctionAdd("perf board", "perfboard");
-            correctionAdd("Purfboard", "perfboard");
-            correctionAdd("purfboard", "perfboard");
-
-            // Electronics
-            correctionAdd("bread board", "breadboard");
-            correctionAdd("Breadboard", "breadboard");
-            correctionAdd("breadbord", "breadboard");
-            correctionAdd("Breadbord", "breadboard");
-
-            correctionAdd("ac", "AC");
-
-            // Electronics
-            correctionAdd("dc", "DC");
-            correctionAdd("Dc", "DC");
-
-            correctionAdd("root-mean sequare", "root mean square");
-            correctionAdd("rms", "root mean square");
-            correctionAdd("RMS", "root mean square");
-
-            correctionAdd("MAE", "mean absolute error");
-
-            correctionAdd("root mean square deviation", "root mean square error");
-            correctionAdd("RMSD", "root mean square error");
-            correctionAdd("RMSE", "root mean square error");
-
-            correctionAdd("peak to peak", "peak-to-peak");
-            correctionAdd("pk-pk", "peak-to-peak");
-            correctionAdd("p-p", "peak-to-peak");
-
-            correctionAdd("variasion", "variation");
-            correctionAdd("variaton", "variation");
-            correctionAdd("varition", "variation");
-
-            correctionAdd("veriations", "variations");
-
-            correctionAdd("variabiilty", "variability");
-
-            correctionAdd("Variance", "variance");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wiktionary.org/wiki/ground#Noun>
-            //
-            correctionAdd("the deck", "GND");
-            correctionAdd("Ground", "GND");
-            correctionAdd("ground", "GND");
-            correctionAdd("GRND", "GND");
-            correctionAdd("Gnd", "GND");
-            correctionAdd("gnd", "GND");
-
-            correctionAdd("cavle", "cable");
-            correctionAdd("cabel", "cable");
-            correctionAdd("Cabel", "cable");
-            correctionAdd("Cable", "cable");
-            correctionAdd("cabe", "cable");
-
-            correctionAdd("cambles", "cables");
-
-            correctionAdd("strain relieve", "cable strain relief");
-            correctionAdd("strain relief", "cable strain relief");
-
-            correctionAdd("iluminated", "illuminated");
-
-            // A unit for illuminance (light)
-            correctionAdd("Lux", "lux");
-            correctionAdd("lx", "lux"); // The symbol
-
-            correctionAdd("PV", "photovoltaics"); // Conflict with PulseView
-
-            // Electronics
-            correctionAdd("photoresistor", "light-dependent resistor");
-            correctionAdd("LDR", "light-dependent resistor");
-
-            correctionAdd("photo diode", "photodiode");
-            correctionAdd("Photodiode", "photodiode");
-            correctionAdd("PhotoDiode", "photodiode");
-
-            correctionAdd("photo transistor", "phototransistor");
-            correctionAdd("Photo Transistor", "phototransistor");
-
-            correctionAdd("optical isolator", "optocoupler");
-            correctionAdd("opto-isolator", "optocoupler");
-            correctionAdd("opto coupler", "optocoupler");
-            correctionAdd("photocoupler", "optocoupler");
-            correctionAdd("Optocoupler", "optocoupler");
-
-            correctionAdd("Optics", "optics");
-
-            correctionAdd("Fiber", "fiber");
-
-            correctionAdd("fiber optic cable", "fiber-optic cable");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Antenna_(radio)>
-            //
-            correctionAdd("antennae", "antenna");
-
-            correctionAdd("Yagi–Uda antenna", "Yagi antenna");
-            correctionAdd("Yagy antenna", "Yagi antenna");
-            correctionAdd("yagi antenna", "Yagi antenna");
-            correctionAdd("yagi", "Yagi antenna");
-            correctionAdd("yogi", "Yagi antenna");
-
-            correctionAdd("quarter wave length", "quarter-wave monopole antenna");
-            correctionAdd("quarter wavelength", "quarter-wave monopole antenna");
-
-            // The noun. Electronics
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Short_circuit#Examples>
-            //
-            correctionAdd("short cirquit", "short circuit");
-            correctionAdd("Short-cirquit", "short circuit");
-            correctionAdd("short-cirquit", "short circuit");
-            correctionAdd("Short Circuit", "short circuit");
-            correctionAdd("short city", "short circuit");
-
-            // The verb
-            correctionAdd("short-circuits", "short circuits");
-            correctionAdd("SHORT-CIRCUITS", "short circuits");
-
-            correctionAdd("short-circuiting", "short circuiting");
-            correctionAdd("short curcuiting", "short circuiting");
-            correctionAdd("shortcircuiting", "short circuiting");
-            correctionAdd("Shortcircuiting", "short circuiting");
-
-            correctionAdd("short-circuited", "short circuited");
-            correctionAdd("shortcircuited", "short circuited");
-
-            // Electronics
-            correctionAdd("Transistor", "transistor");
-            correctionAdd("transitor", "transistor");
-
-            // Electronics
-            correctionAdd("TO220", "TO-220");
-
-            // Electronics
-            correctionAdd("BJT", "bipolar junction transistor");
-            correctionAdd("bip", "bipolar junction transistor");
-            correctionAdd("bjt", "bipolar junction transistor");
-
-            correctionAdd("npn", "NPN");
-
-            correctionAdd("Collector", "collector");
-
-            // BJT
-            correctionAdd("hfe", "DC current gain");
-            correctionAdd("hFE", "DC current gain");
-            correctionAdd("Hfe", "DC current gain");
-            correctionAdd("hFe", "DC current gain");
-
-            // Electronics. BJT
-            correctionAdd("Ebbers Moll", "Ebers–Moll model");
-            correctionAdd("Ebers-Moll", "Ebers–Moll model");
-
-            // Typically "quiescent current" (electronics)
-            correctionAdd("quiescnet", "quiescent");
-
-            // Electronics. BJTs.
-            correctionAdd("quiet point", "quiescent point");
-
-            // A BJT transistor. Electronics.
-            correctionAdd("2n2222", "2N2222");
-
-            // A BJT transistor. Electronics.
-            //
-            // Declared to be a jellybean component by Mr. EEVBlog in 2024;
-            // see <https://www.youtube.com/watch?v=XYdmX8w8xwI>
-            //
-            correctionAdd("3904", "2N3904");
-
-            // A power BJT transistor. Electronics.
-            //
-            // Declared to be a jellybean component by Mr. EEVBlog in 2024;
-            // see <https://www.youtube.com/watch?v=XYdmX8w8xwI>
-            //
-            correctionAdd("2n3055", "2N3055");
-
-            correctionAdd("2N7000", "2N7000 (MOSFET)");
-
-            // Electronics. BJT.
-            correctionAdd("emitter follower", "common collector");
-            correctionAdd("Common Collector", "common collector");
-
-            // Electronics. BJT.
-            correctionAdd("collector follower", "common-emitter amplifier");
-
-            // Electronics. BJT.
-            correctionAdd("Common Emitter", "common emitter");
-
-            // Electronics. A kind of diode
-            correctionAdd("diacs", "DIAC");
-            correctionAdd("diac", "DIAC");
-            correctionAdd("Diac", "DIAC");
-
-            // Electronics
-            correctionAdd("silicon-controlled rectifier", "thyristor");
-            correctionAdd("Thyristor", "thyristor");
-            correctionAdd("SCR", "thyristor");
-
-            // Electronics
-            //
-            // For 'triode for alternating current'
-            correctionAdd("traics", "TRIAC");
-            correctionAdd("triacs", "TRIAC");
-            correctionAdd("triac", "TRIAC");
-            correctionAdd("traic", "TRIAC");
-
-            // Electronics
-            correctionAdd("igbt", "IGBT");
-
-            correctionAdd("Darlington", "Darlington transistor");
-
-            // Electronics. BJT
-            correctionAdd("Early Effect", "Early effect");
-
-            // A digital temperature sensor from
-            // Dallas Semiconductors, now Maxim(?).
-            //
-            // Alternative URLs:
-            //
-            //   <http://wiki.sunfounder.cc/index.php?title=DS18B20_Temperature_Sensor_Module>
-            //   <https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/overview>
-            //   <https://www.adafruit.com/product/374>
-            //   <https://www.adafruit.com/product/381>
-            //
-            correctionAdd("ds18b20", "DS18B20");
-
-            // Electronics
-            //
-            // Sample sensors: SS49E and DRV5056
-            //
-            // Keychron K HE and Q HE series:
-            //
-            //   South pole facing downward (uncommon)
-            //
-            correctionAdd("Hall effect sensor", "Hall sensor");
-            correctionAdd("Hall effect switch", "Hall sensor");
-            correctionAdd("Halle effects", "Hall sensor");
-            correctionAdd("Halle effect", "Hall sensor");
-            correctionAdd("Hall effects", "Hall sensor");
-            correctionAdd("hall sensor", "Hall sensor");
-            correctionAdd("Hall effect", "Hall sensor");
-            correctionAdd("HALL effect", "Hall sensor");
-            correctionAdd("hall effect", "Hall sensor");
-            correctionAdd("Hall Effect", "Hall sensor");
-            correctionAdd("hall-effect", "Hall sensor");
-            correctionAdd("Halo effect", "Hall sensor");
-            correctionAdd("Hall-Effect", "Hall sensor");
-            correctionAdd("Magnetic Sw", "Hall sensor");
-            correctionAdd("HAL effect", "Hall sensor");
-            correctionAdd("halleffect", "Hall sensor");
-            correctionAdd("Hall efect", "Hall sensor");
-            correctionAdd("Hall", "Hall sensor");
-            correctionAdd("hall", "Hall sensor");
-            correctionAdd("HAL", "Hall sensor");
-            correctionAdd("Hal", "Hall sensor");
-            correctionAdd("HE", "Hall sensor");
-            correctionAdd("he", "Hall sensor");
-
-            // In particular for Keychron HE keyboards, e.g., K2 HE
-            correctionAdd("key chatter", "stuck key syndrome"); // For the cross-reference
-            correctionAdd("SKS", "stuck key syndrome");
-
-            correctionAdd("magentostatic", "magnetostatic");
-
-            // E.g., used in the Keychron Lemokey L5 HE 8K
-            //
-            // Alternative URLs:
-            //
-            //   <https://mechanicalkeyboards.com/blogs/mk-101/tmr-vs-hall-effect-magnetic-switches-what-you-need-to-know>
-            //     Hall sensor vs. TMR
-            //
-            //     Is it generated by simulated intelligence? A lot of
-            //     the arguments do not appear to make any sense. For
-            //     example, measuring a voltage does not inherently
-            //     consume more power (on the contrary).
-            //
-            correctionAdd("Tunneling Magnetoresistance", "tunnel magnetoresistance");
-            correctionAdd("tunneling magnetoresistance", "tunnel magnetoresistance");
-            correctionAdd("TMR", "tunnel magnetoresistance");
-            correctionAdd("tmr", "tunnel magnetoresistance");
-
-            correctionAdd("ttl", "TTL");
-
-            // Electronics
-            correctionAdd("Fet", "FET");
-            correctionAdd("fet", "FET");
-
-            correctionAdd("Drain", "drain");
-
-            // Electronics
-            correctionAdd("Open Drain", "open drain");
-            correctionAdd("open-drain", "open drain");
-
-            correctionAdd("j fets", "JFET"); // Not 100% correct - plural.
-            correctionAdd("J Fets", "JFET"); // Not 100% correct - plural.
-            correctionAdd("jfets", "JFET"); // Not 100% correct - plural.
-            correctionAdd("JFets", "JFET"); // Not 100% correct - plural.
-            correctionAdd("JFETs", "JFET"); // Not 100% correct - plural.
-            correctionAdd("jfet", "JFET");
-
-            correctionAdd("mosfet", "MOSFET");
-            correctionAdd("Mosfet", "MOSFET");
-
-            correctionAdd("P Channel mosfet", "p-channel MOSFET");
-            correctionAdd("P-Channel", "p-channel MOSFET");
-            correctionAdd("Pch FET", "p-channel MOSFET");
-            correctionAdd("PMosfet", "p-channel MOSFET");
-            correctionAdd("P-mos", "p-channel MOSFET");
-            correctionAdd("P mos", "p-channel MOSFET");
-            correctionAdd("P MOS", "p-channel MOSFET");
-            correctionAdd("PMOS", "p-channel MOSFET");
-            correctionAdd("pMOS", "p-channel MOSFET");
-
-            correctionAdd("N-channel MOSFET", "n-channel MOSFET");
-            correctionAdd("N-Channel MOSFET", "n-channel MOSFET");
-            correctionAdd("N channel MOSFET", "n-channel MOSFET");
-            correctionAdd("n-ch mosfet", "n-channel MOSFET");
-            correctionAdd("N channel", "n-channel MOSFET");
-            correctionAdd("N-Channel", "n-channel MOSFET");
-            correctionAdd("N-Chinnel", "n-channel MOSFET"); // In a datasheet! For example, for 2SK30A, <https://www.youtube.com/watch?v=E5bBgf3bhOQ&t=2m18s>
-            correctionAdd("Nch", "n-channel MOSFET");
-
-            correctionAdd("nmos", "NMOS");
-            correctionAdd("nMOS", "NMOS");
-
-            correctionAdd("cemos", "CMOS");
-            correctionAdd("cmos", "CMOS");
-
-            // Alternative URLs:
-            //
-            //   <https://www.tti.com/content/dam/ttiinc/manufacturers/nexperia/pdf/Nexperia_document_whitepaper_FloatingInputs.pdf>
-            //     Addressing floating inputs in digital systems
-            //
-            //   <https://e2e.ti.com/support/logic-group/logic/f/logic-forum/945198/faq-what-is-a-floating-input-or-floating-node>
-            //     What is a floating input or floating node?
-            //
-            //   <https://www.ti.com/lit/an/scba004e/scba004e.pdf?ts=1744356036092&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FSN74HC595>
-            //     Implications of Slow or Floating CMOS Inputs
-            //
-            //   <https://electronics.stackexchange.com/questions/37696>
-            //     General "rule of thumb" for unused IC pins
-            //
-            correctionAdd("floating input", "floating inputs");
-            correctionAdd("floating", "floating inputs");
-
-            correctionAdd("tri-state", "three-state");
-            correctionAdd("3-state", "three-state");
-
-            // Logic circuits, TTL or CMOS
-            correctionAdd("hi-Z", "high impedance"); // Official shorthand/jargon
-            correctionAdd("HiZ", "high impedance");
-
-            correctionAdd("characteristic impendance", "characteristic impedance");
-
-            correctionAdd("Peltier", "Peltier element");
-
-            // Electronics. A YouTube channel.
-            correctionAdd("eevblog", "EEVBlog");
-            correctionAdd("EEVBLog", "EEVBlog");
-            correctionAdd("EEBlog", "EEVBlog");
-
-            // Electronics. YouTuber.
-            correctionAdd("Jeri Elsworth", "Jeri Ellsworth");
-
-            // A YouTuber. Electronics
-            correctionAdd("FranBlanche", "Fran Blanche");
-
-            correctionAdd("Jumper", "jumper"); // Electronics
-
-            // Electronics
-            correctionAdd("baker clamp", "Baker clamp");
-
-            correctionAdd("Class A", "Class A amplifier");
-
-            // Electronics. Adjustable linear regulator
-            correctionAdd("tl431", "TL431");
-
-            correctionAdd("led", "LED");
-            correctionAdd("Led", "LED");
-
-            correctionAdd("led's", "LEDs");
-            correctionAdd("LED's", "LEDs");
-            correctionAdd("leds", "LEDs");
-
-            correctionAdd("LED-lightstrip", "LED strip light");
-            correctionAdd("LED lightstrip", "LED strip light");
-
-            // Addressable LED strips
-            correctionAdd("ws281x", "WS281X");
-
-            // Addressable LED strips
-            correctionAdd("WS2812b", "WS2812B");
-
-            correctionAdd("OLEDs", "OLED"); // Not 100% correct - plural.
-            correctionAdd("oled", "OLED");
-            correctionAdd("Oled", "OLED");
-
-            correctionAdd("On Screen Display", "on-screen display");
-            correctionAdd("On-Screen Display", "on-screen display");
-            correctionAdd("OSD", "on-screen display");
-
-            correctionAdd("Digital Electronics", "digital electronics");
-
-            correctionAdd("shiftet", "shifted");
-
-            correctionAdd("shift registers", "shift register");
-            correctionAdd("Shift Register", "shift register");
-            correctionAdd("Shift Reigster", "shift register");
-            correctionAdd("shift reigster", "shift register");
-
-            // The adjective. The verb is "hard-wired".
-            correctionAdd("hard wired", "hardwired");
-
-            correctionAdd("nand", "NAND");
-
-            correctionAdd("NOR-gate", "NOR gate");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Logical_disjunction>
-            //
-            correctionAdd("OR-gate", "OR gate");
-            correctionAdd("OR", "OR gate");
-            correctionAdd("or", "OR gate");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Logical_conjunction>
-            //
-            correctionAdd("AND-gate", "AND gate");
-            correctionAdd("AND", "AND gate");
-            correctionAdd("and", "AND gate");
-
-            // Electronics
-            correctionAdd("Monostable Multivibrator", "monostable multivibrator");
-            correctionAdd("mono stable", "monostable multivibrator");
-            correctionAdd("monstable", "monostable multivibrator");
-            correctionAdd("monoshot", "monostable multivibrator");
-
-            // Electronics
-            correctionAdd("7400", "7400-series integrated circuits");
-
-            correctionAdd("74121", "74121 (monostable multivibrator)");
-
-            // A shift register. Also used for keyboard matrix scanning
-            //
-            // Related: entry "MCP25050"
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.reddit.com/r/Keychron/comments/1f6k7fo/comment/ll2q5bh/>
-            //   <https://www.reddit.com/r/olkb/comments/1fcxwge/comment/lmd2nav/>
-            //   <https://www.ti.com/lit/ds/symlink/sn74hc595.pdf>
-            //   <https://www.learningaboutelectronics.com/images/74HC595-shift-register-pinout.png>
-            //     Pinout (as an image)
-            //
-            //   <https://www.learningaboutelectronics.com/Articles/Cascade-shift-registers.php>
-            //     How to cascade shift registers
-            //
-            //     With a real diagram (not Fritzing):
-            //
-            //       <https://www.learningaboutelectronics.com/images/Cascaded-shift-register-circuit.png>
-            //
-            //    <https://www.makerguides.com/interfacing-serial-in-parallel-out-shift-register-74hc595-with-arduino/>
-            //      More Arduino outputs with the 74HC595 shift register
-            //
-            //      Detailed description.
-            //
-            correctionAdd("74HC495", "74HC595");
-            correctionAdd("74HC795", "74HC595");
-            correctionAdd("74795", "74HC595");
-            correctionAdd("HC595", "74HC595");
-            correctionAdd("495", "74HC595");
-            correctionAdd("595", "74HC595");
-
-            correctionAdd("pina", "pins"); // A true typo
-
-            correctionAdd("pin compatibility", "pin-compatible");
-            correctionAdd("pin compatible", "pin-compatible");
-
-            // Related to embedded systems and microcontrollers
-            // Note: The URL does not work as HTTPS...
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/General-purpose_input/output>
-            //
-            // Note: "I/O" is in an alternative word set
-            //
-            correctionAdd("gpio", "GPIO");
-            correctionAdd("GPs", "GPIO");
-            correctionAdd("I/O", "GPIO");
-            correctionAdd("GP", "GPIO");
-
-            // A chip. It is a cheap way to get more I/O ports (compared
-            // to getting a microcontroller with more I/O ports). But it
-            // will be slower in most cases, as a serial bus is used.
-            //
-            // We need a better reference, e.g., one
-            // that explains what it is...
-            //
-            correctionAdd("IO Expander", "I/O expander");
-            correctionAdd("Io expander", "I/O expander");
-
-            correctionAdd("none blocking", "nonblocking");
-            correctionAdd("non-blocking", "nonblocking");
-            correctionAdd("non blocking", "nonblocking");
-            correctionAdd("Non blocking", "nonblocking");
-            correctionAdd("Non Blocking", "nonblocking");
-
-            // The specific Java thing (for this entry)
-            correctionAdd("NIO", "non-blocking I/O");
-            correctionAdd("nio", "non-blocking I/O");
-
-            // FPGA. Embedded processor architecture. Altera
-            correctionAdd("NIOS II", "Nios II");
-
-            correctionAdd("I/O bounded", "I/O bound");
-            correctionAdd("I/O-bounded", "I/O bound");
-            correctionAdd("IO bounded", "I/O bound");
-            correctionAdd("IO-bounded", "I/O bound");
-            correctionAdd("I/O-bound", "I/O bound");
-            correctionAdd("IO bound", "I/O bound");
-            correctionAdd("IO-bound", "I/O bound");
-
-            correctionAdd("I/O completion port", "input/output completion port");
-            correctionAdd("completion port", "input/output completion port");
-            correctionAdd("Completion Port", "input/output completion port");
-            correctionAdd("iocp", "input/output completion port");
-            correctionAdd("IOCP", "input/output completion port");
-
-            correctionAdd("\\o/", "o/");
-            correctionAdd("O/", "o/");
-
-            // Synchronous serial communication
-            correctionAdd("spi", "SPI");
-            correctionAdd("Spi", "SPI");
-
-            correctionAdd("Quad-SPI", "Queued Serial Peripheral Interface");
-            correctionAdd("quad-SPI", "Queued Serial Peripheral Interface");
-            correctionAdd("qspi", "Queued Serial Peripheral Interface");
-            correctionAdd("QSPI", "Queued Serial Peripheral Interface");
-            correctionAdd("Qspi", "Queued Serial Peripheral Interface");
-
-            // Electronics
-            correctionAdd("I<sup>2</sup>C", "I²C");
-            correctionAdd("i 2c", "I²C");
-            correctionAdd("ic2", "I²C"); // A true typo
-            correctionAdd("IC2", "I²C"); // A true typo
-            correctionAdd("i2c", "I²C");
-            correctionAdd("i2C", "I²C");
-            correctionAdd("I2c", "I²C");
-            correctionAdd("I2C", "I²C");
-
-            // Electronics
-            correctionAdd("I2S", "I²S");
-
-            // A serial protocol. Similar in I²C.
-            correctionAdd("One-Wire protocol", "1-Wire");
-            correctionAdd("1-Wire protocol", "1-Wire");
-            correctionAdd("One Wire Bus", "1-Wire");
-            correctionAdd("Single Wire", "1-Wire");
-            correctionAdd("Single-Wire", "1-Wire");
-            correctionAdd("single wire", "1-Wire");
-            correctionAdd("single-wire", "1-Wire");
-            correctionAdd("One-Wire", "1-Wire");
-            correctionAdd("one wire", "1-Wire");
-            correctionAdd("one-wire", "1-Wire");
-            correctionAdd("One Wire", "1-Wire");
-            correctionAdd("OneWire", "1-Wire");
-            correctionAdd("1-wire", "1-Wire");
-
-            correctionAdd("fuill-duplex", "full-duplex");
-            correctionAdd("Full-Duplex", "full-duplex");
-            correctionAdd("FDX", "full-duplex");
-
-            // Electronics. Embedded systems / software
-            // Microcontrollers
-            correctionAdd("icsp", "in-circuit serial programming");
-            correctionAdd("ICSP", "in-circuit serial programming");
-
-            // Electronics
-            correctionAdd("application-specific integrated circuit", "ASIC");
-            correctionAdd("Application-Specific Integrated Circuit", "ASIC");
-            correctionAdd("ASICs", "ASIC");
-            correctionAdd("asic", "ASIC");
-            correctionAdd("ASIX", "ASIC"); // A true typo
-
-            // Electronics
-            correctionAdd("system-on-chip", "system on a chip");
-            correctionAdd("system-on-a-chip", "system on a chip");
-            correctionAdd("SoC", "system on a chip");
-
-            // Electronics
-            correctionAdd("SOIC", "small outline integrated circuit");
-
-            // Electronics
-            correctionAdd("Field Programmable Gate Array", "FPGA");
-            correctionAdd("field-programmable gate array", "FPGA");
-            correctionAdd("fpga", "FPGA");
-            correctionAdd("Fpga", "FPGA");
-
-            correctionAdd("Gate Array", "gate array");
-
-            // Electronics. FPGA.
-            correctionAdd("vhdl", "VHDL");
-
-            // Electronics. FPGA.
-            correctionAdd("verilog", "Verilog");
-
-            correctionAdd("System Verilog", "SystemVerilog");
-            correctionAdd("system verilog", "SystemVerilog");
-            correctionAdd("system Verilog", "SystemVerilog");
-            correctionAdd("systemverilog", "SystemVerilog");
-
-            correctionAdd("Hardware Description Language", "hardware description language");
-            correctionAdd("HDL", "hardware description language");
-            correctionAdd("hdl", "hardware description language");
-
-            // FPGA
-            correctionAdd("altera", "Altera");
-
-            // FPGA
-            correctionAdd("xilinx", "Xilinx");
-            correctionAdd("Xilin", "Xilinx");
-
-            // FPGA
-            correctionAdd("zynq7000", "Zynq-7000");
-
-            // FPGA
-            correctionAdd("quartus", "Quartus");
-
-            // FPGA
-            correctionAdd("Microblaze", "MicroBlaze");
-
-            // Electronics
-            correctionAdd("complex programmable logic device", "CPLD");
-            correctionAdd("cpld", "CPLD");
-
-            // Related to FPGA (electronics. VHDL. Verilog)
-            correctionAdd("vunit", "VUnit");
-
-            // Related to FPGA (electronics. VHDL. Verilog)
-            correctionAdd("modelsim", "ModelSim");
-            correctionAdd("Modelsim", "ModelSim");
-
-            // FPGA
-            correctionAdd("Vivado", "Xilinx Vivado");
-
-            correctionAdd("volt meter", "voltmeter");
-            correctionAdd("volt-meter", "voltmeter");
-            correctionAdd("Voltmeter", "voltmeter");
-
-            correctionAdd("ampere meter", "ammeter");
-            correctionAdd("Amperemeter", "ammeter");
-            correctionAdd("amperemeter", "ammeter");
-            correctionAdd("Ammeter", "ammeter");
-
-            correctionAdd("ohmeter", "ohmmeter");
-
-            // Note: "multimeter" is in an alternative word set
-            //
-            correctionAdd("digital multimeters", "digital multimeter");
-            correctionAdd("digital multimedia", "digital multimeter");
-            correctionAdd("multimeter", "digital multimeter");
-            correctionAdd("mult", "digital multimeter");
-            correctionAdd("DMMs", "digital multimeter");
-            correctionAdd("dmms", "digital multimeter");
-            correctionAdd("dmm", "digital multimeter");
-            correctionAdd("DMM", "digital multimeter");
-
-            // Related to measurement of current (e.g.,
-            // by a digital multimeter)
-            correctionAdd("Burden voltage", "burden voltage");
-
-            // A multimeter mode
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.wikihow.com/Test-Continuity-with-a-Multimeter>
-            //   <https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-for-continuity>
-            //
-            correctionAdd("continiuty mode", "continuity mode");
-            correctionAdd("continueity", "continuity mode");
-            correctionAdd("continuity", "continuity mode");
-            correctionAdd("continiuty", "continuity mode");
-            correctionAdd("tone out", "continuity mode");
-
-            // A multimeter mode
-            correctionAdd("diode mode", "diode test mode");
-
-            // A multimeter brand
-            correctionAdd("fluke", "Fluke");
-            correctionAdd("FLuke", "Fluke");
-
-            // Electronics
-            correctionAdd("oscilliscope", "oscilloscope");
-            correctionAdd("osciliscope", "oscilloscope");
-            correctionAdd("Osciloscope", "oscilloscope");
-            correctionAdd("osciloscope", "oscilloscope");
-            correctionAdd("oscillosope", "oscilloscope");
-            correctionAdd("o-scope", "oscilloscope");
-            correctionAdd("o'scope", "oscilloscope");
-            correctionAdd("O-scope", "oscilloscope");
-            correctionAdd("scope", "oscilloscope");
-            correctionAdd("osc", "oscilloscope");
-            correctionAdd("Osc", "oscilloscope");
-
-            correctionAdd("DSO", "digital storage oscilloscope");
-
-            // An oscilloscope manufacturer
-            correctionAdd("Tektronics", "Tektronix");
-            correctionAdd("Tektroniux", "Tektronix");
-            correctionAdd("Textroniux", "Tektronix");
-            correctionAdd("tektronix", "Tektronix");
-            correctionAdd("Textronix", "Tektronix");
-            correctionAdd("TEKTRONIX", "Tektronix");
-            correctionAdd("Tek", "Tektronix");
-            correctionAdd("tek", "Tektronix");
-
-            // An oscilloscope manufacturer. Electronics.
-            correctionAdd("Rohde Scharz", "Rohde & Schwarz");
-
-            correctionAdd("rise time", "risetime"); // Electronics
-
-            // Electronics
-            correctionAdd("logic signal analyzers", "logic analyser");
-            correctionAdd("logic signal analyzer", "logic analyser");
-            correctionAdd("logisch analyzer", "logic analyser");
-            correctionAdd("Logic Analyzer", "logic analyser");
-            correctionAdd("Logic analyzer", "logic analyser");
-            correctionAdd("logic analyzer", "logic analyser");
-            correctionAdd("Logic Analyser", "logic analyser");
-            correctionAdd("LA", "logic analyser");
-
-            // Electronics. A logic analyser.
-            correctionAdd("link-mso19", "Link Instruments MSO-19");
-            correctionAdd("MSO-19.2", "Link Instruments MSO-19");
-            correctionAdd("mso-19", "Link Instruments MSO-19");
-
-            // Electronics. A logic analyser.
-            correctionAdd("selae logic analyzer", "Saleae logic analyzer");
-            correctionAdd("Saleae Logic", "Saleae logic analyzer");
-            correctionAdd("Saleae", "Saleae logic analyzer");
-            correctionAdd("saleae", "Saleae logic analyzer");
-            correctionAdd("selae", "Saleae logic analyzer");
-            correctionAdd("salea", "Saleae logic analyzer");
-
-            // Logic analyser software
-            correctionAdd("sigrock", "Sigrok");
-            correctionAdd("sigrok", "Sigrok");
-            correctionAdd("Sigrog", "Sigrok");
-            correctionAdd("SigRok", "Sigrok");
-
-            // GUI interface for Sigrok. Logic analyser software
-            correctionAdd("pulseviiew", "PulseView");
-            correctionAdd("Pulse view", "PulseView");
-            correctionAdd("pulseview", "PulseView");
-            correctionAdd("Pulseview", "PulseView");
-
-            // Sigrok. Just an example of a pull request on GitHub.
-            correctionAdd("PR 181", "PR 181 (Sigrok)");
-
-            // Electronics
-            correctionAdd("Spectrum Analyser", "spectrum analyser");
-
-            // Electronics
-            correctionAdd("voltange", "voltage");
-            correctionAdd("Volatage", "voltage");
-            correctionAdd("volatage", "voltage");
-            correctionAdd("Voltage", "voltage");
-            correctionAdd("coltage", "voltage");
-            correctionAdd("voltaje", "voltage");
-            correctionAdd("votlage", "voltage");
-            correctionAdd("voltag", "voltage");
-            correctionAdd("voltge", "voltage");
-            correctionAdd("U", "voltage");
-
-            correctionAdd("ULV", "ultra-low-voltage");
-
-            correctionAdd("hight voltage", "high voltage");
-            correctionAdd("high-voltage", "high voltage");
-            correctionAdd("HV", "high voltage");
-
-            correctionAdd("VCVS", "voltage-controlled voltage source");
-
-            correctionAdd("volt divider", "voltage divider");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wiktionary.org/wiki/overvoltage#Noun>
-            //
-            correctionAdd("over-voltage", "overvoltage");
-            correctionAdd("over voltage", "overvoltage");
-            correctionAdd("overvolt", "overvoltage");
-
-            correctionAdd("OVP", "overvoltage protection");
-
-            correctionAdd("Voltage regulator", "voltage regulator");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Overcurrent>
-            //
-            correctionAdd("over-current", "overcurrent");
-            correctionAdd("Over current", "overcurrent");
-            correctionAdd("over current", "overcurrent");
-
-            // Electronics
-            //
-            // Note: "current" (electronics) is in an alternative word set
-            //
-            correctionAdd("Current Density", "current density");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Leakage_(electronics)>
-            //
-            correctionAdd("leak current", "leakage current");
-
-            // Electronics
-            //
-            // Note: "current" (electronics) is in an alternative word set
-            //
-            correctionAdd("CCCS", "current-controlled current source");
-
-            // Electronics
-            correctionAdd("CCVS", "current-controlled voltage source");
-
-            // Electronics
-            correctionAdd("Op Amps", "operational amplifier"); // Plural thing
-            correctionAdd("op-amp", "operational amplifier"); // Expansion
-            correctionAdd("op amp", "operational amplifier");
-            correctionAdd("Op amp", "operational amplifier");
-            correctionAdd("Op Amp", "operational amplifier"); // The official shorthand is "op-amp" - <https://en.wiktionary.org/wiki/op-amp#English>
-            correctionAdd("OPAmps", "operational amplifier"); // Not 100% correct - plural.
-            correctionAdd("OP-AMP", "operational amplifier");
-            correctionAdd("OP-Amp", "operational amplifier");
-            correctionAdd("OP Amp", "operational amplifier");
-            correctionAdd("OP amp", "operational amplifier");
-            correctionAdd("Op-Amp", "operational amplifier");
-            correctionAdd("opamp", "operational amplifier");
-            correctionAdd("OpAmp", "operational amplifier");
-            correctionAdd("Opamp", "operational amplifier");
-            correctionAdd("OPAmp", "operational amplifier");
-            correctionAdd("opAmp", "operational amplifier");
-            correctionAdd("opmap", "operational amplifier");
-            correctionAdd("OPamp", "operational amplifier");
-            correctionAdd("OA", "operational amplifier"); // Expansion
-
-            correctionAdd("unity gain", "unity gain amplifier");
-
-            correctionAdd("OTA", "operational transconductance amplifier");
-
-            // Abbr. "TIA"
-            correctionAdd("current-to-voltage amplifier", "transimpedance amplifier");
-            correctionAdd("Current-to-voltage converter", "transimpedance amplifier");
-            correctionAdd("current-to-voltage converter", "transimpedance amplifier");
-            correctionAdd("Transimpedance Amplifier", "transimpedance amplifier");
-            correctionAdd("Transimpedance amplifier", "transimpedance amplifier");
-            correctionAdd("I to V amplifier", "transimpedance amplifier");
-            correctionAdd("I-to-V amplifier", "transimpedance amplifier");
-            correctionAdd("Transimpedance", "transimpedance amplifier");
-            correctionAdd("transimpedance", "transimpedance amplifier");
-            correctionAdd("Trans Z", "transimpedance amplifier");
-            correctionAdd("trans Z", "transimpedance amplifier");
-            correctionAdd("Tans Z", "transimpedance amplifier");
-            correctionAdd("TIA", "transimpedance amplifier");
-
-            correctionAdd("Ampere's Law", "Ampère's law");
-
-            // Verb
-            correctionAdd("over heats", "overheats");
-            correctionAdd("over-heats", "overheats");
-
-            // Electronics. Also CPU
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Heat_sink>
-            //
-            correctionAdd("heatsink", "heat sink");
-            correctionAdd("Heatsink", "heat sink");
-
-            // Electronics. Also CPU
-            correctionAdd("heatsinks", "heat sinks");
-
-            correctionAdd("thermal past", "thermal paste");
-            correctionAdd("Thermal past", "thermal paste");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Computer_fan#Case_fan>
-            //
-            correctionAdd("casefan", "case fan");
-
-            correctionAdd("oscilate", "oscillate");
-
-            // The adjective
-            correctionAdd("oscillilating", "oscillating");
-            correctionAdd("oscilating", "oscillating");
-
-            correctionAdd("oscilation", "oscillation");
-
-            correctionAdd("oscilliator", "oscillator");
-            correctionAdd("ocsilator", "oscillator");
-            correctionAdd("oscilator", "oscillator");
-
-            correctionAdd("oscilators", "oscillators");
-
-            correctionAdd("oscommerce", "OsCommerce");
-
-            correctionAdd("DBm", "dBm");
-
-            correctionAdd("freqeuency", "frequency");
-            correctionAdd("Frequence", "frequency");
-            correctionAdd("frequence", "frequency");
-            correctionAdd("Frequency", "frequency");
-            correctionAdd("frequancy", "frequency");
-            correctionAdd("frequecy", "frequency");
-            correctionAdd("frequncy", "frequency");
-            correctionAdd("freq", "frequency");
-            correctionAdd("Freq", "frequency");
-            correctionAdd("frq", "frequency");
-
-            correctionAdd("frequencys", "frequencies");
-
-            correctionAdd("frequenctly", "frequently");
-            correctionAdd("frequencyly", "frequently");
-            correctionAdd("frequiently", "frequently");
-            correctionAdd("frequenrly", "frequently");
-
-            correctionAdd("non frequiently", "infrequently");
-            correctionAdd("non frequently", "infrequently");
-            correctionAdd("nonfrequently", "infrequently");
-
-            correctionAdd("Shannon's information theory", "information theory");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem>
-            //
-            correctionAdd("Nyquist sampling theorem", "Nyquist frequency"); // Not 100% correct
-            correctionAdd("Nyquiost", "Nyquist frequency");
-            correctionAdd("Nyquist", "Nyquist frequency");
-            correctionAdd("nyquist", "Nyquist frequency");
-
-            correctionAdd("cut frequency", "cutoff frequency");
-
-            correctionAdd("bandwitch", "bandwidth");
-            correctionAdd("bandwith", "bandwidth");
-            correctionAdd("badwidth", "bandwidth");
-            correctionAdd("Bandwith", "bandwidth");
-            correctionAdd("BW", "bandwidth");
-
-            correctionAdd("slewrate", "slew rate");
-
-            // Alternative URLs:
-            //
-            //   <https://idioms.thefreedictionary.com/a+slew+of+(something)>
-            //
-            correctionAdd("slew", "a slew of");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Radio_spectrum#Bands>
-            //
-            correctionAdd("Frequency Band", "frequency band");
-
-            correctionAdd("bode plot", "Bode plot");
-
-            // The verb
-            correctionAdd("filer", "filter");
-
-            // The noun
-            correctionAdd("filtes", "filters");
-
-            correctionAdd("filering", "filtering");
-
-            correctionAdd("non filtered", "nonfiltered");
-
-            // Electronics
-            correctionAdd("low pass filter", "low-pass filter");
-            correctionAdd("Low Pass Filter", "low-pass filter");
-            correctionAdd("lowpass filter", "low-pass filter");
-            correctionAdd("low pass", "low-pass filter");
-            correctionAdd("low-pass", "low-pass filter");
-            correctionAdd("lowpass", "low-pass filter");
-            correctionAdd("LPF", "low-pass filter");
-
-            correctionAdd("Butterworth", "Butterworth filter");
-            correctionAdd("butter", "Butterworth filter");
-
-            // Electronics
-            correctionAdd("pi network filter", "π-network filter");
-            correctionAdd("pi_network filter", "π-network filter");
-            correctionAdd("pi filter", "π-network filter");
-            correctionAdd("pi-filter", "π-network filter");
-            correctionAdd("π filter", "π-network filter");
-
-            correctionAdd("high pass filter", "high-pass filter");
-            correctionAdd("highpass filter", "high-pass filter");
-            correctionAdd("high pass", "high-pass filter");
-            correctionAdd("high-pass", "high-pass filter");
-
-            correctionAdd("Sallen-Key filter", "Sallen–Key filter");
-            correctionAdd("Sallen Key", "Sallen–Key filter");
-            correctionAdd("Sallen-Key", "Sallen–Key filter");
-
-            correctionAdd("Band Pass Filter", "band-pass filter");
-            correctionAdd("bandpass filter", "band-pass filter");
-            correctionAdd("Bandpass filter", "band-pass filter");
-            correctionAdd("BPF", "band-pass filter");
-
-            correctionAdd("kalman filter", "Kalman filter");
-            correctionAdd("kalman", "Kalman filter");
-
-            // Signal processing. Filters.
-            correctionAdd("iir", "IIR");
-
-            // Signal processing. Filters.
-            correctionAdd("FIR", "finite impulse response");
-
-            // Note: "moving average" is in an alternative word set
-            correctionAdd("SMA", "simple moving average");
-
-            correctionAdd("weighted average", "weighted moving average");
-            correctionAdd("wma", "weighted moving average");
-            correctionAdd("WMA", "weighted moving average");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Exponential_smoothing>
-            //
-            correctionAdd("EMA", "exponential moving average");
-
-            correctionAdd("SARIMA", "seasonal autoregressive integrated moving average");
-
-            correctionAdd("OFDM", "orthogonal frequency-division multiplexing");
-
-            correctionAdd("OFDMA", "orthogonal frequency-division multiple access");
-
-            correctionAdd("Chassis", "chassis");
-            correctionAdd("chasiss", "chassis");
-            correctionAdd("chassi", "chassis");
-            correctionAdd("chasse", "chassis");
-            correctionAdd("chasis", "chassis");
-
-            correctionAdd("backblape", "backplane");
-
-            correctionAdd("jackson", "Jackson");
-
-            correctionAdd("phone jack", "jack plug");
-            correctionAdd("audio jack", "jack plug");
-            correctionAdd("jack", "jack plug");
-
-            correctionAdd("3.5mm jack", "3.5 mm jack");
-
-            correctionAdd("connetctor", "connector");
-            correctionAdd("conmector", "connector");
-            correctionAdd("connecter", "connector");
-            correctionAdd("conector", "connector");
-            correctionAdd("connecor", "connector");
-
-            correctionAdd("Connecteurs", "connectors");
-            correctionAdd("connecteurs", "connectors");
-            correctionAdd("conenctors", "connectors");
-
-            correctionAdd("speakon connector", "Speakon connector");
-
-            correctionAdd("du-pont connector", "Dupont connector");
-            correctionAdd("dupont connector", "Dupont connector");
-            correctionAdd("du-pont cable", "Dupont connector");
-
-            correctionAdd("Molex", "Molex connector");
-            correctionAdd("molex", "Molex connector");
-
-            correctionAdd("flat flex connector", "flexible flat cable");
-            correctionAdd("Flat Flex Connector", "flexible flat cable");
-            correctionAdd("flatflex connector", "flexible flat cable");
-            correctionAdd("Flat Flex Cable", "flexible flat cable");
-            correctionAdd("flat flex cable", "flexible flat cable");
-            correctionAdd("flatflex", "flexible flat cable");
-            correctionAdd("FFCs", "flexible flat cable");
-            correctionAdd("FFC", "flexible flat cable");
-
-            // Electronics
-            correctionAdd("pin out", "pinout");
-
-            // Electronics
-            correctionAdd("Seven Segment display", "seven-segment LED display");
-            correctionAdd("seven segment display", "seven-segment LED display");
-            correctionAdd("7 segment LED display", "seven-segment LED display");
-            correctionAdd("7-segment LED display", "seven-segment LED display");
-            correctionAdd("seven-segment display", "seven-segment LED display");
-            correctionAdd("7-segment display", "seven-segment LED display");
-            correctionAdd("7-Segment Display", "seven-segment LED display");
-            correctionAdd("seven-segment", "seven-segment LED display");
-            correctionAdd("seven segment", "seven-segment LED display");
-            correctionAdd("7 segment", "seven-segment LED display");
-            correctionAdd("7-segment", "seven-segment LED display");
-            correctionAdd("7-Segment", "seven-segment LED display");
-            correctionAdd("7segment", "seven-segment LED display");
-            correctionAdd("7seg", "seven-segment LED display");
-
-            // Alternative URLs:
-            //
-            //   <https://www.youtube.com/watch?v=TEBy-_Klhr8>
-            //     A detailed description of how it works, with
-            //     close-ups
-            //
-            correctionAdd("Vacuum Fluorescent Display", "vacuum fluorescent display");
-            correctionAdd("Vacuum fluorescent display", "vacuum fluorescent display");
-            correctionAdd("VFD", "vacuum fluorescent display");
-            correctionAdd("vfd", "vacuum fluorescent display");
-
-            // Electronics
-            correctionAdd("Thevenin equivalent", "Thévenin's theorem");
-            correctionAdd("Thevenin's theorem", "Thévenin's theorem");
-            correctionAdd("Thevenin", "Thévenin's theorem");
-
-            // Electronics
-            //
-            // Note: There some ambiguity when not qualified
-            //       by "circuit". Itt depends on context.
-            //       E.g., there are other areas where it
-            //       refers to, e.g., black-body radiation.
-            //
-            correctionAdd("Kirchhoff Circuit Laws", "Kirchhoff circuit laws");
-            correctionAdd("Kirchhoff's laws", "Kirchhoff circuit laws");
-            correctionAdd("Kirchhoff's law", "Kirchhoff circuit laws");
-            correctionAdd("Kirchhoff rules", "Kirchhoff circuit laws");
-            correctionAdd("Kirchoff's Law", "Kirchhoff circuit laws");
-            correctionAdd("Kirchoff's law", "Kirchhoff circuit laws");
-            correctionAdd("Kirchhoffs Law", "Kirchhoff circuit laws");
-            correctionAdd("Kirchhoff law", "Kirchhoff circuit laws");
-            correctionAdd("Kirkoff Law", "Kirchhoff circuit laws");
-            correctionAdd("Kirchhoff's", "Kirchhoff circuit laws");
-            correctionAdd("kirchhoff's", "Kirchhoff circuit laws");
-            correctionAdd("Kirchoff's", "Kirchhoff circuit laws");
-            correctionAdd("Kirchhoffs", "Kirchhoff circuit laws");
-            correctionAdd("kirchhoffs", "Kirchhoff circuit laws");
-            correctionAdd("kirchhoff", "Kirchhoff circuit laws");
-            correctionAdd("kirkhhoff", "Kirchhoff circuit laws");
-            correctionAdd("Kirkoff's", "Kirchhoff circuit laws");
-            correctionAdd("kirkoff's", "Kirchhoff circuit laws");
-            correctionAdd("Kirchoffs", "Kirchhoff circuit laws");
-            correctionAdd("kirchoffs", "Kirchhoff circuit laws");
-            correctionAdd("Kirchoff", "Kirchhoff circuit laws");
-            correctionAdd("kirchoff", "Kirchhoff circuit laws");
-            correctionAdd("Kirkhoff", "Kirchhoff circuit laws");
-            correctionAdd("kirkhoff", "Kirchhoff circuit laws");
-            correctionAdd("Kirkoffs", "Kirchhoff circuit laws");
-            correctionAdd("kirkoffs", "Kirchhoff circuit laws");
-            correctionAdd("Kirkoff", "Kirchhoff circuit laws");
-            correctionAdd("kirchof", "Kirchhoff circuit laws");
-            correctionAdd("kirkoff", "Kirchhoff circuit laws");
-            correctionAdd("KCL", "Kirchhoff circuit laws");
-            correctionAdd("kcl", "Kirchhoff circuit laws");
-
-            correctionAdd("kvl", "Kirchhoff's voltage law");
-            correctionAdd("KVL", "Kirchhoff's voltage law");
-
-            correctionAdd("cage's", "cages");
-
-            correctionAdd("faraday cage", "Faraday cage");
-
-            correctionAdd("Faraday's law", "Faraday's law of induction");
-            correctionAdd("Faraday's Law", "Faraday's law of induction");
-            correctionAdd("faraday law", "Faraday's law of induction");
-
-            // Electronics
-            correctionAdd("snubber", "snub circuit");
-            correctionAdd("Snubber", "snub circuit");
-
-            // Electronics
-            correctionAdd("TVS", "Transient voltage suppressor");
-            correctionAdd("tvs", "Transient voltage suppressor");
-
-            correctionAdd("tvs electronics", "TVS Electronics");
-
-            correctionAdd("Paul Horowitz and Winfield Hill", "The Art of Electronics");
-            correctionAdd("Art of Electronics", "The Art of Electronics");
-            correctionAdd("H&H", "The Art of Electronics");
-
-            // Electronics
-            correctionAdd("Vellema", "Velleman");
-
-            // A current measurement device. Electronics.
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.joulescope.com/pages/downloads>
-            //   <https://www.youtube.com/watch?v=M3Yn-CEpzGA>
-            //     Explains how it is actually used.
-            //
-            correctionAdd("JouleScope", "Joulescope");
-
-            // Related to electronics (testing)
-            correctionAdd("pogo pin", "pogo");
-            correctionAdd("POGO", "pogo");
-
-            // An electronic testing company (and name of a product?)
-            correctionAdd("Pearson Vue", "Pearson VUE");
-
-            correctionAdd("rewire", "Rewire");
-
-            correctionAdd("vires", "wires");
-
-            correctionAdd("wirering", "wiring");
-
-            correctionAdd("re-wiring", "rewiring");
-
-            // Incl. for mechanical keyboards
-            //
-            // Alternative URLs:
-            //
-            //   <https://geekhack.org/index.php?topic=87689.0>
-            //
-            correctionAdd("hand-wirering", "hand-wiring");
-            correctionAdd("Hand-Wiring", "hand-wiring");
-            correctionAdd("hand wiring", "hand-wiring");
-            correctionAdd("handwiring", "hand-wiring");
-
-            // Electronics
-            correctionAdd("bodge wires", "bodge wire");
-            correctionAdd("Bodge wires", "bodge wire");
-            correctionAdd("botch wire", "bodge wire");
-            correctionAdd("bogde wire", "bodge wire");
-            correctionAdd("Bodge wire", "bodge wire");
-
-            correctionAdd("binnary", "binary");
-            correctionAdd("binairy", "binary");
-            correctionAdd("ninary", "binary");
-            correctionAdd("Binary", "binary");
-            correctionAdd("bynary", "binary");
-            correctionAdd("Binay", "binary");
-            correctionAdd("bin", "binary");
-
-            correctionAdd("nonbinaries", "non-binaries");
-
-            correctionAdd("boolean", "Boolean");
-            correctionAdd("boolian", "Boolean");
-            correctionAdd("boolena", "Boolean");
-            correctionAdd("bolean", "Boolean");
-            correctionAdd("bool", "Boolean");
-            correctionAdd("Bool", "Boolean");
-
-            correctionAdd("booleans", "Booleans");
-
-            correctionAdd("De Morgan's law", "De Morgan's laws");
-            correctionAdd("De Morgans laws", "De Morgan's laws");
-            correctionAdd("de morgan", "De Morgan's laws");
-
-            // Boolean
-            correctionAdd("Short-cirquit evaluation", "short-circuit evaluation");
-
-            correctionAdd("circuitlab", "CircuitLab");
-
-            correctionAdd("ground fault circuit interrupter", "residual-current device");
-            correctionAdd("Residual-current device", "residual-current device");
-            correctionAdd("GFCI", "residual-current device");
-            correctionAdd("RCD", "residual-current device");
-
-            correctionAdd("Electrical Ground Rod", "ground rod");
-
-            // Electronics. Sensor.
-            correctionAdd("strain gage", "strain gauge");
-
-            correctionAdd("gaue", "gauge");
-            correctionAdd("guage", "gauge");
-            correctionAdd("Guage", "gauge");
-
-            // Electronics
-            correctionAdd("Programmable Logic Devices", "programmable logic device");
-            correctionAdd("pld", "programmable logic device");
-            correctionAdd("PLD", "programmable logic device");
-
-            // Electronics
-            correctionAdd("ee_prom", "EEPROM");
-            correctionAdd("EE_prom", "EEPROM");
-            correctionAdd("eeeprom", "EEPROM");
-            correctionAdd("EEprom", "EEPROM");
-            correctionAdd("eeProm", "EEPROM");
-            correctionAdd("Ephrom", "EEPROM");
-            correctionAdd("EERPOM", "EEPROM");
-            correctionAdd("eeprom", "EEPROM");
-
-            // Electronics
-            correctionAdd("eprom", "EPROM");
-            correctionAdd("Eprom", "EPROM");
-
-            correctionAdd("single ended", "single-ended");
-            correctionAdd("singleEnded", "single-ended");
-
-            // Alternative URLs:
-            //
-            //   <https://deskthority.net/wiki/hysteresis>
-            //     In a mechanical keyboard context (switches)
-            //
-            //     The 'deskthority.net' reference is now broken (blank page).
-            //     Candidate site for the wiki: <https://wiki.themk.org>
-            //
-            //   <https://blog.amarsagoo.info/2008/05/science-of-keyboard-design.html>
-            //     In a mechanical keyboard context (switches). E.g.,
-            //     "plenty of modern keyboards seem to have no
-            //      hysteresis built into their switches. I get
-            //      duplicated letters more than occasionally"
-            //
-            //     Or does only apply to low-profile scissor switches?
-            //
-            //   <https://www.reddit.com/r/Keychron/comments/1hrxkia/comment/m51ipf3/>
-            //     Or maybe it is just two Reddit
-            //     users trolling each other?
-            //
-            correctionAdd("hystireris", "hysteresis");
-            correctionAdd("Hysteresis", "hysteresis");
-            correctionAdd("hystereris", "hysteresis");
-
-            // Electronics
-            correctionAdd("Comparator", "comparator");
-
-            correctionAdd("trigget", "trigger");
-            correctionAdd("triger", "trigger");
-            correctionAdd("tigger", "trigger");
-            correctionAdd("Triger", "trigger");
-            correctionAdd("triggr", "trigger");
-
-            correctionAdd("triggeringering", "triggering");
-            correctionAdd("triggerring", "triggering");
-            correctionAdd("trigerring", "triggering");
-            correctionAdd("trigering", "triggering");
-            correctionAdd("trigging", "triggering");
-
-            correctionAdd("triggerred", "triggered");
-            correctionAdd("triiggered", "triggered");
-            correctionAdd("trigerred", "triggered");
-            correctionAdd("triggerd", "triggered");
-            correctionAdd("tiggered", "triggered");
-            correctionAdd("trigered", "triggered");
-            correctionAdd("trigged", "triggered");
-            correctionAdd("tigered", "triggered");
-
-            correctionAdd("re-trigger", "retrigger");
-
-            correctionAdd("schmnitt trigger", "Schmitt trigger");
-            correctionAdd("Schmidt trigger", "Schmitt trigger");
-            correctionAdd("schmitt trigger", "Schmitt trigger");
-            correctionAdd("Schmitt Trigger", "Schmitt trigger");
-            correctionAdd("schmitd trigger", "Schmitt trigger");
-            correctionAdd("schmidt trigger", "Schmitt trigger");
-            correctionAdd("schmitttrigger", "Schmitt trigger");
-            correctionAdd("Schitt trigger", "Schmitt trigger");
-            correctionAdd("scmitt trigger", "Schmitt trigger");
-            correctionAdd("Scmitt trigger", "Schmitt trigger");
-            correctionAdd("Schmidt", "Schmitt trigger");
-            correctionAdd("Schmiit", "Schmitt trigger");
-
-            // An operational amplifier
-            //
-            // Note: In the correct term, "μ" is U+03BC (μ GREEK SMALL LETTER MU).
-            //
-            correctionAdd("UA-741", "μA741");
-            correctionAdd("UA 741", "μA741");
-            correctionAdd("uA741", "μA741");
-            correctionAdd("ua741", "μA741");
-            correctionAdd("LM741", "μA741");
-            correctionAdd("lm741", "μA741");
-            correctionAdd("741", "μA741");
-
-            correctionAdd("DSP", "digital signal processing");
-            correctionAdd("dsp", "digital signal processing");
-
-            correctionAdd("phase locked loop", "phase-locked loop");
-            correctionAdd("Phase Locked Loop", "phase-locked loop");
-            correctionAdd("PLL", "phase-locked loop");
-            correctionAdd("pll", "phase-locked loop");
-
-            correctionAdd("velo", "Velo"); // A web development thing
-
-            correctionAdd("Velocity", "velocity");
-            correctionAdd("velociy", "velocity");
-
-            correctionAdd("Group Velocity", "group velocity");
-
-            correctionAdd("Phase Velocity", "phase velocity");
-
-            correctionAdd("3-phase", "three-phase");
-
-            // Related to Apache Velocity
-            correctionAdd("Velocity template language", "Velocity Template Language");
-            correctionAdd("VTL", "Velocity Template Language");
-
-            // Electronics. Simulation.
-            correctionAdd("Spice", "SPICE");
-            correctionAdd("spice", "SPICE");
-
-            // Electronics. Simulation.
-            correctionAdd("hspice", "HSPICE");
-
-            // Electronics. Simulation.
-            correctionAdd("ltspice", "LTspice");
-            correctionAdd("LtSpice", "LTspice");
-            correctionAdd("LTSpice", "LTspice");
-            correctionAdd("LTSPICE", "LTspice");
-
-            // Electronics
-            correctionAdd("analog-to-digital converter", "ADC");
-            correctionAdd("A/D conversion", "ADC");
-            correctionAdd("A/D converter", "ADC");
-            correctionAdd("A-to-D", "ADC");
-            correctionAdd("A/D", "ADC");
-            correctionAdd("adc", "ADC");
-
-            // Electronics. ADC
-            correctionAdd("EOC", "end of conversion");
-
-            correctionAdd("dac", "DAC");
-
-            // Electronics
-            correctionAdd("AMS", "analog-mixed-signal");
-            correctionAdd("ams", "analog-mixed-signal");
-
-            correctionAdd("Harmonic Oscillator", "harmonic oscillator");
-
-            // Electronics
-            correctionAdd("ceramic oscillator", "ceramic resonator");
-
-            // Used in crystal oscillators
-            correctionAdd("crystal oscillator", "quartz crystal");
-            correctionAdd("christals", "quartz crystal"); // Not 100% correct (plural)
-            correctionAdd("christal", "quartz crystal");
-            correctionAdd("crystal", "quartz crystal");
-            correctionAdd("quartz", "quartz crystal");
-            correctionAdd("quarts", "quartz crystal");
-            correctionAdd("XTAL", "quartz crystal");
-            correctionAdd("xtal", "quartz crystal");
-
-            // Clock and oscillator frequency stability
-            correctionAdd("AVAR", "Allan variance");
-
-            // Clock and oscillator frequency stability
-            correctionAdd("sigma-tau", "Allan deviation");
-            correctionAdd("ADEV", "Allan deviation");
-
-            // A type of crystal oscillator
-            correctionAdd("tcxo", "TCXO");
-
-            // A type of crystal oscillator
-            correctionAdd("oven controlled crystal oscillator", "oven-controlled crystal oscillator");
-            correctionAdd("ovenized oscillators", "oven-controlled crystal oscillator");
-            correctionAdd("OCXO", "oven-controlled crystal oscillator");
-
-            correctionAdd("Piezzo", "piezo");
-            correctionAdd("piezzo", "piezo");
-            correctionAdd("buzzer", "piezo");
-            correctionAdd("peizo", "piezo"); // A true typo
-            correctionAdd("pizo", "piezo");
-
-            correctionAdd("frequency modulation", "FM");
-            correctionAdd("fm", "FM");
-
-            correctionAdd("AM modulation", "amplitude modulation");
-
-            correctionAdd("pulse width", "pulsewidth");
-
-            correctionAdd("Pulse Width Modulation", "PWM");
-            correctionAdd("pulse width modulation", "PWM");
-            correctionAdd("pwm", "PWM");
-
-            correctionAdd("PCM", "pulse-code modulation");
-            correctionAdd("pcm", "pulse-code modulation");
-
-            correctionAdd("pulse-density modulation", "PDM");
-            correctionAdd("pdm", "PDM");
-
-            correctionAdd("Duty cycle", "duty cycle");
-
-            correctionAdd("hf", "HF");
-
-            correctionAdd("vhf", "VHF");
-
-            correctionAdd("walkie talkie", "walkie-talkie");
-
-            // Electronics. RF. Radio.
-            correctionAdd("4-QAM", "quadriphase phase-shift keying");
-            correctionAdd("4-PSK", "quadriphase phase-shift keying");
-            correctionAdd("QPSK", "quadriphase phase-shift keying");
-
-            // Electronics. RF. Radio.
-            correctionAdd("sub-carrier", "subcarrier");
-
-            // Electronics. RF. Radio.
-            correctionAdd("local osc", "local oscillator (LO)");
-
-            // Radio
-            correctionAdd("Superheterodyne Receiver", "superheterodyne receiver");
-
-            correctionAdd("SDR", "software-defined radio");
-
-            // Electronics
-            correctionAdd("lumped-parameter model", "lumped-element model");
-            correctionAdd("lumped-component model", "lumped-element model");
-            correctionAdd("lumped element model", "lumped-element model");
-            correctionAdd("Lumped-Element Model", "lumped-element model");
-
-            // Electronics
-            correctionAdd("Telegrapher's equations", "telegrapher’s equations");
-            correctionAdd("telegrapher's equations", "telegrapher’s equations");
-            correctionAdd("telegraph equations", "telegrapher’s equations");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Analogue_electronics>
-            //
-            correctionAdd("analougue", "analogue");
-            correctionAdd("analogoue", "analogue");
-            correctionAdd("Analogue", "analogue");
-            correctionAdd("ANANLOG", "analogue");
-            correctionAdd("ananlog", "analogue");
-            correctionAdd("analog", "analogue");
-            correctionAdd("anlage", "analogue");
-
-            correctionAdd("analagous", "analogous");
-
-            correctionAdd("digitial", "digital");
-            correctionAdd("Digital", "digital");
-
-            // Electronics
-            correctionAdd("555", "555 timer IC");
-
-            // Electronics
-            correctionAdd("brown-out", "brownout");
-            correctionAdd("bronw-out", "brownout");
-
-            // Electronics
-            correctionAdd("Picoscope", "PicoScope");
-
-            // Electronics
-            correctionAdd("Joule Thief", "Joule thief");
-
-            correctionAdd("Ham Radio", "ham radio");
-            correctionAdd("HAM radio", "ham radio");
-
-            // RF. Ham radio
-            correctionAdd("cw", "CW");
-
-            // Radio. RF.
-            correctionAdd("hackrf", "HackRF");
-
-            // Radio. RF.
-            //
-            // Not to be confused with "LoRA" (the AI thing)
-            //
-            correctionAdd("Lora", "LoRa");
-            correctionAdd("lora", "LoRa");
-            correctionAdd("LORA", "LoRa");
-            correctionAdd("LoRA", "LoRa"); // Mostly for the cross-reference
-
-            // A network protocol (using LoRa (not
-            // to be confused with LoRA))
-            //
-            correctionAdd("lorawan", "LoRaWAN");
-            correctionAdd("loraWan", "LoRaWAN");
-            correctionAdd("LoraWAN", "LoRaWAN");
-            correctionAdd("lorwan", "LoRaWAN");
-
-            // LoRa (radio. RF)
-            //
-            correctionAdd("Spreading Factor", "spreading factor");
-
-            // RF. 144 MHz to 148 MHz.
-            correctionAdd("2 meter band", "2-meter band");
-            correctionAdd("2m", "2-meter band");
-
-            correctionAdd("rfid", "RFID");
-
-            correctionAdd("wimax", "WiMAX");
-
-            // An electronics component supplier
-            //
-            // Presumably, it is now "DigiKey"...
-            correctionAdd("digikey", "Digi-Key");
-            correctionAdd("Digikey", "Digi-Key");
-            correctionAdd("DigiKey", "Digi-Key");
-
-            // An electronics component supplier
-            correctionAdd("Mauser", "Mouser Electronics");
-            correctionAdd("Mouser", "Mouser Electronics");
-
-            // An electronics component supplier
-            // Helmholt Elektronik, Struer
-            correctionAdd("Elextra", "ELEXTRA.dk");
-            correctionAdd("elextra.dk", "ELEXTRA.dk");
-
-            correctionAdd("Micro Controller Unit", "microcontroller");
-            correctionAdd("mictrocontroller", "microcontroller"); // Misspelling
-            correctionAdd("microncontroller", "microcontroller");
-            correctionAdd("microcontrooller", "microcontroller");
-            correctionAdd("micro-controller", "microcontroller");
-            correctionAdd("Micro-Controller", "microcontroller");
-            correctionAdd("Micro-controller", "microcontroller");
-            correctionAdd("micro controller", "microcontroller");
-            correctionAdd("Micro Controller", "microcontroller");
-            correctionAdd("Micro controller", "microcontroller");
-            correctionAdd("Microcontroller", "microcontroller"); // Depends on context...
-            correctionAdd("microController", "microcontroller");
-            correctionAdd("MicroController", "microcontroller");
-            correctionAdd("microcontroler", "microcontroller");
-            correctionAdd("Microcontoller", "microcontroller");
-            correctionAdd("microcontoller", "microcontroller");
-            correctionAdd("microconroller", "microcontroller");
-            correctionAdd("microntroller", "microcontroller"); // Misspelling
-            correctionAdd("microctroller", "microcontroller");
-            correctionAdd("uController", "microcontroller");
-            correctionAdd("ucontroller", "microcontroller"); // Expansion
-            correctionAdd("mController", "microcontroller");
-            correctionAdd("µController", "microcontroller");
-            correctionAdd("µcontroller", "microcontroller");
-            correctionAdd("μController", "microcontroller"); // A different "μ"...
-            correctionAdd("μcontroller", "microcontroller"); // A different "μ"...
-            correctionAdd("uContoller", "microcontroller");
-            correctionAdd("mControler", "microcontroller");
-            correctionAdd("controller", "microcontroller");
-            correctionAdd("micro", "microcontroller");
-            correctionAdd("mcu", "microcontroller"); // Expansion
-            correctionAdd("MCu", "microcontroller");
-            correctionAdd("Mcu", "microcontroller");
-            correctionAdd("MCU", "microcontroller"); // Expansion
-            correctionAdd("mc", "microcontroller");
-            correctionAdd("uC", "microcontroller"); // Expansion
-            correctionAdd("μc", "microcontroller"); // Note: "μ" is U+03BC (μ GREEK SMALL LETTER MU).
-            correctionAdd("µC", "microcontroller"); // Note: Not the same "µ" as above... "µ" is U+00B5 (µ MICRO SIGN (seaer)).
-            correctionAdd("uc", "microcontroller"); // Expansion
-            correctionAdd("UC", "microcontroller");
-            correctionAdd("MC", "microcontroller");
-
-            correctionAdd("micro controllers", "microcontrollers");
-            correctionAdd("mictrocontrollers", "microcontrollers");
-            correctionAdd("microncontrollers", "microcontrollers");
-            correctionAdd("micro-controllers", "microcontrollers");
-            correctionAdd("Micro-Controllers", "microcontrollers");
-            correctionAdd("micorcontrollers", "microcontrollers");
-            correctionAdd("Microcontrollers", "microcontrollers");
-            correctionAdd("µControllers", "microcontrollers");
-            correctionAdd("µcontrollers", "microcontrollers");
-            correctionAdd("μControllers", "microcontrollers"); // A different "μ"...
-            correctionAdd("μcontrollers", "microcontrollers"); // A different "μ"...
-            correctionAdd("mControlers", "microcontrollers");
-            correctionAdd("micros", "microcontrollers");
-            correctionAdd("MCU's", "microcontrollers");
-            correctionAdd("MCUs", "microcontrollers");
-            correctionAdd("mcus", "microcontrollers");
-            correctionAdd("Mcus", "microcontrollers");
-            correctionAdd("uCs", "microcontrollers");
-            correctionAdd("mcs", "microcontrollers");
-
-            correctionAdd("pre-scalar", "prescaler");
-            correctionAdd("prescaller", "prescaler");
-            correctionAdd("PRESCALLER", "prescaler");
-            correctionAdd("pre-scaler", "prescaler");
-            correctionAdd("preScaller", "prescaler");
-            correctionAdd("Prescalar", "prescaler");
-            correctionAdd("prescalar", "prescaler");
-            correctionAdd("prescalor", "prescaler");
-            correctionAdd("Prescaler", "prescaler");
-            correctionAdd("PRESCALER", "prescaler");
-            correctionAdd("pre-scale", "prescaler");
-            correctionAdd("prescaker", "prescaler"); // A true typo
-            correctionAdd("PRESCALAR", "prescaler");
-            correctionAdd("Rrescalar", "prescaler");
-            correctionAdd("rrescalar", "prescaler");
-            correctionAdd("prescale", "prescaler");
-            correctionAdd("presclar", "prescaler");
-            correctionAdd("prescalr", "prescaler");
-
-            correctionAdd("prescalars", "prescalers");
-            correctionAdd("Prescalers", "prescalers");
-
-            correctionAdd("input-capture", "input capture");
-            correctionAdd("Input Capture", "input capture");
-
-            // Microcontrollers. Electronics
-            correctionAdd("PICs", "PIC"); // Not 100% correct (plural)
-            correctionAdd("pic", "PIC");
-            correctionAdd("Pic", "PIC");
-
-            // Microcontroller
-            correctionAdd("MCS-51", "8051");
-
-            // Microcontrollers. Electronics. Embedded systems. Debugging. Testing.
-            correctionAdd("jtag", "JTAG");
-            correctionAdd("Jtag", "JTAG");
-
-            correctionAdd("SWJ", "Serial Wire JTAG");
-
-            correctionAdd("chip set", "chipset");
-
-            correctionAdd("chip maker", "chipmaker");
-
-            // A chipmaker, e.g., microcontrollers
-            correctionAdd("MicroChip", "Microchip");
-            correctionAdd("microchip", "Microchip");
-
-            // A chipmaker, e.g., microcontrollers
-            correctionAdd("Attmel", "Atmel");
-            correctionAdd("atmel", "Atmel");
-            correctionAdd("ATMEL", "Atmel");
-
-            correctionAdd("avr", "AVR");
-            correctionAdd("Avr", "AVR");
-
-            // AVR. It isn't a real hardware register, but an alias
-            //      for R31/R30, used with accessiing program memory
-            //      (in flash)
-            correctionAdd("Z-Register", "Z pointer register");
-            correctionAdd("z-register", "Z pointer register");
-            correctionAdd("Z register", "Z pointer register");
-            correctionAdd("Z", "Z pointer register");
-            correctionAdd("z", "Z pointer register");
-
-            // An AVR instruction
-            // Reading program memory (in flash)
-            correctionAdd("lpm", "LPM");
-
-            // AVR microcontrollers. Timers
-            //
-            // Old broken URL: <http://www.atmel.com/Images/Atmel-2505-Setup-and-Use-of-AVR-Timers_ApplicationNote_AVR130.pdf>
-            //
-            correctionAdd("AVR130", "AVR130: Setup and use of AVR timers");
-            correctionAdd("avr130", "AVR130: Setup and use of AVR timers");
-
-            // AVR. Timers
-            //
-            // We need a better reference...
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.instructables.com/AVR-Microcontroller-LEDs-Flasher-Using-Timer-Timer/>
-            //   <https://www.exploreembedded.com/wiki/AVR_Timer_programming>
-            //
-            correctionAdd("CTC", "Clear timer on Compare");
-            correctionAdd("ctc", "Clear timer on Compare");
-
-            // An Internet forum
-            correctionAdd("AVR freaks", "AVR Freaks");
-            correctionAdd("AvrFreaks", "AVR Freaks");
-
-            // A GUI for it is "AVRDUDESS"
-            correctionAdd("avr-dude", "AVRDUDE");
-            correctionAdd("AVR Dude", "AVRDUDE");
-            correctionAdd("avrdude", "AVRDUDE");
-            correctionAdd("AVRDude", "AVRDUDE");
-
-            // Electronics. AVR. Embedded systems / software
-            // Microcontrollers. In-circuit programming.
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.youtube.com/watch?v=SgV6_Y_sg4k&t=10m20s>
-            //   <https://onlinedocs.microchip.com/pr/GUID-F626284A-58F0-4C25-A6F3-0EA5054F3E2B-en-US-6/GUID-D25E0E3F-4FC2-454B-8A2D-C52EAA4EBE81.html>
-            //
-            correctionAdd("updi", "UPDI");
-
-            correctionAdd("Atmel studio", "Atmel Studio");
-
-            // But the link is now broken...
-            correctionAdd("AVR STUDIO", "AVR Studio");
-            correctionAdd("avr studio", "AVR Studio");
-            correctionAdd("AVR studio", "AVR Studio");
-            correctionAdd("avrstudio", "AVR Studio");
-            correctionAdd("AVRstudio", "AVR Studio");
-
-            correctionAdd("winavr", "WinAVR");
-
-            correctionAdd("ATTINY", "ATtiny");
-            correctionAdd("attiny", "ATtiny");
-            correctionAdd("Attiny", "ATtiny");
-            correctionAdd("ATTiny", "ATtiny");
-
-            correctionAdd("attiny10", "ATtiny10");
-            correctionAdd("ATTiny10", "ATtiny10");
-
-            correctionAdd("ATTINY-12", "ATtiny12");
-
-            correctionAdd("attiny13", "ATtiny13");
-
-            correctionAdd("attiny13a", "ATtiny13A");
-
-            correctionAdd("attiny45", "ATtiny45");
-            correctionAdd("t45", "ATtiny45"); // Identifier in AVRDUDE
-
-            correctionAdd("ATTiny48", "ATtiny48");
-
-            correctionAdd("AtTiny85", "ATtiny85");
-            correctionAdd("ATTiny85", "ATtiny85");
-            correctionAdd("Attiny85", "ATtiny85");
-            correctionAdd("ATTINY85", "ATtiny85");
-            correctionAdd("tiny85", "ATtiny85");
-            correctionAdd("tiny95", "ATtiny85");
-
-            correctionAdd("tiny 88", "ATtiny88");
-
-            // Alternative URL (but it redirects):
-            //
-            //   <https://www.microchip.com/wwwproducts/en/ATmega8>
-            //
-            correctionAdd("ATMEGA8", "ATmega8");
-            correctionAdd("atmega8", "ATmega8");
-            correctionAdd("Atmega8", "ATmega8");
-            correctionAdd("Atmeta8", "ATmega8"); // A true typo
-            correctionAdd("m8", "ATmega8"); // Identifier in AVRDUDE
-
-            correctionAdd("ATMEGA16", "ATmega16");
-            correctionAdd("Atmega16", "ATmega16");
-
-            correctionAdd("Atmega16U2", "ATmega16U2");
-            correctionAdd("ATMEGA16U2", "ATmega16U2");
-            correctionAdd("ATmega16u2", "ATmega16U2");
-            correctionAdd("u2", "ATmega16U2");
-
-            correctionAdd("AVR-Atmega32a", "ATmega32A");
-            correctionAdd("atmega 32a", "ATmega32A");
-            correctionAdd("Atmega32A", "ATmega32A");
-            correctionAdd("Atmega32a", "ATmega32A");
-
-            // Datasheet:
-            //
-            //   <https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf>
-            //
-            correctionAdd("the outdated microcontroller", "ATmega32U4");
-            correctionAdd("outdated microcontroller", "ATmega32U4");
-            correctionAdd("Atmega 32u4", "ATmega32U4");
-            correctionAdd("ATmega 32u4", "ATmega32U4");
-            correctionAdd("ATmega 32U4", "ATmega32U4");
-            correctionAdd("atmega 32u4", "ATmega32U4");
-            correctionAdd("ATMEGA32U4", "ATmega32U4");
-            correctionAdd("AtMega32U4", "ATmega32U4");
-            correctionAdd("ATMega32u4", "ATmega32U4");
-            correctionAdd("atmega32u4", "ATmega32U4");
-            correctionAdd("ATmega32u4", "ATmega32U4");
-            correctionAdd("Atmega32U4", "ATmega32U4");
-            correctionAdd("Atmega32u4", "ATmega32U4");
-            correctionAdd("ATMega32U4", "ATmega32U4");
-            correctionAdd("ATMEGA32u4", "ATmega32U4");
-            correctionAdd("AtMEGA32u4", "ATmega32U4");
-            correctionAdd("atMega32U4", "ATmega32U4");
-            correctionAdd("atmega32U4", "ATmega32U4");
-            correctionAdd("atMega32u4", "ATmega32U4");
-            correctionAdd("MEGA32U4", "ATmega32U4");
-            correctionAdd("ATMegas", "ATmega32U4"); // Not 100% correct, but the most likely for mechanical keyboards.
-            correctionAdd("ATmegas", "ATmega32U4"); // Not 100% correct, but the most likely for mechanical keyboards.
-            correctionAdd("at32u4", "ATmega32U4");
-            correctionAdd("32u4", "ATmega32U4");
-            correctionAdd("32U4", "ATmega32U4");
-            correctionAdd("AT32", "ATmega32U4");
-            correctionAdd("at32", "ATmega32U4");
-            correctionAdd("32U2", "ATmega32U4"); // A "U2" would be ATmega16U2 (16, not 32)...
-            correctionAdd("u32", "ATmega32U4");
-            correctionAdd("32U", "ATmega32U4");
-            correctionAdd("32u", "ATmega32U4");
-            correctionAdd("u4", "ATmega32U4");
-
-            correctionAdd("ATMEGA 32", "ATmega32");
-            correctionAdd("ATMEGA32", "ATmega32");
-            correctionAdd("ATMega32", "ATmega32");
-            correctionAdd("atmega32", "ATmega32");
-
-            correctionAdd("ATMEGA64", "ATmega64");
-
-            correctionAdd("atmega88", "ATmega88");
-            correctionAdd("Atmega88", "ATmega88");
-
-            correctionAdd("ATMEGA 128", "ATmega128");
-            correctionAdd("ATMega128", "ATmega128");
-            correctionAdd("ATMEGA128", "ATmega128");
-            correctionAdd("atmega128", "ATmega128");
-            correctionAdd("Atmega128", "ATmega128");
-            correctionAdd("128", "ATmega128");
-
-            correctionAdd("AtMega328PU", "ATmega328");
-            correctionAdd("Atmega 328", "ATmega328");
-            correctionAdd("atmega 328", "ATmega328");
-            correctionAdd("atmega328", "ATmega328");
-            correctionAdd("ATMega328", "ATmega328");
-            correctionAdd("ATMEGA328", "ATmega328");
-            correctionAdd("AtMega328", "ATmega328");
-            correctionAdd("Atmega328", "ATmega328");
-            correctionAdd("328", "ATmega328"); // Does this work??
-
-            // A duplicate of "ATmega328"?
-            correctionAdd("Atmega 328p", "ATmega328P");
-            correctionAdd("atmega 328p", "ATmega328P");
-            correctionAdd("ATmega 328p", "ATmega328P");
-            correctionAdd("ATmega 328P", "ATmega328P");
-            correctionAdd("ATMEGA 328p", "ATmega328P");
-            correctionAdd("ATmega-328p", "ATmega328P");
-            correctionAdd("ATmega-328P", "ATmega328P");
-            correctionAdd("Atmega 328P", "ATmega328P");
-            correctionAdd("ATMEGA 328P", "ATmega328P");
-            correctionAdd("ATMEGA328p", "ATmega328P");
-            correctionAdd("Atmega328p", "ATmega328P");
-            correctionAdd("Atmega328P", "ATmega328P");
-            correctionAdd("atmega328p", "ATmega328P");
-            correctionAdd("atmega328P", "ATmega328P");
-            correctionAdd("ATmega328p", "ATmega328P");
-            correctionAdd("Atmega-328", "ATmega328P");
-            correctionAdd("ATmega-328", "ATmega328P");
-            correctionAdd("ATMega328P", "ATmega328P");
-            correctionAdd("ATMega328p", "ATmega328P");
-            correctionAdd("atMega328", "ATmega328P");
-            correctionAdd("ATmeta328", "ATmega328P");
-            correctionAdd("atmega28p", "ATmega328P"); // Partly a typo: Missing "3" (missing input)
-            correctionAdd("atmega32p", "ATmega328P");
-            correctionAdd("m328p", "ATmega328P"); // Identifier in AVRDUDE
-            correctionAdd("328p", "ATmega328P");
-            correctionAdd("328P", "ATmega328P");
-
-            correctionAdd("atmega2560", "ATmega2560");
-
-            // An ATmega328P evaluation kit
-            correctionAdd("Xplained mini", "Xplained Mini");
-
-            // An AVR microcontroller with a CAN bus controller
-            correctionAdd("AT90can32", "AT90CAN32");
-
-            // An AVR microcontroller with a CAN bus controller
-            correctionAdd("AT90can64", "AT90CAN64");
-
-            // An AVR microcontroller with a CAN bus controller
-            correctionAdd("AT90can128", "AT90CAN128");
-
-            // An AVR microcontroller family
-            correctionAdd("XMega", "XMEGA");
-
-            correctionAdd("atsam", "Atmel SAM");
-            correctionAdd("ATSAM", "Atmel SAM");
-            correctionAdd("Atmel Smart ARM Microcontrollers", "Atmel SAM");
-            correctionAdd("SAM", "Atmel SAM");
-
-            // Alternative URLs:
-            //
-            //   <https://chipsalliance.github.io/Cores-VeeR-EL2/html/main/docs_rendered/html/memory-map.html#memory-types>
-            //   <https://www.cs.cornell.edu/courses/cs3410/2025sp/lectures/10-riscv_memory_control_flow.pdf>
-            //
-            correctionAdd("risk five", "RISC-V");
-            correctionAdd("risk-five", "RISC-V");
-            correctionAdd("RISC V", "RISC-V");
-            correctionAdd("risc v", "RISC-V");
-            correctionAdd("risc-v", "RISC-V");
-            correctionAdd("Risc V", "RISC-V");
-            correctionAdd("Risc-V", "RISC-V");
-            correctionAdd("RISCV", "RISC-V");
-            correctionAdd("riscv", "RISC-V");
-            correctionAdd("RiscV", "RISC-V");
-
-            // RISC-V. For example, in the HPM5321ICB used in
-            //         the Keychron Lemokey L5 HE 8K keyboard
-            //         (32 bit. 1 MB flash, 128 KB ILM, and 128KB DLM)):
-            //
-            //           <https://jlcpcb.com/partdetail/JLCPCBAssembly-HPM5321ICB1/C9900140783>
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.andestech.com/wp-content/uploads/Andes-RISC-V-Processor-IP-Solutions_20210128_John-Shih.pdf>
-            //
-            //     DLM and ILM are mentioned on page 11
-            //
-            correctionAdd("Data Local Memory", "data local memory");
-            correctionAdd("DLM", "data local memory");
-
-            // RISC-V. See the notes for "data local memory".
-            //
-            correctionAdd("Instruction Local Memory", "instruction local memory");
-            correctionAdd("ILM", "instruction local memory");
-
-            correctionAdd("arm", "ARM");
-            correctionAdd("Arm", "ARM");
-
-            // ARM
-            correctionAdd("Scalable Vector Extension", "SVE");
-            correctionAdd("sve", "SVE");
-
-            correctionAdd("cortex-a7", "ARM Cortex-A7");
-
-            correctionAdd("ARM Cortex A8", "ARM Cortex-A8");
-            correctionAdd("Cortex A8", "ARM Cortex-A8");
-            correctionAdd("Cortex-A8", "ARM Cortex-A8");
-
-            correctionAdd("ARM cortex-a9", "ARM Cortex-A9");
-            correctionAdd("Cortex M-A9", "ARM Cortex-A9");
-            correctionAdd("cortex-a9", "ARM Cortex-A9");
-            correctionAdd("Cortex A9", "ARM Cortex-A9");
-            correctionAdd("Cortex-A9", "ARM Cortex-A9");
-
-            correctionAdd("Cortex-A15", "ARM Cortex-A15");
-
-            // Note: "Cortex-M3" and "Cortex-M4" are in an alternative word set
-            correctionAdd("ARM Cortex M", "ARM Cortex-M"); // Not 100% correct.
-            correctionAdd("ARM cortex-m", "ARM Cortex-M");
-            correctionAdd("ARM-cortex M", "ARM Cortex-M");
-            correctionAdd("ARM Cortex", "ARM Cortex-M");
-            correctionAdd("Arm Cortex", "ARM Cortex-M");
-            correctionAdd("arm cortex", "ARM Cortex-M");
-            correctionAdd("Cortex-Mx", "ARM Cortex-M"); // "x" for Cortex-M0, Cortex-M3, Cortex-M4, Cortex-M7, etc.
-            correctionAdd("Cortex-MX", "ARM Cortex-M"); // "x" for Cortex-M0, Cortex-M3, Cortex-M4, Cortex-M7, etc.
-            correctionAdd("cortex-m", "ARM Cortex-M");
-            correctionAdd("Cortex-m", "ARM Cortex-M");
-            correctionAdd("Cortex M", "ARM Cortex-M");
-            correctionAdd("CORTEX-M", "ARM Cortex-M");
-            correctionAdd("cortex M", "ARM Cortex-M");
-            correctionAdd("cortex-M", "ARM Cortex-M");
-            correctionAdd("Cortex-M", "ARM Cortex-M");
-            correctionAdd("Cortext", "ARM Cortex-M");
-            correctionAdd("Cortex", "ARM Cortex-M");
-            correctionAdd("CORTEX", "ARM Cortex-M");
-            correctionAdd("cortex", "ARM Cortex-M");
-
-            // Note: "Cortex-M3" and "Cortex-M4" are in an alternative word set
-            correctionAdd("ARM-Cortex-M0", "ARM Cortex-M0");
-            correctionAdd("Cortex M0", "ARM Cortex-M0");
-            correctionAdd("cortex-m0", "ARM Cortex-M0");
-            correctionAdd("Cortex-M0", "ARM Cortex-M0");
-            correctionAdd("M0", "ARM Cortex-M0");
-
-            correctionAdd("ARM Cortex M0+", "ARM Cortex-M0+");
-            correctionAdd("ARM M0+", "ARM Cortex-M0+");
-
-            correctionAdd("Cortex M7", "ARM Cortex-M7");
-            correctionAdd("cortex m7", "ARM Cortex-M7");
-            correctionAdd("cortex-m7", "ARM Cortex-M7");
-            correctionAdd("Cortex-M7", "ARM Cortex-M7");
-            correctionAdd("M7", "ARM Cortex-M7");
-            correctionAdd("m7", "ARM Cortex-M7");
-
-            // Duplicate?
-            correctionAdd("ARM 7", "ARM7");
-
-            correctionAdd("armv7-m", "ARMv7");
-            correctionAdd("armhf", "ARMv7");
-            correctionAdd("armv7", "ARMv7");
-
-            correctionAdd("armv8", "ARMv8");
-
-            // ARM. Is not obsolete (superceded by AAPCS)
-            //
-            // We need a better reference...
-            //
-            // Alternative URLs:
-            //
-            //   <https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.4corn.co.uk%2Farticles%2Fwebsites%2Fwww95%2Facorn%2Flibrary%2Fref%2Fapcs.html&rut=91bd399a9b9d025953cc153b06d732e2240893e576184fe23464ca6c9e3bf2d4>
-            //     Is it legitimate?
-            //
-            //   <https://student.cs.uwaterloo.ca/~cs452/docs/rpi4b/aapcs64.pdf>
-            //     It seems to be AAPCS instead
-            //
-            correctionAdd("ARM Procedure Call Standard", "APCS");
-            correctionAdd("apcs", "APCS");
-
-            // The reference seems to be broken now...
-            //
-            correctionAdd("Bootsel", "BOOTSEL");
-            correctionAdd("BOOLSEL", "BOOTSEL");
-
-            correctionAdd("Embeddeed", "embedded");
-            correctionAdd("embeddeed", "embedded");
-            correctionAdd("emebedded", "embedded");
-            correctionAdd("emdedded", "embedded");
-            correctionAdd("ebmedded", "embedded");
-            correctionAdd("imbedded", "embedded");
-            correctionAdd("embewded", "embedded");
-            correctionAdd("Embedded", "embedded");
-            correctionAdd("Embeeded", "embedded");
-            correctionAdd("embeeded", "embedded");
-            correctionAdd("inbedded", "embedded");
-            correctionAdd("emdeeded", "embedded");
-            correctionAdd("embeded", "embedded");
-            correctionAdd("Embeded", "embedded");
-            correctionAdd("embed", "embedded");
-
-            correctionAdd("Embedded system", "embedded system");
-
-            correctionAdd("Embedded Systems", "embedded systems");
-            correctionAdd("Embedded systems", "embedded systems");
-
-            correctionAdd("embeding", "embedding");
-
-            // A podcast
-            correctionAdd("embedded fm", "Embedded FM");
-
-            // Embedded systems
-            correctionAdd("watch dog", "watchdog timer");
-            correctionAdd("Watch Dog", "watchdog timer");
-            correctionAdd("WatchDog", "watchdog timer");
-            correctionAdd("watchdog", "watchdog timer");
-            correctionAdd("WATCHDOG", "watchdog timer");
-            correctionAdd("WachDog", "watchdog timer");
-            correctionAdd("WDT", "watchdog timer");
-
-            // Embedded systems. STM32 (ARM microcontrollers)
-            correctionAdd("Independent Watchdog", "IWDG");
-
-            // Embedded systems
-            correctionAdd("Board Support Package", "board support package");
-            correctionAdd("board-support package", "board support package");
-            correctionAdd("BSP", "board support package");
-            correctionAdd("Bsp", "board support package");
-            correctionAdd("bsp", "board support package");
-
-            // Embedded systems
-            correctionAdd("contiki", "Contiki");
-
-            correctionAdd("non embedded", "nonembedded");
-            correctionAdd("non embed", "nonembedded");
-
-            // The debugger for embedded systems... For "Open On-Chip Debugger"
-            //
-            // Alternative URL:
-            //
-            //   <https://openocd.org/pages/about.html>
-            //
-            correctionAdd("openocd", "OpenOCD");
-            correctionAdd("openOCD", "OpenOCD");
-            correctionAdd("openosd", "OpenOCD");
-            correctionAdd("openOcd", "OpenOCD");
-            correctionAdd("Openocd", "OpenOCD");
-            correctionAdd("OPENOCD", "OpenOCD");
-
-            // Company with products for embedded software development
-            correctionAdd("segger", "Segger");
-            correctionAdd("Seggar", "Segger");
-            correctionAdd("SEGGER", "Segger");
-
-            // Segger. An RTOS
-            correctionAdd("EmbOS", "embOS");
-
-            correctionAdd("Mikroelektronika", "MikroElektronika");
-            correctionAdd("Mikro Elektronika", "MikroElektronika");
-            correctionAdd("MIKROE", "MikroElektronika");
-            correctionAdd("Mikroe", "MikroElektronika");
-
-            correctionAdd("mikrotik", "MikroTik");
-
-            // A C compiler from MikroElektronika for embedded systems
-            // Note: "k" in mikro
-            correctionAdd("Mikroe C", "mikroC");
-            correctionAdd("MicroC", "mikroC");
-
-            // An IDE for embedded systems
-            correctionAdd("mplab", "MPLAB");
-
-            // An IDE for embedded systems
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide>
-            //
-            correctionAdd("MPLAB-X-IDE", "MPLAB X IDE");
-            correctionAdd("MPLABX IDE", "MPLAB X IDE");
-            correctionAdd("MPLAB X", "MPLAB X IDE");
-            correctionAdd("MPLABX", "MPLAB X IDE");
-            correctionAdd("MPLABx", "MPLAB X IDE");
-
-            // C/C++ compilers, e.g., for STMicroelectronics C166/ST10
-            correctionAdd("Tasking", "TASKING");
-
-            // Embedded systems
-            correctionAdd("quectel", "Quectel");
-
-            correctionAdd("stm8", "STM8");
-
-            // Note: "STMicroelectronics" / "ST" is in an alternative word set
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/STM32#Part_number_decoding>
-            //     STM32 part number decoding
-            //
-            //   <https://stackoverflow.com/questions/67648556/how-much-flash-memory-is-there-in-the-microcontroller/79997157#79997157>
-            //     Allegedly, there is a read-only register
-            //     with the actual flash memory size.
-            //
-            //     See also:
-            //
-            //       <https://stackoverflow.com/questions/67431388>
-            //
-            correctionAdd("stm 32", "STM32");
-            correctionAdd("stm32", "STM32");
-            correctionAdd("Stm32", "STM32");
-            correctionAdd("SMT32", "STM32");
-            correctionAdd("STM", "STM32");
-
-            // Alternative URLs:
-            //
-            //   <https://www.st.com/en/microcontrollers-microprocessors/stm32f4-series.html>
-            //
-            correctionAdd("STM32F4", "STM32 F4");
-            correctionAdd("stm32f4", "STM32 F4");
-            correctionAdd("Stm32f4", "STM32 F4");
-
-            correctionAdd("stm32h753", "STM32H753");
-
-            correctionAdd("STM32F103C8", "STM32F103"); // Not 100% correct
-            correctionAdd("stm32f103c8", "STM32F103"); // Not 100% correct
-            correctionAdd("STM32F103E", "STM32F103");
-            correctionAdd("stm32f103", "STM32F103");
-            correctionAdd("stm32f10", "STM32F103"); // Not 100% correct
-            correctionAdd("STM32F03", "STM32F103");
-            correctionAdd("stm32f1", "STM32F103"); // Not 100% correct
-
-            correctionAdd("stm32l432", "STM32L432");
-            correctionAdd("L432", "STM32L432");
-
-            // Alternative URLs:
-            //
-            //   <https://github.com/stm32duino>
-            //
-            correctionAdd("stm32duino", "STM32duino");
-
-            // An STM32 (ARM) development board
-            //
-            // Alternative URLs:
-            //
-            //   <https://github.com/keirf/greaseweazle/wiki/STM32-Fakes>
-            //     Some have fake chips
-            //
-            //     See also:
-            //
-            //       <https://hackaday.com/2021/06/23/test-your-blue-pill-board-for-a-genuine-stm32f103c8-mcu/>
-            //         Test your ‘Blue Pill’ board for a genuine STM32F103C8 MCU
-            //
-            //         Is based on Mecrisp Stellaris Forth!
-            //
-            // Alternative URLs:
-            //
-            //   <https://geekhack.org/index.php?topic=97862.0>
-            //     QMK for bluepill (STM32F103C8T6). 2018-10-23
-            //
-            correctionAdd("STM32F103C8T6", "Blue Pill");
-            correctionAdd("STM32F103CBT6", "Blue Pill"); // Probably a misspelling of STM32F103C8T6
-            correctionAdd("blue pill", "Blue Pill");
-            correctionAdd("blue-pill", "Blue Pill");
-            correctionAdd("Blue pill", "Blue Pill");
-            correctionAdd("BluePill", "Blue Pill");
-            correctionAdd("Bluepill", "Blue Pill");
-            correctionAdd("bluepill", "Blue Pill");
-            correctionAdd("Bluepil", "Blue Pill");
-
-            // An STM32 (ARM) development board.
-            //
-            // A microcontroller board based on STM32F401 or
-            // STM32F411. Or what?? The reference says STM32F103C8T6...
-            // But <https://stm32world.com/wiki/Black_Pill> says
-            // STM32F401 or STM32F411.
-            //
-            // Though our reference contains <STM32F103C8T6-Black-Pill>...
-            // Is STM32F103 in fact Blue Pill, not Black Pill???
-            //
-            // And STM32F402 (used in Keychron keyboards) is allegedly
-            // a Chinese version of the STM32F401:
-            //
-            //       <https://github.com/qmk/qmk_firmware/pull/24899>
-            //
-            // Alternative URLs:
-            //
-            //   <https://stm32world.com/wiki/Black_Pill>
-            //
-            //     STM32F401:  256 KB flash (presumably)
-            //
-            //     STM32F411:  512 KB flash
-            //
-            //     2026-02-09: Timed out... But worked when reloading.
-            //
-            //   <https://blog.adafruit.com/2021/03/05/new-product-stm32f411-blackpill-development-board/>
-            //     STM32F411CEU6: 512 KB flash. 128 KB RAM.
-            //
-            //   <https://eu.mouser.com/new/dfrobot/dfrobot-stm32f411-blackpill-board/>
-            //     STM32F411CEU6: 512 KB flash. 128 KB RAM.
-            //
-            //   <https://www.adafruit.com/product/4877>
-            //
-            // Alleged gotcha: The bootloader may not work,
-            // depending on the temperature...:
-            //
-            //   <https://docs.qmk.fm/platformdev_blackpill_f4x1#bootloader-issues>
-            //
-            correctionAdd("black pill", "Black Pill");
-            correctionAdd("blackpills", "Black Pill");
-            correctionAdd("blacpills", "Black Pill");
-            correctionAdd("STM32F401", "Black Pill");
-            correctionAdd("STM32F411", "Black Pill");
-            correctionAdd("stm32f401", "Black Pill");
-            correctionAdd("BlackPill", "Black Pill");
-            correctionAdd("Blackpill", "Black Pill");
-            correctionAdd("blackpill", "Black Pill");
-            correctionAdd("Blacpill", "Black Pill");
-
-            correctionAdd("WeAct blackpill", "WeAct Black Pill");
-            correctionAdd("WeAct", "WeAct Black Pill");
-
-            correctionAdd("esp8266", "ESP8266");
-
-            // An I/O pin for flashing STM32 microcontrollers
-            //
-            // We need a better reference...
-            //
-            // Alternative URLs:
-            //
-            //   <https://i.imgur.com/Xo6sD4r.jpeg>
-            //     Near "U6", lower right
-            //
-            correctionAdd("swdio", "SWDIO");
-
-            // A chip vendor / designer (fabless), e.g., of
-            // microcontrollers used in, for example, some
-            // Keychron keyboards
-            //
-            // The microcontrollers are based on ARM Cortex-M3.
-            //
-            // And the "leaves" in the "Products" and "Application"
-            // tree are empty (no text at all), for example,
-            //
-            //   <https://www.westberrytech.com/application_show.php?id=12&classID=1>
-            //     "Application" -> "Computer & Gaming" -> "Gaming Keyboard"
-            //
-            // Note: The reference is by a third party,
-            //       ***not*** user "WestberryTech"
-            //
-            // Alternative URLs:
-            //
-            //   <https://github.com/Keychron/qmk_firmware/issues/386#issuecomment-2956304666>
-            //
-            //     Set up of the Keychron K10 V2, including gotchas.
-            //
-            //     'dfu-util' does not work; 'wb32-dfu-updater_cli' does:
-            //
-            //       <https://github.com/WestberryTech/wb32-dfu-updater>
-            //
-            //     Flash mode USB identity: 0x342D/0xDFA0
-            //
-            //   <https://www.westberrytech.com/about.php?id=1>
-            //      Very poor English, with Indian spaces, poor grammar,
-            //      and spelling mistakes, like "enviorment".
-            //
-            //   <https://github.com/emolitor/WestberryTech-WB32>
-            //     "pin-compatible STM32F10x alternatives ...
-            //      keyboards from GMMK, Akko, MonsGeek, Neo,
-            //      Shortcut Studio"
-            //
-            //     "This repository consolidates about a year of reverse
-            //      engineering, hardware testing, and driver development
-            //      into a single reference."
-            //
-            //   <https://github.com/emolitor/WestberryTech-WB32/blob/main/docs/chip-overview.md>
-            //     "The gaming keyboard market has become Westberry's
-            //      primary commercial segment"
-            //
-            //     "WB32F3G71xx  Newer variant  Advanced applications"
-            //
-            //     "QMK firmware  Official support for WB32FQ95xx and WB32F3G71xx"
-            //
-            //       Some of Keychron's keyboards use the WB32F3G71,
-            //       probably the WB32F3G71RCT6 variant.
-            //
-            //   <https://www.reddit.com/r/Keychron/comments/1qsx84d/comment/oiodfgw/>
-            //   <https://westberrytechnology.com/>
-            //     "Low-power microcontroller ... ARM Cortex-M3"
-            //
-            //     "Powered by QMK". "Born by gaming" What???
-            //
-            //   <https://github.com/WestberryTech/wb32-dfu-updater>
-            //     wb32-dfu-updater_cli. By user "WestberryTech"
-            //
-            //   <https://www.hqonline.com/product-detail/32-bit-mcu-microcontrollers-westberry-wb32f103rbt6-2500378906>
-            //     WB32F103RBT6 (not WB32F3G71RCT6)
-            //
-            //     But still only "up to":
-            //
-            //       Up to 128 KB flash memory
-            //       Up to 28 KB SRAM
-            //
-            correctionAdd("WB", "Westberry");
-
-            correctionAdd("a lesser microcontroller", "WB32F3G71RCT6 is a lesser microcontroller in practice");
-            correctionAdd("lesser microcontroller", "WB32F3G71RCT6 is a lesser microcontroller in practice");
-            correctionAdd("WB32F3G71", "WB32F3G71RCT6 is a lesser microcontroller in practice");
-
-            // STM32 microcontrollers
-            correctionAdd("LSI", "LSI clock");
-
-            // STM32 microcontrollers
-            //
-            // Alternative URLs:
-            //
-            //   <https://embetronicx.com/tutorials/microcontrollers/stm32/vectored-interrupt-controller-nested-vectored-interrupt-controller-vic-nvic/>
-            //     Vectored interrupt controller and nested vectored
-            //     interrupt controller (VIC and NVIC)
-            //
-            correctionAdd("Nested Vectored Interrupt Controller", "nested vectored interrupt controller");
-            correctionAdd("nvic", "nested vectored interrupt controller");
-            correctionAdd("NVIC", "nested vectored interrupt controller");
-
-            correctionAdd("RM0008", "RM0008 Reference manual: STM32F101xx, STM32F102xx, STM32F103xx, STM32F105xx and STM32F107xx advanced ARM-based 32-bit microcontrollers");
-
-            correctionAdd("Application Note AN2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
-            correctionAdd("application note AN2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
-            correctionAdd("application note 2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
-            correctionAdd("STM32 App Note 2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
-            correctionAdd("AN2606", "application note 2606: Introduction to system memory boot mode on STM32 MCUs");
-
-            // A type of ARM Cortex-M exception
-            //
-            // Alternative URLs:
-            //
-            //   <https://interrupt.memfault.com/blog/cortex-m-hardfault-debug>
-            //     How to debug a HardFault on an ARM Cortex-M MCU
-            //
-            //   <https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/04-Demos/Others/Debugging-Hard-Faults-On-Cortex-M-Microcontrollers>
-            //     Debugging HardFault and other exceptions on ARM Cortex-M3 and ARM Cortex-M4 microcontrollers
-            //
-            //     2025-08 (update date).
-            //
-            //   <https://kb.segger.com/Cortex-M_Fault>
-            //     Cortex-M Fault
-            //
-            //     Though it doesn't explain what HardFault is.
-            //
-            //   <https://blog.feabhas.com/2013/02/developing-a-generic-hard-fault-handler-for-arm-cortex-m3cortex-m4/>
-            //     Developing a generic HardFault handler for ARM Cortex-M3/Cortex-M4
-            //
-            //   <https://interrupt.memfault.com/blog/arm-cortex-m-exceptions-and-nvic>
-            //     A practical guide to ARM Cortex-M exception handling
-            //
-            //     2019-09-04
-            //
-            //   <https://tonyfu97.github.io/ARM-Cortex-M4/12_fault_handling_and_analysis/>
-            //     12. Fault handling and analysis on ARM Cortex-Mx
-            //
-            //   <https://community.st.com/t5/stm32-mcus/how-to-debug-a-hardfault-on-an-arm-cortex-m-stm32/ta-p/672235>
-            //     How to debug a HardFault on an Arm® Cortex-M STM32
-            //
-            //   <https://www.programmersought.com/article/32157408384/>
-            //     STM32 HardFault debugging notes
-            //
-            //   <https://interrupt.memfault.com/blog/cortex-m-hardfault-debug>
-            //     How to debug a HardFault on an ARM Cortex-M MCU
-            //
-            //   <https://blog.nathantsoi.com/article/stm32-hardfault-debugging/#what-if-its-not-a-hard-fault>
-            //     STM32 HardFault debugging
-            //
-            correctionAdd("Hard fault", "HardFault");
-            correctionAdd("Hard Fault", "HardFault");
-            correctionAdd("hard fault", "HardFault");
-            correctionAdd("Hardfault", "HardFault");
-            correctionAdd("hardfault", "HardFault");
-
-            // AlgoBuilder is highly ambigious, but here it is
-            // for embedded systems (microcontrollers.
-            // STMicroelectronics AKA ST)
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.st.com/en/development-tools/algobuilder.html>
-            //     But as is typical of STMicroelectronics, it is broken
-            //
-            //       "Secure Connection Failed. The connection to www.st.com
-            //        was interrupted while the page was loading."
-            //
-            correctionAdd("Algobuilder", "AlgoBuilder");
-
-            correctionAdd("dev-board", "development board");
-
-            correctionAdd("Beagle Board", "BeagleBoard");
-            correctionAdd("BEAGLE-BOARD", "BeagleBoard");
-            correctionAdd("beagle board", "BeagleBoard");
-            correctionAdd("Beagle board", "BeagleBoard");
-            correctionAdd("beagleboard", "BeagleBoard");
-            correctionAdd("Beagleboard", "BeagleBoard");
-
-            correctionAdd("Beagle Bone", "BeagleBone");
-            correctionAdd("Beagle bone", "BeagleBone");
-            correctionAdd("beagle bone", "BeagleBone");
-            correctionAdd("beagle-bone", "BeagleBone");
-            correctionAdd("Beaglebone", "BeagleBone");
-            correctionAdd("beaglebone", "BeagleBone");
-            correctionAdd("BB", "BeagleBone");
-
-            correctionAdd("Beagleboard black", "BeagleBone Black");
-            correctionAdd("Beagle bone black", "BeagleBone Black");
-            correctionAdd("Beagle Bone Black", "BeagleBone Black");
-            correctionAdd("beagle bone black", "BeagleBone Black");
-            correctionAdd("Beagleboard Black", "BeagleBone Black");
-            correctionAdd("Beaglebone Black", "BeagleBone Black");
-            correctionAdd("Beaglebone black", "BeagleBone Black");
-            correctionAdd("beaglebone Black", "BeagleBone Black");
-            correctionAdd("BeagleBone black", "BeagleBone Black");
-            correctionAdd("beaglebone black", "BeagleBone Black");
-            correctionAdd("BBB", "BeagleBone Black");
-
-            // BeagleBone Black. Physical extension board, like
-            // Arduino's shield and Raspberry Pi's hat.
-            //
-            // Alternative URLs:
-            //
-            //   <https://docs.beagleboard.org/boards/beaglebone/black/ch08.html>
-            //
-            correctionAdd("cape", "Cape");
-
-            // The native IDE for BeagleBone Black
-            correctionAdd("Cloud9", "Cloud9 IDE");
-            correctionAdd("cloud9", "Cloud9 IDE");
-
-            // Only on BeagleBone Black?
-            correctionAdd("programmable real-time unit", "PRU");
-            correctionAdd("Programmable Real Time Unit", "PRU");
-
-            // A suite of development boards for STM32 (ARM)
-            correctionAdd("STMicroelectronics Nucleo", "ST Nucleo");
-            correctionAdd("STMicroelectronics nucleo", "ST Nucleo");
-            correctionAdd("ST nucleo", "ST Nucleo");
-            correctionAdd("st nucleo", "ST Nucleo");
-            correctionAdd("nucleo", "ST Nucleo");
-            correctionAdd("NUCLEO", "ST Nucleo");
-            correctionAdd("Nucleo", "ST Nucleo");
-            correctionAdd("nulceo", "ST Nucleo");
-
-            // Note: "Discovery Kit" is in an alternative word set
-            //
-            // An STMicroelectronics 'Discovery' kit
-            // with the STM32F469NI microcontroller
-            correctionAdd("stm32f469i-disco", "32F469IDISCOVERY");
-
-            // ARM/STM32. Flashing and debugging.
-            correctionAdd("ST Link", "ST-LINK");
-            correctionAdd("st Link", "ST-LINK");
-            correctionAdd("St Link", "ST-LINK");
-            correctionAdd("st-link", "ST-LINK");
-            correctionAdd("ST link", "ST-LINK");
-            correctionAdd("ST-link", "ST-LINK");
-            correctionAdd("ST-Link", "ST-LINK");
-            correctionAdd("St-link", "ST-LINK");
-            correctionAdd("St link", "ST-LINK");
-            correctionAdd("St-Link", "ST-LINK");
-            correctionAdd("ST LINK", "ST-LINK");
-            correctionAdd("stlink", "ST-LINK");
-            correctionAdd("StLink", "ST-LINK");
-            correctionAdd("Stlink", "ST-LINK");
-            correctionAdd("STLink", "ST-LINK");
-            correctionAdd("STLINK", "ST-LINK");
-            correctionAdd("STlink", "ST-LINK");
-
-            // An ARM microcontroller development board. Based on the STM32F415.
-            //
-            // Alternative URL: <https://1bitsquared.com/products/1bitsy>
-            //
-            correctionAdd("teenie-tiny", "1Bitsy"); // For the cross-reference
-            correctionAdd("1bitsy", "1Bitsy");
-            correctionAdd("1BitSy", "1Bitsy");
-
-            // A type of ARM processor
-            correctionAdd("Cavium Thunder X", "ThunderX (Cavium)");
-            correctionAdd("Cavium ThunderX", "ThunderX (Cavium)");
-            correctionAdd("Thunder X", "ThunderX (Cavium)");
-            correctionAdd("ThunderX", "ThunderX (Cavium)");
-            correctionAdd("Cavium", "ThunderX (Cavium)");
-
-            // Note: "STMicroelectronics" is in an alternative word set
-            //
-            correctionAdd("STM32Cube MX", "STM32CubeMX");
-            correctionAdd("stm32cubemx", "STM32CubeMX");
-            correctionAdd("stm32CUBEMX", "STM32CubeMX");
-            correctionAdd("STM32cubemx", "STM32CubeMX");
-            correctionAdd("STM cube mx", "STM32CubeMX");
-            correctionAdd("STM32cubeMX", "STM32CubeMX");
-            correctionAdd("STM32 cube", "STM32CubeMX");
-            correctionAdd("STM32Cube", "STM32CubeMX");
-            correctionAdd("STMCubeMX", "STM32CubeMX");
-            correctionAdd("STM32CUBE", "STM32CubeMX");
-            correctionAdd("stmcuemx", "STM32CubeMX");
-            correctionAdd("Cube MX", "STM32CubeMX");
-            correctionAdd("cube mx", "STM32CubeMX");
-            correctionAdd("STMCube", "STM32CubeMX");
-            correctionAdd("CubeMX", "STM32CubeMX");
-            correctionAdd("CubeMx", "STM32CubeMX");
-            correctionAdd("cubeMX", "STM32CubeMX");
-            correctionAdd("CUBEMX", "STM32CubeMX");
-            correctionAdd("cubemx", "STM32CubeMX");
-            correctionAdd("cube", "STM32CubeMX");
-            correctionAdd("Cube", "STM32CubeMX");
-
-            // Alternative URL:
-            //   <https://www.st.com/en/development-tools/stm32cubeide.html>)
-            //
-            correctionAdd("STM32 Cube IDE", "STM32CubeIDE");
-            correctionAdd("STM32 cube ide", "STM32CubeIDE");
-            correctionAdd("STM32 CUBE IDE", "STM32CubeIDE");
-            correctionAdd("stm32 cube ide", "STM32CubeIDE");
-            correctionAdd("STM32Cube IDE", "STM32CubeIDE");
-            correctionAdd("STM32 CubeIDE", "STM32CubeIDE");
-            correctionAdd("stm32cubeIDE", "STM32CubeIDE");
-            correctionAdd("STM32cubeIDE", "STM32CubeIDE");
-            correctionAdd("STM32CubeIde", "STM32CubeIDE");
-            correctionAdd("stm32cubeide", "STM32CubeIDE");
-            correctionAdd("STM32 CubIDE", "STM32CubeIDE");
-            correctionAdd("stm32CubeIDE", "STM32CubeIDE");
-            correctionAdd("STMCubeIDE", "STM32CubeIDE");
-            correctionAdd("STM32cube", "STM32CubeIDE");
-            correctionAdd("Cube-IDE", "STM32CubeIDE");
-            correctionAdd("Cube IDE", "STM32CubeIDE");
-            correctionAdd("cube ide", "STM32CubeIDE");
-            correctionAdd("cube IDE", "STM32CubeIDE");
-            correctionAdd("CubeIDE", "STM32CubeIDE");
-
-            correctionAdd("stmcube programmer", "STM32CubeProgrammer");
-            correctionAdd("stmcubeprogrammer", "STM32CubeProgrammer");
-            correctionAdd("stm32programmer", "STM32CubeProgrammer");
-            correctionAdd("CubeProgrammer", "STM32CubeProgrammer");
-
-            // A C library from STMicroelectronics (ST). For displays
-            // in embedded systems. The reference is
-            // application note AN4323.
-            //
-            // An ST-specific version of SEGGER's emWin
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.st.com/en/partner-products-and-services/segger-emwin.html>
-            //
-            //   <https://mazsola.iit.uni-miskolc.hu/~drdani/docs_arm/st/stm32cube/DM00089670_getstart_stemwin.pdf>
-            //     Is a copy of AN4323.
-            //
-            //   <https://www.st.com/resource/en/application_note/an4323-getting-started-with-stemwin-library-stmicroelectronics.pdf>
-            //     As is typical for STMicroelectronics, it often doesn't work.
-            //
-            correctionAdd("StemWin", "STemWin");
-            correctionAdd("stemwin", "STemWin");
-
-            // IC (integrated circuit) and calculator manufacturer
-            correctionAdd("texas instruments", "Texas Instruments");
-            correctionAdd("Texas instruments", "Texas Instruments");
-            correctionAdd("TI", "Texas Instruments");
-
-            // A Texas Instruments microcontroller series
-            correctionAdd("TIVA", "Tiva");
-            correctionAdd("tiva", "Tiva");
-
-            // IC (integrated circuit) manufacturer
-            correctionAdd("freescale", "Freescale");
-            correctionAdd("Feescale", "Freescale");
-
-            // IC (integrated circuit) manufacturer
-            correctionAdd("analog devices", "Analog Devices");
-
-            correctionAdd("folat", "float");
-
-            // Floating-point numbers
-            correctionAdd("IEEE754", "IEEE 754");
-            correctionAdd("IEEE", "IEEE 754");
-
-            correctionAdd("fixedpoint", "fixed-point");
-
-            correctionAdd("floating point number", "floating-point number");
-            correctionAdd("Floating point number", "floating-point number");
-            correctionAdd("float-point number", "floating-point number");
-            correctionAdd("floatting point", "floating-point number");
-            correctionAdd("floating point", "floating-point number");
-            correctionAdd("floating-pint", "floating-point number");
-            correctionAdd("float number", "floating-point number");
-            correctionAdd("flaot", "floating-point number");
-
-            correctionAdd("float numbers", "floating-point numbers");
-            correctionAdd("flaots", "floating-point numbers");
-            correctionAdd("floats", "floating-point numbers");
-
-            correctionAdd("double-precision floating point", "double-precision floating-point format");
-
-            correctionAdd("Not-a-Number", "NaN");
-            correctionAdd("not a number", "NaN");
-            correctionAdd("nan", "NaN");
-            correctionAdd("Nan", "NaN");
-
-            correctionAdd("gigaFLOPS", "GFLOPS");
-            correctionAdd("gflops", "GFLOPS");
-            correctionAdd("gflop", "GFLOPS");
-
-            // A library. Incl. floating-point number rounding
-            correctionAdd("core-math", "CORE-MATH");
-
-            // A library. Incl. floating-point number rounding
-            correctionAdd("rlibm", "RLIBM");
-
-            // Numerical. Floating point. Fortran.
-            correctionAdd("Blas", "BLAS");
-            correctionAdd("blas", "BLAS");
-
-            // Numerical. Floating point
-            correctionAdd("openblas", "OpenBLAS");
-
-            // Similar to BLAS
-            correctionAdd("blis", "BLIS");
-
             correctionAdd("leafs", "leaves");
 
             correctionAdd("leval", "level");
@@ -57726,22 +57765,8 @@ namespace OverflowHelper.core
             // An extension of GB 2312 (simplified Chinese characters)
             correctionAdd("gbk", "GBK");
 
-            correctionAdd("componenet", "component");
-            correctionAdd("Compoenent", "component");
-            correctionAdd("Componenet", "component");
-            correctionAdd("compoenent", "component");
-            correctionAdd("componnent", "component");
-            correctionAdd("compontent", "component");
-            correctionAdd("componant", "component");
-            correctionAdd("Component", "component");
-            correctionAdd("coponent", "component");
-            correctionAdd("componet", "component");
-            correctionAdd("Componet", "component");
-            correctionAdd("Compoent", "component");
-            correctionAdd("compoent", "component");
-
-            correctionAdd("componente", "components");
             correctionAdd("componentes", "components");
+            correctionAdd("componente", "components");
 
             correctionAdd("Higher Order Component", "higher-order component");
             correctionAdd("higher order component", "higher-order component");
@@ -68900,6 +68925,7 @@ namespace OverflowHelper.core
             correctionAdd("key press", "keypress");
 
             correctionAdd("key presses", "keypresses");
+            correctionAdd("key-presses", "keypresses");
 
             correctionAdd("key release", "keyrelease");
 
@@ -82143,33 +82169,6 @@ namespace OverflowHelper.core
             correctionAdd("approchable", "approachable");
 
             correctionAdd("inaproachability", "inapproachability");
-
-            correctionAdd("transcritpt", "transcript");
-            correctionAdd("Transcritpt", "transcript");
-
-            // The noun
-            correctionAdd("Transfrom", "transform");
-            correctionAdd("transfrom", "transform");
-            correctionAdd("transforn", "transform");
-            correctionAdd("TRANSFORN", "transform");
-            correctionAdd("tranform", "transform");
-            correctionAdd("trasform", "transform");
-            correctionAdd("transorm", "transform");
-
-            // The verb
-            correctionAdd("transaforms", "transforms");
-
-            // The verb
-            correctionAdd("tranforming", "transforming");
-
-            // The adjective
-            correctionAdd("transformeable", "transformable");
-
-            // The noun
-            correctionAdd("tranformation", "transformation");
-
-            correctionAdd("transfomations", "transformations");
-            correctionAdd("Transfomations", "transformations");
 
             correctionAdd("ridled", "riddled");
 
@@ -102699,7 +102698,12 @@ namespace OverflowHelper.core
 
             correctionAdd("asciidoctor", "Asciidoctor");
 
+            correctionAdd("ASCII drawings", "ASCII art");
+            correctionAdd("ASCI drawings", "ASCII art");
+            correctionAdd("ASCII drawing", "ASCII art");
+            correctionAdd("ASCI drawing", "ASCII art");
             correctionAdd("ASCII Art", "ASCII art");
+            correctionAdd("ascii art", "ASCII art");
 
             correctionAdd("Sony PlayStation 1", "PlayStation");
             correctionAdd("Playstation", "PlayStation");
@@ -104599,6 +104603,7 @@ namespace OverflowHelper.core
             correctionAdd("happenign", "happening");
             correctionAdd("happning", "happening");
             correctionAdd("happeing", "happening");
+            correctionAdd("hapening", "happening");
             correctionAdd("happing", "happening");
 
             correctionAdd("apend", "append");
@@ -111431,6 +111436,10 @@ namespace OverflowHelper.core
 
             URL_Add("MIPS", "https://en.wikipedia.org/wiki/MIPS_architecture");
 
+            URL_Add("MIPS R10000", "https://en.wikipedia.org/wiki/R10000");
+
+            URL_Add("BogoMips", "https://en.wikipedia.org/wiki/BogoMips");
+
             URL_Add("challenge", "https://en.wiktionary.org/wiki/challenge#Noun");
 
             URL_Add("Jekyll", "https://en.wikipedia.org/wiki/Jekyll_(software)");
@@ -118005,8 +118014,6 @@ namespace OverflowHelper.core
 
             URL_Add("nonoverridable", "https://en.wiktionary.org/wiki/nonoverridable#Adjective");
 
-            URL_Add("ASCII art", "https://en.wikipedia.org/wiki/ASCII_art");
-
             URL_Add("BinHex", "https://en.wikipedia.org/wiki/BinHex");
 
             URL_Add("Standard ML of New Jersey", "https://en.wikipedia.org/wiki/Standard_ML_of_New_Jersey");
@@ -122323,8 +122330,6 @@ namespace OverflowHelper.core
 
             URL_Add("treasures", "https://en.wiktionary.org/wiki/treasure#Noun");
 
-            URL_Add("MIPS R10000", "https://en.wikipedia.org/wiki/R10000");
-
             URL_Add("circuit breaker", "https://en.wikipedia.org/wiki/Circuit_breaker");
 
             URL_Add("iOS 16", "https://en.wikipedia.org/wiki/IOS_16");
@@ -126268,6 +126273,8 @@ namespace OverflowHelper.core
             URL_Add("Glide API", "https://en.wikipedia.org/wiki/Glide_API");
 
             URL_Add("ASCII", "https://en.wikipedia.org/wiki/ASCII#Printable_character_table"); // Old: <https://en.wikipedia.org/wiki/ASCII#Printable_characters>. Even older: <https://en.wikipedia.org/wiki/ASCII>
+
+            URL_Add("ASCII art", "https://en.wikipedia.org/wiki/ASCII_art");
 
             URL_Add("Colaboratory", "https://en.wikipedia.org/wiki/Project_Jupyter#History"); // Old: <https://en.wikipedia.org/wiki/Project_Jupyter#Google_Colaboratory>. Even older: https://en.wikipedia.org/wiki/Project_Jupyter#Colaboratory // Old: https://en.wikipedia.org/wiki/Project_Jupyter#Industry_adoption
 
@@ -135041,10 +135048,6 @@ namespace OverflowHelper.core
 
             URL_Add("Start-Job", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/start-job");
 
-            URL_Add("Start-Transcript", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.host/start-transcript");
-
-            URL_Add("Stop-Transcript", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.host/stop-transcript");
-
             URL_Add("Start-Process", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Management/Start-Process"); // Old: https://technet.microsoft.com/en-us/library/hh849848.aspx
 
             URL_Add("Stop-Process", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Management/Stop-Process");
@@ -135122,6 +135125,10 @@ namespace OverflowHelper.core
             URL_Add("Resolve-Path", "https://technet.microsoft.com/en-us/library/hh849858.aspx");
 
             URL_Add("Rename-Item", "https://msdn.microsoft.com/en-us/powershell/reference/3.0/microsoft.powershell.management/rename-item");
+
+            URL_Add("Start-Transcript", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.host/start-transcript");
+
+            URL_Add("Stop-Transcript", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.host/stop-transcript");
 
             URL_Add("cmdlet", "https://en.wikipedia.org/wiki/PowerShell#Cmdlets"); // https://en.wikipedia.org/wiki/Windows_PowerShell#Cmdlets
 
@@ -143616,7 +143623,11 @@ namespace OverflowHelper.core
 
             URL_Add("transceiver", "https://en.wikipedia.org/wiki/Transceiver");
 
+            URL_Add("transcribed", "https://en.wiktionary.org/wiki/transcribe#Verb");
+
             URL_Add("transcript", "https://en.wiktionary.org/wiki/transcript#Noun");
+
+            URL_Add("the November 2017 Stack Overflow mass layoff", "https://chat.meta.stackexchange.com/transcript/message/7926678#7926678");
 
             URL_Add("transonic", "https://en.wiktionary.org/wiki/transonic#Adjective");
 
@@ -146625,8 +146636,6 @@ namespace OverflowHelper.core
             URL_Add("Highlight.js", "https://meta.stackexchange.com/questions/353983/goodbye-prettify-hello-highlight-js-swapping-out-our-syntax-highlighter");
 
             URL_Add("The Nineteenth Byte", "https://chat.stackexchange.com/rooms/240/the-nineteenth-byte");
-
-            URL_Add("the November 2017 Stack Overflow mass layoff", "https://chat.meta.stackexchange.com/transcript/message/7926678#7926678");
 
             URL_Add("code fence", "https://meta.stackexchange.com/questions/125148/implement-style-fenced-markdown-code-blocks/322000#322000");
 
@@ -151883,8 +151892,6 @@ namespace OverflowHelper.core
 
             URL_Add("CompizConfig Settings Manager", "https://wiki.compiz.org/CCSM"); // Old: <http://wiki.compiz.org/CCSM>
 
-            URL_Add("component", "https://en.wiktionary.org/wiki/component#Noun");
-
             URL_Add("components", "https://en.wiktionary.org/wiki/component#Noun");
 
             URL_Add("ComponentOne", "https://en.wikipedia.org/wiki/GrapeCity#Acquisitions");
@@ -153081,6 +153088,353 @@ namespace OverflowHelper.core
             // Predecessor to Elasticsearch
             correctionAdd("compass_", "Compass_"); // Conflicts?
 
+            correctionAdd("lanuguage_", "language_");
+            correctionAdd("languague_", "language_");
+            correctionAdd("launguage_", "language_");
+            correctionAdd("lannguage_", "language_");
+            correctionAdd("languange_", "language_");
+            correctionAdd("langauge_", "language_"); // A true typo
+            correctionAdd("languade_", "language_");
+            correctionAdd("langugae_", "language_");
+            correctionAdd("lanugage_", "language_"); // A true typo
+            correctionAdd("languaje_", "language_");
+            correctionAdd("lenguaje_", "language_");
+            correctionAdd("lenguage_", "language_");
+            correctionAdd("launague_", "language_");
+            correctionAdd("Language_", "language_");
+            correctionAdd("langage_", "language_");
+            correctionAdd("lanuage_", "language_");
+            correctionAdd("lanague_", "language_");
+            correctionAdd("languge_", "language_");
+            correctionAdd("languae_", "language_");
+            correctionAdd("lnguage_", "language_");
+            correctionAdd("langue_", "language_");
+            correctionAdd("lang_", "language_");
+
+            correctionAdd("DP_", "dynamic programming_");
+            correctionAdd("dp_", "dynamic programming_");
+
+            // The object-oriented / software engineering term
+            correctionAdd("Abstraction_", "abstraction_");
+
+            correctionAdd("object-oriented programming_", "OOP_");
+            correctionAdd("oop_", "OOP_");
+
+            // C++
+            correctionAdd("templates metaprogramming_", "template metaprogramming_");
+            correctionAdd("Template Metaprogramming_", "template metaprogramming_");
+            correctionAdd("TMP_", "template metaprogramming_");
+
+            // C++. Windows
+            correctionAdd("Active Template Library_", "ATL_");
+
+            correctionAdd("LSP_", "Liskov substitution principle_");
+
+            // Alternative URL:
+            //   <https://www.youtube.com/watch?v=2u0sNRO-QKQ>
+            //
+            correctionAdd("Scott Meyers_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("Erik Meijer_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("weird shirt_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("Eric Meyer_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("Meyers_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("meyer_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("agile_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("Eric_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+            correctionAdd("Erik_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
+
+            // An Agile methodology
+            correctionAdd("Extreme Programming_", "extreme programming_");
+            correctionAdd("XP_", "extreme programming_");
+
+            correctionAdd("Competitive Proggramming_", "competitive programming_");
+            correctionAdd("competitive proggramming_", "competitive programming_");
+            correctionAdd("Competitive Programming_", "competitive programming_");
+            correctionAdd("competitive coding_", "competitive programming_");
+            correctionAdd("Sport Programming_", "competitive programming_");
+            correctionAdd("sport programming_", "competitive programming_");
+            correctionAdd("CP_", "competitive programming_");
+            correctionAdd("cp_", "competitive programming_");
+
+            correctionAdd("OMG_", "Object Management Group_");
+
+            // Simulated intelligence. A company
+            correctionAdd("anthropic_", "Anthropic_");
+            correctionAdd("antropic_", "Anthropic_");
+            correctionAdd("tropic_", "Anthropic_");
+
+            // Simulated intelligence
+            //
+            // Probably an Anthropic term
+            //
+            correctionAdd("skill_", "agent skill_");
+
+            // Simulated intelligence
+            //
+            // Not to be confused with "LoRa" (the radio/RF thing)
+            //
+            correctionAdd("Low-Rank Adaptation_", "LoRA_");
+            correctionAdd("LoRa_", "LoRA_"); // Mostly for the cross-reference
+            correctionAdd("LORA_", "LoRA_");
+
+            // Simulated intelligence
+            correctionAdd("Artificial Superintelligence_", "artificial superintelligence_");
+            correctionAdd("ASI_", "artificial superintelligence_");
+
+            // Simulated intelligence. ChatGPT
+            correctionAdd("simulated intelligence halluciation_", "simulated intelligence hallucination_");
+            correctionAdd("AI hallucination_", "simulated intelligence hallucination_");
+            correctionAdd("AI halluciation_", "simulated intelligence hallucination_");
+            correctionAdd("hallucination_", "simulated intelligence hallucination_");
+            correctionAdd("hallucinated_", "simulated intelligence hallucination_");
+            correctionAdd("hallucinate_", "simulated intelligence hallucination_");
+            correctionAdd("simulated intelligence_", "simulated intelligence hallucination_"); // For the cross-reference
+            correctionAdd("hallu_", "simulated intelligence hallucination_");
+
+            correctionAdd("Decision Tree_", "decision tree learning_");
+            correctionAdd("decision tree_", "decision tree learning_");
+
+            correctionAdd("supervised machine learning_", "supervised learning_");
+            correctionAdd("SL_", "supervised learning_");
+
+            // Related to simulated intelligence (so-called AI) /
+            // artificial neural network
+            correctionAdd("Deep Learning_", "deep learning_");
+            correctionAdd("Deep learning_", "deep learning_");
+            correctionAdd("deeplearning_", "deep learning_");
+
+            // Machine learning / artificial intelligence (accelerator)
+            correctionAdd("tpu_", "TPU_");
+
+            // A training data set for machine learning
+            correctionAdd("Iris sample data set_", "Iris data set_");
+            correctionAdd("iris sample dataset_", "Iris data set_");
+            correctionAdd("`iris` data set_", "Iris data set_");
+            correctionAdd("iris data set_", "Iris data set_");
+            correctionAdd("IRIS data set_", "Iris data set_");
+            correctionAdd("IRIS dataset_", "Iris data set_");
+            correctionAdd("Iris sample_", "Iris data set_");
+            correctionAdd("iris sample_", "Iris data set_");
+            correctionAdd("IRIS_", "Iris data set_");
+            correctionAdd("iris_", "Iris data set_");
+            correctionAdd("Iris_", "Iris data set_");
+
+            correctionAdd("Vector_", "vector_");
+            correctionAdd("vertor_", "vector_");
+            correctionAdd("vect_", "vector_");
+
+            // Machine learning
+            //
+            // A kernel machine
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Kernel_method>
+            //
+            correctionAdd("SVM_", "support vector machine_");
+
+            // Machine learning
+            correctionAdd("Support Vector Machines_", "support vector machines_");
+            correctionAdd("Support Vector machines_", "support vector machines_");
+            correctionAdd("Support Vector Machine_", "support vector machines_");
+            correctionAdd("SVMs_", "support vector machines_");
+
+            correctionAdd("Computer Vision_", "computer vision_");
+            correctionAdd("CV_", "computer vision_");
+            correctionAdd("cv_", "computer vision_");
+
+            // Simulated intelligence
+            //
+            // Alternative URL: <https://theamericangenius.com/tech-news/large-language-models/>
+            //
+            correctionAdd("Large Language Model_", "large language model_");
+            correctionAdd("LLM_", "large language model_");
+            correctionAdd("llm_", "large language model_");
+
+            correctionAdd("Large Language Models_", "large language models_");
+            correctionAdd("llm,s_", "large language models_");
+            correctionAdd("llm's_", "large language models_");
+            correctionAdd("LLMs_", "large language models_");
+            correctionAdd("llms_", "large language models_");
+
+            // Simulated intelligence
+            correctionAdd("Large Language Model Meta AI_", "LLaMA_");
+            correctionAdd("Llama_", "LLaMA_");
+            correctionAdd("LLama_", "LLaMA_");
+
+            // Simulated intelligence
+            correctionAdd("gpt_", "GPT_");
+
+            // Simulated intelligence
+            correctionAdd("hugging face_", "Hugging Face_");
+            correctionAdd("hugging-face_", "Hugging Face_");
+            correctionAdd("huggingface_", "Hugging Face_");
+            correctionAdd("HuggingFace_", "Hugging Face_");
+            correctionAdd("Huggingface_", "Hugging Face_");
+            correctionAdd("HF_", "Hugging Face_");
+
+            // For the reverse mapping
+            //
+            // Simulated intelligence
+            correctionAdd("Model Context Protocol_", "MCP_");
+
+            // An simulated intelligence software development platform
+            //
+            // Alternative URLs:
+            //
+            //   <https://antigravity.google/>
+            //
+            correctionAdd("anti-gravity_", "Google Antigravity_");
+            correctionAdd("Antigravity_", "Google Antigravity_");
+            correctionAdd("antigravity_", "Google Antigravity_");
+
+            correctionAdd("mux_", "multiplex_");
+
+            correctionAdd("mutli_", "multi_");
+
+            // The noun
+            correctionAdd("multiplum_", "multiple_");
+            correctionAdd("multiples_", "multiple_"); // For the cross-reference
+
+            correctionAdd("multi-tasking_", "multitasking_");
+
+            correctionAdd("multithreaded_", "multithreaded programs_");
+
+            correctionAdd("basic multilingual plane_", "Basic Multilingual Plane_");
+            correctionAdd("BMP_", "Basic Multilingual Plane_");
+
+            // COM (Microsoft's Component Object Model)
+            correctionAdd("MTA_", "Multi-Threaded Apartment_");
+
+            correctionAdd("Thread_", "thread_");
+            correctionAdd("therad_", "thread_");
+            correctionAdd("Tread_", "thread_");
+            correctionAdd("tread_", "thread_");
+            correctionAdd("thred_", "thread_");
+
+            // Multithreading
+            correctionAdd("compare and swap_", "compare-and-swap_");
+            correctionAdd("CAS_", "compare-and-swap_");
+
+            correctionAdd("pthreads_", "POSIX Threads_");
+            correctionAdd("pthread_", "POSIX Threads_");
+
+            correctionAdd("librabries_", "libraries_");
+            correctionAdd("linbraries_", "libraries_");
+            correctionAdd("libearies_", "libraries_");
+            correctionAdd("libreries_", "libraries_");
+            correctionAdd("Libraries_", "libraries_");
+            correctionAdd("libaries_", "libraries_");
+            correctionAdd("liberies_", "libraries_");
+            correctionAdd("libraies_", "libraries_");
+            correctionAdd("libraris_", "libraries_");
+            correctionAdd("librerys_", "libraries_");
+            correctionAdd("librarys_", "libraries_");
+            correctionAdd("libs_", "libraries_");
+            correctionAdd("Libs_", "libraries_");
+            correctionAdd("lbs_", "libraries_");
+
+            correctionAdd("libsvm_", "LIBSVM_");
+            correctionAdd("LibSVM_", "LIBSVM_");
+
+            // The adjective
+            correctionAdd("compile time_", "compile-time_");
+
+            // A C++ package manager (but can also
+            // be used for other languages)
+            //
+            // Alternative URLs:
+            //
+            //   <https://conan.io/>
+            //
+            //   <https://docs.conan.io/en/latest/>
+            //
+            //   <https://stackoverflow.com/tags/conan/info>
+            //
+            //   <https://docs.conan.io/2/reference/commands/build.html>
+            //
+            correctionAdd("conan_", "Conan_");
+
+            correctionAdd("TinyC Compiler_", "Tiny C Compiler_");
+            correctionAdd("tiny c_", "Tiny C Compiler_");
+            correctionAdd("TinyCC_", "Tiny C Compiler_");
+            correctionAdd("TCC_", "Tiny C Compiler_");
+            correctionAdd("tCc_", "Tiny C Compiler_");
+            correctionAdd("tcc_", "Tiny C Compiler_");
+
+            // Has it been renamed to "Intel C++ Compiler Classic"???
+            //
+            correctionAdd("Intel C++ Compiler Classic_", "Intel C++ Compiler_");
+            correctionAdd("Intel Classic Compiler_", "Intel C++ Compiler_");
+            correctionAdd("Intel C++ compiler_", "Intel C++ Compiler_");
+            correctionAdd("the Intel Compiler_", "Intel C++ Compiler_");
+            correctionAdd("Intel C Compiler_", "Intel C++ Compiler_");
+            correctionAdd("Intel Compiler_", "Intel C++ Compiler_");
+            correctionAdd("Intel compiler_", "Intel C++ Compiler_");
+            correctionAdd("Intel C++_", "Intel C++ Compiler_");
+            correctionAdd("Intel_", "Intel C++ Compiler_"); // For the cross-reference
+            correctionAdd("ICC_", "Intel C++ Compiler_");
+            correctionAdd("icc_", "Intel C++ Compiler_");
+
+            correctionAdd("Compiler Explorer_", "Godbolt_");
+            correctionAdd("godbolt_", "Godbolt_");
+
+            correctionAdd("Model-View-Presenter_", "model–view–presenter_");
+
+            correctionAdd("Model-View-Controller_", "model–view–controller_");
+            correctionAdd("Model–view–controller_", "model–view–controller_");
+            correctionAdd("model view controller_", "model–view–controller_");
+            correctionAdd("model-view controller_", "model–view–controller_");
+            correctionAdd("model-view-controller_", "model–view–controller_");
+            correctionAdd("Model-View-Control_", "model–view–controller_");
+            correctionAdd("Mvc_", "model–view–controller_");
+            correctionAdd("mvc_", "model–view–controller_");
+            correctionAdd("MVC_", "model–view–controller_");
+
+            correctionAdd("VC_", "viewcontroller_");
+
+            correctionAdd("controlller_", "controller_");
+            correctionAdd("Controlller_", "controller_");
+            correctionAdd("Controller_", "controller_");
+            correctionAdd("controler_", "controller_");
+            correctionAdd("cotroller_", "controller_");
+
+            correctionAdd("microcontrollers_", "MCU_");
+            correctionAdd("microcontroller_", "MCU_");
+
+            correctionAdd("reigster_", "register_");
+            correctionAdd("Reigster_", "register_");
+
+            correctionAdd("x86 CPU timestamp counter_", "Time Stamp Counter_");
+            correctionAdd("TSC_", "Time Stamp Counter_");
+
+            correctionAdd("instruction_", "machine language instruction_");
+
+            correctionAdd("Instructions_", "instructions_");
+
+            // CPUs / microcontrollers
+            correctionAdd("mega instructions per second_", "MIPS_");
+            correctionAdd("mips_", "MIPS_");
+
+            // CPUs. x86
+            correctionAdd("PAT_", "page attribute table_");
+
+            // A CPU microarchitecture (Intel)
+            correctionAdd("first-generation_", "Nehalem_");
+            correctionAdd("1st generation_", "Nehalem_");
+            correctionAdd("1st gen_", "Nehalem_");
+            correctionAdd("nehalem_", "Nehalem_");
+            correctionAdd("Nahalem_", "Nehalem_");
+
+            correctionAdd("Interrupt Service Routine_", "interrupt service routine_"); // Not strictly necessary (it is covered by cross-references), but for a direct lookup
+            correctionAdd("interrupt handler_", "interrupt service routine_");
+            correctionAdd("interrupt handle_", "interrupt service routine_");
+            correctionAdd("ISRs_", "interrupt service routine_");
+            correctionAdd("ISR_", "interrupt service routine_");
+
+            // ARM microcontroller. Texas Instruments.
+            correctionAdd("Stelaris_", "Stellaris_");
+
             correctionAdd("Node_", "node_");
 
             correctionAdd("eclipse neon_", "Eclipse v4.6 (Neon)_");
@@ -153161,76 +153515,6 @@ namespace OverflowHelper.core
 
             // For the Wikipedia URL
             correctionAdd("Credentials_", "credentials_");
-
-            correctionAdd("lanuguage_", "language_");
-            correctionAdd("languague_", "language_");
-            correctionAdd("launguage_", "language_");
-            correctionAdd("lannguage_", "language_");
-            correctionAdd("languange_", "language_");
-            correctionAdd("langauge_", "language_"); // A true typo
-            correctionAdd("languade_", "language_");
-            correctionAdd("langugae_", "language_");
-            correctionAdd("lanugage_", "language_"); // A true typo
-            correctionAdd("languaje_", "language_");
-            correctionAdd("lenguaje_", "language_");
-            correctionAdd("lenguage_", "language_");
-            correctionAdd("launague_", "language_");
-            correctionAdd("Language_", "language_");
-            correctionAdd("langage_", "language_");
-            correctionAdd("lanuage_", "language_");
-            correctionAdd("lanague_", "language_");
-            correctionAdd("languge_", "language_");
-            correctionAdd("languae_", "language_");
-            correctionAdd("lnguage_", "language_");
-            correctionAdd("langue_", "language_");
-            correctionAdd("lang_", "language_");
-
-            correctionAdd("DP_", "dynamic programming_");
-            correctionAdd("dp_", "dynamic programming_");
-
-            // The object-oriented / software engineering term
-            correctionAdd("Abstraction_", "abstraction_");
-
-            correctionAdd("object-oriented programming_", "OOP_");
-            correctionAdd("oop_", "OOP_");
-
-            // C++
-            correctionAdd("templates metaprogramming_", "template metaprogramming_");
-            correctionAdd("Template Metaprogramming_", "template metaprogramming_");
-            correctionAdd("TMP_", "template metaprogramming_");
-
-            // C++. Windows
-            correctionAdd("Active Template Library_", "ATL_");
-
-            correctionAdd("LSP_", "Liskov substitution principle_");
-
-            // Alternative URL:
-            //   <https://www.youtube.com/watch?v=2u0sNRO-QKQ>
-            //
-            correctionAdd("Scott Meyers_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("Erik Meijer_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("weird shirt_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("Eric Meyer_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("Meyers_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("meyer_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("agile_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("Eric_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-            correctionAdd("Erik_", "Erik Meijer (a functional programming guy who has a bunch of presentations where he trashes Agile while using this weird coloured shirt)_");
-
-            // An Agile methodology
-            correctionAdd("Extreme Programming_", "extreme programming_");
-            correctionAdd("XP_", "extreme programming_");
-
-            correctionAdd("Competitive Proggramming_", "competitive programming_");
-            correctionAdd("competitive proggramming_", "competitive programming_");
-            correctionAdd("Competitive Programming_", "competitive programming_");
-            correctionAdd("competitive coding_", "competitive programming_");
-            correctionAdd("Sport Programming_", "competitive programming_");
-            correctionAdd("sport programming_", "competitive programming_");
-            correctionAdd("CP_", "competitive programming_");
-            correctionAdd("cp_", "competitive programming_");
-
-            correctionAdd("OMG_", "Object Management Group_");
 
             correctionAdd("earpiece_", "in-ear monitors_");
             correctionAdd("in-ear_", "in-ear monitors_");
@@ -153515,136 +153799,6 @@ namespace OverflowHelper.core
 
             correctionAdd("rised_", "risen_");
 
-            // Simulated intelligence. A company
-            correctionAdd("anthropic_", "Anthropic_");
-            correctionAdd("antropic_", "Anthropic_");
-            correctionAdd("tropic_", "Anthropic_");
-
-            // Simulated intelligence
-            //
-            // Probably an Anthropic term
-            //
-            correctionAdd("skill_", "agent skill_");
-
-            // Simulated intelligence
-            //
-            // Not to be confused with "LoRa" (the radio/RF thing)
-            //
-            correctionAdd("Low-Rank Adaptation_", "LoRA_");
-            correctionAdd("LoRa_", "LoRA_"); // Mostly for the cross-reference
-            correctionAdd("LORA_", "LoRA_");
-
-            // Simulated intelligence
-            correctionAdd("Artificial Superintelligence_", "artificial superintelligence_");
-            correctionAdd("ASI_", "artificial superintelligence_");
-
-            // Simulated intelligence. ChatGPT
-            correctionAdd("simulated intelligence halluciation_", "simulated intelligence hallucination_");
-            correctionAdd("AI hallucination_", "simulated intelligence hallucination_");
-            correctionAdd("AI halluciation_", "simulated intelligence hallucination_");
-            correctionAdd("hallucination_", "simulated intelligence hallucination_");
-            correctionAdd("hallucinated_", "simulated intelligence hallucination_");
-            correctionAdd("hallucinate_", "simulated intelligence hallucination_");
-            correctionAdd("simulated intelligence_", "simulated intelligence hallucination_"); // For the cross-reference
-            correctionAdd("hallu_", "simulated intelligence hallucination_");
-
-            correctionAdd("Decision Tree_", "decision tree learning_");
-            correctionAdd("decision tree_", "decision tree learning_");
-
-            correctionAdd("supervised machine learning_", "supervised learning_");
-            correctionAdd("SL_", "supervised learning_");
-
-            // Related to simulated intelligence (so-called AI) /
-            // artificial neural network
-            correctionAdd("Deep Learning_", "deep learning_");
-            correctionAdd("Deep learning_", "deep learning_");
-            correctionAdd("deeplearning_", "deep learning_");
-
-            // Machine learning / artificial intelligence (accelerator)
-            correctionAdd("tpu_", "TPU_");
-
-            // A training data set for machine learning
-            correctionAdd("Iris sample data set_", "Iris data set_");
-            correctionAdd("iris sample dataset_", "Iris data set_");
-            correctionAdd("`iris` data set_", "Iris data set_");
-            correctionAdd("iris data set_", "Iris data set_");
-            correctionAdd("IRIS data set_", "Iris data set_");
-            correctionAdd("IRIS dataset_", "Iris data set_");
-            correctionAdd("Iris sample_", "Iris data set_");
-            correctionAdd("iris sample_", "Iris data set_");
-            correctionAdd("IRIS_", "Iris data set_");
-            correctionAdd("iris_", "Iris data set_");
-            correctionAdd("Iris_", "Iris data set_");
-
-            correctionAdd("Vector_", "vector_");
-            correctionAdd("vertor_", "vector_");
-            correctionAdd("vect_", "vector_");
-
-            // Machine learning
-            //
-            // A kernel machine
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Kernel_method>
-            //
-            correctionAdd("SVM_", "support vector machine_");
-
-            // Machine learning
-            correctionAdd("Support Vector Machines_", "support vector machines_");
-            correctionAdd("Support Vector machines_", "support vector machines_");
-            correctionAdd("Support Vector Machine_", "support vector machines_");
-            correctionAdd("SVMs_", "support vector machines_");
-
-            correctionAdd("Computer Vision_", "computer vision_");
-            correctionAdd("CV_", "computer vision_");
-            correctionAdd("cv_", "computer vision_");
-
-            // Simulated intelligence
-            //
-            // Alternative URL: <https://theamericangenius.com/tech-news/large-language-models/>
-            //
-            correctionAdd("Large Language Model_", "large language model_");
-            correctionAdd("LLM_", "large language model_");
-            correctionAdd("llm_", "large language model_");
-
-            correctionAdd("Large Language Models_", "large language models_");
-            correctionAdd("llm,s_", "large language models_");
-            correctionAdd("llm's_", "large language models_");
-            correctionAdd("LLMs_", "large language models_");
-            correctionAdd("llms_", "large language models_");
-
-            // Simulated intelligence
-            correctionAdd("Large Language Model Meta AI_", "LLaMA_");
-            correctionAdd("Llama_", "LLaMA_");
-            correctionAdd("LLama_", "LLaMA_");
-
-            // Simulated intelligence
-            correctionAdd("gpt_", "GPT_");
-
-            // Simulated intelligence
-            correctionAdd("hugging face_", "Hugging Face_");
-            correctionAdd("hugging-face_", "Hugging Face_");
-            correctionAdd("huggingface_", "Hugging Face_");
-            correctionAdd("HuggingFace_", "Hugging Face_");
-            correctionAdd("Huggingface_", "Hugging Face_");
-            correctionAdd("HF_", "Hugging Face_");
-
-            // For the reverse mapping
-            //
-            // Simulated intelligence
-            correctionAdd("Model Context Protocol_", "MCP_");
-
-            // An simulated intelligence software development platform
-            //
-            // Alternative URLs:
-            //
-            //   <https://antigravity.google/>
-            //
-            correctionAdd("anti-gravity_", "Google Antigravity_");
-            correctionAdd("Antigravity_", "Google Antigravity_");
-            correctionAdd("antigravity_", "Google Antigravity_");
-
             // Alternative URL:
             //
             //   <https://testsigma.com/blog/css-breakpoints/#What_are_CSS_breakpoints>
@@ -153706,37 +153860,6 @@ namespace OverflowHelper.core
             //      There is a strong social pressure not to do this"
             //
             correctionAdd("Bazaar_", "The Cathedral and the Bazaar_");
-
-            correctionAdd("mux_", "multiplex_");
-
-            correctionAdd("mutli_", "multi_");
-
-            // The noun
-            correctionAdd("multiplum_", "multiple_");
-            correctionAdd("multiples_", "multiple_"); // For the cross-reference
-
-            correctionAdd("multi-tasking_", "multitasking_");
-
-            correctionAdd("multithreaded_", "multithreaded programs_");
-
-            correctionAdd("basic multilingual plane_", "Basic Multilingual Plane_");
-            correctionAdd("BMP_", "Basic Multilingual Plane_");
-
-            // COM (Microsoft's Component Object Model)
-            correctionAdd("MTA_", "Multi-Threaded Apartment_");
-
-            correctionAdd("Thread_", "thread_");
-            correctionAdd("therad_", "thread_");
-            correctionAdd("Tread_", "thread_");
-            correctionAdd("tread_", "thread_");
-            correctionAdd("thred_", "thread_");
-
-            // Multithreading
-            correctionAdd("compare and swap_", "compare-and-swap_");
-            correctionAdd("CAS_", "compare-and-swap_");
-
-            correctionAdd("pthreads_", "POSIX Threads_");
-            correctionAdd("pthread_", "POSIX Threads_");
 
             // Only observed misspelt in 2026 (though introduced in 2025)
             //
@@ -157525,122 +157648,6 @@ namespace OverflowHelper.core
             correctionAdd("God_", "god_");
             correctionAdd("GOG_", "god_");
 
-            correctionAdd("librabries_", "libraries_");
-            correctionAdd("linbraries_", "libraries_");
-            correctionAdd("libearies_", "libraries_");
-            correctionAdd("libreries_", "libraries_");
-            correctionAdd("Libraries_", "libraries_");
-            correctionAdd("libaries_", "libraries_");
-            correctionAdd("liberies_", "libraries_");
-            correctionAdd("libraies_", "libraries_");
-            correctionAdd("libraris_", "libraries_");
-            correctionAdd("librerys_", "libraries_");
-            correctionAdd("librarys_", "libraries_");
-            correctionAdd("libs_", "libraries_");
-            correctionAdd("Libs_", "libraries_");
-            correctionAdd("lbs_", "libraries_");
-
-            correctionAdd("libsvm_", "LIBSVM_");
-            correctionAdd("LibSVM_", "LIBSVM_");
-
-            // The adjective
-            correctionAdd("compile time_", "compile-time_");
-
-            // A C++ package manager (but can also
-            // be used for other languages)
-            //
-            // Alternative URLs:
-            //
-            //   <https://conan.io/>
-            //
-            //   <https://docs.conan.io/en/latest/>
-            //
-            //   <https://stackoverflow.com/tags/conan/info>
-            //
-            //   <https://docs.conan.io/2/reference/commands/build.html>
-            //
-            correctionAdd("conan_", "Conan_");
-
-            correctionAdd("TinyC Compiler_", "Tiny C Compiler_");
-            correctionAdd("tiny c_", "Tiny C Compiler_");
-            correctionAdd("TinyCC_", "Tiny C Compiler_");
-            correctionAdd("TCC_", "Tiny C Compiler_");
-            correctionAdd("tCc_", "Tiny C Compiler_");
-            correctionAdd("tcc_", "Tiny C Compiler_");
-
-            // Has it been renamed to "Intel C++ Compiler Classic"???
-            //
-            correctionAdd("Intel C++ Compiler Classic_", "Intel C++ Compiler_");
-            correctionAdd("Intel Classic Compiler_", "Intel C++ Compiler_");
-            correctionAdd("Intel C++ compiler_", "Intel C++ Compiler_");
-            correctionAdd("the Intel Compiler_", "Intel C++ Compiler_");
-            correctionAdd("Intel C Compiler_", "Intel C++ Compiler_");
-            correctionAdd("Intel Compiler_", "Intel C++ Compiler_");
-            correctionAdd("Intel compiler_", "Intel C++ Compiler_");
-            correctionAdd("Intel C++_", "Intel C++ Compiler_");
-            correctionAdd("Intel_", "Intel C++ Compiler_"); // For the cross-reference
-            correctionAdd("ICC_", "Intel C++ Compiler_");
-            correctionAdd("icc_", "Intel C++ Compiler_");
-
-            correctionAdd("Compiler Explorer_", "Godbolt_");
-            correctionAdd("godbolt_", "Godbolt_");
-
-            correctionAdd("Model-View-Presenter_", "model–view–presenter_");
-
-            correctionAdd("Model-View-Controller_", "model–view–controller_");
-            correctionAdd("Model–view–controller_", "model–view–controller_");
-            correctionAdd("model view controller_", "model–view–controller_");
-            correctionAdd("model-view controller_", "model–view–controller_");
-            correctionAdd("model-view-controller_", "model–view–controller_");
-            correctionAdd("Model-View-Control_", "model–view–controller_");
-            correctionAdd("Mvc_", "model–view–controller_");
-            correctionAdd("mvc_", "model–view–controller_");
-            correctionAdd("MVC_", "model–view–controller_");
-
-            correctionAdd("VC_", "viewcontroller_");
-
-            correctionAdd("controlller_", "controller_");
-            correctionAdd("Controlller_", "controller_");
-            correctionAdd("Controller_", "controller_");
-            correctionAdd("controler_", "controller_");
-            correctionAdd("cotroller_", "controller_");
-
-            correctionAdd("microcontrollers_", "MCU_");
-            correctionAdd("microcontroller_", "MCU_");
-
-            correctionAdd("reigster_", "register_");
-            correctionAdd("Reigster_", "register_");
-
-            correctionAdd("x86 CPU timestamp counter_", "Time Stamp Counter_");
-            correctionAdd("TSC_", "Time Stamp Counter_");
-
-            correctionAdd("instruction_", "machine language instruction_");
-
-            correctionAdd("Instructions_", "instructions_");
-
-            // CPUs / microcontrollers
-            correctionAdd("mega instructions per second_", "MIPS_");
-            correctionAdd("mips_", "MIPS_");
-
-            // CPUs. x86
-            correctionAdd("PAT_", "page attribute table_");
-
-            // A CPU microarchitecture (Intel)
-            correctionAdd("first-generation_", "Nehalem_");
-            correctionAdd("1st generation_", "Nehalem_");
-            correctionAdd("1st gen_", "Nehalem_");
-            correctionAdd("nehalem_", "Nehalem_");
-            correctionAdd("Nahalem_", "Nehalem_");
-
-            correctionAdd("Interrupt Service Routine_", "interrupt service routine_"); // Not strictly necessary (it is covered by cross-references), but for a direct lookup
-            correctionAdd("interrupt handler_", "interrupt service routine_");
-            correctionAdd("interrupt handle_", "interrupt service routine_");
-            correctionAdd("ISRs_", "interrupt service routine_");
-            correctionAdd("ISR_", "interrupt service routine_");
-
-            // ARM microcontroller. Texas Instruments.
-            correctionAdd("Stelaris_", "Stellaris_");
-
             // Alternative URLs:
             //
             //   <https://en.wikipedia.org/wiki/Octal#In_computers>
@@ -160044,6 +160051,7 @@ namespace OverflowHelper.core
             correctionAdd("alr_", "all right_");
             correctionAdd("Alr_", "all right_");
 
+            correctionAdd("att all_", "at all_");
             correctionAdd("et all_", "at all_"); // An autocorrect "masterpiece"?
 
             correctionAdd("Python virtual environment_", "virtual Python environment_");
@@ -164566,13 +164574,6 @@ namespace OverflowHelper.core
             correctionAdd("super_", "superuser_");
             correctionAdd("root_", "superuser_");
 
-            correctionAdd("cs.stackexchange.com_", "Computer Science (Stack Exchange site)_");
-            correctionAdd("Computer Sciences_", "Computer Science (Stack Exchange site)_");
-            correctionAdd("CS Stack Exchange_", "Computer Science (Stack Exchange site)_");
-            correctionAdd("Computer Science_", "Computer Science (Stack Exchange site)_"); // Sort of identity mapping
-            correctionAdd("computer science_", "Computer Science (Stack Exchange site)_");
-            correctionAdd("CS.StackExchange_", "Computer Science (Stack Exchange site)_");
-
             correctionAdd("security.stackexchange.com_", "Information Security (Stack Exchange site)_");
             correctionAdd("security.stackexhcange.com_", "Information Security (Stack Exchange site)_");
             correctionAdd("Information Security_", "Information Security (Stack Exchange site)_"); // Sort of identity mapping
@@ -164759,6 +164760,13 @@ namespace OverflowHelper.core
 
             correctionAdd("Blender_", "Blender (Stack Exchange site)_");
             correctionAdd("BSE_", "Blender (Stack Exchange site)_");
+
+            correctionAdd("cs.stackexchange.com_", "Computer Science (Stack Exchange site)_");
+            correctionAdd("Computer Sciences_", "Computer Science (Stack Exchange site)_");
+            correctionAdd("CS Stack Exchange_", "Computer Science (Stack Exchange site)_");
+            correctionAdd("Computer Science_", "Computer Science (Stack Exchange site)_"); // Sort of identity mapping
+            correctionAdd("computer science_", "Computer Science (Stack Exchange site)_");
+            correctionAdd("CS.StackExchange_", "Computer Science (Stack Exchange site)_");
 
             correctionAdd("SEDE_", "Stack Exchange Data Explorer_");
 
@@ -167208,10 +167216,6 @@ namespace OverflowHelper.core
 
             correctionAdd("third-party_", "third party_");
 
-            correctionAdd("comprehensible_", "comprehensive_");
-
-            correctionAdd("List Comprehension_", "list comprehension_");
-
             // A Flutter class
             correctionAdd("align_", "Align_");
 
@@ -167598,19 +167602,6 @@ namespace OverflowHelper.core
 
             correctionAdd("unifolrm_", "uniform_");
             correctionAdd("iniform_", "uniform_");
-
-            correctionAdd("complilation_", "compilation_");
-            correctionAdd("compiliation_", "compilation_");
-            correctionAdd("Compilation_", "compilation_");
-            correctionAdd("compilacion_", "compilation_");
-            correctionAdd("compilate_", "compilation_");
-
-            // Noun
-            correctionAdd("complaing_", "complaint_"); // A true typo
-            correctionAdd("complain_", "complaint_");
-
-            // Verb
-            correctionAdd("complaints_", "complains_");
 
             correctionAdd("re-wire_", "rewire_");
 
@@ -168173,8 +168164,6 @@ namespace OverflowHelper.core
             // The noun
             correctionAdd("filre_", "fire_");
 
-            correctionAdd("comp_", "compensate_");
-
             correctionAdd("temper_", "tamper_");
 
             correctionAdd("clusteer_", "cluster_");
@@ -168692,6 +168681,39 @@ namespace OverflowHelper.core
             correctionAdd("persevernce_", "perseverance_");
 
             correctionAdd("cornner_", "corner_");
+
+            correctionAdd("componenet_", "component_");
+            correctionAdd("Compoenent_", "component_");
+            correctionAdd("Componenet_", "component_");
+            correctionAdd("compoenent_", "component_");
+            correctionAdd("componnent_", "component_");
+            correctionAdd("compontent_", "component_");
+            correctionAdd("componant_", "component_");
+            correctionAdd("Component_", "component_");
+            correctionAdd("coponent_", "component_");
+            correctionAdd("componet_", "component_");
+            correctionAdd("Componet_", "component_");
+            correctionAdd("Compoent_", "component_");
+            correctionAdd("compoent_", "component_");
+            correctionAdd("Comp_", "component_");
+            correctionAdd("comp_", "component_");
+
+            // Noun
+            correctionAdd("complaing_", "complaint_"); // A true typo
+            correctionAdd("complain_", "complaint_");
+
+            // Verb
+            correctionAdd("complaints_", "complains_");
+
+            correctionAdd("comprehensible_", "comprehensive_");
+
+            correctionAdd("List Comprehension_", "list comprehension_");
+
+            correctionAdd("complilation_", "compilation_");
+            correctionAdd("compiliation_", "compilation_");
+            correctionAdd("Compilation_", "compilation_");
+            correctionAdd("compilacion_", "compilation_");
+            correctionAdd("compilate_", "compilation_");
 
             correctionAdd("complicative_", "complicated_");
             correctionAdd("compilicated_", "complicated_");
@@ -171964,8 +171986,6 @@ namespace OverflowHelper.core
 
             URL_Add("Super Heavy_", "https://en.wikipedia.org/wiki/SpaceX_Super_Heavy");
 
-            URL_Add("compensate_", "https://en.wiktionary.org/wiki/compensate#Verb");
-
             URL_Add("SysV_", "https://en.wikipedia.org/wiki/UNIX_System_V");
 
             URL_Add("excel_", "https://en.wiktionary.org/wiki/excel#Verb");
@@ -172213,8 +172233,6 @@ namespace OverflowHelper.core
             URL_Add("workplace_", "https://en.wiktionary.org/wiki/workplace#Noun");
 
             URL_Add("production_", "https://en.wiktionary.org/wiki/production#Noun");
-
-            URL_Add("null-terminated string_", "https://en.wikipedia.org/wiki/Null-terminated_string");
 
             URL_Add("printf()_", "https://linux.die.net/man/3/printf");
 
@@ -173308,18 +173326,6 @@ namespace OverflowHelper.core
 
             URL_Add("Enlightenment_", "https://en.wikipedia.org/wiki/Enlightenment_(software)");
 
-            URL_Add("URL encoded_", "https://en.wikipedia.org/wiki/Percent-encoding");
-
-            URL_Add("URL encoding_", "https://en.wikipedia.org/wiki/Percent-encoding");
-
-            URL_Add("characteristic_", "https://en.wiktionary.org/wiki/characteristic#Noun");
-
-            URL_Add("character_", "https://en.wiktionary.org/wiki/character#Noun"); // Old: https://en.wiktionary.org/wiki/characters
-
-            URL_Add("ASCII_", "https://en.wikipedia.org/wiki/Code_page_437#Character_set");
-
-            URL_Add("ANSI_", "https://en.wikipedia.org/wiki/British_and_American_keyboards#Windows_keyboards");
-
             URL_Add("LoRA_", "https://huggingface.co/docs/diffusers/main/en/training/lora");
 
             URL_Add("LLaMA_", "https://en.wikipedia.org/wiki/Llama_(language_model)"); // Old: <https://en.wikipedia.org/wiki/LLaMA>
@@ -174205,6 +174211,22 @@ namespace OverflowHelper.core
             URL_Add("Raspberry Pi_", "https://en.wikipedia.org/wiki/Raspberry_Pi");
 
             URL_Add("hardware attached on top_", "https://raspberrytips.com/glossary/hat/");
+
+            URL_Add("component_", "https://en.wiktionary.org/wiki/component#Noun");
+
+            URL_Add("URL encoded_", "https://en.wikipedia.org/wiki/Percent-encoding");
+
+            URL_Add("URL encoding_", "https://en.wikipedia.org/wiki/Percent-encoding");
+
+            URL_Add("characteristic_", "https://en.wiktionary.org/wiki/characteristic#Noun");
+
+            URL_Add("character_", "https://en.wiktionary.org/wiki/character#Noun"); // Old: https://en.wiktionary.org/wiki/characters
+
+            URL_Add("ASCII_", "https://en.wikipedia.org/wiki/Code_page_437#Character_set");
+
+            URL_Add("ANSI_", "https://en.wikipedia.org/wiki/British_and_American_keyboards#Windows_keyboards");
+
+            URL_Add("null-terminated string_", "https://en.wikipedia.org/wiki/Null-terminated_string");
 
         } //addLookupData_alternativeWordSet()
 
@@ -183683,6 +183705,8 @@ namespace OverflowHelper.core
             correctionAdd("cnt___", "can’t___");
             correctionAdd("ant___", "can’t___");
 
+            correctionAdd("comp___", "compensate___");
+
             // Of the "B" programming language (also by Dennis Ritchie)
             //
             // Alternative URLs:
@@ -184312,6 +184336,8 @@ namespace OverflowHelper.core
             URL_Add("zilch___", "https://en.wiktionary.org/wiki/zilch#Adjective");
 
             URL_Add("domain controller___", "https://en.wikipedia.org/wiki/Domain_controller");
+
+            URL_Add("compensate___", "https://en.wiktionary.org/wiki/compensate#Verb");
 
         } //addLookupData_alternativeWordSet3()
 
@@ -187451,6 +187477,7 @@ namespace OverflowHelper.core
             correctionAdd("they're_____", "their_____");
             correctionAdd("they’re_____", "their_____");
             correctionAdd("there_____", "their_____");
+            correctionAdd("There_____", "their_____"); // Not strictly necessary, but it enables as direct lookup of this entry
 
             // Start of word mappings autogenerated by
             // script 'Edit_Overflow_number_table_generator.pl'
