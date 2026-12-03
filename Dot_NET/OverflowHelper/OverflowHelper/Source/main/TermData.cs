@@ -4828,6 +4828,11 @@ namespace OverflowHelper.core
             correctionAdd("Scalable Vector Extension", "SVE");
             correctionAdd("sve", "SVE");
 
+            // An ARM assembly language instruction
+            correctionAdd("Wait for interrupt", "WFI");
+            correctionAdd("wait for interrupt", "WFI");
+            correctionAdd("wfi", "WFI");
+
             correctionAdd("cortex-a7", "ARM Cortex-A7");
 
             correctionAdd("ARM Cortex A8", "ARM Cortex-A8");
@@ -4871,6 +4876,9 @@ namespace OverflowHelper.core
             correctionAdd("M0", "ARM Cortex-M0");
 
             correctionAdd("ARM Cortex M0+", "ARM Cortex-M0+");
+            correctionAdd("Cortext M0+", "ARM Cortex-M0+");
+            correctionAdd("Cortex M0+", "ARM Cortex-M0+");
+            correctionAdd("Cortex-M0+", "ARM Cortex-M0+");
             correctionAdd("ARM M0+", "ARM Cortex-M0+");
 
             correctionAdd("Cortex M7", "ARM Cortex-M7");
@@ -9004,7 +9012,13 @@ namespace OverflowHelper.core
             correctionAdd("Decimila", "Arduino Diecimila");
 
             // An Arduino development board
-            correctionAdd("duemilanove", "Duemilanove");
+            //
+            // Alternative URLs:
+            //
+            //   <https://docs.arduino.cc/retired/boards/arduino-duemilanove/>
+            //
+            correctionAdd("duemilanove", "Arduino Duemilanove");
+            correctionAdd("Duemilanove", "Arduino Duemilanove");
 
             // An Arduino development board
             correctionAdd("Due", "Arduino Due");
@@ -9016,6 +9030,9 @@ namespace OverflowHelper.core
             //   <https://docs.arduino.cc/retired/getting-started-guides/ArduinoPrimo>
             //
             correctionAdd("Primo", "Arduino Primo");
+
+            correctionAdd("MKR Wifi 1010", "Arduino KR WiFi 1010");
+            correctionAdd("KR WiFi 1010", "Arduino KR WiFi 1010");
 
             // An Arduino development board
             correctionAdd("Lilypad", "LilyPad");
@@ -54010,6 +54027,7 @@ namespace OverflowHelper.core
 
             // Ambigious: Both CPU-related and a verb
             correctionAdd("registeres", "registers");
+            correctionAdd("regstiers", "registers");
             correctionAdd("regrs", "registers");
             correctionAdd("regs", "registers");
 
@@ -69227,6 +69245,10 @@ namespace OverflowHelper.core
             //     It is not in text, but in a picture:
             //       <https://i0.wp.com/thekeeblog.com/wp-content/uploads/2020/10/gtderEvan.png>
             //
+            // Alternative URLs:
+            //
+            //   <https://www.reddit.com/r/MechanicalKeyboards/wiki/keycap_guides/>
+            //
             correctionAdd("MBK", "MBK keycap profile");
             correctionAdd("mbk", "MBK keycap profile");
 
@@ -69580,23 +69602,6 @@ namespace OverflowHelper.core
             // Note: "rotary knob" is in an alternative word set
             correctionAdd("quadrature encoder", "incremental encoder");
             correctionAdd("quadrature", "incremental encoder");
-
-            // Essentially rubber dome switches,
-            // but with capacitive sensing
-            //
-            // Used in the Happy Hacking Keyboard (HHKB) keyboard
-            //
-            // Alternative URLs:
-            //
-            //   <https://deskthority.net/wiki/Topre_switch>
-            //
-            //   <https://www.youtube.com/watch?v=RxhncLdke4U&t=8m>
-            //
-            //   <http://xahlee.info/kbd/keyboards_with_topre_switch.html>
-            //
-            // Note: "rubber dome" is in an alternative word set
-            //
-            correctionAdd("topre", "Topre");
 
             // Essentially rubber dome
             //
@@ -72360,14 +72365,6 @@ namespace OverflowHelper.core
             //
             correctionAdd("GLP", "Gateron low-profile key switches");
 
-            // A type of switch for mechanical keyboards
-            //
-            // Alternative URL:
-            //
-            //   <https://keyboardsexpert.com/complete-guide-to-outemu-switches/>
-            //
-            correctionAdd("outemu", "Outemu");
-
             // A type of switch for mechanical keyboards.
             //
             // Cherry MX clone? Used in Cooler Master
@@ -72389,6 +72386,33 @@ namespace OverflowHelper.core
             correctionAdd("Boba U4", "Gazzew Boba U4 switches");
             correctionAdd("Boba", "Gazzew Boba U4 switches");
             correctionAdd("boba", "Gazzew Boba U4 switches");
+
+            // A type of switch for mechanical keyboards
+            //
+            // Alternative URL:
+            //
+            //   <https://keyboardsexpert.com/complete-guide-to-outemu-switches/>
+            //
+            correctionAdd("Outemu", "Outemu switches");
+            correctionAdd("outemu", "Outemu switches");
+
+            // Essentially rubber dome switches,
+            // but with capacitive sensing
+            //
+            // Used in the Happy Hacking Keyboard (HHKB) keyboard
+            //
+            // Alternative URLs:
+            //
+            //   <https://deskthority.net/wiki/Topre_switch>
+            //
+            //   <https://www.youtube.com/watch?v=RxhncLdke4U&t=8m>
+            //
+            //   <http://xahlee.info/kbd/keyboards_with_topre_switch.html>
+            //
+            // Note: "rubber dome" is in an alternative word set
+            //
+            correctionAdd("Topre", "Topre switches");
+            correctionAdd("topre", "Topre switches");
 
             // A type of switch for mechanical keyboards.
             //
@@ -88142,6 +88166,7 @@ namespace OverflowHelper.core
             correctionAdd("K6 HE (65%)", "Keychron K6 HE (65%)");
             correctionAdd("K6 HE", "Keychron K6 HE (65%)");
             correctionAdd("k6 he", "Keychron K6 HE (65%)");
+            correctionAdd("k6_he", "Keychron K6 HE (65%)");
             correctionAdd("k6he", "Keychron K6 HE (65%)");
 
             // A 70-key (65%. Not true TKL) severely crippled
@@ -97169,8 +97194,10 @@ namespace OverflowHelper.core
 
             correctionAdd("dods", "duds");
 
+            correctionAdd("and all", "et al");
             correctionAdd("et all", "et al");
             correctionAdd("et.all", "et al");
+            correctionAdd("and al", "et al");
 
             correctionAdd("water-lily", "water lily");
 
@@ -121763,8 +121790,6 @@ namespace OverflowHelper.core
 
             URL_Add("iostream", "https://en.wikipedia.org/wiki/Input/output_(C%2B%2B)#Overview");
 
-            URL_Add("Outemu", "https://switchandclick.com/outemu-switches-are-they-good/");
-
             URL_Add("self-interest", "https://en.wiktionary.org/wiki/self-interest#Noun");
 
             URL_Add("Alluxio", "https://en.wikipedia.org/wiki/Alluxio");
@@ -141854,9 +141879,11 @@ namespace OverflowHelper.core
 
             URL_Add("Arduino Yún", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Official");
 
-            URL_Add("Duemilanove", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Superseded");
+            URL_Add("Arduino Duemilanove", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Superseded");
 
             URL_Add("Arduino Primo", "https://docs.arduino.cc/retired/getting-started-guides/ArduinoPrimo");
+
+            URL_Add("Arduino KR WiFi 1010", "https://docs.arduino.cc/hardware/mkr-wifi-1010/");
 
             URL_Add("LilyPad", "https://en.wikipedia.org/wiki/Arduino#Hardware");
 
@@ -141903,6 +141930,8 @@ namespace OverflowHelper.core
             URL_Add("ARM", "https://en.wikipedia.org/wiki/ARM_architecture");
 
             URL_Add("SVE", "https://en.wikipedia.org/wiki/AArch64#Scalable_Vector_Extension_(SVE)");
+
+            URL_Add("WFI", "https://stackoverflow.com/questions/27188807/arm-sleep-mode-entry-and-exit-differences-between-assembly-instructions-wfe-and/41585344#41585344");
 
             URL_Add("ARM7", "https://en.wikipedia.org/wiki/ARM7");
 
@@ -142246,8 +142275,6 @@ namespace OverflowHelper.core
 
             URL_Add("fingerboard", "https://en.wikipedia.org/wiki/Fingerboard");
 
-            URL_Add("Topre", "https://www.youtube.com/watch?v=sAo_URRIAiA&t=6m13s");
-
             URL_Add("Microsoft Keyboard Layout Creator", "https://en.wikipedia.org/wiki/Dvorak_keyboard_layout#Microsoft_Windows");
 
             URL_Add("keyboard layout", "https://en.wiktionary.org/wiki/keyboard_layout#Noun");
@@ -142569,6 +142596,10 @@ namespace OverflowHelper.core
             URL_Add("TTC mechanical switches", "https://techbullish.com/ttc-switches/");
 
             URL_Add("Gazzew Boba U4 switches", "https://www.youtube.com/watch?v=ce9LsfoJl34&t=14m33s");
+
+            URL_Add("Outemu switches", "https://switchandclick.com/outemu-switches-are-they-good/");
+
+            URL_Add("Topre switches", "https://www.youtube.com/watch?v=sAo_URRIAiA&t=6m13s");
 
             URL_Add("96%", "https://switchandclick.com/keyboard-sizes/");
 
@@ -174705,8 +174736,11 @@ namespace OverflowHelper.core
             // The conjunction
             //correctionAdd("a__", "as__");  -Currently disabled due to a conflict. "a" is used in ***all*** current alternative wordsets!
             correctionAdd("als__", "as__"); // German?
+            correctionAdd("Are__", "as__"); // An autocorrect "masterpiece"?
+            correctionAdd("are__", "as__"); // An autocorrect "masterpiece"?
             correctionAdd("ask__", "as__"); // An autocorrect "masterpiece"?
             correctionAdd("has__", "as__"); // An autocorrect "masterpiece"?
+            correctionAdd("As__", "as__");
             correctionAdd("ar__", "as__");
             correctionAdd("Ar__", "as__");
             correctionAdd("ai__", "as__");
