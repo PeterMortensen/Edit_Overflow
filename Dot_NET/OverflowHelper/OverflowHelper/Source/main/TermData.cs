@@ -6214,6 +6214,7 @@ namespace OverflowHelper.core
             correctionAdd("Optimization Problem", "optimization problem");
 
             correctionAdd("probject", "project");
+            correctionAdd("progject", "project");
             correctionAdd("projcet", "project");
             correctionAdd("proyect", "project");
             correctionAdd("Projekt", "project");
@@ -35916,6 +35917,7 @@ namespace OverflowHelper.core
             correctionAdd("legitmant", "legitimate");
             correctionAdd("legimate", "legitimate");
             correctionAdd("legit", "legitimate"); // Expansion, not case correction.
+            correctionAdd("legid", "legitimate");
 
             correctionAdd("Legitimacy", "legitimacy");
 
@@ -43521,6 +43523,7 @@ namespace OverflowHelper.core
             correctionAdd("acess", "access");
             correctionAdd("acces", "access");
 
+            correctionAdd("accressing", "accessing");
             correctionAdd("Ascessing", "accessing");
             correctionAdd("acsessing", "accessing");
             correctionAdd("ascessing", "accessing");
@@ -48778,6 +48781,7 @@ namespace OverflowHelper.core
             correctionAdd("diiferent", "different");
             correctionAdd("diffrenet", "different");
             correctionAdd("difftrent", "different"); // A true typo (multiple, incl. a swap)
+            correctionAdd("fifferent", "different"); // A true typo
             correctionAdd("diffrent", "different");
             correctionAdd("diferent", "different");
             correctionAdd("differnt", "different");
@@ -61787,6 +61791,7 @@ namespace OverflowHelper.core
 
             // The verb
             correctionAdd("mataches", "matches");
+            correctionAdd("machtes", "matches");
             correctionAdd("atches", "matches");
             correctionAdd("matchs", "matches");
 
@@ -65224,6 +65229,7 @@ namespace OverflowHelper.core
 
             correctionAdd("delleted", "deleted");
             correctionAdd("deletes", "deleted");
+            correctionAdd("deletet", "deleted");
             correctionAdd("delted", "deleted");
             correctionAdd("deletd", "deleted");
             correctionAdd("deted", "deleted");
@@ -74659,6 +74665,7 @@ namespace OverflowHelper.core
             correctionAdd("Notifiction", "notification");
             correctionAdd("notfication", "notification");
 
+            correctionAdd("notififications", "notifications");
             correctionAdd("notifacations", "notifications");
             correctionAdd("notfications", "notifications");
             correctionAdd("notif", "notifications");
@@ -97251,6 +97258,7 @@ namespace OverflowHelper.core
             correctionAdd("unfortunetely", "unfortunately");
             correctionAdd("U fortunately", "unfortunately"); // A typo involving the space bar
             correctionAdd("u fortunately", "unfortunately"); // A typo involving the space bar
+            correctionAdd("unforuntately", "unfortunately");
             correctionAdd("Unfortunatly", "unfortunately");
             correctionAdd("unfortunatly", "unfortunately");
             correctionAdd("unfortunalty", "unfortunately");
@@ -97271,6 +97279,7 @@ namespace OverflowHelper.core
             correctionAdd("unfortunaly", "unfortunately");
             correctionAdd("Unfortunely", "unfortunately");
             correctionAdd("unfortunely", "unfortunately");
+            correctionAdd("unfornately", "unfortunately");
             correctionAdd("unfortunly", "unfortunately");
 
             correctionAdd("Comply", "comply");
@@ -157913,6 +157922,7 @@ namespace OverflowHelper.core
             correctionAdd("funtional_", "functional_");
             correctionAdd("funcional_", "functional_");
             correctionAdd("functionl_", "functional_");
+            correctionAdd("fuctional_", "functional_");
 
             correctionAdd("sub-routines_", "subroutines_");
             correctionAdd("function_", "subroutines_");
