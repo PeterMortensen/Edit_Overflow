@@ -7264,6 +7264,7 @@ namespace OverflowHelper.core
             correctionAdd("gfg", "GeeksforGeeks");
             correctionAdd("GFG", "GeeksforGeeks");
             correctionAdd("GfG", "GeeksforGeeks");
+            correctionAdd("g4g", "GeeksforGeeks");
 
             correctionAdd("rivaling", "rival");
 
@@ -12282,6 +12283,7 @@ namespace OverflowHelper.core
             correctionAdd("Cent OS", "CentOS");
             correctionAdd("cent-os", "CentOS");
             correctionAdd("cent os", "CentOS");
+            correctionAdd("CentoOS", "CentOS");
             correctionAdd("centos", "CentOS");
             correctionAdd("Centos", "CentOS");
             correctionAdd("centOS", "CentOS");
@@ -14325,9 +14327,68 @@ namespace OverflowHelper.core
 
             correctionAdd("COLA", "cost of living adjustment");
 
-            // Internet slang
-            correctionAdd("TAFN", "that's all for now");
-            correctionAdd("tafn", "that's all for now");
+            correctionAdd("understrand", "understand");
+            correctionAdd("under Stand", "understand");
+            correctionAdd("under stand", "understand");
+            correctionAdd("zunderstand", "understand"); // A true typo (involving the space bar (for the previous word))
+            correctionAdd("upderstand", "understand");
+            correctionAdd("understang", "understand");
+            correctionAdd("undertsand", "understand");
+            correctionAdd("understnad", "understand");
+            correctionAdd("anderstand", "understand");
+            correctionAdd("understant", "understand");
+            correctionAdd("udnerstand", "understand");
+            correctionAdd("unserstand", "understand");
+            correctionAdd("understend", "understand");
+            correctionAdd("underatand", "understand"); // A true typo
+            correctionAdd("undrestand", "understand");
+            correctionAdd("Undertand", "understand");
+            correctionAdd("undertand", "understand");
+            correctionAdd("undestand", "understand");
+            correctionAdd("undersand", "understand");
+            correctionAdd("udnertand", "understand");
+            correctionAdd("underhand", "understand"); // An autocorrect "masterpiece"?
+            correctionAdd("uderstand", "understand");
+            correctionAdd("undeetqnd", "understand"); // A true typo (multiple typos (of multiple types))
+            correctionAdd("undertnd", "understand"); // A true typo (multiple typos (missing input))
+
+            correctionAdd("understanded", "understood");
+            correctionAdd("understoood", "understood");
+            correctionAdd("Understood", "understood");
+            correctionAdd("Unserstood", "understood");
+            correctionAdd("anderstood", "understood");
+            correctionAdd("anderstoud", "understood");
+            correctionAdd("understoud", "understood");
+            correctionAdd("understud", "understood");
+
+            correctionAdd("miss understood", "misunderstood");
+            correctionAdd("missunderstood", "misunderstood");
+            correctionAdd("mis understood", "misunderstood");
+            correctionAdd("missunderstoud", "misunderstood");
+            correctionAdd("mis-understood", "misunderstood");
+
+            correctionAdd("undestandable", "understandable");
+            correctionAdd("understandble", "understandable");
+            correctionAdd("understable", "understandable");
+
+            correctionAdd("understandly", "understandably");
+
+            correctionAdd("udnerstanding", "understanding");
+            correctionAdd("understamding", "understanding");
+            correctionAdd("understandig", "understanding");
+            correctionAdd("understadnig", "understanding");
+            correctionAdd("understating", "understanding");
+            correctionAdd("understading", "understanding");
+            correctionAdd("undertanding", "understanding");
+            correctionAdd("undestanding", "understanding");
+
+            correctionAdd("missunderstrand", "misunderstand");
+            correctionAdd("missunderstand", "misunderstand");
+
+            correctionAdd("miss understanding", "misunderstanding");
+            correctionAdd("mis-understanding", "misunderstanding");
+            correctionAdd("missunderstanding", "misunderstanding");
+            correctionAdd("mis understanding", "misunderstanding");
 
             // Internet slang
             correctionAdd("afaiu", "as far as I understand");
@@ -14350,6 +14411,10 @@ namespace OverflowHelper.core
             correctionAdd("standin", "stand-in");
 
             correctionAdd("stand-point", "standpoint");
+
+            // Internet slang
+            correctionAdd("TAFN", "that's all for now");
+            correctionAdd("tafn", "that's all for now");
 
             correctionAdd("refreesh", "refresh");
             correctionAdd("Refrish", "refresh");
@@ -32273,68 +32338,6 @@ namespace OverflowHelper.core
             correctionAdd("stabaliser", "stabiliser");
             correctionAdd("stabalizer", "stabiliser");
 
-            correctionAdd("understrand", "understand");
-            correctionAdd("under Stand", "understand");
-            correctionAdd("under stand", "understand");
-            correctionAdd("zunderstand", "understand"); // A true typo (involving the space bar (for the previous word))
-            correctionAdd("upderstand", "understand");
-            correctionAdd("understang", "understand");
-            correctionAdd("undertsand", "understand");
-            correctionAdd("understnad", "understand");
-            correctionAdd("anderstand", "understand");
-            correctionAdd("understant", "understand");
-            correctionAdd("udnerstand", "understand");
-            correctionAdd("unserstand", "understand");
-            correctionAdd("understend", "understand");
-            correctionAdd("underatand", "understand"); // A true typo
-            correctionAdd("undrestand", "understand");
-            correctionAdd("Undertand", "understand");
-            correctionAdd("undertand", "understand");
-            correctionAdd("undestand", "understand");
-            correctionAdd("undersand", "understand");
-            correctionAdd("udnertand", "understand");
-            correctionAdd("underhand", "understand"); // An autocorrect "masterpiece"?
-            correctionAdd("uderstand", "understand");
-            correctionAdd("undertnd", "understand"); // A true typo (multiple typos (missing input))
-
-            correctionAdd("understanded", "understood");
-            correctionAdd("understoood", "understood");
-            correctionAdd("Understood", "understood");
-            correctionAdd("Unserstood", "understood");
-            correctionAdd("anderstood", "understood");
-            correctionAdd("anderstoud", "understood");
-            correctionAdd("understoud", "understood");
-            correctionAdd("understud", "understood");
-
-            correctionAdd("miss understood", "misunderstood");
-            correctionAdd("missunderstood", "misunderstood");
-            correctionAdd("mis understood", "misunderstood");
-            correctionAdd("missunderstoud", "misunderstood");
-            correctionAdd("mis-understood", "misunderstood");
-
-            correctionAdd("undestandable", "understandable");
-            correctionAdd("understandble", "understandable");
-            correctionAdd("understable", "understandable");
-
-            correctionAdd("understandly", "understandably");
-
-            correctionAdd("udnerstanding", "understanding");
-            correctionAdd("understamding", "understanding");
-            correctionAdd("understandig", "understanding");
-            correctionAdd("understadnig", "understanding");
-            correctionAdd("understating", "understanding");
-            correctionAdd("understading", "understanding");
-            correctionAdd("undertanding", "understanding");
-            correctionAdd("undestanding", "understanding");
-
-            correctionAdd("missunderstrand", "misunderstand");
-            correctionAdd("missunderstand", "misunderstand");
-
-            correctionAdd("miss understanding", "misunderstanding");
-            correctionAdd("mis-understanding", "misunderstanding");
-            correctionAdd("missunderstanding", "misunderstanding");
-            correctionAdd("mis understanding", "misunderstanding");
-
             correctionAdd("In Conjunction With", "in conjunction with");
             correctionAdd("in-conjuction with", "in conjunction with");
             correctionAdd("in-conjuction", "in conjunction with");
@@ -35002,6 +35005,7 @@ namespace OverflowHelper.core
             correctionAdd("goolge test", "Google Test");
             correctionAdd("GoogleTest", "Google Test");
             correctionAdd("googletest", "Google Test");
+            correctionAdd("Googletest", "Google Test");
             correctionAdd("Googltest", "Google Test");
             correctionAdd("gtest", "Google Test");
 
@@ -43578,6 +43582,7 @@ namespace OverflowHelper.core
 
             correctionAdd("disgard", "discard");
 
+            correctionAdd("Dumpster Fire", "dumpster fire");
             correctionAdd("dumpsterfire", "dumpster fire");
 
             correctionAdd("dumpfires", "dumpster fires");
@@ -61092,6 +61097,14 @@ namespace OverflowHelper.core
             correctionAdd("ABC", "abstract base class");
             correctionAdd("abc", "abstract base class");
 
+            correctionAdd("inheritate", "inherit");
+
+            correctionAdd("inherites", "inherits");
+
+            correctionAdd("inhewrited", "inherited");
+            correctionAdd("inherrited", "inherited");
+            correctionAdd("inhereted", "inherited");
+
             // Alternative URLs:
             //
             //   <https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)>
@@ -61107,6 +61120,12 @@ namespace OverflowHelper.core
 
             correctionAdd("multiple inheritence", "multiple inheritance");
             correctionAdd("Multiple Inheritance", "multiple inheritance");
+
+            correctionAdd("inherant", "inherent");
+
+            correctionAdd("inhereting", "inherently");
+            correctionAdd("inherantly", "inherently");
+            correctionAdd("inheritly", "inherently");
 
             // The JavaScript library
             correctionAdd("Prototype.js", "Prototype");
@@ -65221,6 +65240,9 @@ namespace OverflowHelper.core
 
             correctionAdd("in sale", "on sale");
 
+            correctionAdd("EPOS", "electronic point of sale");
+            correctionAdd("epos", "electronic point of sale");
+
             correctionAdd("princpiple", "principle");
             correctionAdd("principale", "principle");
             correctionAdd("principal", "principle");
@@ -66391,6 +66413,8 @@ namespace OverflowHelper.core
             //     Keychron special firmware, with a 35 ms debounce time
             //
             correctionAdd("QMK debounce methods/algorithms", "sym_eager_pk"); // For the cross-reference
+            correctionAdd("Eager Per Key", "sym_eager_pk");
+            correctionAdd("eager per key", "sym_eager_pk");
             correctionAdd("SYM_EAGER_PK", "sym_eager_pk");
             correctionAdd("sym-eager-pk", "sym_eager_pk");
             correctionAdd("eager-pk", "sym_eager_pk");
@@ -81465,20 +81489,8 @@ namespace OverflowHelper.core
             // Related to SEO
             correctionAdd("DR", "Domain Rating");
 
-            correctionAdd("inhewrited", "inherited");
-            correctionAdd("inherrited", "inherited");
-            correctionAdd("inhereted", "inherited");
-
-            correctionAdd("inherites", "inherits");
-
-            correctionAdd("inherant", "inherent");
-
-            correctionAdd("inhereting", "inherently");
-            correctionAdd("inherantly", "inherently");
-            correctionAdd("inheritly", "inherently");
-
-            correctionAdd("codemirror", "CodeMirror");
             correctionAdd("Code Mirror", "CodeMirror");
+            correctionAdd("codemirror", "CodeMirror");
 
             correctionAdd("Prosemirror", "ProseMirror");
 
@@ -115386,8 +115398,6 @@ namespace OverflowHelper.core
 
             URL_Add("exclude", "https://en.wiktionary.org/wiki/exclude#Verb");
 
-            URL_Add("inherited", "https://en.wiktionary.org/wiki/inherit#Verb");
-
             URL_Add("555 timer IC", "https://en.wikipedia.org/wiki/555_timer_IC");
 
             URL_Add("Deno", "https://en.wikipedia.org/wiki/Deno_(software)");
@@ -115887,8 +115897,6 @@ namespace OverflowHelper.core
             URL_Add("today", "https://en.wiktionary.org/wiki/today#Adverb");
 
             URL_Add("act", "https://en.wiktionary.org/wiki/act#Verb");
-
-            URL_Add("misunderstanding", "https://en.wiktionary.org/wiki/misunderstand#Verb");
 
             URL_Add("natural", "https://en.wiktionary.org/wiki/natural#Adjective");
 
@@ -116644,8 +116652,6 @@ namespace OverflowHelper.core
 
             URL_Add("adequate", "https://en.wiktionary.org/wiki/adequate#Adjective");
 
-            URL_Add("inherits", "https://en.wiktionary.org/wiki/inherit#Verb");
-
             URL_Add("pentesting", "https://en.wiktionary.org/wiki/pentesting#Noun"); // Old: https://en.wiktionary.org/wiki/pentesting
 
             URL_Add("CircuiTikZ", "https://en.wikipedia.org/wiki/CircuiTikZ");
@@ -116733,8 +116739,6 @@ namespace OverflowHelper.core
             URL_Add("fails", "https://en.wiktionary.org/wiki/fail#Verb");
 
             URL_Add("hammering", "https://en.wiktionary.org/wiki/hammer#Verb");
-
-            URL_Add("misunderstood", "https://en.wiktionary.org/wiki/misunderstand#Verb");
 
             URL_Add("LiveScript", "https://en.wikipedia.org/wiki/LiveScript");
 
@@ -117303,8 +117307,6 @@ namespace OverflowHelper.core
             URL_Add("non-blocking I/O", "https://en.wikipedia.org/wiki/Non-blocking_I/O_(Java)");
 
             URL_Add("timeout", "https://en.wiktionary.org/wiki/time-out#Noun");
-
-            URL_Add("undersampled", "https://en.wiktionary.org/wiki/undersampled#Adjective");
 
             URL_Add("Calabash", "https://www.guru99.com/calabash-android-ios-testing.html");
 
@@ -117919,8 +117921,6 @@ namespace OverflowHelper.core
             URL_Add("updated", "https://en.wiktionary.org/wiki/update#Verb");
 
             URL_Add("DaVinci Resolve", "https://en.wikipedia.org/wiki/DaVinci_Resolve");
-
-            URL_Add("as far as I understand", "https://en.wiktionary.org/wiki/AFAIU#Phrase");
 
             URL_Add("calling", "https://en.wiktionary.org/wiki/call#Verb");
 
@@ -119423,8 +119423,6 @@ namespace OverflowHelper.core
             URL_Add("ramping up", "https://en.wiktionary.org/wiki/ramp_up#Verb");
 
             URL_Add("Cua-mode", "https://www.emacswiki.org/emacs/CuaMode");
-
-            URL_Add("as I understand it", "https://en.wiktionary.org/wiki/AIUI#Adverb");
 
             URL_Add("assess", "https://en.wiktionary.org/wiki/assess#Verb");
 
@@ -124528,8 +124526,6 @@ namespace OverflowHelper.core
 
             URL_Add("programmability", "https://en.wiktionary.org/wiki/programmability#Noun");
 
-            URL_Add("misunderstand", "https://en.wiktionary.org/wiki/misunderstand#Verb");
-
             URL_Add("intervals", "https://en.wiktionary.org/wiki/interval#Noun");
 
             URL_Add("prebuild", "https://en.wiktionary.org/wiki/prebuild#Verb");
@@ -124551,8 +124547,6 @@ namespace OverflowHelper.core
             URL_Add("incremental", "https://en.wiktionary.org/wiki/incremental#Adjective");
 
             URL_Add("malleable", "https://en.wiktionary.org/wiki/malleable#Adjective");
-
-            URL_Add("sale", "https://en.wiktionary.org/wiki/sale#Noun");
 
             URL_Add("anomalous", "https://en.wiktionary.org/wiki/anomalous#Adjective");
 
@@ -125719,8 +125713,6 @@ namespace OverflowHelper.core
             URL_Add("on the go", "https://en.wiktionary.org/wiki/on_the_go#Prepositional_phrase");
 
             URL_Add("midposition", "https://en.wiktionary.org/wiki/midposition#Adjective");
-
-            URL_Add("on sale", "https://en.wiktionary.org/wiki/on_sale#Prepositional_phrase");
 
             URL_Add("plus", "https://en.wiktionary.org/wiki/plus#Preposition");
 
@@ -128280,10 +128272,6 @@ namespace OverflowHelper.core
 
             URL_Add("Mcrypt()", "https://www.php.net/manual/en/book.mcrypt.php");
 
-            URL_Add("PDOStatement::fetch()", "https://www.php.net/manual/en/pdostatement.fetch.php");
-
-            URL_Add("PDOStatement::fetchAll()", "https://www.php.net/manual/en/pdostatement.fetchall.php");
-
             URL_Add("ini_set()", "https://www.php.net/manual/en/function.ini-set.php");
 
             URL_Add("php.ini file", "https://www.php.net/manual/en/configuration.file.php");
@@ -128342,6 +128330,10 @@ namespace OverflowHelper.core
 
             URL_Add("PHP_EOL()", "https://www.php.net/manual/en/reserved.constants.php#constant.php-eol");
 
+            URL_Add("PDOStatement::fetchAll()", "https://www.php.net/manual/en/pdostatement.fetchall.php");
+
+            URL_Add("PDOStatement::fetch()", "https://www.php.net/manual/en/pdostatement.fetch.php");
+
             URL_Add("in for a penny, in for a pound", "https://en.wiktionary.org/wiki/in_for_a_penny,_in_for_a_pound#Proverb");
 
             URL_Add("leap years", "https://en.wiktionary.org/wiki/leap_year#Noun");
@@ -128389,8 +128381,6 @@ namespace OverflowHelper.core
             URL_Add("Conda", "https://en.wikipedia.org/wiki/Conda_(package_manager)");
 
             URL_Add("Miniconda", "https://en.wikipedia.org/wiki/Anaconda_(Python_distribution)");
-
-            URL_Add("undersigned", "https://en.wiktionary.org/wiki/undersigned#Noun");
 
             URL_Add("Thirty Years' War", "https://en.wikipedia.org/wiki/Thirty_Years'_War");
 
@@ -129181,8 +129171,6 @@ namespace OverflowHelper.core
             URL_Add("coded", "https://en.wiktionary.org/wiki/code#Verb");
 
             URL_Add("Ruby Racer", "https://github.com/cowboyd/therubyracer");
-
-            URL_Add("Underscore.js", "https://en.wikipedia.org/wiki/Underscore.js"); // Old: http://documentcloud.github.com/underscore/
 
             URL_Add("Cmder", "https://github.com/cmderdev/cmder");
 
@@ -131858,7 +131846,21 @@ namespace OverflowHelper.core
 
             URL_Add("object-orientedness", "https://iue.tuwien.ac.at/phd/fasching/node30.html");
 
+            URL_Add("inherit", "https://en.wiktionary.org/wiki/inherit#Verb");
+
+            URL_Add("inherits", "https://en.wiktionary.org/wiki/inherit#Verb");
+
+            URL_Add("inherited", "https://en.wiktionary.org/wiki/inherit#Verb");
+
             URL_Add("inheritance", "https://en.wiktionary.org/wiki/inheritance#Noun");
+
+            URL_Add("prototype-based inheritance", "https://en.wikipedia.org/wiki/Prototype-based_programming#Criticism");
+
+            URL_Add("multiple inheritance", "https://en.wikipedia.org/wiki/Multiple_inheritance");
+
+            URL_Add("diamond problem", "https://en.wikipedia.org/wiki/Multiple_inheritance#The_diamond_problem");
+
+            URL_Add("priority inheritance", "https://en.wikipedia.org/wiki/Priority_inheritance");
 
             URL_Add("mock", "https://en.wikipedia.org/wiki/Mock_object");
 
@@ -136163,38 +136165,6 @@ namespace OverflowHelper.core
 
             URL_Add("golang-nuts", "https://groups.google.com/g/golang-nuts/about");
 
-            URL_Add("go to", "https://en.wiktionary.org/wiki/go_to#Verb");
-
-            URL_Add("go amiss", "https://en.wiktionary.org/wiki/go_amiss#Verb");
-
-            URL_Add("Go To Statement Considered Harmful", "https://en.wikipedia.org/wiki/Considered_harmful#History");
-
-            URL_Add("statement", "https://en.wiktionary.org/wiki/statement#Noun");
-
-            URL_Add("statements", "https://en.wiktionary.org/wiki/statement#Noun");
-
-            URL_Add("understand", "https://en.wiktionary.org/wiki/understand#Verb");
-
-            URL_Add("understanding", "https://en.wiktionary.org/wiki/understand#Verb");
-
-            URL_Add("understatement", "https://en.wiktionary.org/wiki/understatement#Noun");
-
-            URL_Add("understood", "https://en.wiktionary.org/wiki/understand#Verb");
-
-            URL_Add("understandable", "https://en.wiktionary.org/wiki/understandable#Adjective");
-
-            URL_Add("understandably", "https://en.wiktionary.org/wiki/understandably#Adverb");
-
-            URL_Add("statement of work", "https://en.wiktionary.org/wiki/SOW#Noun");
-
-            URL_Add("statement of purpose", "https://en.wikipedia.org/wiki/Application_essay");
-
-            URL_Add("prepared statement", "https://en.wikipedia.org/wiki/Prepared_statement");
-
-            URL_Add("prepared statements", "https://en.wikipedia.org/wiki/Prepared_statement");
-
-            URL_Add("if statement", "https://en.wikipedia.org/wiki/Conditional_(computer_programming)#History_and_development");
-
             URL_Add("symmetric", "https://en.wiktionary.org/wiki/symmetric#Adjective");
 
             URL_Add("symmetrically", "https://en.wiktionary.org/wiki/symmetrically#Adverb");
@@ -136567,11 +136537,17 @@ namespace OverflowHelper.core
 
             URL_Add("necessitating", "https://en.wiktionary.org/wiki/necessitate#Verb");
 
+            URL_Add("sale", "https://en.wiktionary.org/wiki/sale#Noun");
+
+            URL_Add("on sale", "https://en.wiktionary.org/wiki/on_sale#Prepositional_phrase");
+
+            URL_Add("electronic point of sale", "https://en.wikipedia.org/wiki/Point_of_sale#Cloud-based_(post-2000s)");
+
             URL_Add("whole", "https://en.wiktionary.org/wiki/whole#Noun");
 
-            URL_Add("nonwhole", "https://en.wiktionary.org/wiki/nonwhole#Adjective");
-
             URL_Add("wholesale", "https://en.wiktionary.org/wiki/wholesale#Adjective");
+
+            URL_Add("nonwhole", "https://en.wiktionary.org/wiki/nonwhole#Adjective");
 
             URL_Add("ironically", "https://en.wiktionary.org/wiki/ironically#Adverb");
 
@@ -137151,8 +137127,6 @@ namespace OverflowHelper.core
 
             URL_Add("-w", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-w");
 
-            URL_Add("-Wdeclaration-after-statement", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeclaration-after-statement");
-
             URL_Add("-Wfatal-errors", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wfatal-errors");
 
             URL_Add("-Wsequence-point", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsequence-point");
@@ -137392,6 +137366,8 @@ namespace OverflowHelper.core
             URL_Add("-Wunknown-pragmas", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunknown-pragmas");
 
             URL_Add("-fdelete-null-pointer-checks", "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html#index-fdelete-null-pointer-checks");
+
+            URL_Add("-Wdeclaration-after-statement", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeclaration-after-statement");
 
             URL_Add("collect2: error: ld returned 1 exit status", "https://stackoverflow.com/questions/16437383/linker-error-gcc");
 
@@ -140706,10 +140682,6 @@ namespace OverflowHelper.core
             URL_Add("autocorrecting", "https://en.wiktionary.org/wiki/autocorrect#Verb");
 
             URL_Add("correct me if I'm wrong", "https://en.wiktionary.org/wiki/CMIIW#Phrase");
-
-            URL_Add("if I remember correctly", "https://en.wiktionary.org/wiki/IIRC#Phrase"); // Old: https://en.wiktionary.org/wiki/IIRC
-
-            URL_Add("if I understand correctly", "https://en.wiktionary.org/wiki/IIUC#Phrase");
 
             URL_Add("photoshopping", "https://en.wiktionary.org/wiki/photoshop#Verb");
 
@@ -146061,88 +146033,6 @@ namespace OverflowHelper.core
 
             URL_Add("MEmu Play", "https://wikitia.com/wiki/MEmu_Play");
 
-            URL_Add("memorandum of understanding", "https://en.wikipedia.org/wiki/Memorandum_of_understanding");
-
-            URL_Add("get the memo", "https://www.youtube.com/watch?v=g0L-ry0jn6I");
-
-            URL_Add("in memoriam", "https://en.wiktionary.org/wiki/in_memoriam#Noun");
-
-            URL_Add("Memored", "https://github.com/PaquitoSoft/memored");
-
-            URL_Add("Dr. Memory", "https://en.wikipedia.org/wiki/DynamoRIO#Dr._Memory");
-
-            URL_Add("Valgrind", "https://en.wikipedia.org/wiki/Valgrind");
-
-            URL_Add("DRD", "https://en.wikipedia.org/wiki/Valgrind#Other_tools");
-
-            URL_Add("allocation", "https://en.wiktionary.org/wiki/allocation#Noun");
-
-            URL_Add("allocator", "https://en.wiktionary.org/wiki/allocator#Noun");
-
-            URL_Add("allocate", "https://en.wiktionary.org/wiki/allocate#Verb");
-
-            URL_Add("allocated", "https://en.wiktionary.org/wiki/allocate#Verb");
-
-            URL_Add("deallocation", "https://en.wiktionary.org/wiki/deallocation#Noun");
-
-            URL_Add("deallocate", "https://en.wiktionary.org/wiki/deallocate#Verb");
-
-            URL_Add("deallocated", "https://en.wiktionary.org/wiki/deallocate#Verb");
-
-            URL_Add("preallocate", "https://en.wiktionary.org/wiki/preallocate#Verb");
-
-            URL_Add("preallocates", "https://en.wiktionary.org/wiki/preallocate#Verb");
-
-            URL_Add("preallocating", "https://en.wiktionary.org/wiki/preallocate#Verb");
-
-            URL_Add("preallocated", "https://en.wiktionary.org/wiki/preallocate#Verb");
-
-            URL_Add("preallocation", "https://en.wiktionary.org/wiki/preallocation#Noun"); // Old: https://en.wiktionary.org/wiki/preallocation
-
-            URL_Add("unallocated", "https://en.wiktionary.org/wiki/unallocated#Adjective");
-
-            URL_Add("MTD", "https://en.wikipedia.org/wiki/Memory_Technology_Device");
-
-            URL_Add("stack-allocated", "https://en.wikipedia.org/wiki/Stack-based_memory_allocation");
-
-            URL_Add("heap", "https://en.wikipedia.org/wiki/C_dynamic_memory_allocation#Rationale");
-
-            URL_Add("alloca()", "https://en.wikipedia.org/wiki/Stack-based_memory_allocation#System_interface");
-
-            URL_Add("NOR flash", "https://en.wikipedia.org/wiki/Flash_memory#NOR_flash");
-
-            URL_Add("UniFlash", "https://www.ti.com/tool/UNIFLASH");
-
-            URL_Add("application note 2606: Introduction to system memory boot mode on STM32 MCUs", "https://www.st.com/resource/en/application_note/cd00167594-stm32-microcontroller-system-memory-boot-mode-stmicroelectronics.pdf");
-
-            URL_Add("Extreme Memory Profile", "https://en.wikipedia.org/wiki/Serial_presence_detect#Intel_Extreme_Memory_Profile_(XMP)");
-
-            URL_Add("RAM", "https://en.wikipedia.org/wiki/Random-access_memory");
-
-            URL_Add("SRAM", "https://en.wikipedia.org/wiki/Static_random-access_memory");
-
-            URL_Add("VRAM", "https://en.wikipedia.org/wiki/Video_random-access_memory");
-
-            URL_Add("NVRAM", "https://en.wikipedia.org/wiki/Non-volatile_random-access_memory");
-
-            URL_Add("DMA", "https://en.wikipedia.org/wiki/Direct_memory_access");
-
-            URL_Add("MPU", "https://en.wikipedia.org/wiki/Memory_protection_unit");
-
-            URL_Add("IOMMU", "https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit");
-
-            URL_Add("address space", "https://en.wikipedia.org/wiki/Address_space");
-
-            URL_Add("address space layout randomization", "https://en.wikipedia.org/wiki/Address_space_layout_randomization");
-
-            URL_Add("Physical Address Extension", "https://en.wikipedia.org/wiki/Physical_Address_Extension");
-
-            URL_Add("large object heap", "https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/large-object-heap");
-
-            URL_Add("oh really", "https://en.wiktionary.org/wiki/ORLY#Interjection");
-
-            URL_Add("Space, it says, is big, really big.", "https://www.youtube.com/watch?v=Dwz3XLVxXac&list=PLSoD2CcPrumFUOPyA8aLONTz5jr-IQFu5&index=9&t=0m19s");
-
             URL_Add("analysing", "https://en.wiktionary.org/wiki/analyse#Verb");
 
             URL_Add("analysis", "https://en.wiktionary.org/wiki/analysis#Noun");
@@ -149309,8 +149199,6 @@ namespace OverflowHelper.core
 
             URL_Add("stencil", "https://en.wikipedia.org/wiki/Stencil_printing");
 
-            URL_Add("diamond problem", "https://en.wikipedia.org/wiki/Multiple_inheritance#The_diamond_problem");
-
             URL_Add("dimension", "https://en.wiktionary.org/wiki/dimension#Noun");
 
             URL_Add("dimensions", "https://en.wiktionary.org/wiki/dimension#Noun");
@@ -149338,8 +149226,6 @@ namespace OverflowHelper.core
             URL_Add("multidimensional", "https://en.wiktionary.org/wiki/multidimensional#Adjective");
 
             URL_Add("multiple", "https://en.wiktionary.org/wiki/multiple#Adjective");
-
-            URL_Add("multiple inheritance", "https://en.wikipedia.org/wiki/Multiple_inheritance");
 
             URL_Add("multiple-choice", "https://en.wiktionary.org/wiki/multiple-choice#Adjective");
 
@@ -150118,8 +150004,6 @@ namespace OverflowHelper.core
             URL_Add("unbinilium", "https://en.wikipedia.org/wiki/Unbinilium"); // Chemical element 120
 
             URL_Add("unbihexium", "https://en.wikipedia.org/wiki/Unbihexium"); // Chemical element 126
-
-            URL_Add("RA", "https://docs.oracle.com/cd/E13222_01/wls/docs92/resadapter/understanding.html");
 
             URL_Add("spin–orbit coupling", "https://en.wikipedia.org/wiki/Spin%E2%80%93orbit_interaction");
 
@@ -151369,8 +151253,6 @@ namespace OverflowHelper.core
 
             URL_Add("prioritisation", "https://en.wiktionary.org/wiki/prioritisation#Noun");
 
-            URL_Add("priority inheritance", "https://en.wikipedia.org/wiki/Priority_inheritance");
-
             URL_Add("priority ceiling protocol", "https://en.wikipedia.org/wiki/Priority_ceiling_protocol");
 
             URL_Add("Prototype", "https://en.wikipedia.org/wiki/Prototype_JavaScript_Framework");
@@ -151386,8 +151268,6 @@ namespace OverflowHelper.core
             URL_Add("Proton", "https://en.wikipedia.org/wiki/Proton_(software)");
 
             URL_Add("ProtonDB", "https://en.wikipedia.org/wiki/Proton_(software)#ProtonDB");
-
-            URL_Add("prototype-based inheritance", "https://en.wikipedia.org/wiki/Prototype-based_programming#Criticism");
 
             URL_Add("Protoize", "https://gcc.gnu.org/onlinedocs/gcc-4.4.7/gcc/Running-Protoize.html");
 
@@ -152807,6 +152687,142 @@ namespace OverflowHelper.core
             URL_Add("Dobsonian telescope", "https://en.wikipedia.org/wiki/Dobsonian_telescope");
 
             URL_Add("Event Horizon Telescope", "https://en.wikipedia.org/wiki/Event_Horizon_Telescope");
+
+            URL_Add("understand", "https://en.wiktionary.org/wiki/understand#Verb");
+
+            URL_Add("understanding", "https://en.wiktionary.org/wiki/understand#Verb");
+
+            URL_Add("understood", "https://en.wiktionary.org/wiki/understand#Verb");
+
+            URL_Add("understandable", "https://en.wiktionary.org/wiki/understandable#Adjective");
+
+            URL_Add("understandably", "https://en.wiktionary.org/wiki/understandably#Adverb");
+
+            URL_Add("misunderstand", "https://en.wiktionary.org/wiki/misunderstand#Verb");
+
+            URL_Add("misunderstanding", "https://en.wiktionary.org/wiki/misunderstand#Verb");
+
+            URL_Add("misunderstood", "https://en.wiktionary.org/wiki/misunderstand#Verb");
+
+            URL_Add("as far as I understand", "https://en.wiktionary.org/wiki/AFAIU#Phrase");
+
+            URL_Add("as I understand it", "https://en.wiktionary.org/wiki/AIUI#Adverb");
+
+            URL_Add("if I understand correctly", "https://en.wiktionary.org/wiki/IIUC#Phrase");
+
+            URL_Add("if I remember correctly", "https://en.wiktionary.org/wiki/IIRC#Phrase"); // Old: https://en.wiktionary.org/wiki/IIRC
+
+            URL_Add("memorandum of understanding", "https://en.wikipedia.org/wiki/Memorandum_of_understanding");
+
+            URL_Add("RA", "https://docs.oracle.com/cd/E13222_01/wls/docs92/resadapter/understanding.html");
+
+            URL_Add("statement", "https://en.wiktionary.org/wiki/statement#Noun");
+
+            URL_Add("statements", "https://en.wiktionary.org/wiki/statement#Noun");
+
+            URL_Add("understatement", "https://en.wiktionary.org/wiki/understatement#Noun");
+
+            URL_Add("statement of work", "https://en.wiktionary.org/wiki/SOW#Noun");
+
+            URL_Add("statement of purpose", "https://en.wikipedia.org/wiki/Application_essay");
+
+            URL_Add("prepared statement", "https://en.wikipedia.org/wiki/Prepared_statement");
+
+            URL_Add("prepared statements", "https://en.wikipedia.org/wiki/Prepared_statement");
+
+            URL_Add("if statement", "https://en.wikipedia.org/wiki/Conditional_(computer_programming)#History_and_development");
+
+            URL_Add("Go To Statement Considered Harmful", "https://en.wikipedia.org/wiki/Considered_harmful#History");
+
+            URL_Add("undersampled", "https://en.wiktionary.org/wiki/undersampled#Adjective");
+
+            URL_Add("undersigned", "https://en.wiktionary.org/wiki/undersigned#Noun");
+
+            URL_Add("Underscore.js", "https://en.wikipedia.org/wiki/Underscore.js"); // Old: http://documentcloud.github.com/underscore/
+
+            URL_Add("go to", "https://en.wiktionary.org/wiki/go_to#Verb");
+
+            URL_Add("go amiss", "https://en.wiktionary.org/wiki/go_amiss#Verb");
+
+            URL_Add("get the memo", "https://www.youtube.com/watch?v=g0L-ry0jn6I");
+
+            URL_Add("in memoriam", "https://en.wiktionary.org/wiki/in_memoriam#Noun");
+
+            URL_Add("Memored", "https://github.com/PaquitoSoft/memored");
+
+            URL_Add("Dr. Memory", "https://en.wikipedia.org/wiki/DynamoRIO#Dr._Memory");
+
+            URL_Add("Valgrind", "https://en.wikipedia.org/wiki/Valgrind");
+
+            URL_Add("DRD", "https://en.wikipedia.org/wiki/Valgrind#Other_tools");
+
+            URL_Add("allocation", "https://en.wiktionary.org/wiki/allocation#Noun");
+
+            URL_Add("allocator", "https://en.wiktionary.org/wiki/allocator#Noun");
+
+            URL_Add("allocate", "https://en.wiktionary.org/wiki/allocate#Verb");
+
+            URL_Add("allocated", "https://en.wiktionary.org/wiki/allocate#Verb");
+
+            URL_Add("deallocation", "https://en.wiktionary.org/wiki/deallocation#Noun");
+
+            URL_Add("deallocate", "https://en.wiktionary.org/wiki/deallocate#Verb");
+
+            URL_Add("deallocated", "https://en.wiktionary.org/wiki/deallocate#Verb");
+
+            URL_Add("preallocate", "https://en.wiktionary.org/wiki/preallocate#Verb");
+
+            URL_Add("preallocates", "https://en.wiktionary.org/wiki/preallocate#Verb");
+
+            URL_Add("preallocating", "https://en.wiktionary.org/wiki/preallocate#Verb");
+
+            URL_Add("preallocated", "https://en.wiktionary.org/wiki/preallocate#Verb");
+
+            URL_Add("preallocation", "https://en.wiktionary.org/wiki/preallocation#Noun"); // Old: https://en.wiktionary.org/wiki/preallocation
+
+            URL_Add("unallocated", "https://en.wiktionary.org/wiki/unallocated#Adjective");
+
+            URL_Add("MTD", "https://en.wikipedia.org/wiki/Memory_Technology_Device");
+
+            URL_Add("stack-allocated", "https://en.wikipedia.org/wiki/Stack-based_memory_allocation");
+
+            URL_Add("heap", "https://en.wikipedia.org/wiki/C_dynamic_memory_allocation#Rationale");
+
+            URL_Add("alloca()", "https://en.wikipedia.org/wiki/Stack-based_memory_allocation#System_interface");
+
+            URL_Add("NOR flash", "https://en.wikipedia.org/wiki/Flash_memory#NOR_flash");
+
+            URL_Add("UniFlash", "https://www.ti.com/tool/UNIFLASH");
+
+            URL_Add("application note 2606: Introduction to system memory boot mode on STM32 MCUs", "https://www.st.com/resource/en/application_note/cd00167594-stm32-microcontroller-system-memory-boot-mode-stmicroelectronics.pdf");
+
+            URL_Add("Extreme Memory Profile", "https://en.wikipedia.org/wiki/Serial_presence_detect#Intel_Extreme_Memory_Profile_(XMP)");
+
+            URL_Add("RAM", "https://en.wikipedia.org/wiki/Random-access_memory");
+
+            URL_Add("SRAM", "https://en.wikipedia.org/wiki/Static_random-access_memory");
+
+            URL_Add("VRAM", "https://en.wikipedia.org/wiki/Video_random-access_memory");
+
+            URL_Add("NVRAM", "https://en.wikipedia.org/wiki/Non-volatile_random-access_memory");
+
+            URL_Add("DMA", "https://en.wikipedia.org/wiki/Direct_memory_access");
+
+            URL_Add("MPU", "https://en.wikipedia.org/wiki/Memory_protection_unit");
+
+            URL_Add("IOMMU", "https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit");
+
+            URL_Add("address space", "https://en.wikipedia.org/wiki/Address_space");
+
+            URL_Add("address space layout randomization", "https://en.wikipedia.org/wiki/Address_space_layout_randomization");
+
+            URL_Add("Physical Address Extension", "https://en.wikipedia.org/wiki/Physical_Address_Extension");
+
+            URL_Add("large object heap", "https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/large-object-heap");
+
+            URL_Add("oh really", "https://en.wiktionary.org/wiki/ORLY#Interjection");
+
+            URL_Add("Space, it says, is big, really big.", "https://www.youtube.com/watch?v=Dwz3XLVxXac&list=PLSoD2CcPrumFUOPyA8aLONTz5jr-IQFu5&index=9&t=0m19s");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -154250,6 +154266,7 @@ namespace OverflowHelper.core
             correctionAdd("Thaks in advance_", "thanks in advance_");
             correctionAdd("Thanks in advice_", "thanks in advance_");
             correctionAdd("thanks in advice_", "thanks in advance_");
+            correctionAdd("thanx in advance_", "thanks in advance_");
             correctionAdd("Thx in advance_", "thanks in advance_");
             correctionAdd("ty in advance_", "thanks in advance_");
             correctionAdd("T.I.A_", "thanks in advance_");
@@ -170537,6 +170554,8 @@ namespace OverflowHelper.core
 
             URL_Add("Godbolt_", "https://github.com/mattgodbolt/compiler-explorer");
 
+            URL_Add("inheritance_", "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)");
+
             URL_Add("no key action keycode (KC_NO. QMK. 0 (decimal). 00 (hexadecimal))_", "https://github.com/qmk/qmk_firmware/blob/master/docs/keycodes.md");
 
             URL_Add("inherit key keycode (KC_TRANSPARENT. QMK. 1 (decimal). 01 (hexadecimal))_", "https://github.com/qmk/qmk_firmware/blob/master/docs/keycodes.md");
@@ -171597,8 +171616,6 @@ namespace OverflowHelper.core
 
             URL_Add("temperature_", "https://en.wiktionary.org/wiki/temperature#Noun");
 
-            URL_Add("underscore_", "https://en.wiktionary.org/wiki/underscore#Noun");
-
             URL_Add("structure_", "https://en.wiktionary.org/wiki/structure#Verb");
 
             URL_Add("hardware_", "https://en.wikipedia.org/wiki/Computer_hardware");
@@ -172397,8 +172414,6 @@ namespace OverflowHelper.core
 
             URL_Add("proceeded_", "https://en.wiktionary.org/wiki/proceed#Verb");
 
-            URL_Add("understanding_", "https://en.wiktionary.org/wiki/understanding#Noun");
-
             URL_Add("alpha_", "https://en.wiktionary.org/wiki/alpha#Noun");
 
             URL_Add("wake up_", "https://en.wiktionary.org/wiki/wake_up#Verb");
@@ -172498,8 +172513,6 @@ namespace OverflowHelper.core
             URL_Add("dump_", "https://en.wiktionary.org/wiki/dump#Verb");
 
             URL_Add("else_", "https://en.wikipedia.org/wiki/Conditional_(computer_programming)#If%E2%80%93then(%E2%80%93else)");
-
-            URL_Add("inheritance_", "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)");
 
             URL_Add("constructor_", "https://en.wikipedia.org/wiki/Constructor_%28object-oriented_programming%29");
 
@@ -174296,6 +174309,10 @@ namespace OverflowHelper.core
             URL_Add("ANSI_", "https://en.wikipedia.org/wiki/British_and_American_keyboards#Windows_keyboards");
 
             URL_Add("null-terminated string_", "https://en.wikipedia.org/wiki/Null-terminated_string");
+
+            URL_Add("understanding_", "https://en.wiktionary.org/wiki/understanding#Noun");
+
+            URL_Add("underscore_", "https://en.wiktionary.org/wiki/underscore#Noun");
 
         } //addLookupData_alternativeWordSet()
 
@@ -176199,6 +176216,7 @@ namespace OverflowHelper.core
             correctionAdd("Keychron 2024 design and production quality issues with keychattering and missed keystrokes__", "Keychron 2024 design and production quality issues with keychattering and missed keystrokes (1xx instances and counting)__"); // The older mapping
             correctionAdd("Keychron 2024 production quality issues with keychattering and missed keystrokes__", "Keychron 2024 design and production quality issues with keychattering and missed keystrokes (1xx instances and counting)__");
             correctionAdd("the 2024 Keychron manufacturing problems__", "Keychron 2024 design and production quality issues with keychattering and missed keystrokes (1xx instances and counting)__");
+            correctionAdd("the quality catastrophe of 2024__", "Keychron 2024 design and production quality issues with keychattering and missed keystrokes (1xx instances and counting)__");
             correctionAdd("a problem with key chattering__", "Keychron 2024 design and production quality issues with keychattering and missed keystrokes (1xx instances and counting)__");
             correctionAdd("a history of quality problems__", "Keychron 2024 design and production quality issues with keychattering and missed keystrokes (1xx instances and counting)__");
             correctionAdd("the severe quality problems__", "Keychron 2024 design and production quality issues with keychattering and missed keystrokes (1xx instances and counting)__");
@@ -182167,6 +182185,7 @@ namespace OverflowHelper.core
             correctionAdd("thst___", "this___"); // A true typo of "that" (that should have been "this" in the context)
             correctionAdd("rhis___", "this___"); // A true typo
             correctionAdd("thid___", "this___"); // A true typo
+            correctionAdd("yhis___", "this___"); // A true typo
             correctionAdd("tis___", "this___");
             correctionAdd("ths___", "this___");
             correctionAdd("dis___", "this___");
@@ -183628,6 +183647,7 @@ namespace OverflowHelper.core
             //
             //   <https://en.wikipedia.org/wiki/Point_of_sale>
             //
+            correctionAdd("electronic point of sale___", "point of sale___"); // For the cross-reference
             correctionAdd("Point of Sale___", "point of sale___");
             correctionAdd("POS___", "point of sale___");
             correctionAdd("pos___", "point of sale___");
@@ -183786,10 +183806,11 @@ namespace OverflowHelper.core
             //   <https://github.com/selfteaching/How-To-Ask-Questions-The-Smart-Way/blob/master/How-To-Ask-Questions-The-Smart-Way.md#introduction>
             //
             correctionAdd("How to ask questions the smart way___", "How to ask questions the smart way (by ESR)___");
-            correctionAdd("Eric S. Raymond (ESR)___", "How to ask questions the smart way (by ESR)___");
+            correctionAdd("Eric S. Raymond (ESR)___", "How to ask questions the smart way (by ESR)___"); // For the cross-reference
             correctionAdd("ESR's guide___", "How to ask questions the smart way (by ESR)___");
-            correctionAdd("LMGTFY___", "How to ask questions the smart way (by ESR)___");
-            correctionAdd("RTFM___", "How to ask questions the smart way (by ESR)___");
+            correctionAdd("ESR guide___", "How to ask questions the smart way (by ESR)___");
+            correctionAdd("LMGTFY___", "How to ask questions the smart way (by ESR)___"); // For the cross-reference
+            correctionAdd("RTFM___", "How to ask questions the smart way (by ESR)___"); // For the cross-reference
 
             // Of the "B" programming language (also by Dennis Ritchie)
             //
@@ -186662,6 +186683,7 @@ namespace OverflowHelper.core
             correctionAdd("keyhchron____", "Keychron____");
             correctionAdd("keyschron____", "Keychron____");
             correctionAdd("key chron____", "Keychron____");
+            correctionAdd("Keychoren____", "Keychron____");
             correctionAdd("KeyChron____", "Keychron____");
             correctionAdd("KEychron____", "Keychron____");
             correctionAdd("KEYCHRON____", "Keychron____");
@@ -187477,6 +187499,8 @@ namespace OverflowHelper.core
             correctionAdd("a K10 V2_____", "K10 V2 with overlubricated switches_____");
             correctionAdd("K10 V2_____", "K10 V2 with overlubricated switches_____");
 
+            correctionAdd("Mine_____", "my_____");
+            correctionAdd("mine_____", "my_____");
             correctionAdd("mey_____", "my_____");
             correctionAdd("myy_____", "my_____");
             correctionAdd("muy_____", "my_____");

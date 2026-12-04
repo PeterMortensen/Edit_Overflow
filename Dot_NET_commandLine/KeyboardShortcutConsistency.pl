@@ -89,6 +89,8 @@
 #                                                                           #
 #             2024-07-31   Added an exception for an HTTP link              #
 #                                                                           #
+#             2026-12-04   Added an exception for an HTTP link              #
+#                                                                           #
 #############################################################################
 
 # Future:
@@ -309,14 +311,14 @@ if ($proceedWithMainProcessing)
             # Exceptions
             if (!     # Gotcha: "!" has highest precedence. We must
                       #         use an extra set of parentheses.
-                      #         Otherwise, "!" only applies to 
+                      #         Otherwise, "!" only applies to
                       #         the first term...
                  (
                    (/"\/\/"/) || # That is:  "//"
-                   (/\\\/\//) || # E.g.:     wiki\//'  (in a PHP file, 
+                   (/\\\/\//) || # E.g.:     wiki\//'  (in a PHP file,
                                  #                      escaped "/")
-                   (/i\/\//)  || # E.g.:     wiki//'   (in generated 
-                                 #                      HTML, non-escaped 
+                   (/i\/\//)  || # E.g.:     wiki//'   (in generated
+                                 #                      HTML, non-escaped
                                  #                      "/"))
                    0
 
@@ -427,6 +429,7 @@ if ($proceedWithMainProcessing)
                     ($URL eq 'http://www.trirand.com/jqgridwiki/doku.php?id=start')                                                                           ||  # 10
                     ($URL eq 'http://z80.info/zip/z80cpu_um.pdf')                                                                                             ||  # 11
                     ($URL eq 'http://www.laputan.org/pub/papers/Cathedral-Paper.pdf')                                                                         ||  # 12
+                    ($URL eq 'http://www.catb.org/~esr/faqs/smart-questions.html')                                                                            ||  # 13. An alternative is <https://github.com/selfteaching/How-To-Ask-Questions-The-Smart-Way/blob/master/How-To-Ask-Questions-The-Smart-Way.md#introduction>.
                     0
                   )
                )
