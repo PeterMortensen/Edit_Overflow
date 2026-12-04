@@ -2715,6 +2715,8 @@ namespace OverflowHelper.core
             //
             //   <https://www.youtube.com/shorts/bvnl0OL2ZTs>
             //
+            //   <https://www.youtube.com/watch?v=zvl1bR5N1U4>
+            //
             correctionAdd("Tin whiskers", "tin whiskers");
 
             correctionAdd("Solder paste", "solder paste");
@@ -27009,6 +27011,8 @@ namespace OverflowHelper.core
 
             correctionAdd("bio-weapon", "bioweapon");
 
+            correctionAdd("re-arm", "rearm");
+
             // A weapon
             correctionAdd("nun-chucks", "nunchucks");
 
@@ -32007,6 +32011,7 @@ namespace OverflowHelper.core
             correctionAdd("alredy", "already");
             correctionAdd("aready", "already");
             correctionAdd("alread", "already");
+            correctionAdd("Alread", "already");
             correctionAdd("alrady", "already");
             correctionAdd("aleady", "already");
             correctionAdd("alrdy", "already");
@@ -34274,6 +34279,7 @@ namespace OverflowHelper.core
             correctionAdd("initalized", "initialised");
             correctionAdd("initilized", "initialised");
             correctionAdd("innitlized", "initialised");
+            correctionAdd("intialized", "initialised");
             correctionAdd("initlized", "initialised");
             correctionAdd("inilized", "initialised");
             correctionAdd("initated", "initialised");
@@ -34289,6 +34295,7 @@ namespace OverflowHelper.core
 
             correctionAdd("re-initiliaze", "reinitialise");
             correctionAdd("re-initialize", "reinitialise");
+            correctionAdd("re-init", "reinitialise");
             correctionAdd("reinit", "reinitialise");
             correctionAdd("Reinit", "reinitialise");
 
@@ -45952,6 +45959,8 @@ namespace OverflowHelper.core
 
             correctionAdd("incidious", "insidious");
             correctionAdd("Incidious", "insidious");
+
+            correctionAdd("mistery", "mystery");
 
             // Related: "shrouded in mystery": Cryptic,
             //          concealed, or obfuscated.
@@ -65754,6 +65763,7 @@ namespace OverflowHelper.core
             correctionAdd("precious", "previous"); // A true typo
             correctionAdd("previuos", "previous");
             correctionAdd("pervious", "previous"); // A true typo
+            correctionAdd("prevopus", "previous");
             correctionAdd("prevous", "previous");
             correctionAdd("previus", "previous");
             correctionAdd("previos", "previous");
@@ -97797,6 +97807,7 @@ namespace OverflowHelper.core
             correctionAdd("oftenly", "often");
             correctionAdd("oftern", "often");
             correctionAdd("offten", "often");
+            correctionAdd("oftens", "often");
             correctionAdd("oftem", "often");
 
             correctionAdd("ofter", "more often");
@@ -128897,6 +128908,8 @@ namespace OverflowHelper.core
 
             URL_Add("insidious", "https://en.wiktionary.org/wiki/insidious#Adjective");
 
+            URL_Add("mystery", "https://en.wiktionary.org/wiki/mystery#Noun");
+
             URL_Add("Invidious", "https://invidious.io/");
 
             URL_Add("friendly", "https://en.wiktionary.org/wiki/friendly#Adjective");
@@ -130508,6 +130521,8 @@ namespace OverflowHelper.core
             URL_Add("weapon", "https://en.wiktionary.org/wiki/weapon#Noun");
 
             URL_Add("bioweapon", "https://en.wiktionary.org/wiki/bioweapon#Noun");
+
+            URL_Add("rearm", "https://en.wiktionary.org/wiki/rearm#Verb");
 
             URL_Add("Boolean", "https://en.wiktionary.org/wiki/Boolean#Noun");
 
@@ -157663,6 +157678,7 @@ namespace OverflowHelper.core
             correctionAdd("condinuoes_", "continuous_");
             correctionAdd("continiuos_", "continuous_");
             correctionAdd("continuoes_", "continuous_");
+            correctionAdd("Continious_", "continuous_");
             correctionAdd("continous_", "continuous_");
             correctionAdd("Continous_", "continuous_");
             correctionAdd("continios_", "continuous_");
