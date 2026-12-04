@@ -1161,6 +1161,19 @@ namespace OverflowHelper.core
             correctionAdd("Windows Nano server", "Microsoft Nano Server");
             correctionAdd("Windows Nano", "Microsoft Nano Server");
 
+            correctionAdd("handeler", "handler");
+
+            correctionAdd("event-handler", "event handler");
+
+            correctionAdd("event driven", "event-driven");
+
+            correctionAdd("single-event upset", "single-event latchup");
+            correctionAdd("latch-up", "single-event latchup");
+            correctionAdd("latch up", "single-event latchup");
+            correctionAdd("latchup", "single-event latchup");
+
+            correctionAdd("EventBrite", "Eventbrite");
+
             // The verb
             correctionAdd("utilisation", "use"); // Misplaced formality. The verbose version of "use".
             correctionAdd("utilization", "use"); // Misplaced formality. The verbose version of "use".
@@ -18923,10 +18936,12 @@ namespace OverflowHelper.core
             correctionAdd("harddisk driver", "hard disk drive");
             correctionAdd("rotating rust", "hard disk drive");
             correctionAdd("spinning rust", "hard disk drive");
+            correctionAdd("rust drives", "hard disk drive");
             correctionAdd("hard drive", "hard disk drive"); // An expansion.
             correctionAdd("Hard Drive", "hard disk drive");
             correctionAdd("hard-drive", "hard disk drive");
             correctionAdd("Hard drive", "hard disk drive");
+            correctionAdd("rust drive", "hard disk drive");
             correctionAdd("harddrive", "hard disk drive"); // An expansion.
             correctionAdd("hard disk", "hard disk drive"); // An expansion.
             correctionAdd("Hard Disk", "hard disk drive");
@@ -24408,8 +24423,10 @@ namespace OverflowHelper.core
             correctionAdd("Careers", "Stack Overflow Careers");
             correctionAdd("careers", "Stack Overflow Careers");
 
-            correctionAdd("developer story", "Stack Overflow Developer Story");
+            correctionAdd("Stack Overflow software developer story", "Stack Overflow Developer Story");
             correctionAdd("Stack Overflow developer story", "Stack Overflow Developer Story");
+            correctionAdd("software developer story", "Stack Overflow Developer Story");
+            correctionAdd("developer story", "Stack Overflow Developer Story");
 
             correctionAdd("Stack Overflow jobs", "Stack Overflow Jobs");
             correctionAdd("StackOverflowgeddon", "Stack Overflow Jobs");
@@ -28526,9 +28543,6 @@ namespace OverflowHelper.core
             correctionAdd("new york", "New York");
             correctionAdd("NewYork", "New York");
             correctionAdd("NYC", "New York");
-
-            correctionAdd("9/11 attacks", "September 11 attacks");
-            correctionAdd("9/11", "September 11 attacks");
 
             // A United States newspaper
             correctionAdd("Wall Street Journal", "The Wall Street Journal");
@@ -32681,6 +32695,8 @@ namespace OverflowHelper.core
 
             correctionAdd("movees", "moves");
             correctionAdd("mows", "moves");
+
+            correctionAdd("moveing", "moving");
 
             correctionAdd("m0v3d", "moved");
 
@@ -37920,10 +37936,15 @@ namespace OverflowHelper.core
             correctionAdd("oct", "October");
             correctionAdd("Oct", "October");
 
+            correctionAdd("Novemenber", "November");
+            correctionAdd("novemenber", "November");
+            correctionAdd("november", "November");
+            correctionAdd("Nov", "November");
+            correctionAdd("nov", "November");
+            correctionAdd("Nav", "November");
+
             correctionAdd("halloween", "Halloween");
 
-            // Note: "November" is in an alternative word set
-            //
             correctionAdd("december", "December");
             correctionAdd("Decmeber", "December");
             correctionAdd("Decb", "December");
@@ -51140,17 +51161,6 @@ namespace OverflowHelper.core
             correctionAdd("wobally", "wobbly");
             correctionAdd("Wobally", "wobbly");
 
-            correctionAdd("event driven", "event-driven");
-
-            correctionAdd("event-handler", "event handler");
-
-            correctionAdd("single-event upset", "single-event latchup");
-            correctionAdd("latch-up", "single-event latchup");
-            correctionAdd("latch up", "single-event latchup");
-            correctionAdd("latchup", "single-event latchup");
-
-            correctionAdd("EventBrite", "Eventbrite");
-
             correctionAdd("accute", "acute");
 
             correctionAdd("accutely", "acutely");
@@ -57692,6 +57702,7 @@ namespace OverflowHelper.core
             correctionAdd("zalgo", "Zalgo");
             correctionAdd("Zaldo", "Zalgo");
             correctionAdd("zaldo", "Zalgo");
+            correctionAdd("ZALGO", "Zalgo");
 
             correctionAdd("Byte Order Marker", "BOM");
             correctionAdd("Byte-Order Mark", "BOM");
@@ -59591,24 +59602,30 @@ namespace OverflowHelper.core
             correctionAdd("cross origin request", "cross-origin request");
             correctionAdd("cross origin", "cross-origin request");
 
-            correctionAdd("debvelopper", "developer");
-            correctionAdd("developper", "developer");
-            correctionAdd("develeoper", "developer");
-            correctionAdd("Developper", "developer");
-            correctionAdd("develoepr", "developer");
-            correctionAdd("develepor", "developer");
-            correctionAdd("develaper", "developer");
-            correctionAdd("devolaper", "developer");
-            correctionAdd("Developer", "developer");
-            correctionAdd("devleoper", "developer");
-            correctionAdd("devloper", "developer");
-            correctionAdd("develper", "developer");
-            correctionAdd("deloper", "developer");
-            correctionAdd("devel", "developer"); // Expansion.
-            correctionAdd("Dev", "developer");
-            correctionAdd("dev", "developer"); // Expansion.
-
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/software_developer#Noun>
+            //
+            //   <https://www.coursera.org/articles/software-developer>
+            //
             correctionAdd("Software Developer", "software developer");
+            correctionAdd("debvelopper", "software developer");
+            correctionAdd("developper", "software developer");
+            correctionAdd("develeoper", "software developer");
+            correctionAdd("Developper", "software developer");
+            correctionAdd("develoepr", "software developer");
+            correctionAdd("develepor", "software developer");
+            correctionAdd("develaper", "software developer");
+            correctionAdd("devolaper", "software developer");
+            correctionAdd("Developer", "software developer");
+            correctionAdd("devleoper", "software developer");
+            correctionAdd("developer", "software developer");
+            correctionAdd("devloper", "software developer");
+            correctionAdd("develper", "software developer");
+            correctionAdd("deloper", "software developer");
+            correctionAdd("devel", "software developer"); // Expansion.
+            correctionAdd("Dev", "software developer");
+            correctionAdd("dev", "software developer"); // Expansion.
 
             correctionAdd("developpers", "software developers");
             correctionAdd("Developers", "software developers");
@@ -59635,10 +59652,11 @@ namespace OverflowHelper.core
             correctionAdd("sde", "software development engineer");
             correctionAdd("SDE", "software development engineer");
 
-            correctionAdd("T-saped professional", "T-shaped developer");
-            correctionAdd("T-saped developer", "T-shaped developer");
-            correctionAdd("T-shaped", "T-shaped developer");
-            correctionAdd("T-saped", "T-shaped developer");
+            correctionAdd("T-saped professional", "T-shaped software developer");
+            correctionAdd("T-shaped developer", "T-shaped software developer");
+            correctionAdd("T-saped developer", "T-shaped software developer");
+            correctionAdd("T-shaped", "T-shaped software developer");
+            correctionAdd("T-saped", "T-shaped software developer");
 
             correctionAdd("full stack web developer", "full-stack developer");
             correctionAdd("full stack developer", "full-stack developer");
@@ -59878,13 +59896,12 @@ namespace OverflowHelper.core
             //
             correctionAdd("pycom", "Pycom");
 
-            // Newsgroups. Destroyed by AOL (Eternal September)
+            // Newsgroups. Destroyed by AOL (Eternal September on Usenet)
+            correctionAdd("Eternal September on Usenet", "Usenet"); // For the cross-reference
+            correctionAdd("Eternal September", "Usenet"); // For the cross-reference
             correctionAdd("usenet", "Usenet");
             correctionAdd("USENET", "Usenet");
             correctionAdd("USEnet", "Usenet");
-
-            correctionAdd("eternal September", "Eternal September");
-            correctionAdd("eternal september", "Eternal September");
 
             correctionAdd("aol", "AOL");
             correctionAdd("Aol", "AOL");
@@ -65240,6 +65257,7 @@ namespace OverflowHelper.core
 
             correctionAdd("in sale", "on sale");
 
+            correctionAdd("Electronic Point Of Sale", "electronic point of sale");
             correctionAdd("EPOS", "electronic point of sale");
             correctionAdd("epos", "electronic point of sale");
 
@@ -75917,18 +75935,12 @@ namespace OverflowHelper.core
 
             correctionAdd("midlet", "MIDlet");
 
+            // Note: "navigation" is in an alternative word set
             correctionAdd("naviagate", "navigate");
             correctionAdd("naviguate", "navigate");
             correctionAdd("nvaigate", "navigate");
             correctionAdd("nagivate", "navigate");
             correctionAdd("naviagte", "navigate"); // A true typo
-
-            correctionAdd("nagivation", "navigation");
-            correctionAdd("nuvigation", "navigation");
-            correctionAdd("Navigaion", "navigation");
-            correctionAdd("navigaion", "navigation");
-            correctionAdd("nav", "navigation");
-            correctionAdd("Nav", "navigation");
 
             correctionAdd("nav bar", "navigation bar");
             correctionAdd("Nav bar", "navigation bar");
@@ -109347,6 +109359,8 @@ namespace OverflowHelper.core
 
             correctionAdd("hushmic", "HushMic");
 
+            correctionAdd("Terrorist", "terrorist");
+
             // Note: "picture" is in an alternative word set
             correctionAdd("pitoresque", "picturesque");
 
@@ -111227,8 +111241,6 @@ namespace OverflowHelper.core
             URL_Add("two cents", "https://en.wiktionary.org/wiki/two_cents#Noun");
 
             URL_Add("FITS", "https://en.wikipedia.org/wiki/FITS");
-
-            URL_Add("Eternal September", "https://en.wikipedia.org/wiki/Eternal_September");
 
             URL_Add("Ph.D.", "https://en.wikipedia.org/wiki/Doctor_of_Philosophy");
 
@@ -116476,8 +116488,6 @@ namespace OverflowHelper.core
 
             URL_Add("holistic", "https://en.wiktionary.org/wiki/holistic#Adjective");
 
-            URL_Add("navigation", "https://en.wiktionary.org/wiki/navigation#Noun");
-
             URL_Add("whiny", "https://en.wiktionary.org/wiki/whiny#Adjective");
 
             URL_Add("shrinkwrap", "https://en.wiktionary.org/wiki/shrinkwrap#Verb");
@@ -116491,40 +116501,6 @@ namespace OverflowHelper.core
             URL_Add("wrapper", "https://en.wiktionary.org/wiki/wrapper#Noun");
 
             URL_Add("word wrap", "https://en.wiktionary.org/wiki/word_wrap#Verb");
-
-            URL_Add("writing on the wall", "https://en.wiktionary.org/wiki/writing_on_the_wall#Noun");
-
-            URL_Add("write", "https://en.wiktionary.org/wiki/write#Verb");
-
-            URL_Add("writing", "https://en.wiktionary.org/wiki/writing#Verb");
-
-            URL_Add("wrote", "https://en.wiktionary.org/wiki/write#Verb");
-
-            URL_Add("writers", "https://en.wiktionary.org/wiki/writer#Noun");
-
-            URL_Add("miswriting", "https://en.wiktionary.org/wiki/miswrite#Verb");
-
-            URL_Add("self-written", "https://en.wikipedia.org/wiki/Autobiography");
-
-            URL_Add("write off", "https://en.wiktionary.org/wiki/write_off#Verb");
-
-            URL_Add("write-up", "https://en.wiktionary.org/wiki/write-up#Noun");
-
-            URL_Add("write-ups", "https://en.wiktionary.org/wiki/write-up#Noun");
-
-            URL_Add("handwrite", "https://en.wiktionary.org/wiki/handwrite#Verb");
-
-            URL_Add("typewriter", "https://en.wikipedia.org/wiki/Typewriter");
-
-            URL_Add("handwriting", "https://en.wiktionary.org/wiki/handwriting#Noun");
-
-            URL_Add("technical writing", "https://en.wikipedia.org/wiki/Technical_writing");
-
-            URL_Add("LibreOffice Writer", "https://en.wikipedia.org/wiki/LibreOffice_Writer");
-
-            URL_Add("KWrite", "https://en.wikipedia.org/wiki/KWrite");
-
-            URL_Add("COW", "https://en.wikipedia.org/wiki/Copy-on-write");
 
             URL_Add("left-to-right", "https://en.wikipedia.org/wiki/Writing_system#Directionality_and_orientation"); // Old: <https://en.wikipedia.org/wiki/Writing_system#Directionality>
 
@@ -116545,8 +116521,6 @@ namespace OverflowHelper.core
             URL_Add("nondesirable", "https://en.wiktionary.org/wiki/nondesirable#Adjective");
 
             URL_Add("Eurasia", "https://en.wiktionary.org/wiki/Eurasia#Proper_noun");
-
-            URL_Add("September 11 attacks", "https://en.wikipedia.org/wiki/September_11_attacks");
 
             URL_Add("disconnected", "https://en.wiktionary.org/wiki/disconnected#Adjective");
 
@@ -116919,8 +116893,6 @@ namespace OverflowHelper.core
             URL_Add("provided", "https://en.wiktionary.org/wiki/provide#Verb");
 
             URL_Add("skimmable", "https://en.wiktionary.org/wiki/skimmable#Adjective"); // Old: https://en.wiktionary.org/wiki/skimmable
-
-            URL_Add("software developer", "https://simple.wikipedia.org/wiki/Software_developer");
 
             URL_Add("spent", "https://en.wiktionary.org/wiki/spend#Verb");
 
@@ -117389,8 +117361,6 @@ namespace OverflowHelper.core
             URL_Add("tolerable", "https://en.wiktionary.org/wiki/tolerable#Adjective");
 
             URL_Add("unconditional", "https://en.wiktionary.org/wiki/unconditional#Adjective");
-
-            URL_Add("Navicat", "https://en.wikipedia.org/wiki/Navicat");
 
             URL_Add("Okta", "https://en.wikipedia.org/wiki/Okta_(company)#Products");
 
@@ -120967,8 +120937,6 @@ namespace OverflowHelper.core
             URL_Add("accidental", "https://en.wiktionary.org/wiki/accidental#Adjective");
 
             URL_Add("Bowser", "https://en.wikipedia.org/wiki/Bowser");
-
-            URL_Add("Developer Relations", "https://en.wikipedia.org/wiki/Developer_relations");
 
             URL_Add("glaring", "https://en.wiktionary.org/wiki/glaring#Adjective");
 
@@ -126046,10 +126014,6 @@ namespace OverflowHelper.core
 
             URL_Add("Puppeteer", "https://developers.google.com/web/tools/puppeteer/");
 
-            URL_Add("developer", "https://en.wiktionary.org/wiki/developer#Noun"); // Old: https://en.wikipedia.org/wiki/Software_developer
-
-            URL_Add("software developers", "https://en.wiktionary.org/wiki/developer#Noun"); // Old: https://en.wikipedia.org/wiki/Software_developer
-
             URL_Add("Disk Drill", "https://en.wikipedia.org/wiki/Disk_Drill");
 
             URL_Add("palettes", "https://en.wiktionary.org/wiki/palette#Noun");
@@ -128358,8 +128322,6 @@ namespace OverflowHelper.core
 
             URL_Add("Drush", "https://www.drupal.org/docs/develop/development-tools/drush");
 
-            URL_Add("event handler", "https://en.wiktionary.org/wiki/event_handler#Noun");
-
             URL_Add("in contrast", "https://en.wiktionary.org/wiki/in_contrast#Prepositional_phrase");
 
             URL_Add("progress bar", "https://en.wiktionary.org/wiki/progress_bar#Noun");
@@ -128554,7 +128516,11 @@ namespace OverflowHelper.core
 
             URL_Add("October", "https://en.wiktionary.org/wiki/October#Proper_noun");
 
+            URL_Add("November", "https://en.wiktionary.org/wiki/November#Proper_noun");
+
             URL_Add("December", "https://en.wiktionary.org/wiki/December#Proper_noun");
+
+            URL_Add("terrorist", "https://en.wiktionary.org/wiki/terrorist#Noun");
 
             URL_Add("decelerated", "https://en.wiktionary.org/wiki/decelerate#Verb");
 
@@ -133530,32 +133496,6 @@ namespace OverflowHelper.core
 
             URL_Add("SVG", "https://en.wikipedia.org/wiki/SVG"); // Old: https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
 
-            URL_Add("interrupt", "https://en.wiktionary.org/wiki/interrupt#Noun");
-
-            URL_Add("interrupts", "https://en.wiktionary.org/wiki/interrupt#Noun");
-
-            URL_Add("interrupted", "https://en.wiktionary.org/wiki/interrupt#Verb");
-
-            URL_Add("uninterrupted", "https://en.wiktionary.org/wiki/uninterrupted#Adjective");
-
-            URL_Add("uninterruptible", "https://en.wiktionary.org/wiki/uninterruptible#Adjective");
-
-            URL_Add("interrupt request", "https://en.wikipedia.org/wiki/Interrupt_request");
-
-            URL_Add("interrupt descriptor table", "https://en.wikipedia.org/wiki/Interrupt_descriptor_table");
-
-            URL_Add("interrupt vector", "https://en.wikipedia.org/wiki/Interrupt_vector_table");
-
-            URL_Add("ISR", "https://en.wikipedia.org/wiki/Interrupt_handler");
-
-            URL_Add("ISRs", "https://en.wikipedia.org/wiki/Interrupt_handler");
-
-            URL_Add("generic interrupt controller", "https://www.intel.com/content/www/us/en/docs/programmable/814346/24-1/generic-interrupt-controller-gic.html");
-
-            URL_Add("nested vectored interrupt controller", "https://www.st.com/resource/en/product_training/STM32WB-System-Nested-Vectored-Interrupt-Control-NVIC.pdf");
-
-            URL_Add("APIC", "https://en.wikipedia.org/wiki/Advanced_Programmable_Interrupt_Controller#APIC_timer");
-
             URL_Add("train wreck", "https://en.wiktionary.org/wiki/train_wreck#Noun");
 
             URL_Add("trainer", "https://en.wiktionary.org/wiki/trainer#Noun");
@@ -133953,6 +133893,8 @@ namespace OverflowHelper.core
             URL_Add("move", "https://en.wiktionary.org/wiki/move#Verb");
 
             URL_Add("moves", "https://en.wiktionary.org/wiki/move#Verb");
+
+            URL_Add("moving", "https://en.wiktionary.org/wiki/move#Verb");
 
             URL_Add("moved", "https://en.wiktionary.org/wiki/move#Verb");
 
@@ -139215,14 +139157,6 @@ namespace OverflowHelper.core
 
             URL_Add("TvOS", "https://en.wikipedia.org/wiki/TvOS");
 
-            URL_Add("hard code", "https://en.wiktionary.org/wiki/hard_code#Verb");
-
-            URL_Add("hard coding", "https://en.wiktionary.org/wiki/hard_code#Verb");
-
-            URL_Add("hard coded", "https://en.wiktionary.org/wiki/hard_code#Verb");
-
-            URL_Add("hand-code", "https://en.wiktionary.org/wiki/hand-code#Verb");
-
             URL_Add("JavaScriptCore", "https://en.wikipedia.org/wiki/WebKit#JavaScriptCore");
 
             URL_Add("onchange", "https://www.w3schools.com/jsref/event_onchange.asp");
@@ -140513,7 +140447,7 @@ namespace OverflowHelper.core
 
             URL_Add("hard skill", "https://en.wiktionary.org/wiki/hard_skill#Noun");
 
-            URL_Add("T-shaped developer", "https://en.wikipedia.org/wiki/T-shaped_skills");
+            URL_Add("T-shaped software developer", "https://en.wikipedia.org/wiki/T-shaped_skills");
 
             URL_Add("relubricating", "https://en.wiktionary.org/wiki/relubricate#Verb");
 
@@ -142246,8 +142180,6 @@ namespace OverflowHelper.core
             URL_Add("unify all branches in Keychron's fork", "https://github.com/Keychron/qmk_firmware/issues/217#issuecomment-3479051277");
 
             URL_Add("the old QMK keycodes", "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/docs/keycodes.md");
-
-            URL_Add("hand-wiring", "https://docs.qmk.fm/hand_wire");
 
             URL_Add("FlickBoard", "https://github.com/nightkr/flickboard");
 
@@ -144213,11 +144145,17 @@ namespace OverflowHelper.core
 
             URL_Add("systems engineers", "https://en.wikipedia.org/wiki/Systems_engineering#History");
 
+            URL_Add("software developer", "https://en.wiktionary.org/wiki/developer#Noun"); // Old: https://en.wikipedia.org/wiki/Software_developer
+
+            URL_Add("software developers", "https://en.wiktionary.org/wiki/developer#Noun"); // Old: https://en.wikipedia.org/wiki/Software_developer
+
+            URL_Add("senior software developer", "https://en.wikipedia.org/wiki/Lead_programmer");
+
+            URL_Add("Developer Relations", "https://en.wikipedia.org/wiki/Developer_relations");
+
             URL_Add("junior", "https://en.wiktionary.org/wiki/junior#Adjective");
 
             URL_Add("senior engineer", "https://study.com/articles/difference_between_senior_principle_engineer.html");
-
-            URL_Add("senior software developer", "https://en.wikipedia.org/wiki/Lead_programmer");
 
             URL_Add("civil engineer", "https://en.wikipedia.org/wiki/Civil_engineer");
 
@@ -146177,10 +146115,6 @@ namespace OverflowHelper.core
 
             URL_Add("south-facing", "https://keyboardsexpert.com/north-facing-vs-south-facing-keyboard-switches/");
 
-            URL_Add("hand wire", "https://www.crackedthecode.co/a-complete-guide-to-building-a-hand-wired-keyboard/");
-
-            URL_Add("hand wired", "https://www.crackedthecode.co/a-complete-guide-to-building-a-hand-wired-keyboard/");
-
             URL_Add("thock", "https://kineticlabs.com/blog/what-is-thock");
 
             URL_Add("thocky", "https://scottypass.com/5-best-creamy-keyboards/");
@@ -146694,32 +146628,6 @@ namespace OverflowHelper.core
             URL_Add("NTC thermistor", "https://en.wikipedia.org/wiki/Thermistor#NTC_(negative_temperature_coefficient)");
 
             URL_Add("area under curve", "https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Further_interpretations");
-
-            URL_Add("hand", "https://en.wiktionary.org/wiki/hand#Noun");
-
-            URL_Add("handled", "https://en.wiktionary.org/wiki/handle#Verb");
-
-            URL_Add("handling", "https://en.wiktionary.org/wiki/handle#Verb");
-
-            URL_Add("handful", "https://en.wiktionary.org/wiki/handful#Noun");
-
-            URL_Add("hands-on", "https://en.wiktionary.org/wiki/hands-on#Adjective");
-
-            URL_Add("leakage current", "https://en.wiktionary.org/wiki/leakage_current#Noun");
-
-            URL_Add("handcrafted", "https://en.wiktionary.org/wiki/handcrafted#Adjective");
-
-            URL_Add("handwavy", "https://en.wiktionary.org/wiki/handwavy#Adjective");
-
-            URL_Add("hand-off", "https://en.wiktionary.org/wiki/hand-off#Noun");
-
-            URL_Add("hand waving", "https://en.wiktionary.org/wiki/hand_waving#Noun");
-
-            URL_Add("hand in hand", "https://en.wiktionary.org/wiki/hand_in_hand#Adverb");
-
-            URL_Add("Handlebars.js", "https://en.wikipedia.org/wiki/Mustache_(template_system)#Handlebars");
-
-            URL_Add("HandBrake", "https://en.wikipedia.org/wiki/HandBrake");
 
             URL_Add("hacking", "https://en.wiktionary.org/wiki/hacking#Adjective");
 
@@ -147879,10 +147787,6 @@ namespace OverflowHelper.core
 
             URL_Add("hacked", "https://en.wiktionary.org/wiki/hack#Verb");
 
-            URL_Add("handwork", "https://en.wiktionary.org/wiki/handwork#Verb");
-
-            URL_Add("handworked", "https://en.wiktionary.org/wiki/handwork#Verb");
-
             URL_Add("hijack", "https://en.wiktionary.org/wiki/hijack#Verb");
 
             URL_Add("hijacks", "https://en.wiktionary.org/wiki/hijack#Verb");
@@ -148960,12 +148864,6 @@ namespace OverflowHelper.core
             URL_Add("hold my horses", "https://en.wiktionary.org/wiki/hold_your_horses#Verb");
 
             URL_Add("households", "https://en.wiktionary.org/wiki/household#Noun");
-
-            URL_Add("hand-held", "https://en.wiktionary.org/wiki/hand-held#Adjective");
-
-            URL_Add("hand-hold", "https://en.wiktionary.org/wiki/hand-hold#Verb");
-
-            URL_Add("hand-holding", "https://en.wiktionary.org/wiki/hand-hold#Verb");
 
             URL_Add("breathholding", "https://en.wiktionary.org/wiki/breathholding#Noun");
 
@@ -152824,6 +152722,122 @@ namespace OverflowHelper.core
 
             URL_Add("Space, it says, is big, really big.", "https://www.youtube.com/watch?v=Dwz3XLVxXac&list=PLSoD2CcPrumFUOPyA8aLONTz5jr-IQFu5&index=9&t=0m19s");
 
+            URL_Add("event handler", "https://en.wiktionary.org/wiki/event_handler#Noun");
+
+            URL_Add("ISR", "https://en.wikipedia.org/wiki/Interrupt_handler");
+
+            URL_Add("ISRs", "https://en.wikipedia.org/wiki/Interrupt_handler");
+
+            URL_Add("interrupt", "https://en.wiktionary.org/wiki/interrupt#Noun");
+
+            URL_Add("interrupts", "https://en.wiktionary.org/wiki/interrupt#Noun");
+
+            URL_Add("interrupted", "https://en.wiktionary.org/wiki/interrupt#Verb");
+
+            URL_Add("uninterrupted", "https://en.wiktionary.org/wiki/uninterrupted#Adjective");
+
+            URL_Add("uninterruptible", "https://en.wiktionary.org/wiki/uninterruptible#Adjective");
+
+            URL_Add("interrupt request", "https://en.wikipedia.org/wiki/Interrupt_request");
+
+            URL_Add("interrupt descriptor table", "https://en.wikipedia.org/wiki/Interrupt_descriptor_table");
+
+            URL_Add("interrupt vector", "https://en.wikipedia.org/wiki/Interrupt_vector_table");
+
+            URL_Add("generic interrupt controller", "https://www.intel.com/content/www/us/en/docs/programmable/814346/24-1/generic-interrupt-controller-gic.html");
+
+            URL_Add("nested vectored interrupt controller", "https://www.st.com/resource/en/product_training/STM32WB-System-Nested-Vectored-Interrupt-Control-NVIC.pdf");
+
+            URL_Add("APIC", "https://en.wikipedia.org/wiki/Advanced_Programmable_Interrupt_Controller#APIC_timer");
+
+            URL_Add("hand", "https://en.wiktionary.org/wiki/hand#Noun");
+
+            URL_Add("handled", "https://en.wiktionary.org/wiki/handle#Verb");
+
+            URL_Add("handling", "https://en.wiktionary.org/wiki/handle#Verb");
+
+            URL_Add("handler", "https://en.wiktionary.org/wiki/handler#Noun");
+
+            URL_Add("Handlebars.js", "https://en.wikipedia.org/wiki/Mustache_(template_system)#Handlebars");
+
+            URL_Add("handwork", "https://en.wiktionary.org/wiki/handwork#Verb");
+
+            URL_Add("handworked", "https://en.wiktionary.org/wiki/handwork#Verb");
+
+            URL_Add("hand-held", "https://en.wiktionary.org/wiki/hand-held#Adjective");
+
+            URL_Add("hand-hold", "https://en.wiktionary.org/wiki/hand-hold#Verb");
+
+            URL_Add("hand-holding", "https://en.wiktionary.org/wiki/hand-hold#Verb");
+
+            URL_Add("hand-wiring", "https://docs.qmk.fm/hand_wire");
+
+            URL_Add("hand wire", "https://www.crackedthecode.co/a-complete-guide-to-building-a-hand-wired-keyboard/");
+
+            URL_Add("hand wired", "https://www.crackedthecode.co/a-complete-guide-to-building-a-hand-wired-keyboard/");
+
+            URL_Add("handful", "https://en.wiktionary.org/wiki/handful#Noun");
+
+            URL_Add("hands-on", "https://en.wiktionary.org/wiki/hands-on#Adjective");
+
+            URL_Add("handcrafted", "https://en.wiktionary.org/wiki/handcrafted#Adjective");
+
+            URL_Add("handwavy", "https://en.wiktionary.org/wiki/handwavy#Adjective");
+
+            URL_Add("hand-off", "https://en.wiktionary.org/wiki/hand-off#Noun");
+
+            URL_Add("hand waving", "https://en.wiktionary.org/wiki/hand_waving#Noun");
+
+            URL_Add("hand in hand", "https://en.wiktionary.org/wiki/hand_in_hand#Adverb");
+
+            URL_Add("handwrite", "https://en.wiktionary.org/wiki/handwrite#Verb");
+
+            URL_Add("handwriting", "https://en.wiktionary.org/wiki/handwriting#Noun");
+
+            URL_Add("hand-code", "https://en.wiktionary.org/wiki/hand-code#Verb");
+
+            URL_Add("HandBrake", "https://en.wikipedia.org/wiki/HandBrake");
+
+            URL_Add("leakage current", "https://en.wiktionary.org/wiki/leakage_current#Noun");
+
+            URL_Add("writing on the wall", "https://en.wiktionary.org/wiki/writing_on_the_wall#Noun");
+
+            URL_Add("write", "https://en.wiktionary.org/wiki/write#Verb");
+
+            URL_Add("writing", "https://en.wiktionary.org/wiki/writing#Verb");
+
+            URL_Add("wrote", "https://en.wiktionary.org/wiki/write#Verb");
+
+            URL_Add("writers", "https://en.wiktionary.org/wiki/writer#Noun");
+
+            URL_Add("miswriting", "https://en.wiktionary.org/wiki/miswrite#Verb");
+
+            URL_Add("self-written", "https://en.wikipedia.org/wiki/Autobiography");
+
+            URL_Add("write off", "https://en.wiktionary.org/wiki/write_off#Verb");
+
+            URL_Add("write-up", "https://en.wiktionary.org/wiki/write-up#Noun");
+
+            URL_Add("write-ups", "https://en.wiktionary.org/wiki/write-up#Noun");
+
+            URL_Add("typewriter", "https://en.wikipedia.org/wiki/Typewriter");
+
+            URL_Add("technical writing", "https://en.wikipedia.org/wiki/Technical_writing");
+
+            URL_Add("LibreOffice Writer", "https://en.wikipedia.org/wiki/LibreOffice_Writer");
+
+            URL_Add("KWrite", "https://en.wikipedia.org/wiki/KWrite");
+
+            URL_Add("COW", "https://en.wikipedia.org/wiki/Copy-on-write");
+
+            URL_Add("hard code", "https://en.wiktionary.org/wiki/hard_code#Verb");
+
+            URL_Add("hard coding", "https://en.wiktionary.org/wiki/hard_code#Verb");
+
+            URL_Add("hard coded", "https://en.wiktionary.org/wiki/hard_code#Verb");
+
+            URL_Add("Navicat", "https://en.wikipedia.org/wiki/Navicat");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -153035,13 +153049,6 @@ namespace OverflowHelper.core
             correctionAdd("ATOM feed_", "Atom_");
             correctionAdd("Atom feed_", "Atom_");
             correctionAdd("ATOM_", "Atom_");
-
-            correctionAdd("Novemenber_", "November_");
-            correctionAdd("novemenber_", "November_");
-            correctionAdd("november_", "November_");
-            correctionAdd("Nov_", "November_");
-            correctionAdd("nov_", "November_");
-            correctionAdd("Nav_", "November_");
 
             correctionAdd("october cms_", "October (CMS)_");
             correctionAdd("october_", "October (CMS)_");
@@ -154567,6 +154574,22 @@ namespace OverflowHelper.core
 
             correctionAdd("Web3_", "Web 3.0_");
             correctionAdd("web3_", "Web 3.0_");
+
+            correctionAdd("Software Developer_", "software developer_");
+
+            // Alternative URLs:
+            //
+            //   <https://wetelo.com/blog/digitalization/how-to-spot-the-differences-between-junior-middle-and-senior-developers>
+            //
+            //   <https://jobdescription.org/jobs/software-engineering/junior-software-developer>
+            //
+            correctionAdd("Junior Software Developer_", "junior software developer_");
+            correctionAdd("Junior Software Engineer_", "junior software developer_");
+            correctionAdd("junior software engineer_", "junior software developer_");
+            correctionAdd("Junior Developer_", "junior software developer_");
+            correctionAdd("junior developer_", "junior software developer_");
+            correctionAdd("junior dev_", "junior software developer_");
+            correctionAdd("junior_", "junior software developer_");
 
             correctionAdd("Web development_", "web developer_");
             correctionAdd("web-developer_", "web developer_");
@@ -158753,6 +158776,14 @@ namespace OverflowHelper.core
 
             correctionAdd("Summoning_", "summoning_");
 
+            correctionAdd("eternal September_", "Eternal September on Usenet_");
+            correctionAdd("eternal september_", "Eternal September on Usenet_");
+            correctionAdd("Eternal September_", "Eternal September on Usenet_");
+            correctionAdd("September_", "Eternal September on Usenet_"); // For the cross-reference
+            correctionAdd("eternal_", "Eternal September on Usenet_"); // For the cross-reference
+            correctionAdd("Usenet_", "Eternal September on Usenet_"); // For the cross-reference
+            correctionAdd("AOL_", "Eternal September on Usenet_"); // For the cross-reference
+
             correctionAdd("Stack_", "stack_");
 
             correctionAdd("CMs_", "Community Manager_"); // Not 100% correct - plural.
@@ -158860,18 +158891,6 @@ namespace OverflowHelper.core
             correctionAdd("SE Knowledge Base_", "Documentation_"); // Does not really cover it, but in the context it was about Documentation
             correctionAdd("SO Documentation_", "Documentation_");
             correctionAdd("documentation_", "Documentation_");
-
-            // Stack Exchange / Stack Overflow
-            //
-            // Alternative URL:
-            //
-            //   <https://www.reddit.com/r/programming/comments/17u0e49/comment/k91jp8w/>
-            //
-            correctionAdd("Eternal September on SO_", "Eternal September on Stack Overflow_");
-            correctionAdd("eternal september on SO_", "Eternal September on Stack Overflow_");
-            correctionAdd("eternal september on so_", "Eternal September on Stack Overflow_");
-            correctionAdd("big city problems_", "Eternal September on Stack Overflow_");
-            correctionAdd("Eternal September_", "Eternal September on Stack Overflow_");
 
             // Stack Overflow
             correctionAdd("Optimizing For Pearls, Not Sand_", "Optimizing for pearls, not sand_");
@@ -167198,6 +167217,22 @@ namespace OverflowHelper.core
             // Coronavirus
             correctionAdd("cdc_", "CDC_");
 
+            correctionAdd("nagivation_", "navigation_");
+            correctionAdd("nuvigation_", "navigation_");
+            correctionAdd("Navigaion_", "navigation_");
+            correctionAdd("navigaion_", "navigation_");
+            correctionAdd("nav_", "navigation_");
+            correctionAdd("Nav_", "navigation_");
+
+            // The adjective
+            correctionAdd("navtive_", "native_");
+            correctionAdd("natiive_", "native_");
+            correctionAdd("Native_", "native_");
+
+            correctionAdd("objetive_", "objective_");
+            correctionAdd("Objetive_", "objective_");
+            correctionAdd("object_", "objective_");
+
             correctionAdd("icecream_", "ice cream_");
 
             correctionAdd("Luna_", "LUNA_");
@@ -169054,15 +169089,6 @@ namespace OverflowHelper.core
             correctionAdd("edi_", "EDI_");
 
             correctionAdd("syphophantic_", "sycophantic_");
-
-            // The adjective
-            correctionAdd("navtive_", "native_");
-            correctionAdd("natiive_", "native_");
-            correctionAdd("Native_", "native_");
-
-            correctionAdd("objetive_", "objective_");
-            correctionAdd("Objetive_", "objective_");
-            correctionAdd("object_", "objective_");
 
             // The noun
             correctionAdd("importe_", "import_");
@@ -171756,8 +171782,6 @@ namespace OverflowHelper.core
 
             URL_Add("Better Business Bureau_", "https://en.wikipedia.org/wiki/Better_Business_Bureau");
 
-            URL_Add("Eternal September on Stack Overflow_", "https://stackoverflow.blog/2010/10/04/asking-better-questions/");
-
             URL_Add("perimeter_", "https://en.wiktionary.org/wiki/perimeter#Noun");
 
             URL_Add("one-line_", "https://www.collinsdictionary.com/dictionary/english/one-line");
@@ -173374,17 +173398,9 @@ namespace OverflowHelper.core
 
             URL_Add("thorough_", "https://en.wiktionary.org/wiki/thorough#Adjective");
 
-            URL_Add("handle_", "https://en.wiktionary.org/wiki/handle#Verb");
-
             URL_Add("firsthand_", "https://en.wiktionary.org/wiki/firsthand#Adverb");
 
             URL_Add("right-hand_", "https://en.wiktionary.org/wiki/right-hand#Adjective");
-
-            URL_Add("hands down_", "https://en.wiktionary.org/wiki/hands_down#Adverb");
-
-            URL_Add("interrupt service routine_", "https://en.wikipedia.org/wiki/Interrupt_handler");
-
-            URL_Add("stenography_", "https://en.wikipedia.org/wiki/Shorthand");
 
             URL_Add("key combinations_", "https://en.wikipedia.org/wiki/Keyboard_shortcut");
 
@@ -173749,8 +173765,6 @@ namespace OverflowHelper.core
             URL_Add("KDE_", "https://en.wikipedia.org/wiki/Kernel_density_estimation");
 
             URL_Add("October (CMS)_", "https://en.wikipedia.org/wiki/October_(CMS)");
-
-            URL_Add("November_", "https://en.wiktionary.org/wiki/November#Proper_noun");
 
             URL_Add("Tuesday_", "https://en.wiktionary.org/wiki/Tuesday#Noun");
 
@@ -174313,6 +174327,22 @@ namespace OverflowHelper.core
             URL_Add("understanding_", "https://en.wiktionary.org/wiki/understanding#Noun");
 
             URL_Add("underscore_", "https://en.wiktionary.org/wiki/underscore#Noun");
+
+            URL_Add("interrupt service routine_", "https://en.wikipedia.org/wiki/Interrupt_handler");
+
+            URL_Add("handle_", "https://en.wiktionary.org/wiki/handle#Verb");
+
+            URL_Add("hands down_", "https://en.wiktionary.org/wiki/hands_down#Adverb");
+
+            URL_Add("stenography_", "https://en.wikipedia.org/wiki/Shorthand");
+
+            URL_Add("navigation_", "https://en.wiktionary.org/wiki/navigation#Noun");
+
+            URL_Add("Eternal September on Usenet_", "https://en.wikipedia.org/wiki/Eternal_September");
+
+            URL_Add("software developer_", "https://simple.wikipedia.org/wiki/Software_developer");
+
+            URL_Add("junior software developer_", "https://www.freecodecamp.org/news/what-does-a-junior-developer-do-on-the-job/");
 
         } //addLookupData_alternativeWordSet()
 
@@ -174897,6 +174927,7 @@ namespace OverflowHelper.core
             correctionAdd("we 're__", "we’re__");
             correctionAdd("we're__", "we’re__");
             correctionAdd("We're__", "we’re__");
+            correctionAdd("We re__", "we’re__");
             correctionAdd("were__", "we’re__");
 
             correctionAdd("Welll__", "well__");
@@ -179490,6 +179521,18 @@ namespace OverflowHelper.core
             // The adjective
             correctionAdd("boiler-plate__", "boilerplate__");
 
+            // Stack Exchange / Stack Overflow
+            //
+            // Alternative URL:
+            //
+            //   <https://www.reddit.com/r/programming/comments/17u0e49/comment/k91jp8w/>
+            //
+            correctionAdd("Eternal September on SO__", "Eternal September on Stack Overflow__");
+            correctionAdd("eternal september on SO__", "Eternal September on Stack Overflow__");
+            correctionAdd("eternal september on so__", "Eternal September on Stack Overflow__");
+            correctionAdd("big city problems__", "Eternal September on Stack Overflow__");
+            correctionAdd("Eternal September__", "Eternal September on Stack Overflow__");
+
             // Plagiarism on Stack Overflow
             correctionAdd("copied from elsewhere__", "entirely copied, but properly attributed__");
             correctionAdd("properly attributed__", "entirely copied, but properly attributed__");
@@ -179780,6 +179823,8 @@ namespace OverflowHelper.core
             correctionAdd("ES__", "Elasticsearch__");
             correctionAdd("es__", "Elasticsearch__");
 
+            correctionAdd("junior devs__", "junior software developers__");
+
             // A book. For the reverse
             //
             // We need a better reference...
@@ -180017,8 +180062,6 @@ namespace OverflowHelper.core
 
             URL_Add("buy__", "https://en.wiktionary.org/wiki/buy#Verb");
 
-            URL_Add("Devicetree Source__", "https://en.wikipedia.org/wiki/Devicetree#Example");
-
             URL_Add("SoCs__", "https://en.wikipedia.org/wiki/System_on_a_chip");
 
             URL_Add("garbage collection__", "https://en.wikipedia.org/wiki/Garbage_collection_%28computer_science%29");
@@ -180217,8 +180260,6 @@ namespace OverflowHelper.core
 
             URL_Add("integer__", "https://en.wiktionary.org/wiki/integer#Noun");
 
-            URL_Add("mysql system database__", "https://dev.mysql.com/doc/refman/5.7/en/system-schema.html");
-
             URL_Add("Azure SQL Managed Instance__", "https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview");
 
             URL_Add("LIKE__", "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/like-transact-sql?view=sql-server-ver16");
@@ -180240,10 +180281,6 @@ namespace OverflowHelper.core
             URL_Add("Parse__", "https://en.wikipedia.org/wiki/Parse_(platform)");
 
             URL_Add("certificate signing request__", "https://en.wikipedia.org/wiki/Certificate_signing_request");
-
-            URL_Add("develop__", "https://en.wiktionary.org/wiki/develop#Verb");
-
-            URL_Add("the Church of Agile Development__", "https://steve-yegge.blogspot.com/2006/10/egomania-itself.html#1944915870679379245");
 
             URL_Add("TCP/IP port__", "https://en.wikipedia.org/wiki/Transmission_Control_Protocol#TCP_ports");
 
@@ -180469,8 +180506,6 @@ namespace OverflowHelper.core
 
             URL_Add("```lang-kotlin__", "https://meta.stackexchange.com/questions/184108/what-is-syntax-highlighting-and-how-does-it-work/184109#184109");
 
-            URL_Add("CON__", "https://en.wikipedia.org/wiki/Device_file#PC_DOS,_TOS,_OS/2,_and_Windows");
-
             URL_Add("core__", "https://linux.die.net/man/5/core");
 
             URL_Add("dotnet__", "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet");
@@ -180530,10 +180565,6 @@ namespace OverflowHelper.core
             URL_Add("distributable__", "https://stackoverflow.com/questions/22842691/what-is-the-meaning-of-the-dist-directory-in-open-source-projects/33051731#33051731");
 
             URL_Add("first-generation__", "https://en.wiktionary.org/wiki/first-generation#Adjective");
-
-            URL_Add("&none__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
-
-            URL_Add("&trans__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
 
             URL_Add("experience points__", "https://en.wiktionary.org/wiki/experience_points#Noun");
 
@@ -180945,8 +180976,6 @@ namespace OverflowHelper.core
 
             URL_Add("Firefox ESR__", "https://en.wikipedia.org/wiki/Firefox#Channels_and_release_schedule"); // Old: https://en.wikipedia.org/wiki/Firefox#Experimental_builds_and_ESR
 
-            URL_Add("Web development tools__", "https://en.wikipedia.org/wiki/Web_development_tools");
-
             URL_Add("administrator__", "https://en.wiktionary.org/wiki/administrator#Noun");
 
             URL_Add("USB 1.x__", "https://en.wikipedia.org/wiki/USB#USB_1.x");
@@ -181116,6 +181145,26 @@ namespace OverflowHelper.core
             URL_Add("microprocessor__", "https://en.wikipedia.org/wiki/Microprocessor");
 
             URL_Add("Raspberry Pi Pico__", "https://en.wikipedia.org/wiki/Raspberry_Pi#Pico_series"); // Old: <https://en.wikipedia.org/wiki/Raspberry_Pi#Raspberry_Pi_Pico>. Even older: https://en.wikipedia.org/wiki/Raspberry_Pi#Generations
+
+            URL_Add("develop__", "https://en.wiktionary.org/wiki/develop#Verb");
+
+            URL_Add("junior software developers__", "https://en.wiktionary.org/wiki/junior#Adjective");
+
+            URL_Add("Eternal September on Stack Overflow__", "https://stackoverflow.blog/2010/10/04/asking-better-questions/");
+
+            URL_Add("Web development tools__", "https://en.wikipedia.org/wiki/Web_development_tools");
+
+            URL_Add("the Church of Agile Development__", "https://steve-yegge.blogspot.com/2006/10/egomania-itself.html#1944915870679379245");
+
+            URL_Add("Devicetree Source__", "https://en.wikipedia.org/wiki/Devicetree#Example");
+
+            URL_Add("mysql system database__", "https://dev.mysql.com/doc/refman/5.7/en/system-schema.html");
+
+            URL_Add("CON__", "https://en.wikipedia.org/wiki/Device_file#PC_DOS,_TOS,_OS/2,_and_Windows");
+
+            URL_Add("&none__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
+
+            URL_Add("&trans__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -181548,6 +181597,7 @@ namespace OverflowHelper.core
             correctionAdd("aer___", "are___");
             correctionAdd("ere___", "are___");
             correctionAdd("sre___", "are___"); // A true typo
+            correctionAdd("re___", "are___");
             correctionAdd("r___", "are___");
 
             correctionAdd("none___", "non___");
@@ -183812,6 +183862,12 @@ namespace OverflowHelper.core
             correctionAdd("LMGTFY___", "How to ask questions the smart way (by ESR)___"); // For the cross-reference
             correctionAdd("RTFM___", "How to ask questions the smart way (by ESR)___"); // For the cross-reference
 
+            correctionAdd("2001 September 11 attacks___", "2001 September 11 terrorist attacks___");
+            correctionAdd("September 11 attacks___", "2001 September 11 terrorist attacks___");
+            correctionAdd("9/11 attacks___", "2001 September 11 terrorist attacks___");
+            correctionAdd("September___", "2001 September 11 terrorist attacks___"); // For the cross-reference
+            correctionAdd("9/11___", "2001 September 11 terrorist attacks___");
+
             // Of the "B" programming language (also by Dennis Ritchie)
             //
             // Alternative URLs:
@@ -184202,12 +184258,6 @@ namespace OverflowHelper.core
 
             URL_Add("capitalise___", "https://en.wiktionary.org/wiki/capitalise#Verb");
 
-            URL_Add("navigation cluster___", "https://en.wikipedia.org/wiki/File:Insertpad.svg");
-
-            URL_Add("Cherry keycap profile___", "https://switchandclick.com/sa-vs-dsa-vs-oem-vs-cherry-vs-xda-keycap-profiles/");
-
-            URL_Add("MSA keycap profile___", "https://thekeeblog.com/overview-of-different-keycap-profiles/#MA_Profile");
-
             URL_Add("Unity Operating System___", "https://en.wikipedia.org/wiki/Unity_Operating_System");
 
             URL_Add("customer service___", "https://en.wikipedia.org/wiki/Customer_service");
@@ -184445,6 +184495,14 @@ namespace OverflowHelper.core
             URL_Add("compensate___", "https://en.wiktionary.org/wiki/compensate#Verb");
 
             URL_Add("How to ask questions the smart way (by ESR)___", "http://www.catb.org/~esr/faqs/smart-questions.html");
+
+            URL_Add("navigation cluster___", "https://en.wikipedia.org/wiki/File:Insertpad.svg");
+
+            URL_Add("Cherry keycap profile___", "https://switchandclick.com/sa-vs-dsa-vs-oem-vs-cherry-vs-xda-keycap-profiles/");
+
+            URL_Add("MSA keycap profile___", "https://thekeeblog.com/overview-of-different-keycap-profiles/#MA_Profile");
+
+            URL_Add("2001 September 11 terrorist attacks___", "https://en.wikipedia.org/wiki/September_11_attacks");
 
         } //addLookupData_alternativeWordSet3()
 
@@ -186965,8 +187023,6 @@ namespace OverflowHelper.core
 
             URL_Add("and____", "https://en.wiktionary.org/wiki/and#Conjunction");
 
-            URL_Add("Navier–Stokes equations____", "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations");
-
             URL_Add("circling poets throw rocks at them____", "https://www.youtube.com/watch?v=vaVYEYeWbGs&list=PLSoD2CcPrumFJREVL6RmMnZP5U7sGYYi2&index=25&t=1m6s");
 
             URL_Add("head____", "https://en.wiktionary.org/wiki/head#Noun");
@@ -187064,6 +187120,8 @@ namespace OverflowHelper.core
             URL_Add("When should answers consisting entirely of cited, copied content be flagged?____", "https://meta.stackoverflow.com/questions/404102");
 
             URL_Add("fuck____", "https://en.wiktionary.org/wiki/fuck#Verb");
+
+            URL_Add("Navier–Stokes equations____", "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations");
 
         } //addLookupData_alternativeWordSet4()
 
