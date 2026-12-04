@@ -2709,6 +2709,14 @@ namespace OverflowHelper.core
             correctionAdd("bad solder joint", "cold solder joints");
             correctionAdd("cold soldering", "cold solder joints");
 
+            // Alternative URLs:
+            //
+            //   <https://nepp.nasa.gov/WHISKER/background/index.htm>
+            //
+            //   <https://www.youtube.com/shorts/bvnl0OL2ZTs>
+            //
+            correctionAdd("Tin whiskers", "tin whiskers");
+
             correctionAdd("Solder paste", "solder paste");
             correctionAdd("sauder paste", "solder paste");
             correctionAdd("sauter paste", "solder paste");
@@ -8028,10 +8036,11 @@ namespace OverflowHelper.core
 
             correctionAdd("outher", "other");
             correctionAdd("outter", "other");
-            correctionAdd("otehr", "other");
-            correctionAdd("ather", "other");
-            correctionAdd("toher", "other"); // A true typo
             correctionAdd("Other", "other");
+            correctionAdd("otehr", "other"); // A true typo
+            correctionAdd("toher", "other"); // A true typo
+            correctionAdd("othee", "other"); // A true typo
+            correctionAdd("ather", "other");
             correctionAdd("oder", "other");
             correctionAdd("othe", "other");
 
@@ -15146,6 +15155,7 @@ namespace OverflowHelper.core
 
             correctionAdd("and Co", "and company");
 
+            correctionAdd("coporate", "corporate");
             correctionAdd("corpo", "corporate");
             correctionAdd("corp", "corporate");
 
@@ -16252,6 +16262,7 @@ namespace OverflowHelper.core
             correctionAdd("shoring", "showing");
             correctionAdd("shwoing", "showing"); // A true typo
             correctionAdd("showig", "showing");
+            correctionAdd("shwing", "showing");
 
             correctionAdd("showed", "shown");
             correctionAdd("hown", "shown");
@@ -23485,8 +23496,10 @@ namespace OverflowHelper.core
             correctionAdd("gudiance", "guidance");
 
             correctionAdd("guide line", "guideline");
+            correctionAdd("quideline", "guideline");
             correctionAdd("guidline", "guideline");
 
+            correctionAdd("quidelines", "guidelines");
             correctionAdd("guidlines", "guidelines");
 
             correctionAdd("mis-guiding", "misguiding");
@@ -29633,7 +29646,7 @@ namespace OverflowHelper.core
 
             correctionAdd("noether", "Noether");
 
-            correctionAdd("noble prize", "Nobel Prize");
+            correctionAdd("noble prize", "Nobel Prize"); // !!!!!
             correctionAdd("NOBEL PRIZE", "Nobel Prize");
             correctionAdd("nobel prize", "Nobel Prize");
             correctionAdd("Nobel prize", "Nobel Prize");
@@ -37063,6 +37076,9 @@ namespace OverflowHelper.core
             correctionAdd("PVS", "VPS");
             correctionAdd("pvs", "VPS");
 
+            // VPS hosting
+            correctionAdd("Tektonic", "TekTonic");
+
             correctionAdd("Virtual Dedicated Server", "virtual dedicated server");
             correctionAdd("vds", "virtual dedicated server");
             correctionAdd("VDS", "virtual dedicated server");
@@ -37951,6 +37967,16 @@ namespace OverflowHelper.core
             correctionAdd("Dec", "December");
             correctionAdd("Des", "December");
             correctionAdd("dec", "December");
+
+            // Newsgroups. Destroyed by AOL (Eternal September on Usenet)
+            correctionAdd("Eternal September on Usenet", "Usenet"); // For the cross-reference
+            correctionAdd("Eternal September", "Usenet"); // For the cross-reference
+            correctionAdd("usenet", "Usenet");
+            correctionAdd("USENET", "Usenet");
+            correctionAdd("USEnet", "Usenet");
+
+            correctionAdd("aol", "AOL");
+            correctionAdd("Aol", "AOL");
 
             correctionAdd("long years", "many years");
 
@@ -49490,6 +49516,8 @@ namespace OverflowHelper.core
             correctionAdd("re-renders", "rerenders");
 
             correctionAdd("re-rendering", "rerendering");
+            correctionAdd("re-redering", "rerendering");
+            correctionAdd("reredering", "rerendering");
 
             correctionAdd("mis-rendered", "misrendered");
 
@@ -59896,16 +59924,6 @@ namespace OverflowHelper.core
             //
             correctionAdd("pycom", "Pycom");
 
-            // Newsgroups. Destroyed by AOL (Eternal September on Usenet)
-            correctionAdd("Eternal September on Usenet", "Usenet"); // For the cross-reference
-            correctionAdd("Eternal September", "Usenet"); // For the cross-reference
-            correctionAdd("usenet", "Usenet");
-            correctionAdd("USENET", "Usenet");
-            correctionAdd("USEnet", "Usenet");
-
-            correctionAdd("aol", "AOL");
-            correctionAdd("Aol", "AOL");
-
             correctionAdd("Rich Internet application", "RIA");
             correctionAdd("Rich Internet Application", "RIA");
             correctionAdd("rich internet application", "RIA");
@@ -69346,6 +69364,7 @@ namespace OverflowHelper.core
             //   <https://www.keychron.com/pages/osa-profile-keycaps-file>
             //   <https://www.keychron.com/products/double-shot-pbt-osa-full-set-keycap-set>
             //
+            correctionAdd("the OSA profile", "OSA keycap profile");
             correctionAdd("OSA keycaps", "OSA keycap profile");
             correctionAdd("OSA profile", "OSA keycap profile");
             correctionAdd("OSA", "OSA keycap profile");
@@ -110543,6 +110562,8 @@ namespace OverflowHelper.core
 
             URL_Add("VPS", "https://en.wikipedia.org/wiki/Virtual_private_server");
 
+            URL_Add("TekTonic", "https://www.tektonic.net/");
+
             URL_Add("Facebook", "https://en.wikipedia.org/wiki/Facebook");
 
             URL_Add("Facebook Marketplace", "https://en.wikipedia.org/wiki/Facebook#Features");
@@ -145889,6 +145910,8 @@ namespace OverflowHelper.core
 
             URL_Add("cold solder joints", "https://en.wikipedia.org/wiki/Soldering#Cold_joints");
 
+            URL_Add("tin whiskers", "https://en.wikipedia.org/wiki/Whisker_%28metallurgy%29#Effects");
+
             URL_Add("cold-blooded", "https://en.wiktionary.org/wiki/cold-blooded#Adjective");
 
             URL_Add("bloodstream", "https://en.wiktionary.org/wiki/bloodstream#Noun");
@@ -174338,11 +174361,11 @@ namespace OverflowHelper.core
 
             URL_Add("navigation_", "https://en.wiktionary.org/wiki/navigation#Noun");
 
-            URL_Add("Eternal September on Usenet_", "https://en.wikipedia.org/wiki/Eternal_September");
-
             URL_Add("software developer_", "https://simple.wikipedia.org/wiki/Software_developer");
 
             URL_Add("junior software developer_", "https://www.freecodecamp.org/news/what-does-a-junior-developer-do-on-the-job/");
+
+            URL_Add("Eternal September on Usenet_", "https://en.wikipedia.org/wiki/Eternal_September");
 
         } //addLookupData_alternativeWordSet()
 
@@ -174996,9 +175019,9 @@ namespace OverflowHelper.core
             correctionAdd("gave__", "have__"); // A true typo
             correctionAdd("jave__", "have__");
             correctionAdd("kave__", "have__");
-            correctionAdd("nave__", "have__"); // A true typo
             correctionAdd("mave__", "have__");
             correctionAdd("vave__", "have__");
+            correctionAdd("nave__", "have__"); // A true typo
             correctionAdd("hae__", "have__");
             correctionAdd("hav__", "have__");
             correctionAdd("hva__", "have__");
@@ -179527,6 +179550,7 @@ namespace OverflowHelper.core
             //
             //   <https://www.reddit.com/r/programming/comments/17u0e49/comment/k91jp8w/>
             //
+            correctionAdd("Eternal September on Usenet__", "Eternal September on Stack Overflow__");
             correctionAdd("Eternal September on SO__", "Eternal September on Stack Overflow__");
             correctionAdd("eternal september on SO__", "Eternal September on Stack Overflow__");
             correctionAdd("eternal september on so__", "Eternal September on Stack Overflow__");
@@ -181146,6 +181170,14 @@ namespace OverflowHelper.core
 
             URL_Add("Raspberry Pi Pico__", "https://en.wikipedia.org/wiki/Raspberry_Pi#Pico_series"); // Old: <https://en.wikipedia.org/wiki/Raspberry_Pi#Raspberry_Pi_Pico>. Even older: https://en.wikipedia.org/wiki/Raspberry_Pi#Generations
 
+            URL_Add("mysql system database__", "https://dev.mysql.com/doc/refman/5.7/en/system-schema.html");
+
+            URL_Add("&none__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
+
+            URL_Add("&trans__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
+
+            URL_Add("CON__", "https://en.wikipedia.org/wiki/Device_file#PC_DOS,_TOS,_OS/2,_and_Windows");
+
             URL_Add("develop__", "https://en.wiktionary.org/wiki/develop#Verb");
 
             URL_Add("junior software developers__", "https://en.wiktionary.org/wiki/junior#Adjective");
@@ -181157,14 +181189,6 @@ namespace OverflowHelper.core
             URL_Add("the Church of Agile Development__", "https://steve-yegge.blogspot.com/2006/10/egomania-itself.html#1944915870679379245");
 
             URL_Add("Devicetree Source__", "https://en.wikipedia.org/wiki/Devicetree#Example");
-
-            URL_Add("mysql system database__", "https://dev.mysql.com/doc/refman/5.7/en/system-schema.html");
-
-            URL_Add("CON__", "https://en.wikipedia.org/wiki/Device_file#PC_DOS,_TOS,_OS/2,_and_Windows");
-
-            URL_Add("&none__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
-
-            URL_Add("&trans__", "https://zmk.dev/docs/keymaps/behaviors#miscellaneous-behaviors");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -184496,11 +184520,11 @@ namespace OverflowHelper.core
 
             URL_Add("How to ask questions the smart way (by ESR)___", "http://www.catb.org/~esr/faqs/smart-questions.html");
 
-            URL_Add("navigation cluster___", "https://en.wikipedia.org/wiki/File:Insertpad.svg");
-
             URL_Add("Cherry keycap profile___", "https://switchandclick.com/sa-vs-dsa-vs-oem-vs-cherry-vs-xda-keycap-profiles/");
 
             URL_Add("MSA keycap profile___", "https://thekeeblog.com/overview-of-different-keycap-profiles/#MA_Profile");
+
+            URL_Add("navigation cluster___", "https://en.wikipedia.org/wiki/File:Insertpad.svg");
 
             URL_Add("2001 September 11 terrorist attacks___", "https://en.wikipedia.org/wiki/September_11_attacks");
 
@@ -185287,13 +185311,15 @@ namespace OverflowHelper.core
 
             correctionAdd("whey____", "why____");
             correctionAdd("whay____", "why____");
+            correctionAdd("Whis____", "why____");
+            correctionAdd("whis____", "why____");
             correctionAdd("Whi____", "why____");
             correctionAdd("whi____", "why____");
             correctionAdd("WHy____", "why____");
             correctionAdd("Why____", "why____");
-            correctionAdd("shy____", "why____"); // A true typo
-            correctionAdd("way____", "why____");
             correctionAdd("wth____", "why____"); // A true typo (double typo, incl. a swap)
+            correctionAdd("way____", "why____");
+            correctionAdd("shy____", "why____"); // A true typo
             correctionAdd("y____", "why____");
 
             correctionAdd("49 days 17 hours 2 minutes 47.295 seconds as milliseconds____", "24 days 20 hours 31 minutes 23.647 seconds as milliseconds____"); // For the cross-reference
