@@ -49886,6 +49886,7 @@ namespace OverflowHelper.core
             correctionAdd("installShield", "InstallShield");
             correctionAdd("installsheild", "InstallShield");
 
+            correctionAdd("yaikes", "yikes");
             correctionAdd("Yikes", "yikes");
             correctionAdd("yekes", "yikes");
 
@@ -65248,6 +65249,7 @@ namespace OverflowHelper.core
             correctionAdd("delleted", "deleted");
             correctionAdd("deletes", "deleted");
             correctionAdd("deletet", "deleted");
+            correctionAdd("deteled", "deleted");
             correctionAdd("delted", "deleted");
             correctionAdd("deletd", "deleted");
             correctionAdd("deted", "deleted");
@@ -67430,6 +67432,10 @@ namespace OverflowHelper.core
             //
             //   <https://docs.signalrgb.com/qmk/qmk-toolbox>
             //     Instructions, with a lot of screenshots
+            //
+            //   <https://github.com/3-cto/K17max-Firmware/tree/main#flash-with-qmk-toolbox>
+            //   <https://www.reddit.com/r/Keychron/comments/1yc6pyf/comment/19tl76r7mjick/>
+            //     Instructions. Short and to the point
             //
             //   <https://keychronsupport.zendesk.com/hc/en-us/articles/8914576001943-How-to-Factory-Reset-or-Flash-Firmware-for-Your-Keychron-Q3-keyboard>
             //     Instructions from Keychron, with some screenshots
@@ -74961,6 +74967,10 @@ namespace OverflowHelper.core
             correctionAdd("manally", "manually");
 
             correctionAdd("Technical Reference Manual", "technical reference manual");
+            correctionAdd("reference manual", "technical reference manual");
+            correctionAdd("reference man", "technical reference manual");
+            correctionAdd("ref manual", "technical reference manual");
+            correctionAdd("ref man", "technical reference manual");
             correctionAdd("RefMan", "technical reference manual"); // Not 100% correct
             correctionAdd("TRM", "technical reference manual");
 
@@ -153835,6 +153845,8 @@ namespace OverflowHelper.core
             // For the expansion
             correctionAdd("ASAP_", "as soon as possible_");
 
+            correctionAdd("inititialization_", "initialisation_");
+            correctionAdd("intitialization_", "initialisation_");
             correctionAdd("initialization_", "initialisation_");
             correctionAdd("initialasation_", "initialisation_");
             correctionAdd("initialazation_", "initialisation_");
@@ -181863,6 +181875,7 @@ namespace OverflowHelper.core
             correctionAdd("ARM CORTEX-M4___", "ARM Cortex-M4___");
             correctionAdd("arm cortex m4___", "ARM Cortex-M4___");
             correctionAdd("arm cortex-m4___", "ARM Cortex-M4___");
+            correctionAdd("ARM Cortex M4___", "ARM Cortex-M4___");
             correctionAdd("Cortex M4___", "ARM Cortex-M4___");
             correctionAdd("cortex M4___", "ARM Cortex-M4___");
             correctionAdd("cortex-m4___", "ARM Cortex-M4___");
@@ -183768,6 +183781,16 @@ namespace OverflowHelper.core
 
             correctionAdd("comp___", "compensate___");
 
+            // Alternative URLs:
+            //
+            //   <https://github.com/selfteaching/How-To-Ask-Questions-The-Smart-Way/blob/master/How-To-Ask-Questions-The-Smart-Way.md#introduction>
+            //
+            correctionAdd("How to ask questions the smart way___", "How to ask questions the smart way (by ESR)___");
+            correctionAdd("Eric S. Raymond (ESR)___", "How to ask questions the smart way (by ESR)___");
+            correctionAdd("ESR's guide___", "How to ask questions the smart way (by ESR)___");
+            correctionAdd("LMGTFY___", "How to ask questions the smart way (by ESR)___");
+            correctionAdd("RTFM___", "How to ask questions the smart way (by ESR)___");
+
             // Of the "B" programming language (also by Dennis Ritchie)
             //
             // Alternative URLs:
@@ -184399,6 +184422,8 @@ namespace OverflowHelper.core
             URL_Add("domain controller___", "https://en.wikipedia.org/wiki/Domain_controller");
 
             URL_Add("compensate___", "https://en.wiktionary.org/wiki/compensate#Verb");
+
+            URL_Add("How to ask questions the smart way (by ESR)___", "http://www.catb.org/~esr/faqs/smart-questions.html");
 
         } //addLookupData_alternativeWordSet3()
 
@@ -185121,9 +185146,14 @@ namespace OverflowHelper.core
             // HTML. "→" (U+2192)
             correctionAdd("left arrow key____", "&rarr;____"); // For the cross-reference
             correctionAdd("left arrow____", "&rarr;____");
+            correctionAdd("------>____", "&rarr;____");
+            correctionAdd("----->____", "&rarr;____");
+            correctionAdd("---->____", "&rarr;____");
             correctionAdd("rarr____", "&rarr;____");
-            correctionAdd("=>____", "&rarr;____");
+            correctionAdd("--->____", "&rarr;____");
+            correctionAdd("-->____", "&rarr;____");
             correctionAdd("->____", "&rarr;____");
+            correctionAdd("=>____", "&rarr;____");
             correctionAdd(">____", "&rarr;____");
 
             // Stack Overflow
