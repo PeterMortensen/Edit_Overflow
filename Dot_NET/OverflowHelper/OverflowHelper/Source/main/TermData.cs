@@ -2092,6 +2092,7 @@ namespace OverflowHelper.core
             correctionAdd("tilda", "tilde");
             correctionAdd("tidle", "tilde");
             correctionAdd("Tilde", "tilde");
+            correctionAdd("Tilda", "tilde");
 
             correctionAdd("beet", "beat");
 
@@ -2712,6 +2713,9 @@ namespace OverflowHelper.core
             // Alternative URLs:
             //
             //   <https://nepp.nasa.gov/WHISKER/background/index.htm>
+            //
+            //   <https://www.youtube.com/watch?v=jOLrbFAqYnM>
+            //     Ask Dr. Adam: What are tin whiskers?
             //
             //   <https://www.youtube.com/shorts/bvnl0OL2ZTs>
             //
@@ -23070,6 +23074,58 @@ namespace OverflowHelper.core
 
             correctionAdd("Presentation Logic", "presentation logic");
 
+            correctionAdd("reppel", "repel");
+
+            correctionAdd("repellant", "repellent");
+
+            correctionAdd("water repellent", "water-repellent");
+
+            correctionAdd("Muddy the waters", "muddy the waters");
+
+            correctionAdd("muddying the water", "muddying the waters");
+
+            correctionAdd("waters are muddy", "muddied the waters");
+
+            correctionAdd("The waters have been muddied", "the waters have been muddied");
+            correctionAdd("have been muddied", "the waters have been muddied");
+            correctionAdd("been muddied", "the waters have been muddied");
+
+            correctionAdd("water tight", "watertight");
+
+            correctionAdd("tigh", "tight");
+
+            correctionAdd("tightned", "tightened");
+
+            correctionAdd("tighly", "tightly");
+
+            correctionAdd("tight knit", "tight-knit");
+
+            correctionAdd("water mark", "watermark");
+
+            correctionAdd("eyewateringly", "eye-wateringly");
+
+            correctionAdd("eyevwitnesses", "eyewitnesses");
+
+            // The noun
+            correctionAdd("wittness", "witness");
+            correctionAdd("Wittness", "witness");
+
+            correctionAdd("Water cooler", "water cooler");
+
+            // Liquid cooling for CPUs
+            correctionAdd("all-in-one", "all-in-one liquid-based cooler for the CPU");
+            correctionAdd("AIO cooler", "all-in-one liquid-based cooler for the CPU");
+            correctionAdd("AIO", "all-in-one liquid-based cooler for the CPU");
+            correctionAdd("AOI", "all-in-one liquid-based cooler for the CPU");
+            correctionAdd("aio", "all-in-one liquid-based cooler for the CPU");
+            correctionAdd("AiO", "all-in-one liquid-based cooler for the CPU");
+
+            correctionAdd("tap water", "tapwater");
+
+            correctionAdd("dtap", "doubletap");
+
+            correctionAdd("Doubletapping", "doubletapping");
+
             correctionAdd("glade", "glad");
 
             correctionAdd("glandly", "gladly");
@@ -37979,6 +38035,8 @@ namespace OverflowHelper.core
             correctionAdd("nov", "November");
             correctionAdd("Nav", "November");
 
+            correctionAdd("thanksgiving", "Thanksgiving");
+
             correctionAdd("halloween", "Halloween");
 
             correctionAdd("december", "December");
@@ -43818,6 +43876,7 @@ namespace OverflowHelper.core
             correctionAdd("orangish weird looking guy", "Trump");
             correctionAdd("the convicted felon", "Trump");
             correctionAdd("orange predecessor", "Trump");
+            correctionAdd("Thanksgiving uncle", "Trump");
             correctionAdd("the orange creep", "Trump");
             correctionAdd("the orange agent", "Trump");
             correctionAdd("the orange idiot", "Trump");
@@ -47960,6 +48019,7 @@ namespace OverflowHelper.core
             correctionAdd("someplace", "somewhere");
             correctionAdd("somwhere", "somewhere");
             correctionAdd("somewhre", "somewhere");
+            correctionAdd("somewher", "somewhere");
             correctionAdd("somewer", "somewhere");
 
             correctionAdd("no-where", "nowhere");
@@ -49732,6 +49792,8 @@ namespace OverflowHelper.core
             correctionAdd("Principal component analysis", "principal component analysis");
             correctionAdd("Principle component Analysis", "principal component analysis");
             correctionAdd("Principle component analysis", "principal component analysis");
+            correctionAdd("Principal Component analysis", "principal component analysis");
+            correctionAdd("Principle Component analysis", "principal component analysis");
             correctionAdd("pricipal component analysis", "principal component analysis");
             correctionAdd("PCA", "principal component analysis");
             correctionAdd("pca", "principal component analysis");
@@ -49758,6 +49820,9 @@ namespace OverflowHelper.core
             // Statistics. Related to principal component analysis (PCA)
             correctionAdd("Varimax Rotation", "varimax rotation");
             correctionAdd("Varimax rotation", "varimax rotation");
+
+            correctionAdd("Recursive Feature Elimination", "recursive feature elimination");
+            correctionAdd("RFE", "recursive feature elimination");
 
             // A matrix thing
             correctionAdd("Principal minor", "principal minor");
@@ -53992,6 +54057,7 @@ namespace OverflowHelper.core
             correctionAdd("printf output", "print debugging");
 
             // Technique used in software development
+            correctionAdd("Rubber duck debugging", "rubber duck debugging");
             correctionAdd("rubberducking", "rubber duck debugging");
             correctionAdd("rubber duck", "rubber duck debugging");
             correctionAdd("rubberduck", "rubber duck debugging");
@@ -82357,56 +82423,6 @@ namespace OverflowHelper.core
             correctionAdd("anciety", "anxiety");
             correctionAdd("anxeity", "anxiety");
 
-            correctionAdd("reppel", "repel");
-
-            correctionAdd("repellant", "repellent");
-
-            correctionAdd("water repellent", "water-repellent");
-
-            correctionAdd("Muddy the waters", "muddy the waters");
-
-            correctionAdd("muddying the water", "muddying the waters");
-
-            correctionAdd("waters are muddy", "muddied the waters");
-
-            correctionAdd("The waters have been muddied", "the waters have been muddied");
-            correctionAdd("have been muddied", "the waters have been muddied");
-            correctionAdd("been muddied", "the waters have been muddied");
-
-            correctionAdd("water tight", "watertight");
-
-            correctionAdd("tightned", "tightened");
-
-            correctionAdd("tighly", "tightly");
-
-            correctionAdd("tight knit", "tight-knit");
-
-            correctionAdd("water mark", "watermark");
-
-            correctionAdd("eyewateringly", "eye-wateringly");
-
-            correctionAdd("eyevwitnesses", "eyewitnesses");
-
-            // The noun
-            correctionAdd("wittness", "witness");
-            correctionAdd("Wittness", "witness");
-
-            correctionAdd("Water cooler", "water cooler");
-
-            // Liquid cooling for CPUs
-            correctionAdd("all-in-one", "all-in-one liquid-based cooler for the CPU");
-            correctionAdd("AIO cooler", "all-in-one liquid-based cooler for the CPU");
-            correctionAdd("AIO", "all-in-one liquid-based cooler for the CPU");
-            correctionAdd("AOI", "all-in-one liquid-based cooler for the CPU");
-            correctionAdd("aio", "all-in-one liquid-based cooler for the CPU");
-            correctionAdd("AiO", "all-in-one liquid-based cooler for the CPU");
-
-            correctionAdd("tap water", "tapwater");
-
-            correctionAdd("dtap", "doubletap");
-
-            correctionAdd("Doubletapping", "doubletapping");
-
             // The noun
             correctionAdd("ioen", "join");
 
@@ -109458,6 +109474,10 @@ namespace OverflowHelper.core
             correctionAdd("Rest In Peace", "rest in peace");
             correctionAdd("RIP", "rest in peace");
 
+            correctionAdd("enshitify", "enshittify");
+
+            correctionAdd("enshittificated", "enshittified");
+
             correctionAdd("Enshittification", "enshittification");
             correctionAdd("ens#!ttification", "enshittification");
             correctionAdd("enSH*Ttification", "enshittification");
@@ -112990,8 +113010,6 @@ namespace OverflowHelper.core
             URL_Add("strictly", "https://en.wiktionary.org/wiki/strictly#Adverb");
 
             URL_Add("thought-out", "https://en.wiktionary.org/wiki/thought-out#Adjective");
-
-            URL_Add("tight-knit", "https://en.wiktionary.org/wiki/tight-knit#Adjective");
 
             URL_Add("time frame", "https://en.wiktionary.org/wiki/time_frame#Noun");
 
@@ -121803,8 +121821,6 @@ namespace OverflowHelper.core
 
             URL_Add("Peltier element", "https://en.wikipedia.org/wiki/Thermoelectric_cooling");
 
-            URL_Add("tightly", "https://en.wiktionary.org/wiki/tightly#Adverb");
-
             URL_Add("Business Catalyst", "https://en.wikipedia.org/wiki/Business_Catalyst");
 
             URL_Add("generalized Pareto distribution", "https://en.wikipedia.org/wiki/Generalized_Pareto_distribution");
@@ -127072,6 +127088,8 @@ namespace OverflowHelper.core
             URL_Add("dongles", "https://en.wiktionary.org/wiki/dongle#Noun");
 
             URL_Add("Hall sensor", "https://en.wikipedia.org/wiki/Hall_effect_sensor");
+
+            URL_Add("Thanksgiving", "https://en.wikipedia.org/wiki/Thanksgiving");
 
             URL_Add("Halloween", "https://en.wikipedia.org/wiki/Halloween");
 
@@ -132729,12 +132747,6 @@ namespace OverflowHelper.core
 
             URL_Add("interception", "https://en.wiktionary.org/wiki/interception#Noun");
 
-            URL_Add("code smell", "https://en.wikipedia.org/wiki/Code_smell");
-
-            URL_Add("tight coupling", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
-
-            URL_Add("tightly coupled", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
-
             URL_Add("appallingly", "https://en.wiktionary.org/wiki/appallingly#Adverb");
 
             URL_Add("vilified", "https://en.wiktionary.org/wiki/vilify#Verb");
@@ -136248,6 +136260,38 @@ namespace OverflowHelper.core
 
             URL_Add("indices", "https://en.wiktionary.org/wiki/indices#Noun");
 
+            URL_Add("tight", "https://en.wiktionary.org/wiki/tight#Adjective");
+
+            URL_Add("tightened", "https://en.wiktionary.org/wiki/tighten#Verb");
+
+            URL_Add("tightly", "https://en.wiktionary.org/wiki/tightly#Adverb");
+
+            URL_Add("tight-knit", "https://en.wiktionary.org/wiki/tight-knit#Adjective");
+
+            URL_Add("tight coupling", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
+
+            URL_Add("tightly coupled", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
+
+            URL_Add("airtight", "https://en.wiktionary.org/wiki/airtight#Adjective");
+
+            URL_Add("watertight", "https://en.wiktionary.org/wiki/watertight#Adjective");
+
+            URL_Add("water cooler", "https://en.wiktionary.org/wiki/water_cooler#Noun");
+
+            URL_Add("watermark", "https://en.wiktionary.org/wiki/watermark#Noun");
+
+            URL_Add("water-repellent", "https://en.wiktionary.org/wiki/water-repellent#Adjective");
+
+            URL_Add("water lily", "https://en.wiktionary.org/wiki/water_lily#Noun");
+
+            URL_Add("water wave", "https://www.merriam-webster.com/dictionary/water%20wave");
+
+            URL_Add("waterfall model", "https://en.wikipedia.org/wiki/Waterfall_model");
+
+            URL_Add("Waterfox", "https://en.wikipedia.org/wiki/Waterfox");
+
+            URL_Add("code smell", "https://en.wikipedia.org/wiki/Code_smell");
+
             URL_Add("jackscrew", "https://en.wiktionary.org/wiki/jackscrew#Noun");
 
             URL_Add("helicopters", "https://en.wiktionary.org/wiki/helo#Noun");
@@ -136269,8 +136313,6 @@ namespace OverflowHelper.core
             URL_Add("flight management system", "https://en.wikipedia.org/wiki/Flight_management_system");
 
             URL_Add("primary flight display", "https://en.wikipedia.org/wiki/Primary_flight_display");
-
-            URL_Add("airtight", "https://en.wiktionary.org/wiki/airtight#Adjective");
 
             URL_Add("spatial disorientation", "https://en.wikipedia.org/wiki/Spatial_disorientation#Flight_safety,_history,_and_statistics");
 
@@ -136469,8 +136511,6 @@ namespace OverflowHelper.core
             URL_Add("Gråsten", "https://www.dmi.dk/lokation/show/DK/2621258/Gr%C3%A5sten");
 
             URL_Add("midsized", "https://en.wiktionary.org/wiki/midsized#Adjective");
-
-            URL_Add("tightened", "https://en.wiktionary.org/wiki/tighten#Verb");
 
             URL_Add("necessary", "https://en.wiktionary.org/wiki/necessary#Adjective");
 
@@ -137731,6 +137771,8 @@ namespace OverflowHelper.core
             URL_Add("information gain", "https://en.wikipedia.org/wiki/Information_gain_(decision_tree)");
 
             URL_Add("varimax rotation", "https://en.wikipedia.org/wiki/Varimax_rotation");
+
+            URL_Add("recursive feature elimination", "https://en.wikipedia.org/wiki/Feature_selection#Introduction");
 
             URL_Add("Word2Vec", "https://en.wikipedia.org/wiki/Word2Vec");
 
@@ -145390,22 +145432,6 @@ namespace OverflowHelper.core
 
             URL_Add("attacker", "https://en.wiktionary.org/wiki/attacker#Noun");
 
-            URL_Add("watertight", "https://en.wiktionary.org/wiki/watertight#Adjective");
-
-            URL_Add("water cooler", "https://en.wiktionary.org/wiki/water_cooler#Noun");
-
-            URL_Add("watermark", "https://en.wiktionary.org/wiki/watermark#Noun");
-
-            URL_Add("water-repellent", "https://en.wiktionary.org/wiki/water-repellent#Adjective");
-
-            URL_Add("water lily", "https://en.wiktionary.org/wiki/water_lily#Noun");
-
-            URL_Add("water wave", "https://www.merriam-webster.com/dictionary/water%20wave");
-
-            URL_Add("waterfall model", "https://en.wikipedia.org/wiki/Waterfall_model");
-
-            URL_Add("Waterfox", "https://en.wikipedia.org/wiki/Waterfox");
-
             URL_Add("Mill", "https://com-lihaoyi.github.io/mill/mill/Intro_to_Mill.html");
 
             URL_Add("mileage", "https://en.wiktionary.org/wiki/mileage#Noun");
@@ -150615,6 +150641,10 @@ namespace OverflowHelper.core
             URL_Add("position-independent executable", "https://en.wikipedia.org/wiki/Position-independent_code");
 
             URL_Add("piece of shit", "https://en.wiktionary.org/wiki/POS#Noun");
+
+            URL_Add("enshittify", "https://en.wiktionary.org/wiki/enshittify#Verb");
+
+            URL_Add("enshittified", "https://en.wiktionary.org/wiki/enshittify#Verb");
 
             URL_Add("enshittification", "https://en.wiktionary.org/wiki/enshittification#Noun");
 
@@ -157257,6 +157287,7 @@ namespace OverflowHelper.core
             // A keyboard layout
             correctionAdd("French keyboard_", "French keyboard layout_");
             correctionAdd("French layout_", "French keyboard layout_");
+            correctionAdd("AZERTY layout_", "French keyboard layout_");
             correctionAdd("a French_", "French keyboard layout_");
             correctionAdd("AZERTY_", "French keyboard layout_");
             correctionAdd("Azerty_", "French keyboard layout_");
@@ -169280,6 +169311,8 @@ namespace OverflowHelper.core
             correctionAdd("adblock_", "adblocker_");
 
             correctionAdd("warren buffet_", "Warren Buffett_");
+            correctionAdd("Buffett_", "Warren Buffett_");
+            correctionAdd("buffett_", "Warren Buffett_");
             correctionAdd("WB_", "Warren Buffett_");
 
             correctionAdd("filed_", "field_");
@@ -182198,6 +182231,7 @@ namespace OverflowHelper.core
             correctionAdd("Am___", "am___");
             correctionAdd("an___", "am___");
             correctionAdd("ma___", "am___");
+            correctionAdd("al___", "am___"); // Likely a true typo, perhaps in combination with autocorrect
 
             // Mostly for the alternative URL
             correctionAdd("please capitalise \"i\"___", "I___");
