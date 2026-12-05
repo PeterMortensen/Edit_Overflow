@@ -3590,6 +3590,7 @@ namespace OverflowHelper.core
             correctionAdd("tek", "Tektronix");
 
             // An oscilloscope manufacturer. Electronics.
+            correctionAdd("Rohde and Schwarz", "Rohde & Schwarz");
             correctionAdd("Rohde&Schwarz", "Rohde & Schwarz");
             correctionAdd("Rohde Scharz", "Rohde & Schwarz");
 
@@ -13667,6 +13668,7 @@ namespace OverflowHelper.core
             correctionAdd("neede", "needed");
 
             correctionAdd("un-needed", "unneeded");
+            correctionAdd("unneded", "unneeded");
 
             correctionAdd("on per need basis", "on an as-needed basis");
             correctionAdd("per need basis", "on an as-needed basis");
@@ -35532,6 +35534,7 @@ namespace OverflowHelper.core
             correctionAdd("Middleware", "middleware");
             correctionAdd("midlewares", "middleware");
             correctionAdd("midleware", "middleware");
+            correctionAdd("middlware", "middleware");
 
             correctionAdd("pay ware", "payware");
 
@@ -44047,6 +44050,7 @@ namespace OverflowHelper.core
             correctionAdd("Help", "help");
             correctionAdd("heil", "help");
             correctionAdd("jelp", "help"); // A true typo
+            correctionAdd("hlep", "help"); // A true typo
             correctionAdd("hep", "help");
             correctionAdd("elp", "help");
 
@@ -57693,6 +57697,8 @@ namespace OverflowHelper.core
 
             correctionAdd("restrctions", "restrictions");
 
+            correctionAdd("refurbed", "refurbished");
+
             correctionAdd("Resotre", "restore");
             correctionAdd("resotre", "restore");
             correctionAdd("resto", "restore");
@@ -59312,6 +59318,7 @@ namespace OverflowHelper.core
             correctionAdd("Onyl", "only");
             correctionAdd("onyl", "only"); // A true typo
             correctionAdd("onky", "only"); // A true typo
+            correctionAdd("unly", "only");
             correctionAdd("ony", "only");
             correctionAdd("onl", "only");
 
@@ -60085,6 +60092,7 @@ namespace OverflowHelper.core
             correctionAdd("xML", "XML");
 
             correctionAdd("XML Tag", "XML tag");
+            correctionAdd("XMLTag", "XML tag");
 
             correctionAdd("xsl", "XSL");
 
@@ -81095,6 +81103,7 @@ namespace OverflowHelper.core
             correctionAdd("Cookies", "cookies");
             correctionAdd("cookkie", "cookies"); // Not 100% correct - plural/singular.
             correctionAdd("cookiem", "cookies"); // A typo involving the space (space bar) after it. Not 100% correct - plural/singular.
+            correctionAdd("coockie", "cookies");
             correctionAdd("Dookie", "cookies"); // Not 100% correct - plural/singular.
             correctionAdd("dookie", "cookies"); // Not 100% correct - plural/singular.
             correctionAdd("cookie", "cookies"); // Not 100% correct - plural/singular.
@@ -82276,6 +82285,7 @@ namespace OverflowHelper.core
             correctionAdd("approching", "approaching");
 
             // The noun
+            correctionAdd("approcach", "approach");
             correctionAdd("aprroach", "approach");
             correctionAdd("appraoch", "approach");
             correctionAdd("apporach", "approach");
@@ -104229,6 +104239,7 @@ namespace OverflowHelper.core
             correctionAdd("apprecieated", "appreciated");
             correctionAdd("appreaciated", "appreciated");
             correctionAdd("apprechiated", "appreciated");
+            correctionAdd("appreciatedd", "appreciated");
             correctionAdd("appriciated", "appreciated");
             correctionAdd("appericated", "appreciated");
             correctionAdd("appreicated", "appreciated");
@@ -147250,6 +147261,8 @@ namespace OverflowHelper.core
             URL_Add("restriction", "https://en.wiktionary.org/wiki/restriction#Noun");
 
             URL_Add("restrictions", "https://en.wiktionary.org/wiki/restriction#Noun");
+
+            URL_Add("refurbished", "https://en.wiktionary.org/wiki/refurbished#Adjective");
 
             URL_Add("restore", "https://en.wiktionary.org/wiki/restore#Verb");
 
