@@ -1579,6 +1579,7 @@ namespace OverflowHelper.core
             correctionAdd("Geoemtry", "geometry");
             correctionAdd("geoemtry", "geometry");
 
+            correctionAdd("geometeric", "geometric"); // A true typo
             correctionAdd("Geometric", "geometric");
 
             correctionAdd("Differential Geometry", "differential geometry");
@@ -2170,6 +2171,7 @@ namespace OverflowHelper.core
             correctionAdd("impormation", "information");
             correctionAdd("infromation", "information");
             correctionAdd("imformation", "information");
+            correctionAdd("infomration", "information");
             correctionAdd("infomation", "information"); // Misspelling.
             correctionAdd("informaton", "information");
             correctionAdd("informtion", "information");
@@ -5588,6 +5590,8 @@ namespace OverflowHelper.core
             // Similar to BLAS
             correctionAdd("blis", "BLIS");
 
+            correctionAdd("gorrilla", "gorilla");
+
             correctionAdd("reliefed", "relieved");
             correctionAdd("releaved", "relieved");
 
@@ -8185,6 +8189,7 @@ namespace OverflowHelper.core
             correctionAdd("cannont", "cannot");
             correctionAdd("ccannot", "cannot");
             correctionAdd("Cannot", "cannot");
+            correctionAdd("cannto", "cannot"); // A true typo
             correctionAdd("canot", "cannot");
             correctionAdd("annot", "cannot");
             correctionAdd("cnnot", "cannot");
@@ -40296,10 +40301,13 @@ namespace OverflowHelper.core
 
             correctionAdd("authenticaticate", "authenticate");
             correctionAdd("authentificate", "authenticate");
+            correctionAdd("authentictate", "authenticate");
             correctionAdd("Authenticate", "authenticate");
             correctionAdd("athenticate", "authenticate");
 
+            correctionAdd("authentictated", "authenticated");
             correctionAdd("athenticated", "authenticated");
+            correctionAdd("autenticated", "authenticated");
 
             correctionAdd("Re-authenticate", "reauthenticate");
             correctionAdd("re-authenticate", "reauthenticate");
@@ -44538,6 +44546,7 @@ namespace OverflowHelper.core
             correctionAdd("indentify", "identify");
             correctionAdd("Identyfy", "identify");
             correctionAdd("identyfy", "identify");
+            correctionAdd("identfy", "identify");
 
             correctionAdd("indetifies", "identifies");
 
@@ -52173,6 +52182,7 @@ namespace OverflowHelper.core
 
             // Note: "contained" is in an alternative word set
             //
+            correctionAdd("countaining", "containing");
             correctionAdd("contianing", "containing");
             correctionAdd("cantaining", "containing");
             correctionAdd("containng", "containing");
@@ -58166,6 +58176,7 @@ namespace OverflowHelper.core
             correctionAdd("mentionate", "mentioned");
             correctionAdd("mensioned", "mentioned");
             correctionAdd("mentoined", "mentioned"); // A true typo
+            correctionAdd("methioned", "mentioned");
             correctionAdd("metioned", "mentioned");
             correctionAdd("mentione", "mentioned");
 
@@ -62346,6 +62357,7 @@ namespace OverflowHelper.core
             correctionAdd("liars paradox", "liar's paradox");
             correctionAdd("Liar paradox", "liar's paradox");
 
+            correctionAdd("figgure", "figure");
             correctionAdd("figuee", "figure");
 
             correctionAdd("figuee out", "figure out");
@@ -122569,8 +122581,6 @@ namespace OverflowHelper.core
 
             URL_Add("linkage", "https://en.wiktionary.org/wiki/linkage#Noun");
 
-            URL_Add("figured", "https://en.wiktionary.org/wiki/figure#Verb");
-
             URL_Add("interchangeably", "https://en.wiktionary.org/wiki/interchangeably#Adverb");
 
             URL_Add("autoformat", "https://en.wiktionary.org/wiki/autoformat#Verb");
@@ -123485,7 +123495,11 @@ namespace OverflowHelper.core
 
             URL_Add("figure", "https://en.wiktionary.org/wiki/figure#Verb");
 
+            URL_Add("figured", "https://en.wiktionary.org/wiki/figure#Verb");
+
             URL_Add("figure out", "https://en.wiktionary.org/wiki/figure_out#Verb");
+
+            URL_Add("figure caption", "https://erinwrightwriting.com/how-to-write-figure-captions/");
 
             URL_Add("HyperX", "https://en.wikipedia.org/wiki/Kingston_Technology");
 
@@ -134425,8 +134439,6 @@ namespace OverflowHelper.core
 
             URL_Add("Sticky Keys", "https://en.wikipedia.org/wiki/Sticky_keys");
 
-            URL_Add("figure caption", "https://erinwrightwriting.com/how-to-write-figure-captions/");
-
             URL_Add("Stack Overflow", "https://stackoverflow.design/brand/copywriting/naming/"); // Old: https://stackoverflow.com/legal/trademark-guidance. Old: http://stackoverflow.com/legal/trademark-guidance. Even older: https://en.wikipedia.org/wiki/Stack_Overflow
 
             URL_Add("Meta Stack Overflow", "https://stackoverflow.com/help/whats-meta"); // Old: https://en.wikipedia.org/wiki/Stack_Overflow#Meta_Stack_Overflow
@@ -144889,6 +144901,8 @@ namespace OverflowHelper.core
             URL_Add("Secureblue", "https://github.com/secureblue/secureblue");
 
             URL_Add("Secure Digital Input Output", "https://en.wikipedia.org/wiki/Secure_Digital#SDIO_cards");
+
+            URL_Add("gorilla", "https://en.wiktionary.org/wiki/gorilla#Noun");
 
             URL_Add("relieved", "https://en.wiktionary.org/wiki/relieved#Adjective");
 
@@ -164964,6 +164978,7 @@ namespace OverflowHelper.core
             correctionAdd("Cross Validated_", "Cross Validated (Stack Exchange site)_");
             correctionAdd("cross validated_", "Cross Validated (Stack Exchange site)_");
             correctionAdd("CrossValidated_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("StatsExchange_", "Cross Validated (Stack Exchange site)_");
             correctionAdd("stats.SE_", "Cross Validated (Stack Exchange site)_");
             correctionAdd("Stats.SE_", "Cross Validated (Stack Exchange site)_");
             correctionAdd("stats_", "Cross Validated (Stack Exchange site)_");
@@ -175065,6 +175080,7 @@ namespace OverflowHelper.core
             correctionAdd("its'__", "its__");
             correctionAdd("it's__", "its__");
             correctionAdd("iys__", "its__");
+            correctionAdd("jts__", "its__");
             correctionAdd("it__", "its__");
 
             // Mostly for the alternative URL
@@ -176861,6 +176877,7 @@ namespace OverflowHelper.core
             correctionAdd("postively__", "positively__");
             correctionAdd("pos__", "positively__"); // A shorthand
 
+            correctionAdd("porst__", "post__");
             correctionAdd("pst__", "post__");
 
             // Stack Exchange / Stack Overflow
@@ -187730,6 +187747,7 @@ namespace OverflowHelper.core
             correctionAdd("its_____", "it_____");
             correctionAdd("i,t_____", "it_____");
             correctionAdd("i t_____", "it_____");
+            correctionAdd("jts_____", "it_____");
             correctionAdd("ut_____", "it_____");
             correctionAdd("jt_____", "it_____");
             correctionAdd("ti_____", "it_____");
