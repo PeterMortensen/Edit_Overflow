@@ -7126,6 +7126,7 @@ namespace OverflowHelper.core
 
             correctionAdd("from another lens", "through another lens");
 
+            // Note: "thorough" is in an alternative word set
             correctionAdd("throroughouly", "thoroughly");
             correctionAdd("throuroughly", "thoroughly");
             correctionAdd("throughoutly", "thoroughly");
@@ -12673,6 +12674,8 @@ namespace OverflowHelper.core
             correctionAdd("Compostion", "composition");
             correctionAdd("compositon", "composition");
 
+            correctionAdd("restuarant", "restaurant");
+
             correctionAdd("thresh-hold", "threshold");
             correctionAdd("threeshold", "threshold");
             correctionAdd("threshhold", "threshold");
@@ -14112,6 +14115,12 @@ namespace OverflowHelper.core
             correctionAdd("flawlessy", "flawlessly");
 
             correctionAdd("roothlessly", "ruthlessly");
+
+            correctionAdd("naugty", "naughty");
+
+            correctionAdd("nausaeus", "nauseous");
+            correctionAdd("nausious", "nauseous");
+            correctionAdd("nautious", "nauseous");
 
             // '1. Expression of disgust or nausea.'
             //
@@ -17739,6 +17748,139 @@ namespace OverflowHelper.core
             correctionAdd("APi", "API");
 
             correctionAdd("apis", "APIs");
+
+            correctionAdd("necessaries", "necessary");
+            correctionAdd("necesessary", "necessary");
+            correctionAdd("necessesary", "necessary");
+            correctionAdd("necessairy", "necessary");
+            correctionAdd("necessarry", "necessary");
+            correctionAdd("necessasry", "necessary");
+            correctionAdd("necesserry", "necessary");
+            correctionAdd("nessassary", "necessary");
+            correctionAdd("nessessary", "necessary");
+            correctionAdd("necesseary", "necessary");
+            correctionAdd("neccessary", "necessary");
+            correctionAdd("neccesary", "necessary");
+            correctionAdd("necassary", "necessary");
+            correctionAdd("nessisary", "necessary");
+            correctionAdd("nessecary", "necessary");
+            correctionAdd("necessery", "necessary");
+            correctionAdd("nessacery", "necessary");
+            correctionAdd("neccacery", "necessary");
+            correctionAdd("neccecery", "necessary");
+            correctionAdd("neccesery", "necessary");
+            correctionAdd("necesarry", "necessary");
+            correctionAdd("nessesary", "necessary");
+            correctionAdd("necissary", "necessary");
+            correctionAdd("nessasary", "necessary");
+            correctionAdd("neceserry", "necessary");
+            correctionAdd("necesary", "necessary");
+            correctionAdd("necssary", "necessary");
+            correctionAdd("necesery", "necessary");
+            correctionAdd("necessay", "necessary");
+            correctionAdd("nessary", "necessary");
+
+            correctionAdd("necesserailly", "necessarily");
+            correctionAdd("necessaralliy", "necessarily");
+            correctionAdd("necesseraliry", "necessarily");
+            correctionAdd("neccesserilly", "necessarily");
+            correctionAdd("necessaraily", "necessarily");
+            correctionAdd("nessessarily", "necessarily");
+            correctionAdd("necessarilly", "necessarily");
+            correctionAdd("necesseraily", "necessarily");
+            correctionAdd("necesserilly", "necessarily");
+            correctionAdd("necceserilly", "necessarily");
+            correctionAdd("necessariliy", "necessarily");
+            correctionAdd("neccissarily", "necessarily");
+            correctionAdd("necesssarily", "necessarily");
+            correctionAdd("neccecarilly", "necessarily");
+            correctionAdd("neccesarilly", "necessarily");
+            correctionAdd("nessecarilly", "necessarily");
+            correctionAdd("necessaraliy", "necessarily");
+            correctionAdd("neccessarily", "necessarily");
+            correctionAdd("neccessaraly", "necessarily");
+            correctionAdd("neccesarily", "necessarily");
+            correctionAdd("necessaryly", "necessarily");
+            correctionAdd("necessaraly", "necessarily");
+            correctionAdd("necesseraly", "necessarily");
+            correctionAdd("necesserily", "necessarily");
+            correctionAdd("necceserily", "necessarily");
+            correctionAdd("necassarily", "necessarily");
+            correctionAdd("nesecarilly", "necessarily");
+            correctionAdd("nessecarily", "necessarily");
+            correctionAdd("neccicarily", "necessarily");
+            correctionAdd("nessicarily", "necessarily");
+            correctionAdd("necessarali", "necessarily");
+            correctionAdd("necesarily", "necessarily");
+            correctionAdd("neessarily", "necessarily");
+            correctionAdd("necessaily", "necessarily");
+            correctionAdd("necesaraly", "necessarily");
+            correctionAdd("necessrily", "necessarily");
+            correctionAdd("necerarily", "necessarily");
+            correctionAdd("neceserily", "necessarily");
+            correctionAdd("necssarily", "necessarily");
+            correctionAdd("neceserly", "necessarily");
+            correctionAdd("nessarily", "necessarily");
+            correctionAdd("neccarily", "necessarily");
+
+            correctionAdd("unnecessessary", "unnecessary");
+            correctionAdd("unnecessesary", "unnecessary");
+            correctionAdd("Unnessessary", "unnecessary");
+            correctionAdd("unnessessary", "unnecessary");
+            correctionAdd("unnecesassry", "unnecessary");
+            correctionAdd("unnecesessry", "unnecessary");
+            correctionAdd("unnecesesary", "unnecessary");
+            correctionAdd("unnecesserry", "unnecessary");
+            correctionAdd("un-necessary", "unnecessary");
+            correctionAdd("unnececssary", "unnecessary");
+            correctionAdd("unnnecessary", "unnecessary");
+            correctionAdd("unn ecessary", "unnecessary");
+            correctionAdd("un necessary", "unnecessary");
+            correctionAdd("unneccessary", "unnecessary");
+            correctionAdd("unnessesary", "unnecessary");
+            correctionAdd("Unneccesary", "unnecessary");
+            correctionAdd("unneccesary", "unnecessary");
+            correctionAdd("uncessesary", "unnecessary");
+            correctionAdd("unnecesarry", "unnecessary");
+            correctionAdd("unnecessery", "unnecessary");
+            correctionAdd("unnessecary", "unnecessary");
+            correctionAdd("unnnecessry", "unnecessary");
+            correctionAdd("unneceserry", "unnecessary");
+            correctionAdd("unncessary", "unnecessary");
+            correctionAdd("uneccesary", "unnecessary");
+            correctionAdd("unnecesary", "unnecessary");
+            correctionAdd("unecessary", "unnecessary");
+            correctionAdd("unnecessy", "unnecessary");
+            correctionAdd("Unnessary", "unnecessary");
+            correctionAdd("unnessary", "unnecessary");
+            correctionAdd("unessary", "unnecessary");
+            correctionAdd("unnec", "unnecessary"); // A shorthand (for expansion)
+            correctionAdd("unnes", "unnecessary"); // A shorthand (for expansion)
+
+            correctionAdd("unneccesserally", "unnecessarily");
+            correctionAdd("unnessacerally", "unnecessarily");
+            correctionAdd("unneccacerally", "unnecessarily");
+            correctionAdd("unneccecerally", "unnecessarily");
+            correctionAdd("unnecceserally", "unnecessarily");
+            correctionAdd("unneccessarily", "unnecessarily");
+            correctionAdd("unnecesserily", "unnecessarily");
+            correctionAdd("unnecceseraly", "unnecessarily");
+            correctionAdd("unnecessaraly", "unnecessarily");
+            correctionAdd("unnecesseraly", "unnecessarily");
+            correctionAdd("unnecessaryly", "unnecessarily");
+            correctionAdd("unneccerally", "unnecessarily");
+            correctionAdd("unnecessraly", "unnecessarily");
+            correctionAdd("unecessarily", "unnecessarily");
+            correctionAdd("unnecessarly", "unnecessarily");
+            correctionAdd("uneccesarily", "unnecessarily");
+            correctionAdd("uneceesirly", "unnecessarily");
+            correctionAdd("unnessarily", "unnecessarily");
+
+            correctionAdd("necesitate", "necessitate");
+
+            correctionAdd("necassitating", "necessitating");
+
+            correctionAdd("necssity", "necessity");
 
             correctionAdd("anyhoo", "anyhow");
             correctionAdd("Anyhoo", "anyhow");
@@ -36926,6 +37068,8 @@ namespace OverflowHelper.core
 
             correctionAdd("burdons", "burdens");
 
+            correctionAdd("beaureau", "bureau");
+
             correctionAdd("beuroucracy", "bureaucracy");
             correctionAdd("beruoucracy", "bureaucracy");
             correctionAdd("bueroucracy", "bureaucracy");
@@ -45582,10 +45726,6 @@ namespace OverflowHelper.core
             correctionAdd("set-aduser", "Set-ADUser");
 
             // Of PowerShell...
-            correctionAdd("wait-job", "Wait-Job");
-            correctionAdd("wjb", "Wait-Job"); // A (standard) alias (corresponding to Unix)
-
-            // Of PowerShell...
             correctionAdd("get-formatdata", "Get-FormatData");
 
             // Of PowerShell...
@@ -45622,6 +45762,13 @@ namespace OverflowHelper.core
             // Of PowerShell...
             correctionAdd("start-job", "Start-Job");
             correctionAdd("sajb", "Start-Job"); // A (standard) alias (corresponding to Unix)
+
+            // Of PowerShell...
+            correctionAdd("stop-job", "Stop-Job");
+
+            // Of PowerShell...
+            correctionAdd("wait-job", "Wait-Job");
+            correctionAdd("wjb", "Wait-Job"); // A (standard) alias (corresponding to Unix)
 
             // Of PowerShell...
             correctionAdd("Get OfficeWebAppsFarm", "Get-OfficeWebAppsFarm");
@@ -49064,138 +49211,6 @@ namespace OverflowHelper.core
             correctionAdd("non-optimal", "nonoptimal");
             correctionAdd("un-optimal", "nonoptimal");
             correctionAdd("unoptimal", "nonoptimal");
-
-            correctionAdd("necessaries", "necessary");
-            correctionAdd("necesessary", "necessary");
-            correctionAdd("necessesary", "necessary");
-            correctionAdd("neccessary", "necessary");
-            correctionAdd("necessairy", "necessary");
-            correctionAdd("necessarry", "necessary");
-            correctionAdd("necessasry", "necessary");
-            correctionAdd("necesserry", "necessary");
-            correctionAdd("nessassary", "necessary");
-            correctionAdd("nessessary", "necessary");
-            correctionAdd("necesseary", "necessary");
-            correctionAdd("neccesary", "necessary");
-            correctionAdd("necassary", "necessary");
-            correctionAdd("nessisary", "necessary");
-            correctionAdd("nessecary", "necessary");
-            correctionAdd("necessery", "necessary");
-            correctionAdd("nessacery", "necessary");
-            correctionAdd("neccacery", "necessary");
-            correctionAdd("neccecery", "necessary");
-            correctionAdd("neccesery", "necessary");
-            correctionAdd("necesarry", "necessary");
-            correctionAdd("nessesary", "necessary");
-            correctionAdd("necissary", "necessary");
-            correctionAdd("nessasary", "necessary");
-            correctionAdd("neceserry", "necessary");
-            correctionAdd("necesary", "necessary");
-            correctionAdd("necssary", "necessary");
-            correctionAdd("necesery", "necessary");
-            correctionAdd("necessay", "necessary");
-            correctionAdd("nessary", "necessary");
-
-            correctionAdd("necesserailly", "necessarily");
-            correctionAdd("necessaralliy", "necessarily");
-            correctionAdd("neccesserilly", "necessarily");
-            correctionAdd("necesseraliry", "necessarily");
-            correctionAdd("necessaraily", "necessarily");
-            correctionAdd("nessessarily", "necessarily");
-            correctionAdd("necessarilly", "necessarily");
-            correctionAdd("neccessarily", "necessarily");
-            correctionAdd("neccessaraly", "necessarily");
-            correctionAdd("necesseraily", "necessarily");
-            correctionAdd("necesserilly", "necessarily");
-            correctionAdd("necceserilly", "necessarily");
-            correctionAdd("necessariliy", "necessarily");
-            correctionAdd("neccissarily", "necessarily");
-            correctionAdd("necesssarily", "necessarily");
-            correctionAdd("neccecarilly", "necessarily");
-            correctionAdd("neccesarilly", "necessarily");
-            correctionAdd("nessecarilly", "necessarily");
-            correctionAdd("necessaraliy", "necessarily");
-            correctionAdd("neccesarily", "necessarily");
-            correctionAdd("necessaryly", "necessarily");
-            correctionAdd("necessaraly", "necessarily");
-            correctionAdd("necesseraly", "necessarily");
-            correctionAdd("necesserily", "necessarily");
-            correctionAdd("necceserily", "necessarily");
-            correctionAdd("necassarily", "necessarily");
-            correctionAdd("nesecarilly", "necessarily");
-            correctionAdd("nessecarily", "necessarily");
-            correctionAdd("neccicarily", "necessarily");
-            correctionAdd("nessicarily", "necessarily");
-            correctionAdd("necessarali", "necessarily");
-            correctionAdd("necesarily", "necessarily");
-            correctionAdd("neessarily", "necessarily");
-            correctionAdd("necessaily", "necessarily");
-            correctionAdd("necesaraly", "necessarily");
-            correctionAdd("necessrily", "necessarily");
-            correctionAdd("necerarily", "necessarily");
-            correctionAdd("neceserily", "necessarily");
-            correctionAdd("necssarily", "necessarily");
-            correctionAdd("neceserly", "necessarily");
-            correctionAdd("nessarily", "necessarily");
-            correctionAdd("neccarily", "necessarily");
-
-            correctionAdd("unnecessessary", "unnecessary");
-            correctionAdd("unnecessesary", "unnecessary");
-            correctionAdd("unneccessary", "unnecessary");
-            correctionAdd("Unnessessary", "unnecessary");
-            correctionAdd("unnessessary", "unnecessary");
-            correctionAdd("unnecesassry", "unnecessary");
-            correctionAdd("unnecesessry", "unnecessary");
-            correctionAdd("unnecesesary", "unnecessary");
-            correctionAdd("unnecesserry", "unnecessary");
-            correctionAdd("un-necessary", "unnecessary");
-            correctionAdd("unnececssary", "unnecessary");
-            correctionAdd("unnnecessary", "unnecessary");
-            correctionAdd("unn ecessary", "unnecessary");
-            correctionAdd("un necessary", "unnecessary");
-            correctionAdd("unnessesary", "unnecessary");
-            correctionAdd("Unneccesary", "unnecessary");
-            correctionAdd("unneccesary", "unnecessary");
-            correctionAdd("uncessesary", "unnecessary");
-            correctionAdd("unnecesarry", "unnecessary");
-            correctionAdd("unnecessery", "unnecessary");
-            correctionAdd("unnessecary", "unnecessary");
-            correctionAdd("unnnecessry", "unnecessary");
-            correctionAdd("unneceserry", "unnecessary");
-            correctionAdd("unncessary", "unnecessary");
-            correctionAdd("uneccesary", "unnecessary");
-            correctionAdd("unnecesary", "unnecessary");
-            correctionAdd("unecessary", "unnecessary");
-            correctionAdd("unnecessy", "unnecessary");
-            correctionAdd("Unnessary", "unnecessary");
-            correctionAdd("unnessary", "unnecessary");
-            correctionAdd("unessary", "unnecessary");
-            correctionAdd("unnec", "unnecessary"); // A shorthand (for expansion)
-            correctionAdd("unnes", "unnecessary"); // A shorthand (for expansion)
-
-            correctionAdd("unneccesserally", "unnecessarily");
-            correctionAdd("unnessacerally", "unnecessarily");
-            correctionAdd("unneccacerally", "unnecessarily");
-            correctionAdd("unneccecerally", "unnecessarily");
-            correctionAdd("unnecceserally", "unnecessarily");
-            correctionAdd("unneccessarily", "unnecessarily");
-            correctionAdd("unnecesserily", "unnecessarily");
-            correctionAdd("unnecceseraly", "unnecessarily");
-            correctionAdd("unnecessaraly", "unnecessarily");
-            correctionAdd("unnecesseraly", "unnecessarily");
-            correctionAdd("unnecessaryly", "unnecessarily");
-            correctionAdd("unneccerally", "unnecessarily");
-            correctionAdd("unnecessraly", "unnecessarily");
-            correctionAdd("unecessarily", "unnecessarily");
-            correctionAdd("unnecessarly", "unnecessarily");
-            correctionAdd("uneceesirly", "unnecessarily");
-            correctionAdd("unnessarily", "unnecessarily");
-
-            correctionAdd("necesitate", "necessitate");
-
-            correctionAdd("necassitating", "necessitating");
-
-            correctionAdd("necssity", "necessity");
 
             // First misspelling observed in the wild 2026-02!
             correctionAdd("modell", "model");
@@ -84717,6 +84732,7 @@ namespace OverflowHelper.core
             correctionAdd("embarress", "embarrass");
             correctionAdd("embaress", "embarrass");
             correctionAdd("embarres", "embarrass");
+            correctionAdd("embarass", "embarrass");
             correctionAdd("embares", "embarrass");
 
             correctionAdd("embarressing", "embarrassing");
@@ -84727,6 +84743,8 @@ namespace OverflowHelper.core
             correctionAdd("embarressed", "embarrassed");
             correctionAdd("embaraased", "embarrassed");
             correctionAdd("embarassed", "embarrassed");
+            correctionAdd("embarrased", "embarrassed");
+            correctionAdd("embarased", "embarrassed");
 
             correctionAdd("embarresleing", "embarrassingly");
             correctionAdd("embarrasingly", "embarrassingly");
@@ -103697,6 +103715,7 @@ namespace OverflowHelper.core
             correctionAdd("garantee", "guarantee");
             correctionAdd("guarante", "guarantee");
             correctionAdd("gurantee", "guarantee");
+            correctionAdd("gauranty", "guarantee");
 
             correctionAdd("guarantueed", "guaranteed");
             correctionAdd("guarangteed", "guaranteed");
@@ -109380,8 +109399,6 @@ namespace OverflowHelper.core
 
             correctionAdd("ingridients", "ingredients");
 
-            correctionAdd("naugty", "naughty");
-
             correctionAdd("sesamestreet", "Sesame Street");
 
             correctionAdd("jist", "gist");
@@ -110672,9 +110689,6 @@ namespace OverflowHelper.core
 
             URL_Add("Nagios", "https://en.wikipedia.org/wiki/Nagios");
 
-            // No Wikipedia article so far.
-            URL_Add("jqGrid", "http://www.trirand.com/jqgridwiki/doku.php?id=start");
-
             URL_Add("hard disk drive", "https://en.wikipedia.org/wiki/Hard_disk_drive");
 
             URL_Add("MD5", "https://en.wikipedia.org/wiki/MD5");
@@ -110910,8 +110924,6 @@ namespace OverflowHelper.core
             URL_Add("EEPROM", "https://en.wikipedia.org/wiki/EEPROM");
 
             URL_Add("Gentoo Linux", "https://en.wikipedia.org/wiki/Gentoo_Linux");
-
-            URL_Add("Java Web Start", "https://en.wikipedia.org/wiki/Java_Web_Start");
 
             URL_Add("Graphviz", "https://en.wikipedia.org/wiki/Graphviz");
 
@@ -112534,14 +112546,6 @@ namespace OverflowHelper.core
             URL_Add("Arial", "https://en.wikipedia.org/wiki/Arial");
 
             URL_Add("CodeRush", "https://en.wikipedia.org/wiki/CodeRush");
-
-            URL_Add("Geany", "https://en.wikipedia.org/wiki/Geany");
-
-            URL_Add("Geany snippets", "https://wiki.geany.org/snippets/start");
-
-            URL_Add("Gerrit", "https://en.wikipedia.org/wiki/Gerrit_(software)");
-
-            URL_Add("beautiful", "https://en.wiktionary.org/wiki/beautiful#Adjective");
 
             URL_Add("HyperTerminal", "https://en.wikipedia.org/wiki/HyperACCESS");
 
@@ -114421,8 +114425,6 @@ namespace OverflowHelper.core
 
             URL_Add("JSTL", "https://en.wikipedia.org/wiki/Jakarta_Standard_Tag_Library");
 
-            URL_Add("Pug", "https://pugjs.org/api/getting-started.html");
-
             URL_Add("satire", "https://en.wiktionary.org/wiki/satire#Noun");
 
             URL_Add("serious", "https://en.wiktionary.org/wiki/serious#Adverb");
@@ -114912,12 +114914,6 @@ namespace OverflowHelper.core
             URL_Add("JSGI", "https://en.wikipedia.org/wiki/JSGI");
 
             URL_Add("Jake", "https://www.cappuccino.dev/blog/2010/04/introducing-jake-a-build-tool-for-javascript.html");
-
-            URL_Add("Joe's Own Editor", "https://en.wikipedia.org/wiki/Joe's_Own_Editor");
-
-            URL_Add("Programmer's File Editor", "https://en.wikipedia.org/wiki/Programmer%27s_File_Editor");
-
-            URL_Add("CotEditor", "https://www.findbestopensource.com/tagged/editor?fq=MacOS");
 
             URL_Add("all of you", "https://en.wiktionary.org/wiki/you_all#Pronoun");
 
@@ -116477,8 +116473,6 @@ namespace OverflowHelper.core
 
             URL_Add("Oxford comma", "https://en.wikipedia.org/wiki/Serial_comma");
 
-            URL_Add("Upstart", "https://en.wikipedia.org/wiki/Upstart_(software)");
-
             URL_Add("happening", "https://en.wiktionary.org/wiki/happen#Verb");
 
             URL_Add("helped", "https://en.wiktionary.org/wiki/help#Verb");
@@ -116665,8 +116659,6 @@ namespace OverflowHelper.core
 
             URL_Add("mRNA vaccine", "https://en.wikipedia.org/wiki/RNA_vaccine#Efficacy_of_mRNA_vaccines_for_COVID-19");
 
-            URL_Add("non-starter", "https://en.wiktionary.org/wiki/non-starter#Noun");
-
             URL_Add("sterilised", "https://en.wiktionary.org/wiki/sterilise#Verb"); // Old: https://en.wiktionary.org/wiki/sterilise#English
 
             URL_Add("Amazon Alexa", "https://en.wikipedia.org/wiki/Amazon_Alexa");
@@ -116816,8 +116808,6 @@ namespace OverflowHelper.core
             URL_Add("PBUH", "https://en.wiktionary.org/wiki/PBUH#Interjection");
 
             URL_Add("StackBlitz", "https://stackblitz.com/");
-
-            URL_Add("WebdriverIO", "https://webdriver.io/docs/gettingstarted/");
 
             URL_Add("Debezium", "https://debezium.io/");
 
@@ -119087,8 +119077,6 @@ namespace OverflowHelper.core
 
             URL_Add("Spanner", "https://en.wikipedia.org/wiki/Spanner_(database)");
 
-            URL_Add("Tweepy", "https://docs.tweepy.org/en/stable/getting_started.html");
-
             URL_Add("innumerous", "https://en.wiktionary.org/wiki/innumerous#Adjective");
 
             URL_Add("smarter", "https://en.wiktionary.org/wiki/smarter#Adjective");
@@ -120078,8 +120066,6 @@ namespace OverflowHelper.core
             URL_Add("vicious circle", "https://en.wikipedia.org/wiki/Vicious_circle");
 
             URL_Add("testing", "https://en.wiktionary.org/wiki/testing#Noun");
-
-            URL_Add("Bulma", "https://bulma.io/documentation/overview/start/");
 
             URL_Add("Raku", "https://en.wikipedia.org/wiki/Raku_(programming_language)");
 
@@ -121083,8 +121069,6 @@ namespace OverflowHelper.core
 
             URL_Add("Pyrrhic victory", "https://en.wiktionary.org/wiki/Pyrrhic_victory#Noun");
 
-            URL_Add("autostart", "https://en.wiktionary.org/wiki/autostart#Verb");
-
             URL_Add("low-resolution", "https://en.wiktionary.org/wiki/low-resolution#Adjective");
 
             URL_Add("meanwhile", "https://en.wiktionary.org/wiki/meanwhile#Adverb");
@@ -121739,8 +121723,6 @@ namespace OverflowHelper.core
 
             URL_Add("pollute", "https://en.wiktionary.org/wiki/pollute#Verb");
 
-            URL_Add("quickstart", "https://en.wiktionary.org/wiki/quickstart#Noun");
-
             URL_Add("similarity", "https://en.wiktionary.org/wiki/similarity#Noun");
 
             URL_Add("standards", "https://en.wiktionary.org/wiki/standard#Noun");
@@ -122158,8 +122140,6 @@ namespace OverflowHelper.core
             URL_Add("Glarses", "https://www.youtube.com/watch?v=dbRkFWabPew");
 
             URL_Add("basics", "https://en.wiktionary.org/wiki/basic#Noun");
-
-            URL_Add("get me started", "https://en.wiktionary.org/wiki/get_started#Verb");
 
             URL_Add("kind", "https://en.wiktionary.org/wiki/kind#Noun");
 
@@ -123503,8 +123483,6 @@ namespace OverflowHelper.core
 
             URL_Add("HyperX", "https://en.wikipedia.org/wiki/Kingston_Technology");
 
-            URL_Add("jump-starting", "https://en.wiktionary.org/wiki/jump-start#Verb");
-
             URL_Add("Cockney", "https://en.wiktionary.org/wiki/Cockney#Proper_noun");
 
             URL_Add("locator", "https://en.wiktionary.org/wiki/locator#Noun");
@@ -124663,8 +124641,6 @@ namespace OverflowHelper.core
 
             URL_Add("cascade", "https://en.wiktionary.org/wiki/cascade#Verb");
 
-            URL_Add("naughty", "https://en.wiktionary.org/wiki/naughty#Adjective");
-
             URL_Add("typoed", "https://en.wiktionary.org/wiki/typo#Verb");
 
             URL_Add("backslashes", "https://en.wiktionary.org/wiki/backslash#Noun");
@@ -124868,8 +124844,6 @@ namespace OverflowHelper.core
             URL_Add("ordered", "https://en.wiktionary.org/wiki/ordered#Adjective");
 
             URL_Add("inspiration", "https://en.wiktionary.org/wiki/inspiration#Noun");
-
-            URL_Add("FBI", "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation");
 
             URL_Add("actuation", "https://en.wiktionary.org/wiki/actuation#Noun");
 
@@ -126581,8 +126555,6 @@ namespace OverflowHelper.core
 
             URL_Add("PDM", "https://en.wikipedia.org/wiki/Pulse-density_modulation");
 
-            URL_Add("kick start", "https://en.wiktionary.org/wiki/kick_start#Verb");
-
             URL_Add("Google Chrome", "https://en.wikipedia.org/wiki/Google_Chrome");
 
             URL_Add("VLC media player", "https://en.wikipedia.org/wiki/VLC_media_player");
@@ -126988,66 +126960,6 @@ namespace OverflowHelper.core
             URL_Add("Git blame", "https://codingnomads.com/git-blame");
 
             URL_Add("Git hooks", "https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks");
-
-            URL_Add("shebang", "https://en.wikipedia.org/wiki/Shebang_(Unix)");
-
-            URL_Add("shell", "https://en.wiktionary.org/wiki/shell#Noun");
-
-            URL_Add("subshell", "https://en.wiktionary.org/wiki/subshell#Noun");
-
-            URL_Add("shell script", "https://en.wiktionary.org/wiki/shell_script#Noun");
-
-            URL_Add("Shellshock", "https://en.wikipedia.org/wiki/Shellshock_%28software_bug%29");
-
-            URL_Add("SSH", "https://en.wikipedia.org/wiki/Secure_Shell");
-
-            URL_Add("SSH-2", "https://en.wikipedia.org/wiki/Secure_Shell#Version_2.x");
-
-            URL_Add("sshd", "https://en.wikipedia.org/wiki/Secure_Shell#Use");
-
-            URL_Add("BeanShell", "https://en.wikipedia.org/wiki/BeanShell");
-
-            URL_Add("Nushell", "https://www.nushell.sh/book/");
-
-            URL_Add("Quickshell", "https://quickshell.org/about/");
-
-            URL_Add("$HOME/.bashrc file", "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Legacy-compatible_Bash_startup_example"); // Old: https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Aliases_and_functions
-
-            URL_Add("$HOME/.profile file", "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Operating_system_issues_in_Bash_startup"); // Old: https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Setting_inheritable_environment_variables
-
-            URL_Add("$HOME/.bash_profile file", "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Legacy-compatible_Bash_startup_example");
-
-            URL_Add("Interactive Ruby Shell", "https://en.wikipedia.org/wiki/Interactive_Ruby_Shell");
-
-            URL_Add("walk on eggshells", "https://en.wiktionary.org/wiki/walk_on_eggshells#Verb");
-
-            URL_Add("walking on eggshells", "https://en.wiktionary.org/wiki/walk_on_eggshells#Verb");
-
-            URL_Add("nutshell", "https://en.wiktionary.org/wiki/nutshell#Noun");
-
-            URL_Add("in a nutshell", "https://en.wiktionary.org/wiki/in_a_nutshell#Adverb");
-
-            URL_Add("Oh My Posh", "https://www.hanselman.com/blog/my-ultimate-powershell-prompt-with-oh-my-posh-and-the-windows-terminal");
-
-            URL_Add("Bash builtin commands", "https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html");
-
-            URL_Add("Bourne shell (executable `sh`)", "https://en.wikipedia.org/wiki/Bourne_shell");
-
-            URL_Add("Bash (executable `bash`)", "https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29");
-
-            URL_Add("Z shell (executable `zsh`)", "https://en.wikipedia.org/wiki/Z_shell");
-
-            URL_Add("C shell (executable `csh`)", "https://en.wikipedia.org/wiki/C_shell");
-
-            URL_Add("KornShell (executable `ksh`)", "https://en.wikipedia.org/wiki/KornShell");
-
-            URL_Add("MirBSD KornShell (executable `mksh`)", "https://en.wikipedia.org/wiki/KornShell#Variants");
-
-            URL_Add("Fish (executable `fish`)", "https://en.wikipedia.org/wiki/Fish_(Unix_shell)"); // Old URL: https://en.wikipedia.org/wiki/Friendly_interactive_shell
-
-            URL_Add("Hamilton C shell", "https://en.wikipedia.org/wiki/Hamilton_C_shell");
-
-            URL_Add("ash", "https://en.wikipedia.org/wiki/Almquist_shell");
 
             URL_Add("printout", "https://en.wiktionary.org/wiki/printout#Noun");
 
@@ -127476,8 +127388,6 @@ namespace OverflowHelper.core
             URL_Add("Runge's phenomenon", "https://en.wikipedia.org/wiki/Runge%27s_phenomenon");
 
             URL_Add("Adobe AIR", "https://en.wikipedia.org/wiki/Adobe_Integrated_Runtime");
-
-            URL_Add("Flutter doctor", "https://docs.flutter.dev/get-started/install/windows#run-flutter-doctor");
 
             URL_Add("Obsidian", "https://www.marclittlemore.com/beginners-guide-note-taking-obsidian/");
 
@@ -127918,8 +127828,6 @@ namespace OverflowHelper.core
             URL_Add("Ubuntu 19.04 (Disco Dingo)", "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_19.04_(Disco_Dingo)");
 
             URL_Add("32F469IDISCOVERY", "https://www.st.com/en/evaluation-tools/32f469idiscovery.html");
-
-            URL_Add("STemWin", "https://www.st.com/resource/en/application_note/an4323-getting-started-with-stemwin-library-stmicroelectronics.pdf");
 
             URL_Add("gyrations", "https://en.wiktionary.org/wiki/gyration#Noun");
 
@@ -128713,12 +128621,6 @@ namespace OverflowHelper.core
 
             URL_Add("Syncro SVN Client", "https://svnclient.oxygenxml.com/");
 
-            URL_Add("Chromium", "https://en.wikipedia.org/wiki/Chromium_(web_browser)");
-
-            URL_Add("ungoogled-chromium", "https://en.wikipedia.org/wiki/Ungoogled-chromium");
-
-            URL_Add("Selenium ChromeDriver", "https://chromedriver.chromium.org/getting-started");
-
             URL_Add("charcoal", "https://en.wikipedia.org/wiki/Charcoal");
 
             URL_Add("German", "https://en.wiktionary.org/wiki/German#Noun"); // Old (is "A surname​."  - Wiktionary error?): https://en.wiktionary.org/wiki/German#Proper_noun
@@ -129115,8 +129017,6 @@ namespace OverflowHelper.core
 
             URL_Add("µTox", "https://en.wikipedia.org/wiki/Tox_(protocol)#Clients");
 
-            URL_Add("JNLP", "https://en.wikipedia.org/wiki/Java_Web_Start#Java_Network_Launching_Protocol_(JNLP)");
-
             URL_Add("OData", "https://en.wikipedia.org/wiki/Open_Data_Protocol");
 
             URL_Add("NFS", "https://en.wikipedia.org/wiki/Network_File_System_%28protocol%29");
@@ -129242,8 +129142,6 @@ namespace OverflowHelper.core
             URL_Add("ILSpy", "https://github.com/icsharpcode/ILSpy#ilspy-------");
 
             URL_Add("Hanami", "https://github.com/davydovanton/lotus");
-
-            URL_Add("EPPlus", "https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started");
 
             URL_Add("NPOI", "https://github.com/dotnetcore/NPOI");
 
@@ -130033,8 +129931,6 @@ namespace OverflowHelper.core
 
             URL_Add("BSoD", "https://en.wikipedia.org/wiki/Blue_screen_of_death"); // Old: <https://en.wikipedia.org/wiki/Blue_Screen_of_Death>
 
-            URL_Add("Strapi", "https://strapi.io/documentation/developer-docs/latest/getting-started/quick-start.html#_1-install-strapi-and-create-a-new-project");
-
             URL_Add("CumulusCI", "https://github.com/SFDO-Tooling/CumulusCI");
 
             URL_Add("Sandcastle Help File Builder", "https://github.com/EWSoftware/SHFB/releases");
@@ -130067,22 +129963,6 @@ namespace OverflowHelper.core
 
             URL_Add("OpenClaw", "https://en.wikipedia.org/wiki/OpenClaw");
 
-            URL_Add("length", "https://en.wiktionary.org/wiki/length#Noun");
-
-            URL_Add("lengthen", "https://en.wiktionary.org/wiki/lengthen#Verb");
-
-            URL_Add("lengthy", "https://en.wiktionary.org/wiki/lengthy#Adjective");
-
-            URL_Add("at length", "https://en.wiktionary.org/wiki/at_length#Prepositional_phrase");
-
-            URL_Add("at great length", "https://www.ldoceonline.com/dictionary/at-some-great-etc-length");
-
-            URL_Add("went to great lengths", "https://en.wiktionary.org/wiki/go_to_great_lengths#Verb");
-
-            URL_Add("fixed-length", "https://www.collinsdictionary.com/dictionary/english/fixed-length");
-
-            URL_Add("run-length encoding", "https://en.wikipedia.org/wiki/Run-length_encoding");
-
             URL_Add("variable", "https://en.wikipedia.org/wiki/Variable_%28computer_science%29");
 
             URL_Add("variables", "https://en.wikipedia.org/wiki/Variable_%28computer_science%29");
@@ -130108,10 +129988,6 @@ namespace OverflowHelper.core
             URL_Add("variational autoencoder", "https://en.wikipedia.org/wiki/Variational_autoencoder");
 
             URL_Add("variadic function", "https://en.wikipedia.org/wiki/Variadic_function");
-
-            URL_Add("focal length", "https://en.wiktionary.org/wiki/focal_length#Noun");
-
-            URL_Add("f-number", "https://en.wikipedia.org/wiki/F-number");
 
             URL_Add("poisoning", "https://en.wiktionary.org/wiki/poisoning#Noun");
 
@@ -130345,8 +130221,6 @@ namespace OverflowHelper.core
 
             URL_Add("Expo XDE", "https://github.com/expo/xde");
 
-            URL_Add("Celery", "https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html"); // Old: http://ask.github.com/celery/getting-started/introduction.html
-
             URL_Add("batch file", "https://en.wikipedia.org/wiki/Batch_file");
 
             URL_Add("largest extent", "https://en.wiktionary.org/wiki/extent#Noun");
@@ -130384,12 +130258,6 @@ namespace OverflowHelper.core
             URL_Add("Karen", "https://en.wiktionary.org/wiki/Karen#Noun");
 
             URL_Add("virtual CAN driver", "https://killerpug.github.io/TheEmbeddedLinuxBook/5-linux/linux-vcan.html");
-
-            URL_Add("campaign", "https://en.wiktionary.org/wiki/campaign#Noun");
-
-            URL_Add("campaigns", "https://en.wiktionary.org/wiki/campaign#Noun");
-
-            URL_Add("Kickstarter campaign", "https://en.wikipedia.org/wiki/Kickstarter#Notable_projects_and_creators");
 
             URL_Add("application protocol data unit", "https://en.wikipedia.org/wiki/Smart_card_application_protocol_data_unit");
 
@@ -131462,28 +131330,6 @@ namespace OverflowHelper.core
             URL_Add("grandfather", "https://en.wiktionary.org/wiki/grandfather#Noun");
 
             URL_Add("Adafruit", "https://en.wikipedia.org/wiki/Adafruit_Industries");
-
-            URL_Add("start", "https://en.wiktionary.org/wiki/start#Verb");
-
-            URL_Add("starts", "https://en.wiktionary.org/wiki/start#Verb");
-
-            URL_Add("started", "https://en.wiktionary.org/wiki/start#Verb");
-
-            URL_Add("start up", "https://en.wiktionary.org/wiki/start_up#Verb");
-
-            URL_Add("starting", "https://en.wiktionary.org/wiki/start#Verb");
-
-            URL_Add("starting point", "https://en.wiktionary.org/wiki/starting_point#Noun");
-
-            URL_Add("startpoint", "https://en.wiktionary.org/wiki/startpoint#Noun");
-
-            URL_Add("Start menu", "https://en.wikipedia.org/wiki/Start_menu");
-
-            URL_Add("Startpage", "https://en.wikipedia.org/wiki/Startpage"); // Old: <https://en.wikipedia.org/wiki/Startpage.com>
-
-            URL_Add("StartSSL", "https://en.wikipedia.org/wiki/StartCom");
-
-            URL_Add("Starbucks", "https://en.wikipedia.org/wiki/Starbucks");
 
             URL_Add("light", "https://en.wiktionary.org/wiki/light#Adjective");
 
@@ -133235,50 +133081,6 @@ namespace OverflowHelper.core
 
             URL_Add("ELF", "https://en.wikipedia.org/wiki/Executable_and_Linkable_Format");
 
-            URL_Add("JSON", "https://en.wikipedia.org/wiki/JSON");
-
-            URL_Add("JSON5", "https://en.wikipedia.org/wiki/JSON#As_a_configuration_language");
-
-            URL_Add("JSON:API", "https://jsonapi.org/format/");
-
-            URL_Add("JSONB", "https://stackoverflow.com/questions/22654170/explanation-of-jsonb-introduced-by-postgresql");
-
-            URL_Add("JSONP", "https://en.wikipedia.org/wiki/JSONP");
-
-            URL_Add("JSONL", "https://en.wikipedia.org/wiki/JSON_streaming#Newline-Delimited_JSON");
-
-            URL_Add("JSON Web Key", "https://datatracker.ietf.org/doc/html/rfc7517");
-
-            URL_Add("TopoJSON", "https://en.wikipedia.org/wiki/GeoJSON#TopoJSON");
-
-            URL_Add("a JSON file is required", "https://www.reddit.com/r/Keychron/comments/1eeiniz/comment/lfhomrh/");
-
-            URL_Add("json_pp", "https://stedolan.github.io/jq/");
-
-            URL_Add("qmk via2json", "https://docs.qmk.fm/cli_commands#qmk-via2json");
-
-            URL_Add("tsconfig.json", "https://www.typescriptlang.org/docs/handbook/tsconfig-json.html");
-
-            URL_Add("settings.json", "https://stackoverflow.com/questions/65908987/how-can-i-open-visual-studio-codes-settings-json-file");
-
-            URL_Add("tasks.json", "https://code.visualstudio.com/docs/editor/tasks-appendix");
-
-            URL_Add("keybindings.json", "https://code.visualstudio.com/docs/getstarted/keybindings#_advanced-customization");
-
-            URL_Add("launch.json", "https://code.visualstudio.com/docs/cpp/launch-json-reference");
-
-            URL_Add("jsconfig.json", "https://code.visualstudio.com/docs/languages/jsconfig");
-
-            URL_Add("package.json", "https://docs.npmjs.com/cli/v9/configuring-npm/package-json/");
-
-            URL_Add("angular.json", "https://angular.io/guide/workspace-config");
-
-            URL_Add("JWT", "https://en.wikipedia.org/wiki/JSON_Web_Token");
-
-            URL_Add("Json.NET", "https://www.newtonsoft.com/json/help/html/Introduction.htm");
-
-            URL_Add("Newtonsoft", "https://www.newtonsoft.com/json");
-
             URL_Add("rerequest", "https://en.wiktionary.org/wiki/rerequest#Verb");
 
             URL_Add("author attribution on Stack Overflow", "https://meta.stackoverflow.com/questions/424177/how-should-answers-citing-chatgpt-be-flagged/424179#424179");
@@ -133292,32 +133094,6 @@ namespace OverflowHelper.core
             URL_Add("PTUUID", "https://unix.stackexchange.com/questions/375548/what-is-uuid-partuuid-and-ptuuid");
 
             URL_Add("bpftrace", "https://github.com/iovisor/bpftrace#tools");
-
-            URL_Add("CSS", "https://en.wikipedia.org/wiki/CSS"); // Old: https://en.wikipedia.org/wiki/Cascading_Style_Sheets
-
-            URL_Add("W3C CSS validator", "https://jigsaw.w3.org/css-validator/");
-
-            URL_Add("CSS 2", "https://en.wikipedia.org/wiki/Cascading_Style_Sheets#CSS_2");
-
-            URL_Add("CSS 3", "https://en.wikipedia.org/wiki/Cascading_Style_Sheets#CSS_3");
-
-            URL_Add("CSS grid", "https://en.wikipedia.org/wiki/CSS_grid_layout");
-
-            URL_Add("CSS box model", "https://en.wikipedia.org/wiki/CSS_box_model");
-
-            URL_Add("CSS comments", "https://stackoverflow.com/questions/2479351/why-do-comments-work-in-stylesheets-but-comments-dont");
-
-            URL_Add("CSS Diner", "https://www.youtube.com/watch?v=9FL2oZ4xBAU");
-
-            URL_Add("Flexbox", "https://en.wikipedia.org/wiki/CSS_Flexible_Box_Layout");
-
-            URL_Add("SCSS", "https://en.wikipedia.org/wiki/Sass_%28stylesheet_language%29");
-
-            URL_Add("Materialize CSS", "https://materializecss.com/getting-started.html");
-
-            URL_Add("Tailwind CSS", "https://tailwindcss.com/");
-
-            URL_Add("PostCSS", "https://en.wikipedia.org/wiki/PostCSS");
 
             URL_Add("discard", "https://en.wiktionary.org/wiki/discard#Verb");
 
@@ -133403,8 +133179,6 @@ namespace OverflowHelper.core
 
             URL_Add("Hwinfo.exe", "https://support.microsoft.com/en-us/topic/description-of-the-microsoft-hardware-diagnostic-tool-c446e28e-8589-d236-bac2-37a0113e7848");
 
-            URL_Add("Typora", "https://support.typora.io/Quick-Start/");
-
             URL_Add("Screen Time", "https://support.apple.com/guide/mac-help/what-is-screen-time-mchlfb0b5864/mac");
 
             URL_Add("bottle", "https://www.codeweavers.com/support/docs/crossover-mac/index#working-with-bottles");
@@ -133440,24 +133214,6 @@ namespace OverflowHelper.core
             URL_Add("Unix flavour", "https://en.wikipedia.org/wiki/List_of_Linux_distributions#Current_official_derivatives");
 
             URL_Add("Reliant UNIX", "https://en.wikipedia.org/wiki/SINIX#Reliant_UNIX");
-
-            URL_Add("Spring Framework", "https://en.wikipedia.org/wiki/Spring_Framework");
-
-            URL_Add("Spring.NET", "https://springframework.net/"); // Old: <http://www.springframework.net/>
-
-            URL_Add("Spring MVC", "https://en.wikipedia.org/wiki/Spring_Framework#Model-view-controller_framework");
-
-            URL_Add("Spring Boot", "https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot");
-
-            URL_Add("Spring Tool Suite", "https://en.wikipedia.org/wiki/STS#Computing_and_communications");
-
-            URL_Add("Spring Integration", "https://en.wikipedia.org/wiki/Spring_Integration");
-
-            URL_Add("Spring Roo", "https://en.wikipedia.org/wiki/Spring_Roo");
-
-            URL_Add("Spring Initializr", "https://start.spring.io/");
-
-            URL_Add("Spring Security", "https://en.wikipedia.org/wiki/Spring_Security");
 
             URL_Add("gradle.properties", "https://docs.gradle.org/current/userguide/build_environment.html#sec:gradle_configuration_properties");
 
@@ -133542,38 +133298,6 @@ namespace OverflowHelper.core
             URL_Add("noneditable", "https://en.wiktionary.org/wiki/noneditable#Adjective");
 
             URL_Add("onsite", "https://en.wiktionary.org/wiki/onsite#Adjective");
-
-            URL_Add("breakthrough", "https://en.wiktionary.org/wiki/breakthrough#Noun");
-
-            URL_Add("walkthrough", "https://en.wiktionary.org/wiki/walkthrough#Noun");
-
-            URL_Add("strike through", "https://en.wiktionary.org/wiki/strike_through#Verb");
-
-            URL_Add("click-throughs", "https://en.wiktionary.org/wiki/click-through#Noun");
-
-            URL_Add("bleed-through", "https://en.wiktionary.org/wiki/bleed-through#Noun");
-
-            URL_Add("sift through", "https://en.wiktionary.org/wiki/sift_through#Verb");
-
-            URL_Add("throughput", "https://en.wiktionary.org/wiki/throughput#Noun");
-
-            URL_Add("jump through hoops", "https://en.wiktionary.org/wiki/jump_through_hoops#Verb");
-
-            URL_Add("OpenDocMan", "https://en.wikipedia.org/wiki/Talk:Document_management_system#Document_management_systems_embedded_list_falls_foul_of_WP:DIRECTORY?");
-
-            URL_Add("through another lens", "https://ludwig.guru/s/through+the+lens+of");
-
-            URL_Add("through-hole technology", "https://en.wikipedia.org/wiki/Through-hole_technology");
-
-            URL_Add("rough", "https://en.wiktionary.org/wiki/rough#Adjective");
-
-            URL_Add("roughly", "https://en.wiktionary.org/wiki/roughly#Adverb");
-
-            URL_Add("thoroughly", "https://en.wiktionary.org/wiki/thoroughly#Adverb");
-
-            URL_Add("brought", "https://en.wiktionary.org/wiki/brought#Verb");
-
-            URL_Add("David Attenborough", "https://en.wikipedia.org/wiki/David_Attenborough");
 
             URL_Add("ignore", "https://en.wiktionary.org/wiki/ignore#Verb");
 
@@ -134351,8 +134075,6 @@ namespace OverflowHelper.core
 
             URL_Add("Keybr", "https://typingdonewell.com/blog/how-to-use-keybr-beginners-guide-with-photos/");
 
-            URL_Add("Quick Start", "https://www.keychron.com/blogs/news/how-to-use-quick-start-on-the-launcher");
-
             URL_Add("shucking external hard drives", "https://www.howtogeek.com/324769/how-to-get-premium-hard-drives-for-cheap-by-shucking-external-drives/");
 
             URL_Add("Joi", "https://www.digitalocean.com/community/tutorials/how-to-use-joi-for-node-api-schema-validation");
@@ -134461,45 +134183,15 @@ namespace OverflowHelper.core
 
             URL_Add("irreplaceable", "https://en.wiktionary.org/wiki/irreplacable#Adjective"); // Old: https://en.wiktionary.org/wiki/irreplacable
 
-            URL_Add("stop", "https://en.wiktionary.org/wiki/stop#Verb");
-
-            URL_Add("stopping", "https://en.wiktionary.org/wiki/stop#Verb");
-
-            URL_Add("stopped", "https://en.wiktionary.org/wiki/stop#Verb");
-
-            URL_Add("nonstop", "https://en.wiktionary.org/wiki/nonstop#Adverb");
-
-            URL_Add("stop-gap", "https://en.wiktionary.org/wiki/stop-gap#Noun");
-
-            URL_Add("full stop", "https://en.wiktionary.org/wiki/full_stop#Noun");
-
-            URL_Add("full stops", "https://en.wiktionary.org/wiki/full_stop#Noun");
-
-            URL_Add("stopwatch", "https://en.wiktionary.org/wiki/stopwatch#Noun");
-
-            URL_Add("HPE NonStop", "https://en.wikipedia.org/wiki/NonStop_(server_computers)#Hardware");
-
-            URL_Add("Investopedia", "https://en.wikipedia.org/wiki/Investopedia");
-
             URL_Add("1 Bit Squared", "https://1bitsquared.com/pages/about-us");
 
             URL_Add("1Bitsy", "https://1bitsy.org/");
-
-            URL_Add("Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb", "https://en.wikipedia.org/wiki/Dr._Strangelove");
-
-            URL_Add("eight data bits, no parity bit, and one stop bit", "https://en.wikipedia.org/wiki/Serial_port#Conventional_notation");
 
             URL_Add("bytecode", "https://en.wikipedia.org/wiki/Bytecode");
 
             URL_Add("bytestring", "https://en.wiktionary.org/wiki/bytestring#Noun");
 
             URL_Add("duty cycle", "https://en.wikipedia.org/wiki/Duty_cycle");
-
-            URL_Add("one-stop shop", "https://en.wiktionary.org/wiki/one-stop_shop#Noun");
-
-            URL_Add("PrestaShop", "https://en.wikipedia.org/wiki/PrestaShop");
-
-            URL_Add("NonStop SQL", "https://en.wikipedia.org/wiki/NonStop_SQL");
 
             URL_Add("oneAPI Threading Building Blocks", "https://en.wikipedia.org/wiki/Threading_Building_Blocks");
 
@@ -135063,8 +134755,6 @@ namespace OverflowHelper.core
 
             URL_Add("Add-Content", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/add-content"); // Old: http://technet.microsoft.com/en-us/library/hh849859.aspx
 
-            URL_Add("Wait-Job", "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/wait-job");
-
             URL_Add("Find-Package", "https://docs.microsoft.com/en-us/powershell/module/PackageManagement/Find-Package");
 
             URL_Add("ConvertFrom-Json", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json");
@@ -135078,12 +134768,6 @@ namespace OverflowHelper.core
             URL_Add("Connect-AzureAD", "https://docs.microsoft.com/en-us/powershell/module/azuread/connect-azuread");
 
             URL_Add("Console.WriteLine", "https://learn.microsoft.com/en-us/dotnet/api/system.console.writeline");
-
-            URL_Add("Start-Job", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/start-job");
-
-            URL_Add("Start-Process", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Management/Start-Process"); // Old: https://technet.microsoft.com/en-us/library/hh849848.aspx
-
-            URL_Add("Stop-Process", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Management/Stop-Process");
 
             URL_Add("Get-DiskImage", "https://docs.microsoft.com/en-us/powershell/module/storage/get-diskimage");
 
@@ -135162,6 +134846,16 @@ namespace OverflowHelper.core
             URL_Add("Start-Transcript", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.host/start-transcript");
 
             URL_Add("Stop-Transcript", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.host/stop-transcript");
+
+            URL_Add("Start-Process", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Management/Start-Process"); // Old: https://technet.microsoft.com/en-us/library/hh849848.aspx
+
+            URL_Add("Stop-Process", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Management/Stop-Process");
+
+            URL_Add("Start-Job", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/start-job");
+
+            URL_Add("Stop-Job", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/stop-job");
+
+            URL_Add("Wait-Job", "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/wait-job");
 
             URL_Add("cmdlet", "https://en.wikipedia.org/wiki/PowerShell#Cmdlets"); // https://en.wikipedia.org/wiki/Windows_PowerShell#Cmdlets
 
@@ -136538,6 +136232,20 @@ namespace OverflowHelper.core
 
             URL_Add("necessitating", "https://en.wiktionary.org/wiki/necessitate#Verb");
 
+            URL_Add("inspect and repair as necessary", "https://www.allacronyms.com/IRAN/Inspect_and_Repair_As_Necessary");
+
+            URL_Add("right to repair", "https://en.wikipedia.org/wiki/Right_to_repair");
+
+            URL_Add("beyond economic repair", "https://en.wikipedia.org/wiki/Spare_part#Classification");
+
+            URL_Add("Boot-Repair", "https://sourceforge.net/p/boot-repair/home/Home/");
+
+            URL_Add("beyond", "https://en.wiktionary.org/wiki/beyond#Preposition");
+
+            URL_Add("beyond the pale", "https://en.wiktionary.org/wiki/beyond_the_pale#Prepositional_phrase");
+
+            URL_Add("Beyond Compare", "https://en.wikipedia.org/wiki/Beyond_Compare");
+
             URL_Add("sale", "https://en.wiktionary.org/wiki/sale#Noun");
 
             URL_Add("on sale", "https://en.wiktionary.org/wiki/on_sale#Prepositional_phrase");
@@ -137070,8 +136778,6 @@ namespace OverflowHelper.core
 
             URL_Add("-nodefaultlibs", "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html#index-nodefaultlibs");
 
-            URL_Add("-nostartfiles", "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html#index-nostartfiles");
-
             URL_Add("-nostdlib", "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html#index-nostdlib");
 
             URL_Add("-O", "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html#index-O");
@@ -137282,8 +136988,6 @@ namespace OverflowHelper.core
 
             URL_Add("-fwhole-program", "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html#index-fwhole-program");
 
-            URL_Add("-ftabstop", "https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html#index-ftabstop");
-
             URL_Add("-d", "https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html#index-d");
 
             URL_Add("-D", "https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html#index-D-1");
@@ -137369,6 +137073,10 @@ namespace OverflowHelper.core
             URL_Add("-fdelete-null-pointer-checks", "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html#index-fdelete-null-pointer-checks");
 
             URL_Add("-Wdeclaration-after-statement", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeclaration-after-statement");
+
+            URL_Add("-ftabstop", "https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html#index-ftabstop");
+
+            URL_Add("-nostartfiles", "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html#index-nostartfiles");
 
             URL_Add("collect2: error: ld returned 1 exit status", "https://stackoverflow.com/questions/16437383/linker-error-gcc");
 
@@ -137655,8 +137363,6 @@ namespace OverflowHelper.core
             URL_Add("CFML", "https://en.wikipedia.org/wiki/ColdFusion_Markup_Language");
 
             URL_Add("all the way with LBJ", "https://en.wikipedia.org/wiki/Harold_Holt#%22All_the_way_with_LBJ%22");
-
-            URL_Add("ELMAH", "https://learn.microsoft.com/en-us/aspnet/web-forms/overview/older-versions-getting-started/deploying-web-site-projects/logging-error-details-with-elmah-cs");
 
             URL_Add("breathing", "https://en.wiktionary.org/wiki/breathe#Verb");
 
@@ -138766,20 +138472,6 @@ namespace OverflowHelper.core
 
             URL_Add("CentOS Stream", "https://en.wikipedia.org/wiki/CentOS_Stream");
 
-            URL_Add("great", "https://en.wiktionary.org/wiki/great#Adjective");
-
-            URL_Add("greater", "https://en.wiktionary.org/wiki/greater#Adjective");
-
-            URL_Add("greatly", "https://en.wiktionary.org/wiki/greatly#Adverb");
-
-            URL_Add("greatest of all time", "https://en.wiktionary.org/wiki/GOAT#Noun");
-
-            URL_Add("Great Firewall", "https://en.wikipedia.org/wiki/Great_Firewall");
-
-            URL_Add("Great Lakes", "https://en.wikipedia.org/wiki/Great_Lakes");
-
-            URL_Add("Lake Erie", "https://en.wikipedia.org/wiki/Lake_Erie");
-
             URL_Add("depend", "https://en.wiktionary.org/wiki/depend#Verb");
 
             URL_Add("dependent", "https://en.wiktionary.org/wiki/dependent#Adjective"); // Old: https://en.wiktionary.org/wiki/dependant#Noun
@@ -139522,6 +139214,10 @@ namespace OverflowHelper.core
 
             URL_Add("PCIe", "https://en.wikipedia.org/wiki/PCI_Express");
 
+            URL_Add("naughty", "https://en.wiktionary.org/wiki/naughty#Adjective");
+
+            URL_Add("nauseous", "https://en.wiktionary.org/wiki/nauseous#Adjective");
+
             URL_Add("ew", "https://en.wiktionary.org/wiki/ew#Interjection");
 
             URL_Add("disgusting", "https://en.wiktionary.org/wiki/disgusting#Adjective");
@@ -139906,6 +139602,8 @@ namespace OverflowHelper.core
 
             URL_Add("buried", "https://en.wiktionary.org/wiki/bury#Verb");
 
+            URL_Add("bureau", "https://en.wiktionary.org/wiki/bureau#Noun");
+
             URL_Add("bureaucracy", "https://en.wiktionary.org/wiki/bureaucracy#Noun");
 
             URL_Add("bureaucrat", "https://en.wiktionary.org/wiki/bureaucrat#Noun");
@@ -140147,38 +139845,6 @@ namespace OverflowHelper.core
             URL_Add("Kubuntu 24.04 (Noble Numbat)", "https://en.wikipedia.org/wiki/Kubuntu#Releases");
 
             URL_Add("Ubuntu 26.04 (Resolute Raccoon)", "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_26.04_LTS_(Resolute_Raccoon)");
-
-            URL_Add("Active Directory forest", "https://en.wikipedia.org/wiki/Active_Directory#Forests,_trees,_and_domains");
-
-            URL_Add("Azure Active Directory B2C", "https://en.wikipedia.org/wiki/Microsoft_Azure#Identity");
-
-            URL_Add("Microsoft Azure", "https://en.wikipedia.org/wiki/Microsoft_Azure"); // Was https://en.wikipedia.org/wiki/Azure_Services_Platform
-
-            URL_Add("Azure AD", "https://en.wikipedia.org/wiki/Microsoft_Azure_Active_Directory");
-
-            URL_Add("ADSI", "https://en.wikipedia.org/wiki/Active_Directory#Logical_structure");
-
-            URL_Add("Azure Cosmos DB", "https://en.wikipedia.org/wiki/Cosmos_DB");
-
-            URL_Add("Azure DevOps", "https://en.wikipedia.org/wiki/Azure_DevOps_Server");
-
-            URL_Add("Azure Synapse", "https://learn.microsoft.com/en-us/azure/synapse-analytics/overview-what-is");
-
-            URL_Add("Azure Pipelines", "https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines?view=azure-devops");
-
-            URL_Add("Azure Data Studio", "https://docs.microsoft.com/en-us/sql/azure-data-studio/what-is-azure-data-studio");
-
-            URL_Add("Azure SDK", "https://learn.microsoft.com/en-us/dotnet/azure/sdk/azure-sdk-for-dotnet");
-
-            URL_Add("Azure Blob Storage", "https://azure.microsoft.com/en-us/services/storage/blobs/");
-
-            URL_Add("Azure Data Factory", "https://en.wikipedia.org/wiki/Microsoft_Azure#Data_management");
-
-            URL_Add("Azure Repos", "https://azure.microsoft.com/en-us/services/devops/repos/");
-
-            URL_Add("Azure IoT Hub", "https://stackoverflow.com/tags/azure-iot-hub/info");
-
-            URL_Add("Azure Event Hubs", "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about");
 
             URL_Add("installs", "https://en.wiktionary.org/wiki/install#Verb");
 
@@ -141520,100 +141186,6 @@ namespace OverflowHelper.core
 
             URL_Add("ask me anything", "https://en.wiktionary.org/wiki/AMA#Phrase");
 
-            URL_Add("CT scan", "https://en.wikipedia.org/wiki/CT_scan");
-
-            URL_Add("port scanner", "https://en.wikipedia.org/wiki/Port_scanner");
-
-            URL_Add("port forwarding", "https://en.wikipedia.org/wiki/Port_forwarding");
-
-            URL_Add("port number", "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers");
-
-            URL_Add("port 137", "https://www.grc.com/port_137.htm");
-
-            URL_Add("port 138", "https://www.grc.com/port_138.htm");
-
-            URL_Add("port 139", "https://www.grc.com/port_139.htm");
-
-            URL_Add("port 443", "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports");
-
-            URL_Add("port 445", "https://www.grc.com/port_445.htm");
-
-            URL_Add("HTTP", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol");
-
-            URL_Add("HTTP/1.1", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#History");
-
-            URL_Add("HTTP/2", "https://en.wikipedia.org/wiki/HTTP/2");
-
-            URL_Add("HTTP basic access authentication", "https://en.wikipedia.org/wiki/Basic_access_authentication");
-
-            URL_Add("POST", "https://en.wikipedia.org/wiki/POST_%28HTTP%29");
-
-            URL_Add("GET", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods");
-
-            URL_Add("PUT", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods");
-
-            URL_Add("HTTP.sys", "https://docs.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture#hypertext-transfer-protocol-stack-httpsys");
-
-            URL_Add("HTTP/1.0", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#HTTP/1.0");
-
-            URL_Add("HTTPS", "https://en.wikipedia.org/wiki/HTTPS"); // Old: https://en.wikipedia.org/wiki/HTTP_Secure
-
-            URL_Add("HTTP/3", "https://en.wikipedia.org/wiki/HTTP/3");
-
-            URL_Add("HTTP 404", "https://en.wikipedia.org/wiki/HTTP_404");
-
-            URL_Add("HTTPie", "https://www.redhat.com/sysadmin/curl-hack-httpie");
-
-            URL_Add("HTTP Live Streaming", "https://en.wikipedia.org/wiki/HTTP_Live_Streaming");
-
-            URL_Add("HTTPX", "https://www.python-httpx.org/");
-
-            URL_Add("HTTPd", "https://en.wikipedia.org/wiki/Httpd");
-
-            URL_Add("HTTP request smuggling", "https://en.wikipedia.org/wiki/HTTP_request_smuggling");
-
-            URL_Add("HTTPS Everywhere", "https://en.wikipedia.org/wiki/HTTPS_Everywhere");
-
-            URL_Add("FireFTP", "https://en.wikipedia.org/wiki/FireFTP");
-
-            URL_Add("FTPS", "https://en.wikipedia.org/wiki/FTPS");
-
-            URL_Add("SFTP", "https://en.wikipedia.org/wiki/SFTP");
-
-            URL_Add("UDP", "https://en.wikipedia.org/wiki/User_Datagram_Protocol");
-
-            URL_Add("FTP", "https://en.wikipedia.org/wiki/File_Transfer_Protocol");
-
-            URL_Add("Trivial File Transfer Protocol", "https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol");
-
-            URL_Add("NNTP", "https://en.wikipedia.org/wiki/Network_News_Transfer_Protocol");
-
-            URL_Add("SMTP", "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol");
-
-            URL_Add("MTP", "https://en.wikipedia.org/wiki/Media_Transfer_Protocol");
-
-            URL_Add("MTA", "https://en.wikipedia.org/wiki/Message_transfer_agent");
-
-            URL_Add("DHCP", "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol");
-
-            URL_Add("WAP", "https://en.wikipedia.org/wiki/Wireless_Application_Protocol");
-
-            URL_Add("RTMP", "https://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol");
-
-            URL_Add("Jabber", "https://en.wikipedia.org/wiki/Extensible_Messaging_and_Presence_Protocol");
-
-            URL_Add("RDP", "https://en.wikipedia.org/wiki/Remote_Desktop_Protocol");
-
-            URL_Add("POP3", "https://en.wikipedia.org/wiki/Post_Office_Protocol");
-
-            URL_Add("IPOPT", "https://en.wikipedia.org/wiki/IPOPT");
-
-            URL_Add("RTSP", "https://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol");
-
-            URL_Add("ICMP", "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol");
-
-            URL_Add("DCL", "https://en.wikipedia.org/wiki/DIGITAL_Command_Language");
-
             URL_Add("robot", "https://en.wiktionary.org/wiki/robot#Noun_2");
 
             URL_Add("robotic", "https://en.wiktionary.org/wiki/robotic#Adjective");
@@ -141820,156 +141392,6 @@ namespace OverflowHelper.core
 
             URL_Add("CANoe", "https://stackoverflow.com/questions/tagged/canoe");
 
-            URL_Add("sketched", "https://en.wiktionary.org/wiki/sketch#Verb");
-
-            URL_Add("Sketchware", "https://docs.sketchware.io/");
-
-            URL_Add("shielded", "https://en.wiktionary.org/wiki/shielded#Adjective");
-
-            URL_Add("shield", "https://www.arduino.cc/en/Main/ArduinoShields"); // Old: <http://www.arduino.cc/en/Main/ArduinoShields>
-
-            URL_Add("shields", "https://www.arduino.cc/en/Main/ArduinoShields");
-
-            URL_Add("sketch", "https://docs.arduino.cc/learn/programming/sketches/"); // Old: <http://www.arduino.cc/en/Tutorial/Sketch>
-
-            URL_Add("Arduino IDE", "https://en.wikipedia.org/wiki/Arduino#Legacy_IDE"); // Old: https://en.wikipedia.org/wiki/Arduino_IDE
-
-            URL_Add("Arduino CLI", "https://blog.arduino.cc/2018/08/24/announcing-the-arduino-command-line-interface-cli/");
-
-            URL_Add("PROGMEM", "https://www.arduino.cc/reference/en/language/variables/utilities/progmem/");
-
-            URL_Add("Arduino Uno", "https://en.wikipedia.org/wiki/Arduino_Uno"); // Old: <https://docs.arduino.cc/hardware/uno-rev3>. Even older: <http://arduino.cc/en/Main/ArduinoBoardUno>. Even older: broken now, but there is no real good article on Wikipedia. https://en.wikipedia.org/wiki/Arduino#ArduinoUno
-
-            URL_Add("Arduino Leonardo", "https://store.arduino.cc/arduino-leonardo-with-headers");
-
-            URL_Add("Pro Micro", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Software-compatibility_only");
-
-            URL_Add("Arduino Diecimila", "https://docs.arduino.cc/retired/boards/arduino-diecimila");
-
-            URL_Add("Arduino Due", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Official");
-
-            URL_Add("Arduino Mega 2560", "https://docs.arduino.cc/hardware/mega-2560"); // Old: <https://www.arduino.cc/en/Main/ArduinoBoardMega>
-
-            URL_Add("Arduino Pro Mini", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Official");
-
-            URL_Add("Arduino Yún", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Official");
-
-            URL_Add("Arduino Duemilanove", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Superseded");
-
-            URL_Add("Arduino Primo", "https://docs.arduino.cc/retired/getting-started-guides/ArduinoPrimo");
-
-            URL_Add("Arduino KR WiFi 1010", "https://docs.arduino.cc/hardware/mkr-wifi-1010/");
-
-            URL_Add("LilyPad", "https://en.wikipedia.org/wiki/Arduino#Hardware");
-
-            URL_Add("Teensy", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Software-compatibility_only");
-
-            URL_Add("NewSoftSerial", "https://docs.arduino.cc/learn/built-in-libraries/software-serial");
-
-            URL_Add("17 ms between key actions from a QMK keyboard", "https://pmortensen.eu/world2/2022/06/27/blues-typing-out-fixed-texts-on-both-qmk-and-arduino-leonardo-based-macro-keyboards/");
-
-            URL_Add("ELEXTRA.dk", "https://elextra.dk/en-gb/p/arduino-micro-atmega32u4/H36812");
-
-            URL_Add("STM32duino", "https://community.st.com/t5/stm32-mcus/stm32-arduino-stm32duino-tutorial/ta-p/49649");
-
-            URL_Add("STM8", "https://en.wikipedia.org/wiki/STM8");
-
-            URL_Add("STM32", "https://en.wikipedia.org/wiki/STM32");
-
-            URL_Add("STM32 F4", "https://en.wikipedia.org/wiki/STM32#STM32_F4");
-
-            URL_Add("STM32H753", "https://www.st.com/resource/en/datasheet/stm32h753vi.pdf");
-
-            URL_Add("STM32F103", "https://stm32world.com/wiki/STM32F103#Fakes_and_Clones");
-
-            URL_Add("STM32L432", "https://www.st.com/resource/en/datasheet/stm32l432kc.pdf");
-
-            URL_Add("STM32CubeProgrammer", "https://wiki.st.com/stm32mpu/wiki/STM32CubeProgrammer");
-
-            URL_Add("STM32CubeMX", "https://en.wikipedia.org/wiki/STM32#Cortex-M");
-
-            URL_Add("STM32CubeIDE", "https://en.wikipedia.org/wiki/STM32#STM32");
-
-            URL_Add("Mouser Electronics", "https://en.wikipedia.org/wiki/Mouser_Electronics");
-
-            URL_Add("suppliers", "https://en.wiktionary.org/wiki/supplier#Noun");
-
-            URL_Add("AM335x", "https://en.wikipedia.org/wiki/Sitara_ARM_Processor#The_Sitara_family");
-
-            URL_Add("ARM", "https://en.wikipedia.org/wiki/ARM_architecture");
-
-            URL_Add("SVE", "https://en.wikipedia.org/wiki/AArch64#Scalable_Vector_Extension_(SVE)");
-
-            URL_Add("WFI", "https://stackoverflow.com/questions/27188807/arm-sleep-mode-entry-and-exit-differences-between-assembly-instructions-wfe-and/41585344#41585344");
-
-            URL_Add("ARM7", "https://en.wikipedia.org/wiki/ARM7");
-
-            URL_Add("ARMv7", "https://en.wikipedia.org/wiki/ARM_architecture_family#Floating-point_(VFP)");
-
-            URL_Add("ARMv8", "https://en.wikipedia.org/wiki/Comparison_of_ARMv8-A_processors");
-
-            URL_Add("ARM Cortex-A7", "https://en.wikipedia.org/wiki/ARM_Cortex-A7");
-
-            URL_Add("ARM Cortex-A8", "https://en.wikipedia.org/wiki/ARM_Cortex-A8");
-
-            URL_Add("ARM Cortex-A9", "https://en.wikipedia.org/wiki/ARM_Cortex-A9");
-
-            URL_Add("ARM Cortex-A15", "https://en.wikipedia.org/wiki/ARM_Cortex-A15");
-
-            URL_Add("ARM Cortex-M", "https://en.wikipedia.org/wiki/ARM_Cortex-M");
-
-            URL_Add("ARM Cortex-M0", "https://en.wikipedia.org/wiki/ARM_Cortex-M#Cortex-M0");
-
-            URL_Add("ARM Cortex-M0+", "https://en.wikipedia.org/wiki/ARM_Cortex-M#Cortex-M0+");
-
-            URL_Add("ARM Cortex-M7", "https://en.wikipedia.org/wiki/ARM_Cortex-M#Cortex-M7");
-
-            URL_Add("SWDIO", "https://electronics.stackexchange.com/questions/549311/program-stm32-mcu-with-swd-by-default-as-alternate-function");
-
-            URL_Add("Westberry", "https://github.com/emolitor/WestberryTech-WB32/blob/main/docs/chip-overview.md");
-
-            URL_Add("WB32F3G71RCT6 is a lesser microcontroller in practice", "https://github.com/Keychron/qmk_firmware/issues/386#issuecomment-4866649072");
-
-            URL_Add("ST Nucleo", "https://en.wikipedia.org/wiki/STM32#ST_Nucleo"); // Old: <https://en.wikipedia.org/wiki/STM32#Nucleo_boards>
-
-            URL_Add("WS2812B", "https://stm32world.com/wiki/STM32_WS2812_(NeoPixel_RGB_LED)");
-
-            URL_Add("M3U8", "https://en.wikipedia.org/wiki/M3U#M3U8");
-
-            URL_Add("RM0008 Reference manual: STM32F101xx, STM32F102xx, STM32F103xx, STM32F105xx and STM32F107xx advanced ARM-based 32-bit microcontrollers", "https://www.st.com/resource/en/reference_manual/cd00171190-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf");
-
-            URL_Add("Tensor cores", "https://en.wikipedia.org/wiki/Volta_(microarchitecture)#Details");
-
-            URL_Add("ELM327", "https://en.wikipedia.org/wiki/ELM327");
-
-            URL_Add("Nice!Nano", "https://splitkb.com/products/nice-nano");
-
-            URL_Add("Nice!View", "https://nicekeyboards.com/docs/nice-view/");
-
-            URL_Add("BeagleBone", "https://en.wikipedia.org/wiki/BeagleBoard#BeagleBone");
-
-            URL_Add("BeagleBoard", "https://en.wikipedia.org/wiki/BeagleBoard");
-
-            URL_Add("BeagleBone Black", "https://en.wikipedia.org/wiki/BeagleBoard#BeagleBone_Black");
-
-            URL_Add("PRU", "https://irc.beagleboard.org/pru");
-
-            URL_Add("Cape", "https://en.wikipedia.org/wiki/BeagleBoard#BeagleBone");
-
-            URL_Add("Hyundai Eon", "https://en.wikipedia.org/wiki/Hyundai_Eon");
-
-            URL_Add("Toyota", "https://en.wikipedia.org/wiki/Toyota");
-
-            URL_Add("Toyota Innova", "https://en.wikipedia.org/wiki/Toyota_Innova");
-
-            URL_Add("SEAT Ibiza", "https://en.wikipedia.org/wiki/SEAT_Ibiza");
-
-            URL_Add("OBD-II", "https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II");
-
-            URL_Add("OBDSim", "https://icculus.org/obdgpslogger/obdsim.html");
-
-            URL_Add("Diagnostic Trouble Codes", "https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II");
-
             URL_Add("model", "https://en.wiktionary.org/wiki/model#Noun");
 
             URL_Add("models", "https://en.wiktionary.org/wiki/model#Noun");
@@ -142062,6 +141484,8 @@ namespace OverflowHelper.core
 
             URL_Add("RMK", "https://rmk.rs/docs/getting_started/introduction");
 
+            URL_Add("the official instructions to install QMK", "https://docs.qmk.fm/newbs_getting_started#set-up-your-environment");
+
             URL_Add("ZMK", "https://github.com/zmkfirmware/zmk");
 
             URL_Add("ZMK Keymap Editor", "https://github.com/nickcoutsos/keymap-editor");
@@ -142153,8 +141577,6 @@ namespace OverflowHelper.core
             URL_Add("WEAR_LEVELING_LOGICAL_SIZE", "https://www.reddit.com/r/macro_pads/comments/1ge7cbi/comment/lu9jlcy/");
 
             URL_Add("WEAR_LEVELING_BACKING_SIZE", "https://www.reddit.com/r/macro_pads/comments/1ge7cbi/comment/lu9jlcy/");
-
-            URL_Add("the official instructions to install QMK", "https://docs.qmk.fm/newbs_getting_started#set-up-your-environment");
 
             URL_Add("caps word", "https://docs.qmk.fm/features/caps_word");
 
@@ -145308,28 +144730,6 @@ namespace OverflowHelper.core
 
             URL_Add("Brain.js", "https://www.freecodecamp.org/news/want-to-learn-neural-networks-heres-a-free-brain-js-course-merry-christmas-ea801f378041/");
 
-            URL_Add("showstopper", "https://en.wiktionary.org/wiki/showstopper#Noun");
-
-            URL_Add("showstoppers", "https://en.wiktionary.org/wiki/showstopper#Noun");
-
-            URL_Add("showtime", "https://en.wiktionary.org/wiki/showtime#Noun");
-
-            URL_Add("sideshow", "https://en.wiktionary.org/wiki/sideshow#Noun");
-
-            URL_Add("showing", "https://en.wiktionary.org/wiki/show#Verb");
-
-            URL_Add("shown", "https://en.wiktionary.org/wiki/show#Verb");
-
-            URL_Add("show up", "https://en.wiktionary.org/wiki/show_up#Verb");
-
-            URL_Add("shows up", "https://en.wiktionary.org/wiki/show_up#Verb");
-
-            URL_Add("showcase", "https://en.wiktionary.org/wiki/showcase#Verb");
-
-            URL_Add("show notes", "https://en.wiktionary.org/wiki/show_notes#Noun");
-
-            URL_Add("TV show", "https://en.wikipedia.org/wiki/Television_show");
-
             URL_Add("Intel", "https://en.wikipedia.org/wiki/Intel");
 
             URL_Add("Intel VT-x", "https://en.wikipedia.org/wiki/X86_virtualization#Intel_virtualization_(VT-x)");
@@ -145791,20 +145191,6 @@ namespace OverflowHelper.core
             URL_Add("pip 3", "https://en.wikipedia.org/wiki/Pip_%28package_manager%29");
 
             URL_Add("PyPA", "https://en.wikipedia.org/wiki/Pip_%28package_manager%29#History");
-
-            URL_Add("right to repair", "https://en.wikipedia.org/wiki/Right_to_repair");
-
-            URL_Add("inspect and repair as necessary", "https://www.allacronyms.com/IRAN/Inspect_and_Repair_As_Necessary");
-
-            URL_Add("beyond economic repair", "https://en.wikipedia.org/wiki/Spare_part#Classification");
-
-            URL_Add("Boot-Repair", "https://sourceforge.net/p/boot-repair/home/Home/");
-
-            URL_Add("beyond", "https://en.wiktionary.org/wiki/beyond#Preposition");
-
-            URL_Add("beyond the pale", "https://en.wiktionary.org/wiki/beyond_the_pale#Prepositional_phrase");
-
-            URL_Add("Beyond Compare", "https://en.wikipedia.org/wiki/Beyond_Compare");
 
             URL_Add("website", "https://en.wikipedia.org/wiki/Website");
 
@@ -147294,8 +146680,6 @@ namespace OverflowHelper.core
 
             URL_Add("rest of world", "https://en.wiktionary.org/wiki/ROW#Noun");
 
-            URL_Add("restage", "https://en.wiktionary.org/wiki/restage#Verb");
-
             URL_Add("reptilian", "https://en.wiktionary.org/wiki/reptilian#Adjective");
 
             URL_Add("restriction", "https://en.wiktionary.org/wiki/restriction#Noun");
@@ -147426,13 +146810,7 @@ namespace OverflowHelper.core
 
             URL_Add("restyle", "https://en.wiktionary.org/wiki/restyle#Verb");
 
-            URL_Add("restart", "https://en.wiktionary.org/wiki/restart#Verb");
-
-            URL_Add("restarts", "https://en.wiktionary.org/wiki/restart#Verb");
-
-            URL_Add("restarting", "https://en.wiktionary.org/wiki/restart#Verb");
-
-            URL_Add("restarted", "https://en.wiktionary.org/wiki/restart#Verb");
+            URL_Add("restage", "https://en.wiktionary.org/wiki/restage#Verb");
 
             URL_Add("restructure", "https://en.wiktionary.org/wiki/restructure#Verb");
 
@@ -151375,6 +150753,8 @@ namespace OverflowHelper.core
 
             URL_Add("Windows 7 Starter", "https://en.wikipedia.org/wiki/Windows_7_editions#Comparison_chart");
 
+            URL_Add("Windows Fast Startup", "https://en.wikipedia.org/wiki/Hibernation_(computing)");
+
             URL_Add("Windows 7 Enterprise", "https://en.wikipedia.org/wiki/Windows_7_editions#Main_editions");
 
             URL_Add("Windows 8.1", "https://en.wikipedia.org/wiki/Windows_8.1");
@@ -151420,8 +150800,6 @@ namespace OverflowHelper.core
             URL_Add("Windows Script Host", "https://en.wikipedia.org/wiki/Windows_Script_Host");
 
             URL_Add("Windows Defender", "https://en.wikipedia.org/wiki/Microsoft_Defender_Antivirus"); // Old: <https://en.wikipedia.org/wiki/Microsoft_Defender>. Even older: <https://en.wikipedia.org/wiki/Windows_Defender>
-
-            URL_Add("Windows Fast Startup", "https://en.wikipedia.org/wiki/Hibernation_(computing)");
 
             URL_Add("Windows Credentials", "https://stackoverflow.com/questions/49033193/how-to-add-windows-credentials-to-credentials-manager-on-windows-programmaticall");
 
@@ -151586,194 +150964,6 @@ namespace OverflowHelper.core
             URL_Add("Stack Overflow Employees have panic attacks", "https://meta.stackoverflow.com/questions/387546/we-re-removing-hot-meta-posts-from-stack-overflows-sidebar-for-now-moderator/387633#387633");
 
             URL_Add("Should 'Hi', 'thanks', taglines, and salutations be removed from posts?", "https://meta.stackexchange.com/questions/2950/");
-
-            URL_Add("sentence fragment", "https://en.wikipedia.org/wiki/Sentence_clause_structure#Incomplete_sentences");
-
-            URL_Add("sentence casing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/");
-
-            URL_Add("comma splicing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/#commas");
-
-            URL_Add("comma", "https://en.wiktionary.org/wiki/comma#Noun");
-
-            URL_Add("comma operator", "https://en.wikipedia.org/wiki/Comma_operator");
-
-            URL_Add("command", "https://en.wiktionary.org/wiki/command#Noun");
-
-            URL_Add("commands", "https://en.wiktionary.org/wiki/command#Noun");
-
-            URL_Add("command pattern", "https://en.wikipedia.org/wiki/Command_pattern");
-
-            URL_Add("command–query separation", "https://en.wikipedia.org/wiki/Command%E2%80%93query_separation");
-
-            URL_Add("Command Query Responsibility Segregation", "https://en.wikipedia.org/wiki/Command_Query_Responsibility_Segregation");
-
-            URL_Add("command line", "https://en.wiktionary.org/wiki/command_line#Noun"); // Old: https://en.wikipedia.org/wiki/Command-line_interface
-
-            URL_Add("command lines", "https://en.wiktionary.org/wiki/command_line#Noun");
-
-            URL_Add("command-line interface", "https://en.wikipedia.org/wiki/Command-line_interface");
-
-            URL_Add("command interpreter", "https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter");
-
-            URL_Add("command prompt", "https://en.wikipedia.org/wiki/Command-line_interface#Command_prompt");
-
-            URL_Add("Command Palette", "https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette");
-
-            URL_Add("communicate", "https://en.wiktionary.org/wiki/communicate#Verb");
-
-            URL_Add("communicates", "https://en.wiktionary.org/wiki/communicate#Verb");
-
-            URL_Add("communicating", "https://en.wiktionary.org/wiki/communicate#Verb");
-
-            URL_Add("communicative", "https://en.wiktionary.org/wiki/communicative#Adjective");
-
-            URL_Add("communication", "https://en.wiktionary.org/wiki/communication#Noun");
-
-            URL_Add("wireless communication", "https://en.wikipedia.org/wiki/Wireless");
-
-            URL_Add("telecommunication", "https://en.wikipedia.org/wiki/Telecommunication");
-
-            URL_Add("telecommunications company", "https://en.wikipedia.org/wiki/Telephone_company");
-
-            URL_Add("common", "https://en.wiktionary.org/wiki/common#Adjective");
-
-            URL_Add("common sense", "https://en.wiktionary.org/wiki/common_sense#Noun");
-
-            URL_Add("commonplace", "https://en.wiktionary.org/wiki/commonplace#Adjective");
-
-            URL_Add("lowest common ancestor", "https://en.wikipedia.org/wiki/Lowest_common_ancestor");
-
-            URL_Add("lowest common denominator", "https://en.wikipedia.org/wiki/Lowest_common_denominator#Colloquial_usage");
-
-            URL_Add("common cold", "https://en.wikipedia.org/wiki/Common_cold");
-
-            URL_Add("common collector", "https://en.wikipedia.org/wiki/Common_collector");
-
-            URL_Add("common emitter", "https://en.wikipedia.org/wiki/Common_emitter");
-
-            URL_Add("common-emitter amplifier", "https://en.wikipedia.org/wiki/Common_emitter");
-
-            URL_Add("common table expression", "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL#Common_table_expression");
-
-            URL_Add("Commons IO", "https://commons.apache.org/proper/commons-io/");
-
-            URL_Add("Common Lisp", "https://en.wikipedia.org/wiki/Common_Lisp");
-
-            URL_Add("CommonMark", "https://en.wikipedia.org/wiki/Markdown#CommonMark");
-
-            URL_Add("Common Vulnerabilities and Exposures", "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures");
-
-            URL_Add("Common Weakness Enumeration", "https://en.wikipedia.org/wiki/Common_Weakness_Enumeration");
-
-            URL_Add("Common Voice", "https://en.wikipedia.org/wiki/Common_Voice");
-
-            URL_Add("Commons-Math", "https://cwiki.apache.org/confluence/display/COMMONS/Math");
-
-            URL_Add("CommonJS", "https://en.wikipedia.org/wiki/CommonJS");
-
-            URL_Add("compare", "https://en.wiktionary.org/wiki/compare#Verb");
-
-            URL_Add("comparing", "https://en.wiktionary.org/wiki/compare#Verb");
-
-            URL_Add("compared", "https://en.wiktionary.org/wiki/compare#Verb");
-
-            URL_Add("comparable", "https://en.wiktionary.org/wiki/comparable#Adjective");
-
-            URL_Add("comparatively", "https://en.wiktionary.org/wiki/comparatively#Adverb");
-
-            URL_Add("comparison", "https://en.wiktionary.org/wiki/comparison#Noun");
-
-            URL_Add("comparisons", "https://en.wiktionary.org/wiki/comparison#Noun");
-
-            URL_Add("comparator", "https://en.wikipedia.org/wiki/Comparator");
-
-            URL_Add("comparative fit index", "https://en.wikipedia.org/wiki/Confirmatory_factor_analysis#Comparative_fit_index");
-
-            URL_Add("compartmentalised", "https://en.wiktionary.org/wiki/compartmentalise#Verb");
-
-            URL_Add("compartmentalisation", "https://en.wiktionary.org/wiki/compartmentalisation#Noun");
-
-            URL_Add("commuter", "https://en.wiktionary.org/wiki/commuter#Noun");
-
-            URL_Add("community", "https://en.wiktionary.org/wiki/community#Noun");
-
-            URL_Add("communities", "https://en.wiktionary.org/wiki/community#Noun");
-
-            URL_Add("community-driven", "https://en.wikipedia.org/wiki/Community-driven_development");
-
-            URL_Add("Community Wiki", "https://meta.stackexchange.com/questions/11740/what-are-community-wiki-posts");
-
-            URL_Add("communist", "https://en.wiktionary.org/wiki/communist#Adjective");
-
-            URL_Add("What a very bad day at work taught me about building Stack Overflow's community", "https://stackoverflow.blog/2019/07/18/building-community-inclusivity-stack-overflow");
-
-            URL_Add("PyCharm Community Edition", "https://en.wikipedia.org/wiki/JetBrains#IDEs");
-
-            URL_Add("commercial", "https://en.wiktionary.org/wiki/commercial#Adjective");
-
-            URL_Add("commercially", "https://en.wiktionary.org/wiki/commercially#Adverb");
-
-            URL_Add("commercial off-the-shelf", "https://en.wikipedia.org/wiki/Commercial_off-the-shelf");
-
-            URL_Add("noncommercial", "https://en.wiktionary.org/wiki/noncommercial#Adjective");
-
-            URL_Add("comment out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
-
-            URL_Add("commenting out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
-
-            URL_Add("commented", "https://en.wiktionary.org/wiki/comment#Verb");
-
-            URL_Add("commenter", "https://en.wiktionary.org/wiki/commenter#Noun");
-
-            URL_Add("comments", "https://en.wiktionary.org/wiki/comment#Noun");
-
-            URL_Add("commenting", "https://en.wiktionary.org/wiki/comment#Verb");
-
-            URL_Add("commendable", "https://en.wiktionary.org/wiki/commendable#Adjective");
-
-            URL_Add("commented out", "https://en.wiktionary.org/wiki/comment_out#Verb");
-
-            URL_Add("Compiler Explorer", "https://github.com/mattgodbolt/compiler-explorer");
-
-            URL_Add("compile", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiles", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiling", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiled", "https://en.wiktionary.org/wiki/compile#Verb");
-
-            URL_Add("compiler", "https://en.wikipedia.org/wiki/Compiler");
-
-            URL_Add("compilers", "https://en.wikipedia.org/wiki/Compiler");
-
-            URL_Add("compile time", "https://en.wiktionary.org/wiki/compile_time#Noun");
-
-            URL_Add("Compilers: Principles, Techniques, and Tools", "https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools");
-
-            URL_Add("compilable", "https://en.wiktionary.org/wiki/compilable#Adjective");
-
-            URL_Add("Compiz", "https://en.wikipedia.org/wiki/Compiz");
-
-            URL_Add("CompizConfig Settings Manager", "https://wiki.compiz.org/CCSM"); // Old: <http://wiki.compiz.org/CCSM>
-
-            URL_Add("components", "https://en.wiktionary.org/wiki/component#Noun");
-
-            URL_Add("ComponentOne", "https://en.wikipedia.org/wiki/GrapeCity#Acquisitions");
-
-            URL_Add("compound", "https://en.wiktionary.org/wiki/compound#Adjective");
-
-            URL_Add("compounded", "https://en.wiktionary.org/wiki/compound#Verb");
-
-            URL_Add("composed", "https://en.wiktionary.org/wiki/compose#Verb");
-
-            URL_Add("composition", "https://en.wiktionary.org/wiki/composition#Noun");
-
-            URL_Add("company", "https://en.wiktionary.org/wiki/company#Noun");
-
-            URL_Add("companies", "https://en.wiktionary.org/wiki/company#Noun");
-
-            URL_Add("companywide", "https://en.wiktionary.org/wiki/companywide#Adjective");
 
             URL_Add("citizens", "https://en.wiktionary.org/wiki/citizen#Noun");
 
@@ -152960,6 +152150,841 @@ namespace OverflowHelper.core
             URL_Add("Wacom Bamboo", "https://en.wikipedia.org/wiki/Wacom#Other_products");
 
             URL_Add("Mousepad", "https://en.wikipedia.org/wiki/Xfce#Mousepad");
+
+            URL_Add("stop", "https://en.wiktionary.org/wiki/stop#Verb");
+
+            URL_Add("stopping", "https://en.wiktionary.org/wiki/stop#Verb");
+
+            URL_Add("stopped", "https://en.wiktionary.org/wiki/stop#Verb");
+
+            URL_Add("nonstop", "https://en.wiktionary.org/wiki/nonstop#Adverb");
+
+            URL_Add("stop-gap", "https://en.wiktionary.org/wiki/stop-gap#Noun");
+
+            URL_Add("full stop", "https://en.wiktionary.org/wiki/full_stop#Noun");
+
+            URL_Add("full stops", "https://en.wiktionary.org/wiki/full_stop#Noun");
+
+            URL_Add("stopwatch", "https://en.wiktionary.org/wiki/stopwatch#Noun");
+
+            URL_Add("one-stop shop", "https://en.wiktionary.org/wiki/one-stop_shop#Noun");
+
+            URL_Add("eight data bits, no parity bit, and one stop bit", "https://en.wikipedia.org/wiki/Serial_port#Conventional_notation");
+
+            URL_Add("showstopper", "https://en.wiktionary.org/wiki/showstopper#Noun");
+
+            URL_Add("showstoppers", "https://en.wiktionary.org/wiki/showstopper#Noun");
+
+            URL_Add("HPE NonStop", "https://en.wikipedia.org/wiki/NonStop_(server_computers)#Hardware");
+
+            URL_Add("NonStop SQL", "https://en.wikipedia.org/wiki/NonStop_SQL");
+
+            URL_Add("Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb", "https://en.wikipedia.org/wiki/Dr._Strangelove");
+
+            URL_Add("Investopedia", "https://en.wikipedia.org/wiki/Investopedia");
+
+            URL_Add("CotEditor", "https://www.findbestopensource.com/tagged/editor?fq=MacOS");
+
+            URL_Add("f-number", "https://en.wikipedia.org/wiki/F-number");
+
+            URL_Add("focal length", "https://en.wiktionary.org/wiki/focal_length#Noun");
+
+            URL_Add("fixed-length", "https://www.collinsdictionary.com/dictionary/english/fixed-length");
+
+            URL_Add("length", "https://en.wiktionary.org/wiki/length#Noun");
+
+            URL_Add("lengthen", "https://en.wiktionary.org/wiki/lengthen#Verb");
+
+            URL_Add("lengthy", "https://en.wiktionary.org/wiki/lengthy#Adjective");
+
+            URL_Add("at length", "https://en.wiktionary.org/wiki/at_length#Prepositional_phrase");
+
+            URL_Add("at great length", "https://www.ldoceonline.com/dictionary/at-some-great-etc-length");
+
+            URL_Add("went to great lengths", "https://en.wiktionary.org/wiki/go_to_great_lengths#Verb");
+
+            URL_Add("run-length encoding", "https://en.wikipedia.org/wiki/Run-length_encoding");
+
+            URL_Add("great", "https://en.wiktionary.org/wiki/great#Adjective");
+
+            URL_Add("greater", "https://en.wiktionary.org/wiki/greater#Adjective");
+
+            URL_Add("greatly", "https://en.wiktionary.org/wiki/greatly#Adverb");
+
+            URL_Add("greatest of all time", "https://en.wiktionary.org/wiki/GOAT#Noun");
+
+            URL_Add("Great Firewall", "https://en.wikipedia.org/wiki/Great_Firewall");
+
+            URL_Add("Great Lakes", "https://en.wikipedia.org/wiki/Great_Lakes");
+
+            URL_Add("Lake Erie", "https://en.wikipedia.org/wiki/Lake_Erie");
+
+            URL_Add("restaurant", "https://en.wikipedia.org/wiki/Restaurant");
+
+            URL_Add("PrestaShop", "https://en.wikipedia.org/wiki/PrestaShop");
+
+            URL_Add("Joe's Own Editor", "https://en.wikipedia.org/wiki/Joe's_Own_Editor");
+
+            URL_Add("Programmer's File Editor", "https://en.wikipedia.org/wiki/Programmer%27s_File_Editor");
+
+            URL_Add("showtime", "https://en.wiktionary.org/wiki/showtime#Noun");
+
+            URL_Add("sideshow", "https://en.wiktionary.org/wiki/sideshow#Noun");
+
+            URL_Add("showing", "https://en.wiktionary.org/wiki/show#Verb");
+
+            URL_Add("shown", "https://en.wiktionary.org/wiki/show#Verb");
+
+            URL_Add("show up", "https://en.wiktionary.org/wiki/show_up#Verb");
+
+            URL_Add("shows up", "https://en.wiktionary.org/wiki/show_up#Verb");
+
+            URL_Add("showcase", "https://en.wiktionary.org/wiki/showcase#Verb");
+
+            URL_Add("show notes", "https://en.wiktionary.org/wiki/show_notes#Noun");
+
+            URL_Add("TV show", "https://en.wikipedia.org/wiki/Television_show");
+
+            URL_Add("FBI", "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation");
+
+            URL_Add("Geany", "https://en.wikipedia.org/wiki/Geany");
+
+            URL_Add("Geany snippets", "https://wiki.geany.org/snippets/start");
+
+            URL_Add("start", "https://en.wiktionary.org/wiki/start#Verb");
+
+            URL_Add("starts", "https://en.wiktionary.org/wiki/start#Verb");
+
+            URL_Add("started", "https://en.wiktionary.org/wiki/start#Verb");
+
+            URL_Add("start up", "https://en.wiktionary.org/wiki/start_up#Verb");
+
+            URL_Add("starting", "https://en.wiktionary.org/wiki/start#Verb");
+
+            URL_Add("starting point", "https://en.wiktionary.org/wiki/starting_point#Noun");
+
+            URL_Add("startpoint", "https://en.wiktionary.org/wiki/startpoint#Noun");
+
+            URL_Add("restart", "https://en.wiktionary.org/wiki/restart#Verb");
+
+            URL_Add("restarts", "https://en.wiktionary.org/wiki/restart#Verb");
+
+            URL_Add("restarting", "https://en.wiktionary.org/wiki/restart#Verb");
+
+            URL_Add("restarted", "https://en.wiktionary.org/wiki/restart#Verb");
+
+            URL_Add("Start menu", "https://en.wikipedia.org/wiki/Start_menu");
+
+            URL_Add("Startpage", "https://en.wikipedia.org/wiki/Startpage"); // Old: <https://en.wikipedia.org/wiki/Startpage.com>
+
+            URL_Add("StartSSL", "https://en.wikipedia.org/wiki/StartCom");
+
+            URL_Add("non-starter", "https://en.wiktionary.org/wiki/non-starter#Noun");
+
+            URL_Add("autostart", "https://en.wiktionary.org/wiki/autostart#Verb");
+
+            URL_Add("quickstart", "https://en.wiktionary.org/wiki/quickstart#Noun");
+
+            URL_Add("get me started", "https://en.wiktionary.org/wiki/get_started#Verb");
+
+            URL_Add("jump-starting", "https://en.wiktionary.org/wiki/jump-start#Verb");
+
+            URL_Add("kick start", "https://en.wiktionary.org/wiki/kick_start#Verb");
+
+            URL_Add("Kickstarter campaign", "https://en.wikipedia.org/wiki/Kickstarter#Notable_projects_and_creators");
+
+            URL_Add("Java Web Start", "https://en.wikipedia.org/wiki/Java_Web_Start");
+
+            URL_Add("Upstart", "https://en.wikipedia.org/wiki/Upstart_(software)");
+
+            URL_Add("Quick Start", "https://www.keychron.com/blogs/news/how-to-use-quick-start-on-the-launcher");
+
+            URL_Add("Gerrit", "https://en.wikipedia.org/wiki/Gerrit_(software)");
+
+            URL_Add("beautiful", "https://en.wiktionary.org/wiki/beautiful#Adjective");
+
+            URL_Add("WebdriverIO", "https://webdriver.io/docs/gettingstarted/");
+
+            URL_Add("Tweepy", "https://docs.tweepy.org/en/stable/getting_started.html");
+
+            // No Wikipedia article so far.
+            URL_Add("jqGrid", "http://www.trirand.com/jqgridwiki/doku.php?id=start");
+
+            URL_Add("Pug", "https://pugjs.org/api/getting-started.html");
+
+            URL_Add("Bulma", "https://bulma.io/documentation/overview/start/");
+
+            URL_Add("Azure Pipelines", "https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines?view=azure-devops");
+
+            URL_Add("ELMAH", "https://learn.microsoft.com/en-us/aspnet/web-forms/overview/older-versions-getting-started/deploying-web-site-projects/logging-error-details-with-elmah-cs");
+
+            URL_Add("campaign", "https://en.wiktionary.org/wiki/campaign#Noun");
+
+            URL_Add("campaigns", "https://en.wiktionary.org/wiki/campaign#Noun");
+
+            URL_Add("Strapi", "https://strapi.io/documentation/developer-docs/latest/getting-started/quick-start.html#_1-install-strapi-and-create-a-new-project");
+
+            URL_Add("Celery", "https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html"); // Old: http://ask.github.com/celery/getting-started/introduction.html
+
+            URL_Add("Chromium", "https://en.wikipedia.org/wiki/Chromium_(web_browser)");
+
+            URL_Add("ungoogled-chromium", "https://en.wikipedia.org/wiki/Ungoogled-chromium");
+
+            URL_Add("Selenium ChromeDriver", "https://chromedriver.chromium.org/getting-started");
+
+            URL_Add("Flutter doctor", "https://docs.flutter.dev/get-started/install/windows#run-flutter-doctor");
+
+            URL_Add("STemWin", "https://www.st.com/resource/en/application_note/an4323-getting-started-with-stemwin-library-stmicroelectronics.pdf");
+
+            URL_Add("JNLP", "https://en.wikipedia.org/wiki/Java_Web_Start#Java_Network_Launching_Protocol_(JNLP)");
+
+            URL_Add("EPPlus", "https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started");
+
+            URL_Add("Materialize CSS", "https://materializecss.com/getting-started.html");
+
+            URL_Add("Typora", "https://support.typora.io/Quick-Start/");
+
+            URL_Add("Spring Initializr", "https://start.spring.io/");
+
+            URL_Add("keybindings.json", "https://code.visualstudio.com/docs/getstarted/keybindings#_advanced-customization");
+
+            URL_Add("$HOME/.bashrc file", "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Legacy-compatible_Bash_startup_example"); // Old: https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Aliases_and_functions
+
+            URL_Add("$HOME/.profile file", "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Operating_system_issues_in_Bash_startup"); // Old: https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Setting_inheritable_environment_variables
+
+            URL_Add("$HOME/.bash_profile file", "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Legacy-compatible_Bash_startup_example");
+
+            URL_Add("HTTP.sys", "https://docs.microsoft.com/en-us/iis/get-started/introduction-to-iis/introduction-to-iis-architecture#hypertext-transfer-protocol-stack-httpsys");
+
+            URL_Add("Arduino Primo", "https://docs.arduino.cc/retired/getting-started-guides/ArduinoPrimo");
+
+            URL_Add("Command Palette", "https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette");
+
+            URL_Add("shebang", "https://en.wikipedia.org/wiki/Shebang_(Unix)");
+
+            URL_Add("shell", "https://en.wiktionary.org/wiki/shell#Noun");
+
+            URL_Add("subshell", "https://en.wiktionary.org/wiki/subshell#Noun");
+
+            URL_Add("shell script", "https://en.wiktionary.org/wiki/shell_script#Noun");
+
+            URL_Add("Shellshock", "https://en.wikipedia.org/wiki/Shellshock_%28software_bug%29");
+
+            URL_Add("SSH", "https://en.wikipedia.org/wiki/Secure_Shell");
+
+            URL_Add("SSH-2", "https://en.wikipedia.org/wiki/Secure_Shell#Version_2.x");
+
+            URL_Add("sshd", "https://en.wikipedia.org/wiki/Secure_Shell#Use");
+
+            URL_Add("BeanShell", "https://en.wikipedia.org/wiki/BeanShell");
+
+            URL_Add("Nushell", "https://www.nushell.sh/book/");
+
+            URL_Add("Quickshell", "https://quickshell.org/about/");
+
+            URL_Add("Interactive Ruby Shell", "https://en.wikipedia.org/wiki/Interactive_Ruby_Shell");
+
+            URL_Add("walk on eggshells", "https://en.wiktionary.org/wiki/walk_on_eggshells#Verb");
+
+            URL_Add("walking on eggshells", "https://en.wiktionary.org/wiki/walk_on_eggshells#Verb");
+
+            URL_Add("nutshell", "https://en.wiktionary.org/wiki/nutshell#Noun");
+
+            URL_Add("in a nutshell", "https://en.wiktionary.org/wiki/in_a_nutshell#Adverb");
+
+            URL_Add("Oh My Posh", "https://www.hanselman.com/blog/my-ultimate-powershell-prompt-with-oh-my-posh-and-the-windows-terminal");
+
+            URL_Add("Bash builtin commands", "https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html");
+
+            URL_Add("Bourne shell (executable `sh`)", "https://en.wikipedia.org/wiki/Bourne_shell");
+
+            URL_Add("Bash (executable `bash`)", "https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29");
+
+            URL_Add("Z shell (executable `zsh`)", "https://en.wikipedia.org/wiki/Z_shell");
+
+            URL_Add("C shell (executable `csh`)", "https://en.wikipedia.org/wiki/C_shell");
+
+            URL_Add("KornShell (executable `ksh`)", "https://en.wikipedia.org/wiki/KornShell");
+
+            URL_Add("MirBSD KornShell (executable `mksh`)", "https://en.wikipedia.org/wiki/KornShell#Variants");
+
+            URL_Add("Fish (executable `fish`)", "https://en.wikipedia.org/wiki/Fish_(Unix_shell)"); // Old URL: https://en.wikipedia.org/wiki/Friendly_interactive_shell
+
+            URL_Add("Hamilton C shell", "https://en.wikipedia.org/wiki/Hamilton_C_shell");
+
+            URL_Add("ash", "https://en.wikipedia.org/wiki/Almquist_shell");
+
+            URL_Add("Starbucks", "https://en.wikipedia.org/wiki/Starbucks");
+
+            URL_Add("JSON", "https://en.wikipedia.org/wiki/JSON");
+
+            URL_Add("JSON5", "https://en.wikipedia.org/wiki/JSON#As_a_configuration_language");
+
+            URL_Add("JSON:API", "https://jsonapi.org/format/");
+
+            URL_Add("JSONB", "https://stackoverflow.com/questions/22654170/explanation-of-jsonb-introduced-by-postgresql");
+
+            URL_Add("JSONP", "https://en.wikipedia.org/wiki/JSONP");
+
+            URL_Add("JSONL", "https://en.wikipedia.org/wiki/JSON_streaming#Newline-Delimited_JSON");
+
+            URL_Add("JSON Web Key", "https://datatracker.ietf.org/doc/html/rfc7517");
+
+            URL_Add("TopoJSON", "https://en.wikipedia.org/wiki/GeoJSON#TopoJSON");
+
+            URL_Add("a JSON file is required", "https://www.reddit.com/r/Keychron/comments/1eeiniz/comment/lfhomrh/");
+
+            URL_Add("json_pp", "https://stedolan.github.io/jq/");
+
+            URL_Add("qmk via2json", "https://docs.qmk.fm/cli_commands#qmk-via2json");
+
+            URL_Add("tsconfig.json", "https://www.typescriptlang.org/docs/handbook/tsconfig-json.html");
+
+            URL_Add("settings.json", "https://stackoverflow.com/questions/65908987/how-can-i-open-visual-studio-codes-settings-json-file");
+
+            URL_Add("tasks.json", "https://code.visualstudio.com/docs/editor/tasks-appendix");
+
+            URL_Add("launch.json", "https://code.visualstudio.com/docs/cpp/launch-json-reference");
+
+            URL_Add("jsconfig.json", "https://code.visualstudio.com/docs/languages/jsconfig");
+
+            URL_Add("package.json", "https://docs.npmjs.com/cli/v9/configuring-npm/package-json/");
+
+            URL_Add("angular.json", "https://angular.io/guide/workspace-config");
+
+            URL_Add("JWT", "https://en.wikipedia.org/wiki/JSON_Web_Token");
+
+            URL_Add("Json.NET", "https://www.newtonsoft.com/json/help/html/Introduction.htm");
+
+            URL_Add("Newtonsoft", "https://www.newtonsoft.com/json");
+
+            URL_Add("CSS", "https://en.wikipedia.org/wiki/CSS"); // Old: https://en.wikipedia.org/wiki/Cascading_Style_Sheets
+
+            URL_Add("W3C CSS validator", "https://jigsaw.w3.org/css-validator/");
+
+            URL_Add("CSS 2", "https://en.wikipedia.org/wiki/Cascading_Style_Sheets#CSS_2");
+
+            URL_Add("CSS 3", "https://en.wikipedia.org/wiki/Cascading_Style_Sheets#CSS_3");
+
+            URL_Add("CSS grid", "https://en.wikipedia.org/wiki/CSS_grid_layout");
+
+            URL_Add("CSS box model", "https://en.wikipedia.org/wiki/CSS_box_model");
+
+            URL_Add("CSS comments", "https://stackoverflow.com/questions/2479351/why-do-comments-work-in-stylesheets-but-comments-dont");
+
+            URL_Add("CSS Diner", "https://www.youtube.com/watch?v=9FL2oZ4xBAU");
+
+            URL_Add("Flexbox", "https://en.wikipedia.org/wiki/CSS_Flexible_Box_Layout");
+
+            URL_Add("SCSS", "https://en.wikipedia.org/wiki/Sass_%28stylesheet_language%29");
+
+            URL_Add("Tailwind CSS", "https://tailwindcss.com/");
+
+            URL_Add("PostCSS", "https://en.wikipedia.org/wiki/PostCSS");
+
+            URL_Add("Spring Framework", "https://en.wikipedia.org/wiki/Spring_Framework");
+
+            URL_Add("Spring.NET", "https://springframework.net/"); // Old: <http://www.springframework.net/>
+
+            URL_Add("Spring MVC", "https://en.wikipedia.org/wiki/Spring_Framework#Model-view-controller_framework");
+
+            URL_Add("Spring Boot", "https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot");
+
+            URL_Add("Spring Tool Suite", "https://en.wikipedia.org/wiki/STS#Computing_and_communications");
+
+            URL_Add("Spring Integration", "https://en.wikipedia.org/wiki/Spring_Integration");
+
+            URL_Add("Spring Roo", "https://en.wikipedia.org/wiki/Spring_Roo");
+
+            URL_Add("Spring Security", "https://en.wikipedia.org/wiki/Spring_Security");
+
+            URL_Add("Active Directory forest", "https://en.wikipedia.org/wiki/Active_Directory#Forests,_trees,_and_domains");
+
+            URL_Add("Azure Active Directory B2C", "https://en.wikipedia.org/wiki/Microsoft_Azure#Identity");
+
+            URL_Add("Microsoft Azure", "https://en.wikipedia.org/wiki/Microsoft_Azure"); // Was https://en.wikipedia.org/wiki/Azure_Services_Platform
+
+            URL_Add("Azure AD", "https://en.wikipedia.org/wiki/Microsoft_Azure_Active_Directory");
+
+            URL_Add("ADSI", "https://en.wikipedia.org/wiki/Active_Directory#Logical_structure");
+
+            URL_Add("Azure Cosmos DB", "https://en.wikipedia.org/wiki/Cosmos_DB");
+
+            URL_Add("Azure DevOps", "https://en.wikipedia.org/wiki/Azure_DevOps_Server");
+
+            URL_Add("Azure Synapse", "https://learn.microsoft.com/en-us/azure/synapse-analytics/overview-what-is");
+
+            URL_Add("Azure Data Studio", "https://docs.microsoft.com/en-us/sql/azure-data-studio/what-is-azure-data-studio");
+
+            URL_Add("Azure SDK", "https://learn.microsoft.com/en-us/dotnet/azure/sdk/azure-sdk-for-dotnet");
+
+            URL_Add("Azure Blob Storage", "https://azure.microsoft.com/en-us/services/storage/blobs/");
+
+            URL_Add("Azure Data Factory", "https://en.wikipedia.org/wiki/Microsoft_Azure#Data_management");
+
+            URL_Add("Azure Repos", "https://azure.microsoft.com/en-us/services/devops/repos/");
+
+            URL_Add("Azure IoT Hub", "https://stackoverflow.com/tags/azure-iot-hub/info");
+
+            URL_Add("Azure Event Hubs", "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about");
+
+            URL_Add("CT scan", "https://en.wikipedia.org/wiki/CT_scan");
+
+            URL_Add("port scanner", "https://en.wikipedia.org/wiki/Port_scanner");
+
+            URL_Add("port forwarding", "https://en.wikipedia.org/wiki/Port_forwarding");
+
+            URL_Add("port number", "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers");
+
+            URL_Add("port 137", "https://www.grc.com/port_137.htm");
+
+            URL_Add("port 138", "https://www.grc.com/port_138.htm");
+
+            URL_Add("port 139", "https://www.grc.com/port_139.htm");
+
+            URL_Add("port 443", "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports");
+
+            URL_Add("port 445", "https://www.grc.com/port_445.htm");
+
+            URL_Add("HTTP", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol");
+
+            URL_Add("HTTP/1.1", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#History");
+
+            URL_Add("HTTP/2", "https://en.wikipedia.org/wiki/HTTP/2");
+
+            URL_Add("HTTP basic access authentication", "https://en.wikipedia.org/wiki/Basic_access_authentication");
+
+            URL_Add("POST", "https://en.wikipedia.org/wiki/POST_%28HTTP%29");
+
+            URL_Add("GET", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods");
+
+            URL_Add("PUT", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods");
+
+            URL_Add("HTTP/1.0", "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#HTTP/1.0");
+
+            URL_Add("HTTPS", "https://en.wikipedia.org/wiki/HTTPS"); // Old: https://en.wikipedia.org/wiki/HTTP_Secure
+
+            URL_Add("HTTP/3", "https://en.wikipedia.org/wiki/HTTP/3");
+
+            URL_Add("HTTP 404", "https://en.wikipedia.org/wiki/HTTP_404");
+
+            URL_Add("HTTPie", "https://www.redhat.com/sysadmin/curl-hack-httpie");
+
+            URL_Add("HTTP Live Streaming", "https://en.wikipedia.org/wiki/HTTP_Live_Streaming");
+
+            URL_Add("HTTPX", "https://www.python-httpx.org/");
+
+            URL_Add("HTTPd", "https://en.wikipedia.org/wiki/Httpd");
+
+            URL_Add("HTTP request smuggling", "https://en.wikipedia.org/wiki/HTTP_request_smuggling");
+
+            URL_Add("HTTPS Everywhere", "https://en.wikipedia.org/wiki/HTTPS_Everywhere");
+
+            URL_Add("FireFTP", "https://en.wikipedia.org/wiki/FireFTP");
+
+            URL_Add("FTPS", "https://en.wikipedia.org/wiki/FTPS");
+
+            URL_Add("SFTP", "https://en.wikipedia.org/wiki/SFTP");
+
+            URL_Add("UDP", "https://en.wikipedia.org/wiki/User_Datagram_Protocol");
+
+            URL_Add("FTP", "https://en.wikipedia.org/wiki/File_Transfer_Protocol");
+
+            URL_Add("Trivial File Transfer Protocol", "https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol");
+
+            URL_Add("NNTP", "https://en.wikipedia.org/wiki/Network_News_Transfer_Protocol");
+
+            URL_Add("SMTP", "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol");
+
+            URL_Add("MTP", "https://en.wikipedia.org/wiki/Media_Transfer_Protocol");
+
+            URL_Add("MTA", "https://en.wikipedia.org/wiki/Message_transfer_agent");
+
+            URL_Add("DHCP", "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol");
+
+            URL_Add("WAP", "https://en.wikipedia.org/wiki/Wireless_Application_Protocol");
+
+            URL_Add("RTMP", "https://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol");
+
+            URL_Add("Jabber", "https://en.wikipedia.org/wiki/Extensible_Messaging_and_Presence_Protocol");
+
+            URL_Add("RDP", "https://en.wikipedia.org/wiki/Remote_Desktop_Protocol");
+
+            URL_Add("POP3", "https://en.wikipedia.org/wiki/Post_Office_Protocol");
+
+            URL_Add("IPOPT", "https://en.wikipedia.org/wiki/IPOPT");
+
+            URL_Add("RTSP", "https://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol");
+
+            URL_Add("ICMP", "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol");
+
+            URL_Add("DCL", "https://en.wikipedia.org/wiki/DIGITAL_Command_Language");
+
+            URL_Add("sketched", "https://en.wiktionary.org/wiki/sketch#Verb");
+
+            URL_Add("Sketchware", "https://docs.sketchware.io/");
+
+            URL_Add("shielded", "https://en.wiktionary.org/wiki/shielded#Adjective");
+
+            URL_Add("shield", "https://www.arduino.cc/en/Main/ArduinoShields"); // Old: <http://www.arduino.cc/en/Main/ArduinoShields>
+
+            URL_Add("shields", "https://www.arduino.cc/en/Main/ArduinoShields");
+
+            URL_Add("sketch", "https://docs.arduino.cc/learn/programming/sketches/"); // Old: <http://www.arduino.cc/en/Tutorial/Sketch>
+
+            URL_Add("Arduino IDE", "https://en.wikipedia.org/wiki/Arduino#Legacy_IDE"); // Old: https://en.wikipedia.org/wiki/Arduino_IDE
+
+            URL_Add("Arduino CLI", "https://blog.arduino.cc/2018/08/24/announcing-the-arduino-command-line-interface-cli/");
+
+            URL_Add("PROGMEM", "https://www.arduino.cc/reference/en/language/variables/utilities/progmem/");
+
+            URL_Add("Arduino Uno", "https://en.wikipedia.org/wiki/Arduino_Uno"); // Old: <https://docs.arduino.cc/hardware/uno-rev3>. Even older: <http://arduino.cc/en/Main/ArduinoBoardUno>. Even older: broken now, but there is no real good article on Wikipedia. https://en.wikipedia.org/wiki/Arduino#ArduinoUno
+
+            URL_Add("Arduino Leonardo", "https://store.arduino.cc/arduino-leonardo-with-headers");
+
+            URL_Add("Pro Micro", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Software-compatibility_only");
+
+            URL_Add("Arduino Diecimila", "https://docs.arduino.cc/retired/boards/arduino-diecimila");
+
+            URL_Add("Arduino Due", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Official");
+
+            URL_Add("Arduino Mega 2560", "https://docs.arduino.cc/hardware/mega-2560"); // Old: <https://www.arduino.cc/en/Main/ArduinoBoardMega>
+
+            URL_Add("Arduino Pro Mini", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Official");
+
+            URL_Add("Arduino Yún", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Official");
+
+            URL_Add("Arduino Duemilanove", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Superseded");
+
+            URL_Add("Arduino KR WiFi 1010", "https://docs.arduino.cc/hardware/mkr-wifi-1010/");
+
+            URL_Add("LilyPad", "https://en.wikipedia.org/wiki/Arduino#Hardware");
+
+            URL_Add("Teensy", "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems#Software-compatibility_only");
+
+            URL_Add("NewSoftSerial", "https://docs.arduino.cc/learn/built-in-libraries/software-serial");
+
+            URL_Add("17 ms between key actions from a QMK keyboard", "https://pmortensen.eu/world2/2022/06/27/blues-typing-out-fixed-texts-on-both-qmk-and-arduino-leonardo-based-macro-keyboards/");
+
+            URL_Add("ELEXTRA.dk", "https://elextra.dk/en-gb/p/arduino-micro-atmega32u4/H36812");
+
+            URL_Add("STM32duino", "https://community.st.com/t5/stm32-mcus/stm32-arduino-stm32duino-tutorial/ta-p/49649");
+
+            URL_Add("STM8", "https://en.wikipedia.org/wiki/STM8");
+
+            URL_Add("STM32", "https://en.wikipedia.org/wiki/STM32");
+
+            URL_Add("STM32 F4", "https://en.wikipedia.org/wiki/STM32#STM32_F4");
+
+            URL_Add("STM32H753", "https://www.st.com/resource/en/datasheet/stm32h753vi.pdf");
+
+            URL_Add("STM32F103", "https://stm32world.com/wiki/STM32F103#Fakes_and_Clones");
+
+            URL_Add("STM32L432", "https://www.st.com/resource/en/datasheet/stm32l432kc.pdf");
+
+            URL_Add("STM32CubeProgrammer", "https://wiki.st.com/stm32mpu/wiki/STM32CubeProgrammer");
+
+            URL_Add("STM32CubeMX", "https://en.wikipedia.org/wiki/STM32#Cortex-M");
+
+            URL_Add("STM32CubeIDE", "https://en.wikipedia.org/wiki/STM32#STM32");
+
+            URL_Add("Mouser Electronics", "https://en.wikipedia.org/wiki/Mouser_Electronics");
+
+            URL_Add("suppliers", "https://en.wiktionary.org/wiki/supplier#Noun");
+
+            URL_Add("AM335x", "https://en.wikipedia.org/wiki/Sitara_ARM_Processor#The_Sitara_family");
+
+            URL_Add("ARM", "https://en.wikipedia.org/wiki/ARM_architecture");
+
+            URL_Add("SVE", "https://en.wikipedia.org/wiki/AArch64#Scalable_Vector_Extension_(SVE)");
+
+            URL_Add("WFI", "https://stackoverflow.com/questions/27188807/arm-sleep-mode-entry-and-exit-differences-between-assembly-instructions-wfe-and/41585344#41585344");
+
+            URL_Add("ARM7", "https://en.wikipedia.org/wiki/ARM7");
+
+            URL_Add("ARMv7", "https://en.wikipedia.org/wiki/ARM_architecture_family#Floating-point_(VFP)");
+
+            URL_Add("ARMv8", "https://en.wikipedia.org/wiki/Comparison_of_ARMv8-A_processors");
+
+            URL_Add("ARM Cortex-A7", "https://en.wikipedia.org/wiki/ARM_Cortex-A7");
+
+            URL_Add("ARM Cortex-A8", "https://en.wikipedia.org/wiki/ARM_Cortex-A8");
+
+            URL_Add("ARM Cortex-A9", "https://en.wikipedia.org/wiki/ARM_Cortex-A9");
+
+            URL_Add("ARM Cortex-A15", "https://en.wikipedia.org/wiki/ARM_Cortex-A15");
+
+            URL_Add("ARM Cortex-M", "https://en.wikipedia.org/wiki/ARM_Cortex-M");
+
+            URL_Add("ARM Cortex-M0", "https://en.wikipedia.org/wiki/ARM_Cortex-M#Cortex-M0");
+
+            URL_Add("ARM Cortex-M0+", "https://en.wikipedia.org/wiki/ARM_Cortex-M#Cortex-M0+");
+
+            URL_Add("ARM Cortex-M7", "https://en.wikipedia.org/wiki/ARM_Cortex-M#Cortex-M7");
+
+            URL_Add("SWDIO", "https://electronics.stackexchange.com/questions/549311/program-stm32-mcu-with-swd-by-default-as-alternate-function");
+
+            URL_Add("Westberry", "https://github.com/emolitor/WestberryTech-WB32/blob/main/docs/chip-overview.md");
+
+            URL_Add("WB32F3G71RCT6 is a lesser microcontroller in practice", "https://github.com/Keychron/qmk_firmware/issues/386#issuecomment-4866649072");
+
+            URL_Add("ST Nucleo", "https://en.wikipedia.org/wiki/STM32#ST_Nucleo"); // Old: <https://en.wikipedia.org/wiki/STM32#Nucleo_boards>
+
+            URL_Add("WS2812B", "https://stm32world.com/wiki/STM32_WS2812_(NeoPixel_RGB_LED)");
+
+            URL_Add("M3U8", "https://en.wikipedia.org/wiki/M3U#M3U8");
+
+            URL_Add("RM0008 Reference manual: STM32F101xx, STM32F102xx, STM32F103xx, STM32F105xx and STM32F107xx advanced ARM-based 32-bit microcontrollers", "https://www.st.com/resource/en/reference_manual/cd00171190-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf");
+
+            URL_Add("Tensor cores", "https://en.wikipedia.org/wiki/Volta_(microarchitecture)#Details");
+
+            URL_Add("ELM327", "https://en.wikipedia.org/wiki/ELM327");
+
+            URL_Add("Nice!Nano", "https://splitkb.com/products/nice-nano");
+
+            URL_Add("Nice!View", "https://nicekeyboards.com/docs/nice-view/");
+
+            URL_Add("BeagleBone", "https://en.wikipedia.org/wiki/BeagleBoard#BeagleBone");
+
+            URL_Add("BeagleBoard", "https://en.wikipedia.org/wiki/BeagleBoard");
+
+            URL_Add("BeagleBone Black", "https://en.wikipedia.org/wiki/BeagleBoard#BeagleBone_Black");
+
+            URL_Add("PRU", "https://irc.beagleboard.org/pru");
+
+            URL_Add("Cape", "https://en.wikipedia.org/wiki/BeagleBoard#BeagleBone");
+
+            URL_Add("Hyundai Eon", "https://en.wikipedia.org/wiki/Hyundai_Eon");
+
+            URL_Add("Toyota", "https://en.wikipedia.org/wiki/Toyota");
+
+            URL_Add("Toyota Innova", "https://en.wikipedia.org/wiki/Toyota_Innova");
+
+            URL_Add("SEAT Ibiza", "https://en.wikipedia.org/wiki/SEAT_Ibiza");
+
+            URL_Add("OBD-II", "https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II");
+
+            URL_Add("OBDSim", "https://icculus.org/obdgpslogger/obdsim.html");
+
+            URL_Add("Diagnostic Trouble Codes", "https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II");
+
+            URL_Add("sentence fragment", "https://en.wikipedia.org/wiki/Sentence_clause_structure#Incomplete_sentences");
+
+            URL_Add("sentence casing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/");
+
+            URL_Add("comma splicing", "https://stackoverflow.design/content/guidelines/grammar-and-mechanics/#commas");
+
+            URL_Add("comma", "https://en.wiktionary.org/wiki/comma#Noun");
+
+            URL_Add("comma operator", "https://en.wikipedia.org/wiki/Comma_operator");
+
+            URL_Add("command", "https://en.wiktionary.org/wiki/command#Noun");
+
+            URL_Add("commands", "https://en.wiktionary.org/wiki/command#Noun");
+
+            URL_Add("command pattern", "https://en.wikipedia.org/wiki/Command_pattern");
+
+            URL_Add("command–query separation", "https://en.wikipedia.org/wiki/Command%E2%80%93query_separation");
+
+            URL_Add("Command Query Responsibility Segregation", "https://en.wikipedia.org/wiki/Command_Query_Responsibility_Segregation");
+
+            URL_Add("command line", "https://en.wiktionary.org/wiki/command_line#Noun"); // Old: https://en.wikipedia.org/wiki/Command-line_interface
+
+            URL_Add("command lines", "https://en.wiktionary.org/wiki/command_line#Noun");
+
+            URL_Add("command-line interface", "https://en.wikipedia.org/wiki/Command-line_interface");
+
+            URL_Add("command interpreter", "https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter");
+
+            URL_Add("command prompt", "https://en.wikipedia.org/wiki/Command-line_interface#Command_prompt");
+
+            URL_Add("communicate", "https://en.wiktionary.org/wiki/communicate#Verb");
+
+            URL_Add("communicates", "https://en.wiktionary.org/wiki/communicate#Verb");
+
+            URL_Add("communicating", "https://en.wiktionary.org/wiki/communicate#Verb");
+
+            URL_Add("communicative", "https://en.wiktionary.org/wiki/communicative#Adjective");
+
+            URL_Add("communication", "https://en.wiktionary.org/wiki/communication#Noun");
+
+            URL_Add("wireless communication", "https://en.wikipedia.org/wiki/Wireless");
+
+            URL_Add("telecommunication", "https://en.wikipedia.org/wiki/Telecommunication");
+
+            URL_Add("telecommunications company", "https://en.wikipedia.org/wiki/Telephone_company");
+
+            URL_Add("common", "https://en.wiktionary.org/wiki/common#Adjective");
+
+            URL_Add("common sense", "https://en.wiktionary.org/wiki/common_sense#Noun");
+
+            URL_Add("commonplace", "https://en.wiktionary.org/wiki/commonplace#Adjective");
+
+            URL_Add("lowest common ancestor", "https://en.wikipedia.org/wiki/Lowest_common_ancestor");
+
+            URL_Add("lowest common denominator", "https://en.wikipedia.org/wiki/Lowest_common_denominator#Colloquial_usage");
+
+            URL_Add("common cold", "https://en.wikipedia.org/wiki/Common_cold");
+
+            URL_Add("common collector", "https://en.wikipedia.org/wiki/Common_collector");
+
+            URL_Add("common emitter", "https://en.wikipedia.org/wiki/Common_emitter");
+
+            URL_Add("common-emitter amplifier", "https://en.wikipedia.org/wiki/Common_emitter");
+
+            URL_Add("common table expression", "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL#Common_table_expression");
+
+            URL_Add("Commons IO", "https://commons.apache.org/proper/commons-io/");
+
+            URL_Add("Common Lisp", "https://en.wikipedia.org/wiki/Common_Lisp");
+
+            URL_Add("CommonMark", "https://en.wikipedia.org/wiki/Markdown#CommonMark");
+
+            URL_Add("Common Vulnerabilities and Exposures", "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures");
+
+            URL_Add("Common Weakness Enumeration", "https://en.wikipedia.org/wiki/Common_Weakness_Enumeration");
+
+            URL_Add("Common Voice", "https://en.wikipedia.org/wiki/Common_Voice");
+
+            URL_Add("Commons-Math", "https://cwiki.apache.org/confluence/display/COMMONS/Math");
+
+            URL_Add("CommonJS", "https://en.wikipedia.org/wiki/CommonJS");
+
+            URL_Add("compare", "https://en.wiktionary.org/wiki/compare#Verb");
+
+            URL_Add("comparing", "https://en.wiktionary.org/wiki/compare#Verb");
+
+            URL_Add("compared", "https://en.wiktionary.org/wiki/compare#Verb");
+
+            URL_Add("comparable", "https://en.wiktionary.org/wiki/comparable#Adjective");
+
+            URL_Add("comparatively", "https://en.wiktionary.org/wiki/comparatively#Adverb");
+
+            URL_Add("comparison", "https://en.wiktionary.org/wiki/comparison#Noun");
+
+            URL_Add("comparisons", "https://en.wiktionary.org/wiki/comparison#Noun");
+
+            URL_Add("comparator", "https://en.wikipedia.org/wiki/Comparator");
+
+            URL_Add("comparative fit index", "https://en.wikipedia.org/wiki/Confirmatory_factor_analysis#Comparative_fit_index");
+
+            URL_Add("compartmentalised", "https://en.wiktionary.org/wiki/compartmentalise#Verb");
+
+            URL_Add("compartmentalisation", "https://en.wiktionary.org/wiki/compartmentalisation#Noun");
+
+            URL_Add("commuter", "https://en.wiktionary.org/wiki/commuter#Noun");
+
+            URL_Add("community", "https://en.wiktionary.org/wiki/community#Noun");
+
+            URL_Add("communities", "https://en.wiktionary.org/wiki/community#Noun");
+
+            URL_Add("community-driven", "https://en.wikipedia.org/wiki/Community-driven_development");
+
+            URL_Add("Community Wiki", "https://meta.stackexchange.com/questions/11740/what-are-community-wiki-posts");
+
+            URL_Add("communist", "https://en.wiktionary.org/wiki/communist#Adjective");
+
+            URL_Add("What a very bad day at work taught me about building Stack Overflow's community", "https://stackoverflow.blog/2019/07/18/building-community-inclusivity-stack-overflow");
+
+            URL_Add("PyCharm Community Edition", "https://en.wikipedia.org/wiki/JetBrains#IDEs");
+
+            URL_Add("commercial", "https://en.wiktionary.org/wiki/commercial#Adjective");
+
+            URL_Add("commercially", "https://en.wiktionary.org/wiki/commercially#Adverb");
+
+            URL_Add("commercial off-the-shelf", "https://en.wikipedia.org/wiki/Commercial_off-the-shelf");
+
+            URL_Add("noncommercial", "https://en.wiktionary.org/wiki/noncommercial#Adjective");
+
+            URL_Add("comment out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
+
+            URL_Add("commenting out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
+
+            URL_Add("commented", "https://en.wiktionary.org/wiki/comment#Verb");
+
+            URL_Add("commenter", "https://en.wiktionary.org/wiki/commenter#Noun");
+
+            URL_Add("comments", "https://en.wiktionary.org/wiki/comment#Noun");
+
+            URL_Add("commenting", "https://en.wiktionary.org/wiki/comment#Verb");
+
+            URL_Add("commendable", "https://en.wiktionary.org/wiki/commendable#Adjective");
+
+            URL_Add("commented out", "https://en.wiktionary.org/wiki/comment_out#Verb");
+
+            URL_Add("Compiler Explorer", "https://github.com/mattgodbolt/compiler-explorer");
+
+            URL_Add("compile", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiles", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiling", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiled", "https://en.wiktionary.org/wiki/compile#Verb");
+
+            URL_Add("compiler", "https://en.wikipedia.org/wiki/Compiler");
+
+            URL_Add("compilers", "https://en.wikipedia.org/wiki/Compiler");
+
+            URL_Add("compile time", "https://en.wiktionary.org/wiki/compile_time#Noun");
+
+            URL_Add("Compilers: Principles, Techniques, and Tools", "https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools");
+
+            URL_Add("compilable", "https://en.wiktionary.org/wiki/compilable#Adjective");
+
+            URL_Add("Compiz", "https://en.wikipedia.org/wiki/Compiz");
+
+            URL_Add("CompizConfig Settings Manager", "https://wiki.compiz.org/CCSM"); // Old: <http://wiki.compiz.org/CCSM>
+
+            URL_Add("components", "https://en.wiktionary.org/wiki/component#Noun");
+
+            URL_Add("ComponentOne", "https://en.wikipedia.org/wiki/GrapeCity#Acquisitions");
+
+            URL_Add("compound", "https://en.wiktionary.org/wiki/compound#Adjective");
+
+            URL_Add("compounded", "https://en.wiktionary.org/wiki/compound#Verb");
+
+            URL_Add("composed", "https://en.wiktionary.org/wiki/compose#Verb");
+
+            URL_Add("composition", "https://en.wiktionary.org/wiki/composition#Noun");
+
+            URL_Add("company", "https://en.wiktionary.org/wiki/company#Noun");
+
+            URL_Add("companies", "https://en.wiktionary.org/wiki/company#Noun");
+
+            URL_Add("companywide", "https://en.wiktionary.org/wiki/companywide#Adjective");
+
+            URL_Add("breakthrough", "https://en.wiktionary.org/wiki/breakthrough#Noun");
+
+            URL_Add("walkthrough", "https://en.wiktionary.org/wiki/walkthrough#Noun");
+
+            URL_Add("strike through", "https://en.wiktionary.org/wiki/strike_through#Verb");
+
+            URL_Add("click-throughs", "https://en.wiktionary.org/wiki/click-through#Noun");
+
+            URL_Add("bleed-through", "https://en.wiktionary.org/wiki/bleed-through#Noun");
+
+            URL_Add("sift through", "https://en.wiktionary.org/wiki/sift_through#Verb");
+
+            URL_Add("throughput", "https://en.wiktionary.org/wiki/throughput#Noun");
+
+            URL_Add("jump through hoops", "https://en.wiktionary.org/wiki/jump_through_hoops#Verb");
+
+            URL_Add("OpenDocMan", "https://en.wikipedia.org/wiki/Talk:Document_management_system#Document_management_systems_embedded_list_falls_foul_of_WP:DIRECTORY?");
+
+            URL_Add("through another lens", "https://ludwig.guru/s/through+the+lens+of");
+
+            URL_Add("through-hole technology", "https://en.wikipedia.org/wiki/Through-hole_technology");
+
+            URL_Add("rough", "https://en.wiktionary.org/wiki/rough#Adjective");
+
+            URL_Add("roughly", "https://en.wiktionary.org/wiki/roughly#Adverb");
+
+            URL_Add("thoroughly", "https://en.wiktionary.org/wiki/thoroughly#Adverb");
+
+            URL_Add("brought", "https://en.wiktionary.org/wiki/brought#Verb");
+
+            URL_Add("David Attenborough", "https://en.wikipedia.org/wiki/David_Attenborough");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -168593,8 +168618,11 @@ namespace OverflowHelper.core
 
             correctionAdd("stocked_", "stoked_");
 
+            correctionAdd("rhythme_", "rhythm_");
             correctionAdd("rythm_", "rhythm_");
             correctionAdd("rhymn_", "rhythm_");
+            correctionAdd("rhyme_", "rhythm_");
+            correctionAdd("ryme_", "rhythm_");
 
             correctionAdd("bassis_", "basis_");
             correctionAdd("base_", "basis_");
@@ -169497,11 +169525,12 @@ namespace OverflowHelper.core
             correctionAdd("thoughrough_", "thorough_");
             correctionAdd("throurough_", "thorough_");
             correctionAdd("Throurough_", "thorough_");
-            correctionAdd("thougrough_", "thorough_");
             correctionAdd("throughout_", "thorough_"); // An autocorrect "masterpiece"?
+            correctionAdd("thougrough_", "thorough_");
             correctionAdd("throrough_", "thorough_");
             correctionAdd("Thourough_", "thorough_");
             correctionAdd("thourough_", "thorough_");
+            correctionAdd("thurough_", "thorough_");
             correctionAdd("through_", "thorough_");
 
             correctionAdd("look up_", "lookup_");
@@ -170413,8 +170442,6 @@ namespace OverflowHelper.core
             URL_Add("made-up_", "https://en.wiktionary.org/wiki/made-up#Adjective");
 
             URL_Add("uniform_", "https://en.wiktionary.org/wiki/uniform#Adjective");
-
-            URL_Add("T/P_", "https://www.investopedia.com/terms/t/take-profitorder.asp");
 
             URL_Add("ISO 8601_", "https://en.wikipedia.org/wiki/ISO_8601");
 
@@ -173532,8 +173559,6 @@ namespace OverflowHelper.core
 
             URL_Add("MacBook Pro M1_", "https://en.wikipedia.org/wiki/MacBook_Pro#14-inch_and_16-inch_(2021%E2%80%93present)"); // Old: https://en.wikipedia.org/wiki/MacBook_Pro#Sixth_generation_(M1)
 
-            URL_Add("thorough_", "https://en.wiktionary.org/wiki/thorough#Adjective");
-
             URL_Add("firsthand_", "https://en.wiktionary.org/wiki/firsthand#Adverb");
 
             URL_Add("right-hand_", "https://en.wiktionary.org/wiki/right-hand#Adjective");
@@ -174481,6 +174506,10 @@ namespace OverflowHelper.core
             URL_Add("Eternal September on Usenet_", "https://en.wikipedia.org/wiki/Eternal_September");
 
             URL_Add("catching_", "https://en.wiktionary.org/wiki/catch#Verb");
+
+            URL_Add("T/P_", "https://www.investopedia.com/terms/t/take-profitorder.asp");
+
+            URL_Add("thorough_", "https://en.wiktionary.org/wiki/thorough#Adjective");
 
         } //addLookupData_alternativeWordSet()
 
@@ -181182,20 +181211,6 @@ namespace OverflowHelper.core
 
             URL_Add("Itsy bitsy teenie weenie yellow polka dot bikini__", "https://www.youtube.com/watch?v=ICkWjdQuK7Q");
 
-            URL_Add("SKS__", "https://www.reddit.com/r/Keychron/comments/1t39xsd/comment/ojv2en8/");
-
-            URL_Add("roll__", "https://www.reddit.com/r/KeyboardLayouts/comments/1acsnmk/what_do_you_mean_by_high_roll_inroll_rolly_layouts/");
-
-            URL_Add("Keychron's changes to debounce settings in the V Max and Q Max series weren't necessary__", "https://www.reddit.com/r/Keychron/comments/1j092s2/comment/mmc9ttg/");
-
-            URL_Add("QMK community modules__", "https://www.reddit.com/r/olkb/comments/1jcfojn/qmk_community_modules_reduce_the_friction_to_add/");
-
-            URL_Add("increase the number of layers in QMK to more than the default__", "https://www.reddit.com/r/Keychron/comments/19ajcw2/comment/kiq8mhb/");
-
-            URL_Add("typed out debugging information in QMK__", "https://getreuer.info/posts/keyboards/developing-qmk-features/index.html#alternative-typing-out-debug-messages");
-
-            URL_Add("branch confusion in Keychron's fork__", "https://www.reddit.com/r/Keychron/comments/1rtjrf8/comment/oafa144/");
-
             URL_Add("Holy Panda__", "https://www.reddit.com/r/MechanicalKeyboards/comments/jslcyr/glorious_panda_vs_holy_panda/");
 
             URL_Add("QMK culprits SignalRGB and Thrustmaster driver (AKA Guillemot) on Windows__", "https://www.reddit.com/r/Keychron/comments/1pk32d8/comment/nti9jul/");
@@ -181311,6 +181326,20 @@ namespace OverflowHelper.core
             URL_Add("the Church of Agile Development__", "https://steve-yegge.blogspot.com/2006/10/egomania-itself.html#1944915870679379245");
 
             URL_Add("Devicetree Source__", "https://en.wikipedia.org/wiki/Devicetree#Example");
+
+            URL_Add("SKS__", "https://www.reddit.com/r/Keychron/comments/1t39xsd/comment/ojv2en8/");
+
+            URL_Add("roll__", "https://www.reddit.com/r/KeyboardLayouts/comments/1acsnmk/what_do_you_mean_by_high_roll_inroll_rolly_layouts/");
+
+            URL_Add("QMK community modules__", "https://www.reddit.com/r/olkb/comments/1jcfojn/qmk_community_modules_reduce_the_friction_to_add/");
+
+            URL_Add("increase the number of layers in QMK to more than the default__", "https://www.reddit.com/r/Keychron/comments/19ajcw2/comment/kiq8mhb/");
+
+            URL_Add("typed out debugging information in QMK__", "https://getreuer.info/posts/keyboards/developing-qmk-features/index.html#alternative-typing-out-debug-messages");
+
+            URL_Add("branch confusion in Keychron's fork__", "https://www.reddit.com/r/Keychron/comments/1rtjrf8/comment/oafa144/");
+
+            URL_Add("Keychron's changes to debounce settings in the V Max and Q Max series weren't necessary__", "https://www.reddit.com/r/Keychron/comments/1j092s2/comment/mmc9ttg/");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -184100,8 +184129,6 @@ namespace OverflowHelper.core
 
             URL_Add("Io___", "https://en.wikipedia.org/wiki/Io_(moon)");
 
-            URL_Add("stop-loss order___", "https://en.wikipedia.org/wiki/Order_(exchange)#Stop_orders");
-
             URL_Add("WordPerfect___", "https://en.wikipedia.org/wiki/WordPerfect");
 
             URL_Add("crystal___", "https://en.wiktionary.org/wiki/crystal#Noun");
@@ -184229,8 +184256,6 @@ namespace OverflowHelper.core
             URL_Add("post scriptum___", "https://en.wiktionary.org/wiki/PS#Alternative_forms");
 
             URL_Add("input___", "https://en.wiktionary.org/wiki/input#Verb");
-
-            URL_Add("period___", "https://en.wiktionary.org/wiki/period#Noun");
 
             URL_Add("worth___", "https://en.wiktionary.org/wiki/worth#Adjective");
 
@@ -184651,6 +184676,10 @@ namespace OverflowHelper.core
             URL_Add("navigation cluster___", "https://en.wikipedia.org/wiki/File:Insertpad.svg");
 
             URL_Add("2001 September 11 terrorist attacks___", "https://en.wikipedia.org/wiki/September_11_attacks");
+
+            URL_Add("stop-loss order___", "https://en.wikipedia.org/wiki/Order_(exchange)#Stop_orders");
+
+            URL_Add("period___", "https://en.wiktionary.org/wiki/period#Noun");
 
         } //addLookupData_alternativeWordSet3()
 
@@ -186989,8 +187018,6 @@ namespace OverflowHelper.core
 
             URL_Add("canary____", "https://en.wiktionary.org/wiki/canary#Noun");
 
-            URL_Add("full stop____", "https://en.wiktionary.org/wiki/full_stop#Noun");
-
             URL_Add("alternate____", "https://en.wiktionary.org/wiki/alternate#Adjective");
 
             URL_Add("morning____", "https://en.wiktionary.org/wiki/morning#Noun");
@@ -187272,6 +187299,8 @@ namespace OverflowHelper.core
             URL_Add("fuck____", "https://en.wiktionary.org/wiki/fuck#Verb");
 
             URL_Add("Navier–Stokes equations____", "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations");
+
+            URL_Add("full stop____", "https://en.wiktionary.org/wiki/full_stop#Noun");
 
         } //addLookupData_alternativeWordSet4()
 
