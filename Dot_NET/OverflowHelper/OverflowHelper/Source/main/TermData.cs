@@ -1221,12 +1221,14 @@ namespace OverflowHelper.core
             correctionAdd("K-Means clustering", "k-means clustering");
             correctionAdd("Kmeans clustering", "k-means clustering");
             correctionAdd("kmeans clustering", "k-means clustering");
+            correctionAdd("KMeans clustering", "k-means clustering");
             correctionAdd("k-means algorithm", "k-means clustering");
             correctionAdd("K-Means", "k-means clustering");
             correctionAdd("k Means", "k-means clustering");
             correctionAdd("k-means", "k-means clustering");
             correctionAdd("Kmeans", "k-means clustering");
             correctionAdd("kmeans", "k-means clustering");
+            correctionAdd("KMeans", "k-means clustering");
 
             // Machine learning?
             //
@@ -1254,6 +1256,18 @@ namespace OverflowHelper.core
 
             // Machine learning / generative simulated intelligence
             correctionAdd("GAN", "generative adversarial network");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/centroid#Noun>
+            //
+            correctionAdd("Centroid", "centroid");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Centroid>
+            //
+            correctionAdd("Centroids", "centroids");
 
             correctionAdd("over fit", "overfit");
 
@@ -17110,9 +17124,6 @@ namespace OverflowHelper.core
             correctionAdd("waiste", "waste");
             correctionAdd("waist", "waste");
 
-            correctionAdd("waisting", "wasting");
-            correctionAdd("waising", "wasting");
-
             correctionAdd("e-waste", "electronic waste");
 
             correctionAdd("time waster", "time-waster");
@@ -18142,18 +18153,6 @@ namespace OverflowHelper.core
             correctionAdd("Homebrew", "Homebrew (executable `brew`)");
             correctionAdd("brew", "Homebrew (executable `brew`)");
             correctionAdd("Brew", "Homebrew (executable `brew`)");
-
-            // Mac. Sort of a package manager
-            correctionAdd("cocoa pods", "CocoaPods");
-            correctionAdd("Cocoapods", "CocoaPods");
-            correctionAdd("cocoapods", "CocoaPods");
-            correctionAdd("cocaopods", "CocoaPods");
-            correctionAdd("cocoa pod", "CocoaPods");
-            correctionAdd("cocoapod", "CocoaPods");
-            correctionAdd("CocoaPod", "CocoaPods");
-            correctionAdd("Cocoapod", "CocoaPods");
-            correctionAdd("Pods", "CocoaPods");
-            correctionAdd("Pod", "CocoaPods");
 
             correctionAdd(".dmg", "Apple Disk Image");
             correctionAdd("dmg", "Apple Disk Image");
@@ -26613,6 +26612,8 @@ namespace OverflowHelper.core
             correctionAdd("metall", "metal");
 
             correctionAdd("non metal", "nonmetal");
+
+            correctionAdd("bimetall", "bimetal");
 
             correctionAdd("metaliod", "metalloid");
 
@@ -35765,10 +35766,12 @@ namespace OverflowHelper.core
             correctionAdd("Check list", "checklist");
             correctionAdd("chcecklist", "checklist");
             correctionAdd("Checklist", "checklist");
+            correctionAdd("ckecklist", "checklist");
             correctionAdd("checlist", "checklist");
 
             correctionAdd("check lists", "checklists");
             correctionAdd("check-lists", "checklists");
+            correctionAdd("ckecklists", "checklists");
 
             correctionAdd("check point", "checkpoint");
 
@@ -38879,7 +38882,9 @@ namespace OverflowHelper.core
             correctionAdd("scatterplot", "scatter plot");
 
             // Not a typo... (***not*** 'screen')
+            correctionAdd("Scree plot", "scree plot");
             correctionAdd("screeplot", "scree plot");
+            correctionAdd("Screeplot", "scree plot");
 
             correctionAdd("bar graph", "bar chart");
             correctionAdd("barchart", "bar chart");
@@ -38895,6 +38900,8 @@ namespace OverflowHelper.core
             correctionAdd("stats", "statistics");
 
             correctionAdd("Statistical", "statistical");
+            correctionAdd("Statisical", "statistical");
+            correctionAdd("statisical", "statistical");
 
             correctionAdd("stastisticaly", "statistically");
             correctionAdd("Stastisticly", "statistically");
@@ -46992,6 +46999,9 @@ namespace OverflowHelper.core
             correctionAdd("K8s", "Kubernetes");
             correctionAdd("k8", "Kubernetes");
             correctionAdd("K8", "Kubernetes");
+
+            // Kubernetes
+            correctionAdd("Pods", "pods");
 
             // Kubernetes. A command-line tool.
             correctionAdd("KUBECTL", "kubectl");
@@ -64582,6 +64592,10 @@ namespace OverflowHelper.core
             correctionAdd("random forests", "random decision forests");
             correctionAdd("random forest", "random decision forests");
             correctionAdd("Random Forest", "random decision forests");
+            correctionAdd("RandomForests", "random decision forests");
+            correctionAdd("randomforests", "random decision forests");
+            correctionAdd("RandomForest", "random decision forests");
+            correctionAdd("randomforest", "random decision forests");
 
             correctionAdd("randomstringutils", "RandomStringUtils");
 
@@ -109868,6 +109882,7 @@ namespace OverflowHelper.core
             correctionAdd("killinig", "killing");
             correctionAdd("K*LLING", "killing");
             correctionAdd("k*lling", "killing");
+            correctionAdd("wasting", "killing");
 
             correctionAdd("killed-off", "killed off");
 
@@ -115871,8 +115886,6 @@ namespace OverflowHelper.core
 
             URL_Add("matches", "https://en.wiktionary.org/wiki/match#Verb");
 
-            URL_Add("metal", "https://en.wiktionary.org/wiki/metal#Noun");
-
             URL_Add("technology", "https://en.wiktionary.org/wiki/technology#Noun");
 
             URL_Add("convention", "https://en.wiktionary.org/wiki/convention#Noun");
@@ -117438,8 +117451,6 @@ namespace OverflowHelper.core
             URL_Add("timeout", "https://en.wiktionary.org/wiki/time-out#Noun");
 
             URL_Add("Calabash", "https://www.guru99.com/calabash-android-ios-testing.html");
-
-            URL_Add("CocoaPods", "https://en.wikipedia.org/wiki/CocoaPods");
 
             URL_Add("McAfee", "https://en.wikipedia.org/wiki/McAfee#Products");
 
@@ -120559,9 +120570,13 @@ namespace OverflowHelper.core
 
             URL_Add("Bullingdon Club", "https://en.wikipedia.org/wiki/Bullingdon_Club");
 
-            URL_Add("metalloid", "https://en.wikipedia.org/wiki/Metalloid");
+            URL_Add("metal", "https://en.wiktionary.org/wiki/metal#Noun");
 
             URL_Add("nonmetal", "https://en.wiktionary.org/wiki/nonmetal#Noun");
+
+            URL_Add("bimetal", "https://en.wiktionary.org/wiki/bimetal#Adjective");
+
+            URL_Add("metalloid", "https://en.wikipedia.org/wiki/Metalloid");
 
             URL_Add("Oxford Union", "https://en.wikipedia.org/wiki/Oxford_Union");
 
@@ -123570,8 +123585,6 @@ namespace OverflowHelper.core
             URL_Add("flashed", "https://en.wiktionary.org/wiki/flash#Verb");
 
             URL_Add("juggling", "https://en.wiktionary.org/wiki/juggle#Verb");
-
-            URL_Add("k-nearest neighbors algorithm", "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm");
 
             URL_Add("nonfiltered", "https://en.wiktionary.org/wiki/nonfiltered#Adjective");
 
@@ -128999,8 +129012,6 @@ namespace OverflowHelper.core
 
             URL_Add("waste", "https://en.wiktionary.org/wiki/waste#Verb");
 
-            URL_Add("wasting", "https://en.wiktionary.org/wiki/waste#Verb");
-
             URL_Add("WASD", "https://en.wikipedia.org/wiki/WASD_keys#WASD_keys");
 
             URL_Add("aren't in Kansas anymore", "https://en.wiktionary.org/wiki/not_in_Kansas_anymore#Adjective");
@@ -130015,18 +130026,6 @@ namespace OverflowHelper.core
 
             URL_Add("Thumb-Key", "https://github.com/dessalines/thumb-key");
 
-            URL_Add("generate", "https://en.wiktionary.org/wiki/generate#Verb");
-
-            URL_Add("generating", "https://en.wiktionary.org/wiki/generate#Verb");
-
-            URL_Add("generated", "https://en.wiktionary.org/wiki/generate#Verb");
-
-            URL_Add("generation", "https://en.wiktionary.org/wiki/generation#Noun");
-
-            URL_Add("generations", "https://en.wiktionary.org/wiki/generation#Noun");
-
-            URL_Add("generative adversarial network", "https://en.wikipedia.org/wiki/Generative_adversarial_network");
-
             URL_Add("modus operandi", "https://en.wiktionary.org/wiki/modus_operandi#Noun");
 
             URL_Add("bopomofo", "https://en.wiktionary.org/wiki/bopomofo#Proper_noun");
@@ -130554,6 +130553,8 @@ namespace OverflowHelper.core
             URL_Add("bazillion", "https://en.wiktionary.org/wiki/bazillion#Noun");
 
             URL_Add("Kubernetes", "https://en.wikipedia.org/wiki/Kubernetes");
+
+            URL_Add("pods", "https://en.wikipedia.org/wiki/Kubernetes#Pods");
 
             URL_Add("Helm", "https://en.wikipedia.org/wiki/Kubernetes#History");
 
@@ -150034,6 +150035,14 @@ namespace OverflowHelper.core
 
             URL_Add("random sample consensus", "https://en.wikipedia.org/wiki/Random_sample_consensus");
 
+            URL_Add("k-nearest neighbors algorithm", "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm");
+
+            URL_Add("generative adversarial network", "https://en.wikipedia.org/wiki/Generative_adversarial_network");
+
+            URL_Add("centroid", "https://en.wikipedia.org/wiki/Centroid");
+
+            URL_Add("centroids", "https://en.wiktionary.org/wiki/centroid#Noun");
+
             URL_Add("kernel size", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Kernel_size");
 
             URL_Add("padding", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Padding");
@@ -150041,6 +150050,16 @@ namespace OverflowHelper.core
             URL_Add("stride", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Stride");
 
             URL_Add("Rectified Linear Unit", "https://en.wikipedia.org/wiki/Rectifier_(neural_networks)");
+
+            URL_Add("generate", "https://en.wiktionary.org/wiki/generate#Verb");
+
+            URL_Add("generating", "https://en.wiktionary.org/wiki/generate#Verb");
+
+            URL_Add("generated", "https://en.wiktionary.org/wiki/generate#Verb");
+
+            URL_Add("generation", "https://en.wiktionary.org/wiki/generation#Noun");
+
+            URL_Add("generations", "https://en.wiktionary.org/wiki/generation#Noun");
 
             URL_Add("position", "https://en.wiktionary.org/wiki/position#Noun");
 
@@ -158347,6 +158366,36 @@ namespace OverflowHelper.core
 
             correctionAdd("reflections_", "reflections in signal wires_");
 
+            // The primary vendor killing a business by
+            // copying a third party's product
+            //
+            // As in:
+            //
+            //   <https://www.economist.com/babbage/2012/07/13/youve-been-sherlocked>
+            //     "The term was coined in the early 2000s, after Apple
+            //      updated the Sherlock search tool on its desktop
+            //      operating system (OS) to do what had just months
+            //      before been offered by an external application
+            //      called Watson"
+            //
+            correctionAdd("deprecated_", "sherlocked_");
+            correctionAdd("Sherlocked_", "sherlocked_");
+
+            correctionAdd("Cretaceous–Paleogene_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+            correctionAdd("dino killer_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+            correctionAdd("dinosaur_", "Cretaceous–Paleogene (K–Pg) extinction event_"); // For the cross-reference
+            correctionAdd("iridium_", "Cretaceous–Paleogene (K–Pg) extinction event_"); // For the cross-reference
+            correctionAdd("T-Rex_", "Cretaceous–Paleogene (K–Pg) extinction event_"); // For the cross-reference
+            correctionAdd("K-Pg_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+            correctionAdd("K–Pg_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+            correctionAdd("K-T_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+            correctionAdd("KPg_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+            correctionAdd("K–T_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+            correctionAdd("KT_", "Cretaceous–Paleogene (K–Pg) extinction event_");
+
+            correctionAdd("waisting_", "wasting_");
+            correctionAdd("waising_", "wasting_");
+
             correctionAdd("flatlined_", "killed_");
             correctionAdd("cancelled_", "killed_");
             correctionAdd("windowed_", "killed_");
@@ -158355,6 +158404,7 @@ namespace OverflowHelper.core
             correctionAdd("K*LLED_", "killed_");
             correctionAdd("k*lled_", "killed_");
             correctionAdd("K*lled_", "killed_");
+            correctionAdd("wasted_", "killed_");
 
             // Linux / Unix
             //
@@ -163943,6 +163993,18 @@ namespace OverflowHelper.core
             // A package manager
             correctionAdd("rpm_", "RPM_");
 
+            // Mac. Sort of a package manager
+            correctionAdd("cocoa pods_", "CocoaPods_");
+            correctionAdd("Cocoapods_", "CocoaPods_");
+            correctionAdd("cocoapods_", "CocoaPods_");
+            correctionAdd("cocaopods_", "CocoaPods_");
+            correctionAdd("cocoa pod_", "CocoaPods_");
+            correctionAdd("cocoapod_", "CocoaPods_");
+            correctionAdd("CocoaPod_", "CocoaPods_");
+            correctionAdd("Cocoapod_", "CocoaPods_");
+            correctionAdd("Pods_", "CocoaPods_");
+            correctionAdd("Pod_", "CocoaPods_");
+
             correctionAdd("ubuntu budgie_", "Ubuntu Budgie_");
             correctionAdd("Budgie_", "Ubuntu Budgie_");
 
@@ -168629,33 +168691,6 @@ namespace OverflowHelper.core
 
             correctionAdd("vets_", "veterans_");
             correctionAdd("Vets_", "veterans_");
-
-            correctionAdd("Cretaceous–Paleogene_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-            correctionAdd("dino killer_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-            correctionAdd("dinosaur_", "Cretaceous–Paleogene (K–Pg) extinction event_"); // For the cross-reference
-            correctionAdd("iridium_", "Cretaceous–Paleogene (K–Pg) extinction event_"); // For the cross-reference
-            correctionAdd("T-Rex_", "Cretaceous–Paleogene (K–Pg) extinction event_"); // For the cross-reference
-            correctionAdd("K-Pg_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-            correctionAdd("K–Pg_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-            correctionAdd("K-T_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-            correctionAdd("KPg_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-            correctionAdd("K–T_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-            correctionAdd("KT_", "Cretaceous–Paleogene (K–Pg) extinction event_");
-
-            // The primary vendor killing a business by
-            // copying a third party's product
-            //
-            // As in:
-            //
-            //   <https://www.economist.com/babbage/2012/07/13/youve-been-sherlocked>
-            //     "The term was coined in the early 2000s, after Apple
-            //      updated the Sherlock search tool on its desktop
-            //      operating system (OS) to do what had just months
-            //      before been offered by an external application
-            //      called Watson"
-            //
-            correctionAdd("deprecated_", "sherlocked_");
-            correctionAdd("Sherlocked_", "sherlocked_");
 
             correctionAdd("band aid_", "band-aid_");
             correctionAdd("Band Aid_", "band-aid_");
@@ -174596,6 +174631,10 @@ namespace OverflowHelper.core
 
             URL_Add("We believe that Internet Explorer is a really good browser._", "https://www.youtube.com/watch?v=ZCCvKlrHB7k&t=13m21s");
 
+            URL_Add("wasting_", "https://en.wiktionary.org/wiki/waste#Verb");
+
+            URL_Add("CocoaPods_", "https://en.wikipedia.org/wiki/CocoaPods");
+
         } //addLookupData_alternativeWordSet()
 
 
@@ -175132,6 +175171,7 @@ namespace OverflowHelper.core
             correctionAdd("Mamy__", "many__");
             correctionAdd("mamy__", "many__");
             correctionAdd("manu__", "many__");
+            correctionAdd("mayn__", "many__"); // A true typo
             correctionAdd("man__", "many__");
             correctionAdd("may__", "many__");
 
@@ -179869,6 +179909,7 @@ namespace OverflowHelper.core
 
             correctionAdd("unalives__", "kills__");
             correctionAdd("windows__", "kills__");
+            correctionAdd("wastes__", "kills__");
 
             // The Linux command
             //
@@ -183858,6 +183899,7 @@ namespace OverflowHelper.core
             correctionAdd("windowed___", "kill___"); // For the cross-reference
             correctionAdd("unalive___", "kill___");
             correctionAdd("window___", "kill___");
+            correctionAdd("waste___", "kill___");
             correctionAdd("k*ll___", "kill___");
             correctionAdd("K*LL___", "kill___");
             correctionAdd("K!LL___", "kill___");
@@ -189412,6 +189454,7 @@ namespace OverflowHelper.core
             correctionAdd("Than______", "than______");
             correctionAdd("tahn______", "than______");
             correctionAdd("that______", "than______"); // An autocorrect "masterpiece"?
+            correctionAdd("htan______", "than______"); // A true typo
             correctionAdd("zan______", "than______"); // Just silly
 
             correctionAdd("&gt;______", "greater than______");
