@@ -1161,6 +1161,709 @@ namespace OverflowHelper.core
             correctionAdd("Windows Nano server", "Microsoft Nano Server");
             correctionAdd("Windows Nano", "Microsoft Nano Server");
 
+            // Related to simulated intelligence (so-called AI)
+            correctionAdd("Machine learning", "machine learning");
+            correctionAdd("Machine Learning", "machine learning");
+            correctionAdd("machine-learning", "machine learning");
+            correctionAdd("MachineLearning", "machine learning");
+            correctionAdd("ml", "machine learning");
+            correctionAdd("ML", "machine learning");
+
+            correctionAdd("AutoML", "automated machine learning");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Orthonormality>
+            //
+            correctionAdd("ortho-normal", "orthonormal");
+
+            correctionAdd("hyper parameter", "hyperparameter");
+
+            // Machine learning. A hyperparameter
+            //
+            // Does ***not*** relate to the Linux kernel...
+            //
+            // Alternative URL:
+            //
+            //   <https://en.wikipedia.org/wiki/Kernel_(image_processing)>
+            //
+            correctionAdd("Kernel size", "kernel size");
+
+            // Machine learning. A hyperparameter
+            correctionAdd("Stride", "stride");
+
+            // Machine learning. A hyperparameter
+            correctionAdd("Padding", "padding");
+
+            // Machine learning
+            //
+            // Does ***not*** relate to the Linux kernel...
+            //
+            correctionAdd("RBF kernel", "radial basis function kernel");
+            correctionAdd("RBF", "radial basis function kernel");
+
+            correctionAdd("beowulf", "Beowulf cluster");
+            correctionAdd("Beowulf", "Beowulf cluster");
+
+            correctionAdd("clusturing", "clustering");
+
+            correctionAdd("non-clustered", "nonclustered");
+            correctionAdd("non clustered", "nonclustered");
+            correctionAdd("Non-Clustered", "nonclustered");
+            correctionAdd("Non-clustered", "nonclustered");
+
+            // Machine learning?
+            //
+            // Note: "k" should be formatted in italics
+            //
+            correctionAdd("`k-means` clustering", "k-means clustering");
+            correctionAdd("k means clustering", "k-means clustering");
+            correctionAdd("K-Means clustering", "k-means clustering");
+            correctionAdd("Kmeans clustering", "k-means clustering");
+            correctionAdd("kmeans clustering", "k-means clustering");
+            correctionAdd("k-means algorithm", "k-means clustering");
+            correctionAdd("K-Means", "k-means clustering");
+            correctionAdd("k Means", "k-means clustering");
+            correctionAdd("k-means", "k-means clustering");
+            correctionAdd("Kmeans", "k-means clustering");
+            correctionAdd("kmeans", "k-means clustering");
+
+            // Machine learning?
+            //
+            // Note: "F" should be formatted in italics
+            //
+            correctionAdd("F-Test", "F-test");
+
+            correctionAdd("RANSAC", "random sample consensus");
+
+            // Machine learning
+            //
+            // Note: "k" should be formatted in italics
+            //
+            // Alternative URLs:
+            //
+            //   <https://scikit-learn.org/stable/modules/neighbors.html>
+            //
+            correctionAdd("K-nearest neighbors", "k-nearest neighbors algorithm");
+            correctionAdd("k-nearest neighbors", "k-nearest neighbors algorithm");
+            correctionAdd("k nearest neighbors", "k-nearest neighbors algorithm");
+            correctionAdd("nearest neighbors", "k-nearest neighbors algorithm");
+            correctionAdd("k-NN", "k-nearest neighbors algorithm");
+            correctionAdd("KNN", "k-nearest neighbors algorithm");
+            correctionAdd("knn", "k-nearest neighbors algorithm");
+
+            // Machine learning / generative simulated intelligence
+            correctionAdd("GAN", "generative adversarial network");
+
+            correctionAdd("over fit", "overfit");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/overfit#Verb>
+            //
+            correctionAdd("over-fitting", "overfitting");
+            correctionAdd("over fitting", "overfitting");
+            correctionAdd("Overfitting", "overfitting");
+
+            correctionAdd("over-fitted", "overfitted");
+
+            correctionAdd("under-fitting", "underfitting");
+
+            // Related to simulated intelligence (so-called AI)
+            correctionAdd("dall-e", "DALL-E");
+            correctionAdd("Dall-E", "DALL-E");
+            correctionAdd("DALL·E", "DALL-E");
+            correctionAdd("Dall·E", "DALL-E");
+
+            // Is this specific to Nvidia?
+            //
+            // Relies on AI hardware, Tensor cores(?).
+            //
+            // Note: "deep learning" is in an alternative word set...
+            //
+            correctionAdd("Deep Learning Super Sampling", "deep learning super sampling");
+            correctionAdd("dlss", "deep learning super sampling");
+            correctionAdd("DLSS", "deep learning super sampling");
+
+            // Simulated intelligence  / deep learning
+            correctionAdd("MAMBA", "Mamba");
+            correctionAdd("mamba", "Mamba");
+
+            // Related to simulated intelligence (so-called AI)
+            correctionAdd("Reinforcement learning", "reinforcement learning");
+            correctionAdd("Reinforcement Learning", "reinforcement learning");
+            correctionAdd("RL", "reinforcement learning");
+
+            correctionAdd("reinforcement learning from human preferences", "reinforcement learning from human feedback");
+            correctionAdd("Reinforcement Learning via Human Feedback", "reinforcement learning from human feedback");
+            correctionAdd("RLHF", "reinforcement learning from human feedback");
+
+            correctionAdd("ML Ops", "MLOps");
+            correctionAdd("ML ops", "MLOps");
+            correctionAdd("mlops", "MLOps");
+            correctionAdd("MLOPS", "MLOps");
+
+            correctionAdd("CoreML", "Core ML");
+            correctionAdd("coreml", "Core ML");
+
+            // A 1960s chatbot
+            //
+            // Not to be confused with 'Enabling Linux in Safety Applications'
+            //
+            correctionAdd("ELISA", "ELIZA");
+
+            // An OpenAI company
+            correctionAdd("closedai", "OpenAI");
+            correctionAdd("open-ai", "OpenAI");
+            correctionAdd("Open AI", "OpenAI");
+            correctionAdd("OPEN AI", "OpenAI");
+            correctionAdd("OpenaAI", "OpenAI");
+            correctionAdd("open AI", "OpenAI");
+            correctionAdd("open ai", "OpenAI");
+            correctionAdd("open Ai", "OpenAI");
+            correctionAdd("OpenAi", "OpenAI");
+            correctionAdd("openai", "OpenAI");
+            correctionAdd("openAI", "OpenAI");
+            correctionAdd("Openai", "OpenAI");
+            correctionAdd("OPENAI", "OpenAI");
+            correctionAdd("openAi", "OpenAI");
+
+            // An artificial intelligence system (AI)
+            //
+            // It took off in December 2022.
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Clanker#AI_backlash>
+            //
+            //   <https://www.youtube.com/watch?v=9FTUa-2eIDU&t=5m8s>
+            //
+            //     "The important thing is to use AI, not
+            //      that it actually works."
+            //
+            //   <https://embedded.fm/episodes/502>
+            //
+            //     At 00 h 13 min 44 secs:
+            //
+            //       "It doesn't understand anything."
+            //
+            //       "It doesn't really remember anything."
+            //
+            //       "It doesn't know anything."
+            //
+            //       "a compression of all human knowledge, but
+            //        a lousy compression algorithm"
+            //
+            //     Direct: <https://traffic.libsyn.com/makingembeddedsystems/embedded-ep502.mp3>
+            //
+            //     Podcast "Embedded", episode 502.
+            //
+            //     Transcript: <https://embedded.fm/transcripts/502>
+            //
+            correctionAdd("linguistic interface to most of the world's knowledge", "ChatGPT");
+            correctionAdd("a linguistic tap into the world's stored knowledge", "ChatGPT");
+            correctionAdd("linguistic access to most of the world's knowledge", "ChatGPT");
+            correctionAdd("linguistic interface to the world's knowledge", "ChatGPT"); // Security Now, episode 1081 (2026-06-02): <https://www.grc.com/sn/sn-1081.txt>
+            correctionAdd("mixture of a novice programmer and a troll", "ChatGPT");
+            correctionAdd("a puppy that doesn't really learn", "ChatGPT");
+            correctionAdd("astonishingly capable parrot", "ChatGPT");
+            correctionAdd("overgrown probability cloud", "ChatGPT");
+            correctionAdd("a puppy that doesn't learn", "ChatGPT");
+            correctionAdd("infinitely patient tutor", "ChatGPT");
+            correctionAdd("global brain statistics", "ChatGPT");
+            correctionAdd("stochastic parrot", "ChatGPT");
+            correctionAdd("magical parrots", "ChatGPT");
+            correctionAdd("magical parrot", "ChatGPT");
+            correctionAdd("capable parrot", "ChatGPT");
+            correctionAdd("open chat GPT", "ChatGPT");
+            correctionAdd("OpenChat GPT", "ChatGPT");
+            correctionAdd("openchat GPT", "ChatGPT");
+            correctionAdd("openchat gpt", "ChatGPT");
+            correctionAdd("openchatGPT", "ChatGPT");
+            correctionAdd("sycophantic", "ChatGPT");
+            correctionAdd("linguistic", "ChatGPT");
+            correctionAdd("ChatGPT 3", "ChatGPT");
+            correctionAdd("the genie", "ChatGPT");
+            correctionAdd("GPT-Chat", "ChatGPT");
+            correctionAdd("GPT Chat", "ChatGPT");
+            correctionAdd("cChatGPT", "ChatGPT");
+            correctionAdd("Chat-GPT", "ChatGPT");
+            correctionAdd("chat-GPT", "ChatGPT");
+            correctionAdd("Chat.gpt", "ChatGPT");
+            correctionAdd("chat.gpt", "ChatGPT");
+            correctionAdd("Chat-gpt", "ChatGPT");
+            correctionAdd("chat-gpt", "ChatGPT");
+            correctionAdd("chat gbt", "ChatGPT");
+            correctionAdd("chat got", "ChatGPT");
+            correctionAdd("chat GPT", "ChatGPT");
+            correctionAdd("chat gpt", "ChatGPT");
+            correctionAdd("Chat GPT", "ChatGPT");
+            correctionAdd("CHAT GPT", "ChatGPT");
+            correctionAdd("Chat gpt", "ChatGPT");
+            correctionAdd("chat Gpt", "ChatGPT");
+            correctionAdd("Chat_GPT", "ChatGPT");
+            correctionAdd("GPT chat", "ChatGPT");
+            correctionAdd("chat gtp", "ChatGPT");
+            correctionAdd("Chat GTP", "ChatGPT"); // Partly a true typo
+            correctionAdd("chat GTP", "ChatGPT"); // Partly a true typo
+            correctionAdd("chatGPT", "ChatGPT");
+            correctionAdd("chatgpt", "ChatGPT");
+            correctionAdd("GPTChat", "ChatGPT");
+            correctionAdd("chatcpt", "ChatGPT");
+            correctionAdd("GPTchat", "ChatGPT");
+            correctionAdd("gptChat", "ChatGPT");
+            correctionAdd("ChatGBT", "ChatGPT");
+            correctionAdd("ChatGpt", "ChatGPT");
+            correctionAdd("chatGpt", "ChatGPT");
+            correctionAdd("CHATGPT", "ChatGPT");
+            correctionAdd("CHATgpt", "ChatGPT");
+            correctionAdd("Chatgpt", "ChatGPT");
+            correctionAdd("SpamGPT", "ChatGPT");
+            correctionAdd("CHatGPT", "ChatGPT");
+            correctionAdd("chstGPT", "ChatGPT");
+            correctionAdd("CrapGPT", "ChatGPT");
+            correctionAdd("GhatGPT", "ChatGPT");
+            correctionAdd("ChatGpT", "ChatGPT");
+            correctionAdd("ChatCPT", "ChatGPT");
+            correctionAdd("CharGPT", "ChatGPT");
+            correctionAdd("ChatGTP", "ChatGPT"); // A true typo
+            correctionAdd("chatGTP", "ChatGPT"); // Partly a true typo
+            correctionAdd("clanker", "ChatGPT");
+            correctionAdd("C-GPT", "ChatGPT");
+            correctionAdd("puppy", "ChatGPT");
+            correctionAdd("genie", "ChatGPT");
+            correctionAdd("CGPT", "ChatGPT");
+            correctionAdd("cgpt", "ChatGPT");
+            correctionAdd("cGPT", "ChatGPT");
+            correctionAdd("chat", "ChatGPT");
+            correctionAdd("Chat", "ChatGPT");
+            correctionAdd("C-G", "ChatGPT");
+            correctionAdd("GPT", "ChatGPT");
+            correctionAdd("gpt", "ChatGPT");
+            correctionAdd("cg", "ChatGPT");
+            correctionAdd("Cg", "ChatGPT");
+
+            // Related to simulated intelligence (so-called AI)
+            correctionAdd("gpt-3", "GPT-3");
+            correctionAdd("GPT3", "GPT-3");
+            correctionAdd("gpt3", "GPT-3");
+            correctionAdd("gtp3", "GPT-3");
+
+            correctionAdd("GPT-3 Codex", "Codex");
+
+            correctionAdd("GPT-3 Davinci", "GPT-3 DaVinci");
+            correctionAdd("GPT-3 davinci", "GPT-3 DaVinci");
+            correctionAdd("gtp3 davinci", "GPT-3 DaVinci");
+            correctionAdd("da Vinci", "GPT-3 DaVinci");
+            correctionAdd("davinci", "GPT-3 DaVinci");
+
+            correctionAdd("GPT 3.5", "GPT-3.5");
+            correctionAdd("GPT3.5", "GPT-3.5");
+
+            correctionAdd("model 4", "GPT-4");
+            correctionAdd("GPT 4.0", "GPT-4");
+            correctionAdd("gpt-4", "GPT-4");
+            correctionAdd("GPT 4", "GPT-4");
+            correctionAdd("GPT4", "GPT-4");
+
+            correctionAdd("GPT 5", "GPT-5");
+
+            correctionAdd("GPT 6.0 Astra", "GPT-6 Astra");
+            correctionAdd("astra", "GPT-6 Astra");
+
+            correctionAdd("ChatGPT 3.5", "ChatGPT (using GPT-3.5)");
+            correctionAdd("ChatGPT-3.5", "ChatGPT (using GPT-3.5)");
+            correctionAdd("3.5", "ChatGPT (using GPT-3.5)");
+
+            correctionAdd("gen 4 engine", "ChatGPT (using GPT-4)");
+            correctionAdd("ChatGPT-4", "ChatGPT (using GPT-4)");
+            correctionAdd("ChatGPT 4", "ChatGPT (using GPT-4)");
+            correctionAdd("chatgpt 4", "ChatGPT (using GPT-4)");
+            correctionAdd("chatgpt4", "ChatGPT (using GPT-4)");
+
+            // Simulated intelligence
+            correctionAdd("Deep Seek", "DeepSeek");
+            correctionAdd("Deepseek", "DeepSeek");
+
+            // Simulated intelligence
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Vibe_coding>
+            //
+            correctionAdd("vibe code", "vibecode");
+
+            // Simulated intelligence
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Vibe_coding>
+            //
+            correctionAdd("vibe coded", "vibecoded");
+
+            // Simulated intelligence
+            //
+            // Related: Claude Code, Codex, Cursor, and Gemini CLI
+            //
+            correctionAdd("opencode", "OpenCode");
+
+            // Simulated intelligence
+            correctionAdd("claude.ai", "Claude");
+            correctionAdd("Claude.ai", "Claude");
+            correctionAdd("claude", "Claude");
+            correctionAdd("Claud", "Claude");
+            correctionAdd("claud", "Claude");
+
+            // Simulated intelligence
+            //
+            // Version 4.5 of Claude: "Sonnet"
+            correctionAdd("Claude Sonnet 4.5", "Claude Sonnet");
+            correctionAdd("Claude 3.5 Sonnet", "Claude Sonnet");
+            correctionAdd("claude sonnet", "Claude Sonnet");
+
+            // Version 4.5 of Claude: "Haiku"
+            correctionAdd("Claude 3.5 Haiku", "Claude Haiku");
+            correctionAdd("Claude 35 Haiku", "Claude Haiku");
+            correctionAdd("claude haiku", "Claude Haiku");
+
+            correctionAdd("claude code", "Claude Code");
+            correctionAdd("Claude code", "Claude Code");
+
+            // Simulated intelligence. Security. From Anthropic
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.scientificamerican.com/article/what-is-mythos-and-why-are-experts-worried-about-anthropics-ai-model/>
+            //
+            correctionAdd("Anthropic", "Claude Mythos"); // For the cross-reference
+            correctionAdd("Mythos", "Claude Mythos");
+            correctionAdd("mythos", "Claude Mythos");
+
+            // Simulated intelligence
+            correctionAdd("gemma-3", "Gemma 3");
+            correctionAdd("Gemma3", "Gemma 3");
+
+            // Simulated intelligence
+            correctionAdd("open claw", "OpenClaw");
+
+            // Simulated intelligence
+            //
+            // Not to be confused with OpenWrt.
+            //
+            // Alternative URLs:
+            //
+            //   <https://mercury.codes/>
+            //
+            correctionAdd("openrouter", "OpenRouter");
+
+            // Simulated intelligence
+            correctionAdd("Perplexity", "Perplexity AI");
+            correctionAdd("perplexity", "Perplexity AI");
+
+            // Simulated intelligence
+            correctionAdd("cohere", "Cohere");
+
+            // Simulated intelligence
+            correctionAdd("grok", "Grok");
+
+            // Simulated intelligence
+            correctionAdd("replika", "Replika");
+
+            // Simulated intelligence
+            correctionAdd("Invideo", "InVideo");
+
+            // A web-based photo and graphics editor,
+            // with simulated intelligence support
+            correctionAdd("photopea", "Photopea");
+
+            // Simulated intelligence
+            correctionAdd("pollo ai", "Pollo AI");
+
+            correctionAdd("AI generated content", "simulated intelligence-generated content");
+            correctionAdd("AI-generated content", "simulated intelligence-generated content"); // The old term
+            correctionAdd("AIGC", "simulated intelligence-generated content");
+
+            correctionAdd("AI-generated", "simulated intelligence-generated");
+            correctionAdd("AI generated", "simulated intelligence-generated");
+
+            // Simulated intelligence. From 2023-10.
+            correctionAdd("laingchain", "LangChain");
+            correctionAdd("laingchian", "LangChain");
+            correctionAdd("Langchain", "LangChain");
+            correctionAdd("langchain", "LangChain");
+            correctionAdd("langchian", "LangChain");
+            correctionAdd("LangChan", "LangChain");
+
+            // Simulated intelligence
+            correctionAdd("auto gpt", "Auto-GPT");
+            correctionAdd("autoGPT", "Auto-GPT");
+            correctionAdd("AutoGPT", "Auto-GPT");
+            correctionAdd("autogpt", "Auto-GPT");
+
+            // Simulated intelligence. Related to GPT.
+            // Anders Hejlsberg
+            correctionAdd("typechat", "TypeChat");
+            correctionAdd("Typechat", "TypeChat");
+
+            // Simulated intelligence
+            correctionAdd("chatpdf", "ChatPDF");
+
+            // Simulated intelligence
+            correctionAdd("Prompt Engineering", "prompt engineering");
+
+            // Simulated intelligence. Neural network. Stable Diffusion
+            correctionAdd("controlnet", "ControlNet");
+
+            // Simulated intelligence
+            correctionAdd("variational auto-encoder", "variational autoencoder");
+            correctionAdd("variational autoencoders", "variational autoencoder");
+            correctionAdd("VAE", "variational autoencoder");
+            correctionAdd("vae", "variational autoencoder");
+
+            // Machine learning / simulated intelligence (so-called AI)
+            // Note: The URL does not work as HTTPS...
+            correctionAdd("tflearn", "TFLearn");
+
+            // Simulated intelligence. ChatGPT
+            //
+            // Alternative URLs:
+            //
+            //   <https://arstechnica.com/information-technology/2023/03/you-can-now-run-a-gpt-3-level-ai-model-on-your-laptop-phone-and-raspberry-pi/>
+            //   <https://en.wikipedia.org/wiki/Large_language_model#List_of_large_language_models>
+            //
+            //   <https://en.wikipedia.org/wiki/Llama.cpp>
+            //     llama.cpp
+            //
+            correctionAdd("LlaMA.cpp", "Large Language Model Meta AI"); // Not 100% correct: It is the open source software library
+            correctionAdd("LLaMA.cpp", "Large Language Model Meta AI"); // Not 100% correct: It is the open source software library
+            correctionAdd("llama.cpp", "Large Language Model Meta AI"); // Official spelling of llama.cpp. Not 100% correct: It is the open source software library
+            correctionAdd("LLaMA", "Large Language Model Meta AI"); // Official spelling of the shorthand
+            correctionAdd("LLaMa", "Large Language Model Meta AI");
+            correctionAdd("llama", "Large Language Model Meta AI");
+
+            // LLaMA / Large Language Model Meta AI
+            correctionAdd("gguf", "GGUF");
+
+            // Simulated intelligence
+            //
+            // Related to Large Language Model Meta AI (LLaMA)
+            //
+            // Alternative URLs:
+            //
+            //   <https://wiki.archlinux.org/title/Ollama>
+            //   <https://www.hostinger.com/tutorials/what-is-ollama>
+            //
+            //   <https://ollama.com/>
+            //
+            //   <https://wiki.opensourceecology.org/wiki/Ollama>
+            //   <https://isaac-chung.github.io/blog/what-is-ollama>
+            //   <https://aiwiki.ai/wiki/Ollama>
+            //   <https://wiki.nixos.org/wiki/Ollama>
+            //
+            //   <https://www.geeksforgeeks.org/artificial-intelligence/what-is-ollama/>
+            //     Requires some JavaScript to show anything
+            //   <https://deepwiki.com/ollama/ollama>
+            //     Requires some JavaScript to show anything
+            //
+            //   Somewhat related:
+            //
+            //     <https://huggingface.co/blog/daya-shankar/open-source-llms>
+            //     <https://docs.ollama.com/integrations/openclaw>
+            //
+            correctionAdd("ollama", "Ollama");
+
+            // Simulated intelligence
+            correctionAdd("CCllama", "CoLLaMA");
+            correctionAdd("Collama", "CoLLaMA");
+
+            // Simulated intelligence
+            correctionAdd("Language Model", "language model");
+            correctionAdd("LM", "language model");
+
+            // Simulated intelligence
+            correctionAdd("openllm", "OpenLLM");
+
+            // Machine learning / simulated intelligence (so-called AI)
+            correctionAdd("AUC", "area under curve");
+
+            // Machine learning / simulated intelligence (so-called AI)
+            correctionAdd("Confusion Matrix", "confusion matrix");
+
+            // Related: confusion matrix
+            correctionAdd("FPR", "false positive rate");
+
+            // Programming tool, allegedly powered by AI
+            correctionAdd("tabnine", "Tabnine");
+            correctionAdd("TabNine", "Tabnine");
+
+            // A generative simulated intelligence (so-called AI)
+            // tool for images
+            correctionAdd("midjourney", "Midjourney");
+
+            // Machine learning and simulated intelligence (so-called AI)
+            // (TensorFlow)
+            correctionAdd("adam optimizer", "Adam optimizer");
+            correctionAdd("Adam", "Adam optimizer");
+
+            // Machine learning
+            correctionAdd("Binary Cross Entropy", "binary cross entropy");
+            correctionAdd("log loss", "binary cross entropy");
+            correctionAdd("BCE", "binary cross entropy");
+
+            // A simulated intelligence (so-called AI) programming language
+            correctionAdd("mojo", "Mojo");
+
+            // Simulated intelligence. Similarity search and clustering of dense vectors
+            correctionAdd("faiss", "Faiss");
+
+            // Simulated intelligence
+            correctionAdd("mlflow", "MLflow");
+            correctionAdd("MLFlow", "MLflow");
+
+            // Simulated intelligence
+            correctionAdd("Penn Treebank tagset", "Penn Treebank tag set");
+            correctionAdd("Penn Treebank", "Penn Treebank tag set");
+            correctionAdd("Penn Treebank Tag Set", "Penn Treebank tag set");
+            correctionAdd("Penn tag set", "Penn Treebank tag set");
+
+            // Simulated intelligence
+            correctionAdd("Residual Neural Network", "residual neural network");
+            correctionAdd("ResNet", "residual neural network");
+            correctionAdd("resnet", "residual neural network");
+
+            correctionAdd("fast artificial neural network", "Fast Artificial Neural Network");
+            correctionAdd("FANN", "Fast Artificial Neural Network");
+
+            correctionAdd("Recurrent Neural Network", "recurrent neural network");
+            correctionAdd("RNN", "recurrent neural network");
+            correctionAdd("rnn", "recurrent neural network");
+
+            correctionAdd("GNN", "graph neural network");
+
+            // Simulated intelligence
+            correctionAdd("imagenet", "ImageNet");
+
+            // Simulated intelligence
+            correctionAdd("bert", "BERT");
+            correctionAdd("Bert", "BERT");
+
+            // Simulated intelligence
+            correctionAdd("Google Brad", "Google Bard");
+            correctionAdd("Bard", "Google Bard");
+            correctionAdd("bard", "Google Bard");
+            correctionAdd("BARD", "Google Bard");
+
+            // "QuillBot is the first and only comprehensive AI writing
+            //  collaborator that rewrites full paragraphs and
+            //  refines content."
+            //
+            // "More than 60 percent of current QuillBot users are
+            // non-native speakers."
+            //
+            // Also:
+            //
+            //   <https://becomeawritertoday.com/quillbot-vs-grammarly/>
+            //     Quillbot vs Grammarly: Which Is Better?
+            //
+            //     "If you publish an article, landing page, or social media
+            //      post containing a few errors, it’ll lower your
+            //      credibility with your target audience."
+            //
+            //     "Quillbot and Grammarly are advanced grammar checkers that
+            //      use machine learning and artificial intelligence to find
+            //      errors, remove unnecessary words, and increase clarity."
+            //
+            //     2023-05-24. Good.
+            //
+            //   <https://becomeawritertoday.com/quillbot-review/>
+            //     Quillbot Review (2023): Is It Worth It?
+            //
+            //     USD 20 per month
+            //
+            //     "It works online only."
+            //
+            //     2023-05-24.
+            //
+            //   <https://mywplife.com/software/quillbot-review/>
+            //     QuillBot Review: How Does It Help Writers & Students?
+            //
+            //     2023-05-04.
+            //
+            //   <https://neilchasefilm.com/quillbot-grammar-checker/>
+            //
+            //     Too many weasel words, but also "What’s Not Great About Quillbot":
+            //
+            //       "Some people find Quillbot’s corrections overly aggressive"
+            //
+            //       "Quillbot isn’t always 100% accurate (this is the case for all
+            //        AI-assisted programs – you, as the human, still need to
+            //        double-check everything!)"
+            //
+            //     But it also lists alternatives. And it seems to be based on
+            //     actual own experience, e.g., ProWriting Aid and Hemingway.
+            //
+            // Also:
+            //
+            //   <https://en.wikipedia.org/wiki/Wikipedia:Close_paraphrasing>
+            //     Wikipedia:Close paraphrasing
+            //
+            //   <https://en.wikipedia.org/wiki/Wikipedia:Plagiarism>
+            //     Wikipedia:Plagiarism
+            //
+            //   <https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2009-04-13/Dispatches>
+            //     Let's get serious about plagiarism
+            //
+            //     2009-04-13
+            //
+            //   <https://en.wikipedia.org/wiki/Plagiarism_detection>
+            //     Content similarity detection
+            //
+            //     "Plagiarism detection or content similarity detection"
+            //
+            //   <https://quillbot.com/blog/words-and-phrases-to-avoid-in-academic-writing/>
+            //     3 types of words and phrases to avoid in academic writing
+            //
+            //     2023-07-12.
+            //
+            // Simulated intelligence -based grammar,
+            // spell checking, etc. Similar to Grammarly
+            correctionAdd("quillbot", "QuillBot");
+            correctionAdd("Quillbot", "QuillBot");
+
+            // AI. Speech recognition.
+            // Simulated intelligence
+            correctionAdd("whisper", "Whisper");
+
+            correctionAdd("Open Source Intelligence", "open-source intelligence");
+
+            // Some simulated intelligence thing
+            correctionAdd("haystack", "Haystack");
+
+            correctionAdd("escallate", "escalate");
+
+            correctionAdd("ecilation", "escalation");
+
+            correctionAdd("Privilege Escalation", "privilege escalation");
+
+            // Note: "scale" is in an alternative word set
+            correctionAdd("re-scale", "rescale");
+
+            correctionAdd("scale-able", "scalable");
+            correctionAdd("scallable", "scalable");
+            correctionAdd("scaleable", "scalable");
+
+            correctionAdd("likert ordinal Scale", "Likert scale");
+            correctionAdd("likert ordinal scale", "Likert scale");
+            correctionAdd("Likert ordinal scale", "Likert scale");
+            correctionAdd("likert scaled", "Likert scale");
+            correctionAdd("likert scale", "Likert scale");
+            correctionAdd("likert", "Likert scale");
+
+            correctionAdd("xscale", "XScale");
+
+            correctionAdd("sclalar", "scalar");
+            correctionAdd("scaler", "scalar");
+
             correctionAdd("handeler", "handler");
 
             correctionAdd("event-handler", "event handler");
@@ -4054,9 +4757,19 @@ namespace OverflowHelper.core
             correctionAdd("snubber", "snub circuit");
             correctionAdd("Snubber", "snub circuit");
 
+            correctionAdd("transiant", "transient");
+
             // Electronics
-            correctionAdd("TVS", "Transient voltage suppressor");
-            correctionAdd("tvs", "Transient voltage suppressor");
+            correctionAdd("transient voltage surge suppressor", "transient voltage suppressor");
+            correctionAdd("surge protection device", "transient voltage suppressor");
+            correctionAdd("spike suppressor", "transient voltage suppressor");
+            correctionAdd("surge suppressor", "transient voltage suppressor");
+            correctionAdd("surge protector", "transient voltage suppressor");
+            correctionAdd("surge diverter", "transient voltage suppressor");
+            correctionAdd("TVSS", "transient voltage suppressor");
+            correctionAdd("TVS", "transient voltage suppressor");
+            correctionAdd("tvs", "transient voltage suppressor");
+            correctionAdd("SPD", "transient voltage suppressor");
 
             correctionAdd("tvs electronics", "TVS Electronics");
 
@@ -5592,6 +6305,105 @@ namespace OverflowHelper.core
 
             correctionAdd("gorrilla", "gorilla");
 
+            correctionAdd("frame work", "framework");
+            correctionAdd("framewrok", "framework");
+            correctionAdd("freamwork", "framework");
+            correctionAdd("FrameWork", "framework");
+            correctionAdd("framwork", "framework");
+            correctionAdd("framewor", "framework");
+
+            correctionAdd("front end framework", "front-end framework");
+
+            correctionAdd("Front-end", "front end");
+            correctionAdd("front-end", "front end");
+            correctionAdd("Front-End", "front end");
+            correctionAdd("Front End", "front end");
+            correctionAdd("Front end", "front end");
+            correctionAdd("frontend", "front end");
+            correctionAdd("FrontEnd", "front end");
+            correctionAdd("frontEnd", "front end");
+            correctionAdd("frontned", "front end");
+            correctionAdd("FRONTEND", "front end");
+            correctionAdd("fronent", "front end");
+            correctionAdd("fronted", "front end");
+            correctionAdd("front", "front end");
+            correctionAdd("FE", "front end");
+
+            correctionAdd("ufront", "Ufront");
+
+            correctionAdd("frontpage", "FrontPage");
+
+            correctionAdd("solulution", "solution");
+            correctionAdd("Solutution", "solution");
+            correctionAdd("solutution", "solution");
+            correctionAdd("sollution", "solution");
+            correctionAdd("Soloution", "solution");
+            correctionAdd("soloution", "solution");
+            correctionAdd("solutuion", "solution");
+            correctionAdd("soulution", "solution");
+            correctionAdd("soltution", "solution");
+            correctionAdd("SOLUTIION", "solution");
+            correctionAdd("solutiion", "solution");
+            correctionAdd("Sollution", "solution");
+            correctionAdd("sotlution", "solution");
+            correctionAdd("SOULUTION", "solution");
+            correctionAdd("Soulution", "solution");
+            correctionAdd("solutiuon", "solution");
+            correctionAdd("soluation", "solution");
+            correctionAdd("soltuion", "solution");
+            correctionAdd("soultion", "solution");
+            correctionAdd("Soultion", "solution");
+            correctionAdd("sulotion", "solution");
+            correctionAdd("SOLUTION", "solution");
+            correctionAdd("Solution", "solution");
+            correctionAdd("selution", "solution");
+            correctionAdd("solotion", "solution");
+            correctionAdd("solutino", "solution");
+            correctionAdd("solition", "solution");
+            correctionAdd("solución", "solution");
+            correctionAdd("solusion", "solution");
+            correctionAdd("soluiton", "solution");
+            correctionAdd("solutuon", "solution"); // A true typo
+            correctionAdd("solutin", "solution");
+            correctionAdd("soluton", "solution");
+            correctionAdd("soution", "solution");
+            correctionAdd("Soution", "solution");
+            correctionAdd("soltion", "solution");
+            correctionAdd("soluion", "solution");
+            correctionAdd("soulion", "solution");
+            correctionAdd("Soltion", "solution");
+            correctionAdd("soluce", "solution");
+            correctionAdd("solt", "solution");
+            correctionAdd("soln", "solution");
+
+            correctionAdd("solutiuons", "solutions");
+            correctionAdd("Solutions", "solutions");
+            correctionAdd("soltions", "solutions");
+            correctionAdd("soluions", "solutions");
+            correctionAdd("soulions", "solutions");
+
+            correctionAdd("highs", "HiGHS");
+
+            correctionAdd("resloution", "resolution");
+            correctionAdd("resulution", "resolution");
+            correctionAdd("res", "resolution");
+
+            correctionAdd("low resolution", "low-resolution");
+            correctionAdd("low-res", "low-resolution");
+            correctionAdd("low res", "low-resolution");
+            correctionAdd("lowres", "low-resolution");
+
+            correctionAdd("High resolution", "high-resolution");
+            correctionAdd("High-resolution", "high-resolution");
+            correctionAdd("high resolution", "high-resolution");
+            correctionAdd("high-res", "high-resolution");
+            correctionAdd("high res", "high-resolution");
+            correctionAdd("hi-res", "high-resolution");
+            correctionAdd("hires", "high-resolution");
+
+            correctionAdd("higher res", "higher-resolution");
+            correctionAdd("higher-res", "higher-resolution");
+
             correctionAdd("reliefed", "relieved");
             correctionAdd("releaved", "relieved");
 
@@ -5791,6 +6603,7 @@ namespace OverflowHelper.core
             correctionAdd("corelation", "correlation");
             correctionAdd("correlaton", "correlation");
             correctionAdd("corrlation", "correlation");
+            correctionAdd("correalation", "correlation");
 
             correctionAdd("decorrilation", "decorrelation");
 
@@ -13630,6 +14443,7 @@ namespace OverflowHelper.core
             correctionAdd("whwen", "when");
             correctionAdd("whent", "when");
             correctionAdd("Wheen", "when");
+            correctionAdd("whern", "when"); // A true typo
             correctionAdd("When", "when");
             correctionAdd("WHen", "when");
             correctionAdd("whin", "when");
@@ -14675,23 +15489,6 @@ namespace OverflowHelper.core
             // Note: "million" is in an alternative word set
             correctionAdd("milions", "millions");
 
-            correctionAdd("escallate", "escalate");
-
-            correctionAdd("ecilation", "escalation");
-
-            correctionAdd("Privilege Escalation", "privilege escalation");
-
-            correctionAdd("sclalar", "scalar");
-            correctionAdd("scaler", "scalar");
-
-            correctionAdd("scale-able", "scalable");
-            correctionAdd("scallable", "scalable");
-            correctionAdd("scaleable", "scalable");
-
-            correctionAdd("re-scale", "rescale");
-
-            correctionAdd("xscale", "XScale");
-
             // Note: "short scale" is in an alternative word set
             correctionAdd("Long Scale", "long scale");
 
@@ -15058,6 +15855,7 @@ namespace OverflowHelper.core
             correctionAdd("hast", "has");
             correctionAdd("hase", "has");
             correctionAdd("Hast", "has");
+            correctionAdd("haqs", "has"); // A true typo
             correctionAdd("ahs", "has");
             correctionAdd("haz", "has");
             correctionAdd("Has", "has");
@@ -17684,6 +18482,7 @@ namespace OverflowHelper.core
             correctionAdd("attemped", "attempted");
 
             correctionAdd("attemps", "attempts");
+            correctionAdd("atempts", "attempts");
 
             // The common noun. A more specific one could
             // be for mechanical keyboards:
@@ -17881,6 +18680,175 @@ namespace OverflowHelper.core
             correctionAdd("necassitating", "necessitating");
 
             correctionAdd("necssity", "necessity");
+
+            correctionAdd("deffinite", "definite");
+            correctionAdd("definate", "definite");
+            correctionAdd("definit", "definite");
+
+            // Funny alternative URL: <https://d-e-f-i-n-i-t-e-l-y.com/>
+            correctionAdd("defineteley", "definitely");
+            correctionAdd("deffinetely", "definitely");
+            correctionAdd("definitetly", "definitely");
+            correctionAdd("definiately", "definitely");
+            correctionAdd("defininetly", "definitely");
+            correctionAdd("definitelly", "definitely");
+            correctionAdd("diffenately", "definitely");
+            correctionAdd("definiteley", "definitely");
+            correctionAdd("defintitely", "definitely");
+            correctionAdd("deffinately", "definitely");
+            correctionAdd("defanately", "definitely");
+            correctionAdd("defenitely", "definitely");
+            correctionAdd("deffinatly", "definitely");
+            correctionAdd("Deffinatly", "definitely");
+            correctionAdd("deffinetly", "definitely");
+            correctionAdd("deffinitly", "definitely");
+            correctionAdd("definantly", "definitely");
+            correctionAdd("definately", "definitely");
+            correctionAdd("definatily", "definitely");
+            correctionAdd("definatley", "definitely");
+            correctionAdd("definently", "definitely");
+            correctionAdd("definetely", "definitely");
+            correctionAdd("Definetely", "definitely");
+            correctionAdd("definetily", "definitely");
+            correctionAdd("definetley", "definitely");
+            correctionAdd("definietly", "definitely");
+            correctionAdd("definitelt", "definitely");
+            correctionAdd("Definitely", "definitely");
+            correctionAdd("DEfinitely", "definitely");
+            correctionAdd("definitley", "definitely");
+            correctionAdd("definively", "definitely");
+            correctionAdd("defintiely", "definitely");
+            correctionAdd("difanutely", "definitely");
+            correctionAdd("defiantly", "definitely");
+            correctionAdd("Definitly", "definitely");
+            correctionAdd("definitly", "definitely");
+            correctionAdd("definetly", "definitely");
+            correctionAdd("Definetly", "definitely");
+            correctionAdd("definatly", "definitely");
+            correctionAdd("Definatly", "definitely");
+            correctionAdd("defenetly", "definitely");
+            correctionAdd("defintely", "definitely");
+            correctionAdd("defenatly", "definitely");
+            correctionAdd("defenitly", "definitely");
+            correctionAdd("defiently", "definitely");
+            correctionAdd("denitely", "definitely");
+            correctionAdd("Defently", "definitely");
+            correctionAdd("defently", "definitely");
+            correctionAdd("defnitly", "definitely");
+            correctionAdd("Defitely", "definitely");
+            correctionAdd("defitely", "definitely");
+            correctionAdd("deffo", "definitely"); // Slang term
+            correctionAdd("Deffo", "definitely");
+            correctionAdd("defo", "definitely");
+            correctionAdd("Defo", "definitely");
+            correctionAdd("def", "definitely");
+            correctionAdd("Def", "definitely");
+
+            correctionAdd("indefinately", "indefinitely");
+            correctionAdd("indefinetely", "indefinitely");
+            correctionAdd("indedinitely", "indefinitely");
+            correctionAdd("indefintely", "indefinitely");
+            correctionAdd("indefinetly", "indefinitely");
+            correctionAdd("indefenetly", "indefinitely");
+
+            correctionAdd("definitiev", "definitive");
+            correctionAdd("definative", "definitive");
+            correctionAdd("definitve", "definitive");
+
+            correctionAdd("definitviely", "definitively");
+
+            // Note: "definition" is in an alternative word set
+            correctionAdd("definitionss", "definitions");
+            correctionAdd("definetions", "definitions");
+            correctionAdd("defintions", "definitions");
+            correctionAdd("definitons", "definitions");
+            correctionAdd("defs", "definitions");
+
+            correctionAdd("definined", "defined");
+            correctionAdd("definied", "defined");
+            correctionAdd("definded", "defined");
+            correctionAdd("definend", "defined");
+            correctionAdd("defines", "defined"); // A true typo
+            correctionAdd("difened", "defined");
+
+            correctionAdd("definining", "defining");
+            correctionAdd("definig", "defining");
+
+            correctionAdd("unidefined", "undefined");
+            correctionAdd("undefinded", "undefined");
+            correctionAdd("undefiend", "undefined");
+            correctionAdd("Undifined", "undefined");
+            correctionAdd("undifined", "undefined");
+            correctionAdd("undefied", "undefined");
+            correctionAdd("ndefined", "undefined");
+            correctionAdd("undfined", "undefined");
+            correctionAdd("undefin", "undefined");
+
+            correctionAdd("re-define", "redefine");
+            correctionAdd("redifine", "redefine");
+
+            correctionAdd("redifined", "redefined");
+
+            correctionAdd("pre-define", "predefine");
+
+            correctionAdd("pre-defines", "predefines");
+
+            correctionAdd("pre-defined", "predefined");
+            correctionAdd("Pre defined", "predefined");
+            correctionAdd("pre defined", "predefined");
+            correctionAdd("predefiend", "predefined");
+
+            correctionAdd("well defined", "well-defined");
+
+            correctionAdd("ill defined", "ill-defined");
+
+            correctionAdd("user definend", "user-defined");
+            correctionAdd("user defined", "user-defined");
+            correctionAdd("User Defined", "user-defined");
+            correctionAdd("User-Defined", "user-defined");
+            correctionAdd("User defined", "user-defined");
+
+            correctionAdd("user's", "users");
+            correctionAdd("useres", "users");
+            correctionAdd("Users", "users");
+
+            correctionAdd("power-users", "power users");
+            correctionAdd("powerusers", "power users");
+
+            correctionAdd("end-user", "end user");
+            correctionAdd("enduser", "end user");
+
+            correctionAdd("end-users", "end users");
+            correctionAdd("endusers", "end users");
+
+            correctionAdd("multi-user", "multiuser");
+            correctionAdd("multi user", "multiuser");
+
+            correctionAdd("user-base", "userbase");
+
+            correctionAdd("user friendly", "user-friendly");
+
+            correctionAdd("user-guide", "user guide");
+
+            correctionAdd("user name", "username");
+            correctionAdd("UserName", "username");
+
+            correctionAdd("user names", "usernames");
+
+            correctionAdd("User Story", "user story");
+
+            correctionAdd("User Acceptance Testing", "user acceptance testing");
+            correctionAdd("UAT", "user acceptance testing");
+
+            correctionAdd("user generated", "user-generated");
+
+            correctionAdd("user generated content", "user-generated content");
+            correctionAdd("UGC", "user-generated content");
+
+            correctionAdd("personal icon", "profile picture");
+            correctionAdd("userpic", "profile picture");
+            correctionAdd("picon", "profile picture");
+            correctionAdd("pfp", "profile picture");
 
             correctionAdd("anyhoo", "anyhow");
             correctionAdd("Anyhoo", "anyhow");
@@ -22434,675 +23402,6 @@ namespace OverflowHelper.core
             correctionAdd("deffusion", "diffusion");
 
             correctionAdd("Data Engineer", "data engineer");
-
-            // Related to simulated intelligence (so-called AI)
-            correctionAdd("Machine learning", "machine learning");
-            correctionAdd("Machine Learning", "machine learning");
-            correctionAdd("machine-learning", "machine learning");
-            correctionAdd("MachineLearning", "machine learning");
-            correctionAdd("ml", "machine learning");
-            correctionAdd("ML", "machine learning");
-
-            correctionAdd("hyper parameter", "hyperparameter");
-
-            // Machine learning. A hyperparameter
-            //
-            // Does ***not*** relate to the Linux kernel...
-            //
-            // Alternative URL:
-            //
-            //   <https://en.wikipedia.org/wiki/Kernel_(image_processing)>
-            //
-            correctionAdd("Kernel size", "kernel size");
-
-            // Machine learning. A hyperparameter
-            correctionAdd("Stride", "stride");
-
-            // Machine learning. A hyperparameter
-            correctionAdd("Padding", "padding");
-
-            // Machine learning
-            //
-            // Does ***not*** relate to the Linux kernel...
-            //
-            correctionAdd("RBF kernel", "radial basis function kernel");
-            correctionAdd("RBF", "radial basis function kernel");
-
-            correctionAdd("beowulf", "Beowulf cluster");
-            correctionAdd("Beowulf", "Beowulf cluster");
-
-            correctionAdd("clusturing", "clustering");
-
-            correctionAdd("non-clustered", "nonclustered");
-            correctionAdd("non clustered", "nonclustered");
-            correctionAdd("Non-Clustered", "nonclustered");
-            correctionAdd("Non-clustered", "nonclustered");
-
-            // Machine learning?
-            //
-            // Note: "k" should be formatted in italics
-            //
-            correctionAdd("`k-means` clustering", "k-means clustering");
-            correctionAdd("k means clustering", "k-means clustering");
-            correctionAdd("K-Means clustering", "k-means clustering");
-            correctionAdd("Kmeans clustering", "k-means clustering");
-            correctionAdd("kmeans clustering", "k-means clustering");
-            correctionAdd("k-means algorithm", "k-means clustering");
-            correctionAdd("K-Means", "k-means clustering");
-            correctionAdd("k Means", "k-means clustering");
-            correctionAdd("k-means", "k-means clustering");
-            correctionAdd("Kmeans", "k-means clustering");
-            correctionAdd("kmeans", "k-means clustering");
-
-            // Machine learning?
-            //
-            // Note: "F" should be formatted in italics
-            //
-            correctionAdd("F-Test", "F-test");
-
-            correctionAdd("RANSAC", "random sample consensus");
-
-            // Machine learning
-            //
-            // Note: "k" should be formatted in italics
-            //
-            // Alternative URLs:
-            //
-            //   <https://scikit-learn.org/stable/modules/neighbors.html>
-            //
-            correctionAdd("K-nearest neighbors", "k-nearest neighbors algorithm");
-            correctionAdd("k-nearest neighbors", "k-nearest neighbors algorithm");
-            correctionAdd("k nearest neighbors", "k-nearest neighbors algorithm");
-            correctionAdd("nearest neighbors", "k-nearest neighbors algorithm");
-            correctionAdd("k-NN", "k-nearest neighbors algorithm");
-            correctionAdd("KNN", "k-nearest neighbors algorithm");
-            correctionAdd("knn", "k-nearest neighbors algorithm");
-
-            // Machine learning / generative simulated intelligence
-            correctionAdd("GAN", "generative adversarial network");
-
-            correctionAdd("over fit", "overfit");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wiktionary.org/wiki/overfit#Verb>
-            //
-            correctionAdd("over-fitting", "overfitting");
-            correctionAdd("over fitting", "overfitting");
-            correctionAdd("Overfitting", "overfitting");
-
-            correctionAdd("over-fitted", "overfitted");
-
-            correctionAdd("under-fitting", "underfitting");
-
-            // Related to simulated intelligence (so-called AI)
-            correctionAdd("dall-e", "DALL-E");
-            correctionAdd("Dall-E", "DALL-E");
-            correctionAdd("DALL·E", "DALL-E");
-            correctionAdd("Dall·E", "DALL-E");
-
-            // Is this specific to Nvidia?
-            //
-            // Relies on AI hardware, Tensor cores(?).
-            //
-            // Note: "deep learning" is in an alternative word set...
-            //
-            correctionAdd("Deep Learning Super Sampling", "deep learning super sampling");
-            correctionAdd("dlss", "deep learning super sampling");
-            correctionAdd("DLSS", "deep learning super sampling");
-
-            // Simulated intelligence  / deep learning
-            correctionAdd("MAMBA", "Mamba");
-            correctionAdd("mamba", "Mamba");
-
-            // Related to simulated intelligence (so-called AI)
-            correctionAdd("Reinforcement learning", "reinforcement learning");
-            correctionAdd("Reinforcement Learning", "reinforcement learning");
-            correctionAdd("RL", "reinforcement learning");
-
-            correctionAdd("reinforcement learning from human preferences", "reinforcement learning from human feedback");
-            correctionAdd("Reinforcement Learning via Human Feedback", "reinforcement learning from human feedback");
-            correctionAdd("RLHF", "reinforcement learning from human feedback");
-
-            correctionAdd("ML Ops", "MLOps");
-            correctionAdd("ML ops", "MLOps");
-            correctionAdd("mlops", "MLOps");
-            correctionAdd("MLOPS", "MLOps");
-
-            correctionAdd("CoreML", "Core ML");
-            correctionAdd("coreml", "Core ML");
-
-            // A 1960s chatbot
-            //
-            // Not to be confused with 'Enabling Linux in Safety Applications'
-            //
-            correctionAdd("ELISA", "ELIZA");
-
-            // An OpenAI company
-            correctionAdd("closedai", "OpenAI");
-            correctionAdd("open-ai", "OpenAI");
-            correctionAdd("Open AI", "OpenAI");
-            correctionAdd("OPEN AI", "OpenAI");
-            correctionAdd("OpenaAI", "OpenAI");
-            correctionAdd("open AI", "OpenAI");
-            correctionAdd("open ai", "OpenAI");
-            correctionAdd("open Ai", "OpenAI");
-            correctionAdd("OpenAi", "OpenAI");
-            correctionAdd("openai", "OpenAI");
-            correctionAdd("openAI", "OpenAI");
-            correctionAdd("Openai", "OpenAI");
-            correctionAdd("OPENAI", "OpenAI");
-            correctionAdd("openAi", "OpenAI");
-
-            // An artificial intelligence system (AI)
-            //
-            // It took off in December 2022.
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Clanker#AI_backlash>
-            //
-            //   <https://www.youtube.com/watch?v=9FTUa-2eIDU&t=5m8s>
-            //
-            //     "The important thing is to use AI, not
-            //      that it actually works."
-            //
-            //   <https://embedded.fm/episodes/502>
-            //
-            //     At 00 h 13 min 44 secs:
-            //
-            //       "It doesn't understand anything."
-            //
-            //       "It doesn't really remember anything."
-            //
-            //       "It doesn't know anything."
-            //
-            //       "a compression of all human knowledge, but
-            //        a lousy compression algorithm"
-            //
-            //     Direct: <https://traffic.libsyn.com/makingembeddedsystems/embedded-ep502.mp3>
-            //
-            //     Podcast "Embedded", episode 502.
-            //
-            //     Transcript: <https://embedded.fm/transcripts/502>
-            //
-            correctionAdd("linguistic interface to most of the world's knowledge", "ChatGPT");
-            correctionAdd("a linguistic tap into the world's stored knowledge", "ChatGPT");
-            correctionAdd("linguistic access to most of the world's knowledge", "ChatGPT");
-            correctionAdd("linguistic interface to the world's knowledge", "ChatGPT"); // Security Now, episode 1081 (2026-06-02): <https://www.grc.com/sn/sn-1081.txt>
-            correctionAdd("mixture of a novice programmer and a troll", "ChatGPT");
-            correctionAdd("a puppy that doesn't really learn", "ChatGPT");
-            correctionAdd("astonishingly capable parrot", "ChatGPT");
-            correctionAdd("overgrown probability cloud", "ChatGPT");
-            correctionAdd("a puppy that doesn't learn", "ChatGPT");
-            correctionAdd("infinitely patient tutor", "ChatGPT");
-            correctionAdd("global brain statistics", "ChatGPT");
-            correctionAdd("stochastic parrot", "ChatGPT");
-            correctionAdd("magical parrots", "ChatGPT");
-            correctionAdd("magical parrot", "ChatGPT");
-            correctionAdd("capable parrot", "ChatGPT");
-            correctionAdd("open chat GPT", "ChatGPT");
-            correctionAdd("OpenChat GPT", "ChatGPT");
-            correctionAdd("openchat GPT", "ChatGPT");
-            correctionAdd("openchat gpt", "ChatGPT");
-            correctionAdd("openchatGPT", "ChatGPT");
-            correctionAdd("sycophantic", "ChatGPT");
-            correctionAdd("linguistic", "ChatGPT");
-            correctionAdd("ChatGPT 3", "ChatGPT");
-            correctionAdd("the genie", "ChatGPT");
-            correctionAdd("GPT-Chat", "ChatGPT");
-            correctionAdd("GPT Chat", "ChatGPT");
-            correctionAdd("cChatGPT", "ChatGPT");
-            correctionAdd("Chat-GPT", "ChatGPT");
-            correctionAdd("chat-GPT", "ChatGPT");
-            correctionAdd("Chat.gpt", "ChatGPT");
-            correctionAdd("chat.gpt", "ChatGPT");
-            correctionAdd("Chat-gpt", "ChatGPT");
-            correctionAdd("chat-gpt", "ChatGPT");
-            correctionAdd("chat gbt", "ChatGPT");
-            correctionAdd("chat got", "ChatGPT");
-            correctionAdd("chat GPT", "ChatGPT");
-            correctionAdd("chat gpt", "ChatGPT");
-            correctionAdd("Chat GPT", "ChatGPT");
-            correctionAdd("CHAT GPT", "ChatGPT");
-            correctionAdd("Chat gpt", "ChatGPT");
-            correctionAdd("chat Gpt", "ChatGPT");
-            correctionAdd("Chat_GPT", "ChatGPT");
-            correctionAdd("GPT chat", "ChatGPT");
-            correctionAdd("chat gtp", "ChatGPT");
-            correctionAdd("Chat GTP", "ChatGPT"); // Partly a true typo
-            correctionAdd("chat GTP", "ChatGPT"); // Partly a true typo
-            correctionAdd("chatGPT", "ChatGPT");
-            correctionAdd("chatgpt", "ChatGPT");
-            correctionAdd("GPTChat", "ChatGPT");
-            correctionAdd("chatcpt", "ChatGPT");
-            correctionAdd("GPTchat", "ChatGPT");
-            correctionAdd("gptChat", "ChatGPT");
-            correctionAdd("ChatGBT", "ChatGPT");
-            correctionAdd("ChatGpt", "ChatGPT");
-            correctionAdd("chatGpt", "ChatGPT");
-            correctionAdd("CHATGPT", "ChatGPT");
-            correctionAdd("CHATgpt", "ChatGPT");
-            correctionAdd("Chatgpt", "ChatGPT");
-            correctionAdd("SpamGPT", "ChatGPT");
-            correctionAdd("CHatGPT", "ChatGPT");
-            correctionAdd("chstGPT", "ChatGPT");
-            correctionAdd("CrapGPT", "ChatGPT");
-            correctionAdd("GhatGPT", "ChatGPT");
-            correctionAdd("ChatGpT", "ChatGPT");
-            correctionAdd("ChatCPT", "ChatGPT");
-            correctionAdd("CharGPT", "ChatGPT");
-            correctionAdd("ChatGTP", "ChatGPT"); // A true typo
-            correctionAdd("chatGTP", "ChatGPT"); // Partly a true typo
-            correctionAdd("clanker", "ChatGPT");
-            correctionAdd("C-GPT", "ChatGPT");
-            correctionAdd("puppy", "ChatGPT");
-            correctionAdd("genie", "ChatGPT");
-            correctionAdd("CGPT", "ChatGPT");
-            correctionAdd("cgpt", "ChatGPT");
-            correctionAdd("cGPT", "ChatGPT");
-            correctionAdd("chat", "ChatGPT");
-            correctionAdd("Chat", "ChatGPT");
-            correctionAdd("C-G", "ChatGPT");
-            correctionAdd("GPT", "ChatGPT");
-            correctionAdd("gpt", "ChatGPT");
-            correctionAdd("cg", "ChatGPT");
-            correctionAdd("Cg", "ChatGPT");
-
-            // Related to simulated intelligence (so-called AI)
-            correctionAdd("gpt-3", "GPT-3");
-            correctionAdd("GPT3", "GPT-3");
-            correctionAdd("gpt3", "GPT-3");
-            correctionAdd("gtp3", "GPT-3");
-
-            correctionAdd("GPT-3 Codex", "Codex");
-
-            correctionAdd("GPT-3 Davinci", "GPT-3 DaVinci");
-            correctionAdd("GPT-3 davinci", "GPT-3 DaVinci");
-            correctionAdd("gtp3 davinci", "GPT-3 DaVinci");
-            correctionAdd("da Vinci", "GPT-3 DaVinci");
-            correctionAdd("davinci", "GPT-3 DaVinci");
-
-            correctionAdd("GPT 3.5", "GPT-3.5");
-            correctionAdd("GPT3.5", "GPT-3.5");
-
-            correctionAdd("model 4", "GPT-4");
-            correctionAdd("GPT 4.0", "GPT-4");
-            correctionAdd("gpt-4", "GPT-4");
-            correctionAdd("GPT 4", "GPT-4");
-            correctionAdd("GPT4", "GPT-4");
-
-            correctionAdd("GPT 5", "GPT-5");
-
-            correctionAdd("GPT 6.0 Astra", "GPT-6 Astra");
-            correctionAdd("astra", "GPT-6 Astra");
-
-            correctionAdd("ChatGPT 3.5", "ChatGPT (using GPT-3.5)");
-            correctionAdd("ChatGPT-3.5", "ChatGPT (using GPT-3.5)");
-            correctionAdd("3.5", "ChatGPT (using GPT-3.5)");
-
-            correctionAdd("gen 4 engine", "ChatGPT (using GPT-4)");
-            correctionAdd("ChatGPT-4", "ChatGPT (using GPT-4)");
-            correctionAdd("ChatGPT 4", "ChatGPT (using GPT-4)");
-            correctionAdd("chatgpt 4", "ChatGPT (using GPT-4)");
-            correctionAdd("chatgpt4", "ChatGPT (using GPT-4)");
-
-            // Simulated intelligence
-            correctionAdd("Deep Seek", "DeepSeek");
-            correctionAdd("Deepseek", "DeepSeek");
-
-            // Simulated intelligence
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Vibe_coding>
-            //
-            correctionAdd("vibe code", "vibecode");
-
-            // Simulated intelligence
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Vibe_coding>
-            //
-            correctionAdd("vibe coded", "vibecoded");
-
-            // Simulated intelligence
-            //
-            // Related: Claude Code, Codex, Cursor, and Gemini CLI
-            //
-            correctionAdd("opencode", "OpenCode");
-
-            // Simulated intelligence
-            correctionAdd("claude.ai", "Claude");
-            correctionAdd("Claude.ai", "Claude");
-            correctionAdd("claude", "Claude");
-            correctionAdd("Claud", "Claude");
-            correctionAdd("claud", "Claude");
-
-            // Simulated intelligence
-            //
-            // Version 4.5 of Claude: "Sonnet"
-            correctionAdd("Claude Sonnet 4.5", "Claude Sonnet");
-            correctionAdd("Claude 3.5 Sonnet", "Claude Sonnet");
-            correctionAdd("claude sonnet", "Claude Sonnet");
-
-            // Version 4.5 of Claude: "Haiku"
-            correctionAdd("Claude 3.5 Haiku", "Claude Haiku");
-            correctionAdd("Claude 35 Haiku", "Claude Haiku");
-            correctionAdd("claude haiku", "Claude Haiku");
-
-            correctionAdd("claude code", "Claude Code");
-            correctionAdd("Claude code", "Claude Code");
-
-            // Simulated intelligence. Security. From Anthropic
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.scientificamerican.com/article/what-is-mythos-and-why-are-experts-worried-about-anthropics-ai-model/>
-            //
-            correctionAdd("Anthropic", "Claude Mythos"); // For the cross-reference
-            correctionAdd("Mythos", "Claude Mythos");
-            correctionAdd("mythos", "Claude Mythos");
-
-            // Simulated intelligence
-            correctionAdd("gemma-3", "Gemma 3");
-            correctionAdd("Gemma3", "Gemma 3");
-
-            // Simulated intelligence
-            correctionAdd("open claw", "OpenClaw");
-
-            // Simulated intelligence
-            //
-            // Not to be confused with OpenWrt.
-            //
-            // Alternative URLs:
-            //
-            //   <https://mercury.codes/>
-            //
-            correctionAdd("openrouter", "OpenRouter");
-
-            // Simulated intelligence
-            correctionAdd("Perplexity", "Perplexity AI");
-            correctionAdd("perplexity", "Perplexity AI");
-
-            // Simulated intelligence
-            correctionAdd("cohere", "Cohere");
-
-            // Simulated intelligence
-            correctionAdd("grok", "Grok");
-
-            // Simulated intelligence
-            correctionAdd("replika", "Replika");
-
-            // Simulated intelligence
-            correctionAdd("Invideo", "InVideo");
-
-            // A web-based photo and graphics editor,
-            // with simulated intelligence support
-            correctionAdd("photopea", "Photopea");
-
-            // Simulated intelligence
-            correctionAdd("pollo ai", "Pollo AI");
-
-            correctionAdd("AI generated content", "simulated intelligence-generated content");
-            correctionAdd("AI-generated content", "simulated intelligence-generated content"); // The old term
-            correctionAdd("AIGC", "simulated intelligence-generated content");
-
-            correctionAdd("AI-generated", "simulated intelligence-generated");
-            correctionAdd("AI generated", "simulated intelligence-generated");
-
-            // Simulated intelligence. From 2023-10.
-            correctionAdd("laingchain", "LangChain");
-            correctionAdd("laingchian", "LangChain");
-            correctionAdd("Langchain", "LangChain");
-            correctionAdd("langchain", "LangChain");
-            correctionAdd("langchian", "LangChain");
-            correctionAdd("LangChan", "LangChain");
-
-            // Simulated intelligence
-            correctionAdd("auto gpt", "Auto-GPT");
-            correctionAdd("autoGPT", "Auto-GPT");
-            correctionAdd("AutoGPT", "Auto-GPT");
-            correctionAdd("autogpt", "Auto-GPT");
-
-            // Simulated intelligence. Related to GPT.
-            // Anders Hejlsberg
-            correctionAdd("typechat", "TypeChat");
-            correctionAdd("Typechat", "TypeChat");
-
-            // Simulated intelligence
-            correctionAdd("chatpdf", "ChatPDF");
-
-            // Simulated intelligence
-            correctionAdd("Prompt Engineering", "prompt engineering");
-
-            // Simulated intelligence. Neural network. Stable Diffusion
-            correctionAdd("controlnet", "ControlNet");
-
-            // Simulated intelligence
-            correctionAdd("variational auto-encoder", "variational autoencoder");
-            correctionAdd("VAE", "variational autoencoder");
-            correctionAdd("vae", "variational autoencoder");
-
-            // Machine learning / simulated intelligence (so-called AI)
-            // Note: The URL does not work as HTTPS...
-            correctionAdd("tflearn", "TFLearn");
-
-            // Simulated intelligence. ChatGPT
-            //
-            // Alternative URLs:
-            //
-            //   <https://arstechnica.com/information-technology/2023/03/you-can-now-run-a-gpt-3-level-ai-model-on-your-laptop-phone-and-raspberry-pi/>
-            //   <https://en.wikipedia.org/wiki/Large_language_model#List_of_large_language_models>
-            //
-            //   <https://en.wikipedia.org/wiki/Llama.cpp>
-            //     llama.cpp
-            //
-            correctionAdd("LlaMA.cpp", "Large Language Model Meta AI"); // Not 100% correct: It is the open source software library
-            correctionAdd("LLaMA.cpp", "Large Language Model Meta AI"); // Not 100% correct: It is the open source software library
-            correctionAdd("llama.cpp", "Large Language Model Meta AI"); // Official spelling of llama.cpp. Not 100% correct: It is the open source software library
-            correctionAdd("LLaMA", "Large Language Model Meta AI"); // Official spelling of the shorthand
-            correctionAdd("LLaMa", "Large Language Model Meta AI");
-            correctionAdd("llama", "Large Language Model Meta AI");
-
-            // LLaMA / Large Language Model Meta AI
-            correctionAdd("gguf", "GGUF");
-
-            // Simulated intelligence
-            //
-            // Related to Large Language Model Meta AI (LLaMA)
-            //
-            // Alternative URLs:
-            //
-            //   <https://wiki.archlinux.org/title/Ollama>
-            //   <https://www.hostinger.com/tutorials/what-is-ollama>
-            //
-            //   <https://ollama.com/>
-            //
-            //   <https://wiki.opensourceecology.org/wiki/Ollama>
-            //   <https://isaac-chung.github.io/blog/what-is-ollama>
-            //   <https://aiwiki.ai/wiki/Ollama>
-            //   <https://wiki.nixos.org/wiki/Ollama>
-            //
-            //   <https://www.geeksforgeeks.org/artificial-intelligence/what-is-ollama/>
-            //     Requires some JavaScript to show anything
-            //   <https://deepwiki.com/ollama/ollama>
-            //     Requires some JavaScript to show anything
-            //
-            //   Somewhat related:
-            //
-            //     <https://huggingface.co/blog/daya-shankar/open-source-llms>
-            //     <https://docs.ollama.com/integrations/openclaw>
-            //
-            correctionAdd("ollama", "Ollama");
-
-            // Simulated intelligence
-            correctionAdd("CCllama", "CoLLaMA");
-            correctionAdd("Collama", "CoLLaMA");
-
-            // Simulated intelligence
-            correctionAdd("Language Model", "language model");
-            correctionAdd("LM", "language model");
-
-            // Simulated intelligence
-            correctionAdd("openllm", "OpenLLM");
-
-            // Machine learning / simulated intelligence (so-called AI)
-            correctionAdd("AUC", "area under curve");
-
-            // Machine learning / simulated intelligence (so-called AI)
-            correctionAdd("Confusion Matrix", "confusion matrix");
-
-            // Related: confusion matrix
-            correctionAdd("FPR", "false positive rate");
-
-            // Programming tool, allegedly powered by AI
-            correctionAdd("tabnine", "Tabnine");
-            correctionAdd("TabNine", "Tabnine");
-
-            // A generative simulated intelligence (so-called AI)
-            // tool for images
-            correctionAdd("midjourney", "Midjourney");
-
-            // Machine learning and simulated intelligence (so-called AI)
-            // (TensorFlow)
-            correctionAdd("adam optimizer", "Adam optimizer");
-            correctionAdd("Adam", "Adam optimizer");
-
-            // Machine learning
-            correctionAdd("Binary Cross Entropy", "binary cross entropy");
-            correctionAdd("log loss", "binary cross entropy");
-            correctionAdd("BCE", "binary cross entropy");
-
-            // A simulated intelligence (so-called AI) programming language
-            correctionAdd("mojo", "Mojo");
-
-            // Simulated intelligence. Similarity search and clustering of dense vectors
-            correctionAdd("faiss", "Faiss");
-
-            // Simulated intelligence
-            correctionAdd("mlflow", "MLflow");
-            correctionAdd("MLFlow", "MLflow");
-
-            // Simulated intelligence
-            correctionAdd("Penn Treebank tagset", "Penn Treebank tag set");
-            correctionAdd("Penn Treebank", "Penn Treebank tag set");
-            correctionAdd("Penn Treebank Tag Set", "Penn Treebank tag set");
-            correctionAdd("Penn tag set", "Penn Treebank tag set");
-
-            // Simulated intelligence
-            correctionAdd("Residual Neural Network", "residual neural network");
-            correctionAdd("ResNet", "residual neural network");
-            correctionAdd("resnet", "residual neural network");
-
-            correctionAdd("fast artificial neural network", "Fast Artificial Neural Network");
-            correctionAdd("FANN", "Fast Artificial Neural Network");
-
-            correctionAdd("Recurrent Neural Network", "recurrent neural network");
-            correctionAdd("RNN", "recurrent neural network");
-            correctionAdd("rnn", "recurrent neural network");
-
-            correctionAdd("GNN", "graph neural network");
-
-            // Simulated intelligence
-            correctionAdd("imagenet", "ImageNet");
-
-            // Simulated intelligence
-            correctionAdd("bert", "BERT");
-            correctionAdd("Bert", "BERT");
-
-            // Simulated intelligence
-            correctionAdd("Google Brad", "Google Bard");
-            correctionAdd("Bard", "Google Bard");
-            correctionAdd("bard", "Google Bard");
-            correctionAdd("BARD", "Google Bard");
-
-            // "QuillBot is the first and only comprehensive AI writing
-            //  collaborator that rewrites full paragraphs and
-            //  refines content."
-            //
-            // "More than 60 percent of current QuillBot users are
-            // non-native speakers."
-            //
-            // Also:
-            //
-            //   <https://becomeawritertoday.com/quillbot-vs-grammarly/>
-            //     Quillbot vs Grammarly: Which Is Better?
-            //
-            //     "If you publish an article, landing page, or social media
-            //      post containing a few errors, it’ll lower your
-            //      credibility with your target audience."
-            //
-            //     "Quillbot and Grammarly are advanced grammar checkers that
-            //      use machine learning and artificial intelligence to find
-            //      errors, remove unnecessary words, and increase clarity."
-            //
-            //     2023-05-24. Good.
-            //
-            //   <https://becomeawritertoday.com/quillbot-review/>
-            //     Quillbot Review (2023): Is It Worth It?
-            //
-            //     USD 20 per month
-            //
-            //     "It works online only."
-            //
-            //     2023-05-24.
-            //
-            //   <https://mywplife.com/software/quillbot-review/>
-            //     QuillBot Review: How Does It Help Writers & Students?
-            //
-            //     2023-05-04.
-            //
-            //   <https://neilchasefilm.com/quillbot-grammar-checker/>
-            //
-            //     Too many weasel words, but also "What’s Not Great About Quillbot":
-            //
-            //       "Some people find Quillbot’s corrections overly aggressive"
-            //
-            //       "Quillbot isn’t always 100% accurate (this is the case for all
-            //        AI-assisted programs – you, as the human, still need to
-            //        double-check everything!)"
-            //
-            //     But it also lists alternatives. And it seems to be based on
-            //     actual own experience, e.g., ProWriting Aid and Hemingway.
-            //
-            // Also:
-            //
-            //   <https://en.wikipedia.org/wiki/Wikipedia:Close_paraphrasing>
-            //     Wikipedia:Close paraphrasing
-            //
-            //   <https://en.wikipedia.org/wiki/Wikipedia:Plagiarism>
-            //     Wikipedia:Plagiarism
-            //
-            //   <https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2009-04-13/Dispatches>
-            //     Let's get serious about plagiarism
-            //
-            //     2009-04-13
-            //
-            //   <https://en.wikipedia.org/wiki/Plagiarism_detection>
-            //     Content similarity detection
-            //
-            //     "Plagiarism detection or content similarity detection"
-            //
-            //   <https://quillbot.com/blog/words-and-phrases-to-avoid-in-academic-writing/>
-            //     3 types of words and phrases to avoid in academic writing
-            //
-            //     2023-07-12.
-            //
-            // Simulated intelligence -based grammar,
-            // spell checking, etc. Similar to Grammarly
-            correctionAdd("quillbot", "QuillBot");
-            correctionAdd("Quillbot", "QuillBot");
-
-            // AI. Speech recognition.
-            // Simulated intelligence
-            correctionAdd("whisper", "Whisper");
-
-            correctionAdd("Open Source Intelligence", "open-source intelligence");
-
-            // Some simulated intelligence thing
-            correctionAdd("haystack", "Haystack");
 
             correctionAdd("Intellisense", "IntelliSense");
             correctionAdd("intellisense", "IntelliSense");
@@ -40790,8 +41089,6 @@ namespace OverflowHelper.core
 
             correctionAdd("higher ups", "higher-ups");
 
-            correctionAdd("high-definition", "high definition");
-
             correctionAdd("higher order", "higher-order");
             correctionAdd("Higher Order", "higher-order");
 
@@ -40802,6 +41099,20 @@ namespace OverflowHelper.core
             correctionAdd("high-fives", "high fives");
             correctionAdd("Hi-fives", "high fives");
             correctionAdd("hi-fives", "high fives");
+
+            correctionAdd("high-definition", "high definition");
+
+            correctionAdd("Document Type Defination", "DTD");
+            correctionAdd("Document Type Definition", "DTD");
+            correctionAdd("document type definition", "DTD");
+
+            correctionAdd("Universal Module Definition", "UMD");
+            correctionAdd("universal module definition", "UMD");
+            correctionAdd("umd", "UMD");
+
+            correctionAdd("data description language", "DDL");
+            correctionAdd("data definition language", "DDL");
+            correctionAdd("ddl", "DDL");
 
             correctionAdd("ome", "home");
 
@@ -49737,6 +50048,7 @@ namespace OverflowHelper.core
             correctionAdd("Determinant", "determinant");
 
             correctionAdd("descomposition", "decomposition");
+            correctionAdd("decomposistion", "decomposition");
 
             // A matrix thing
             correctionAdd("Lu descomposition", "LU decomposition");
@@ -50297,10 +50609,6 @@ namespace OverflowHelper.core
             correctionAdd("SQLR", "SQL/R");
 
             correctionAdd("SQLSearch", "SQL Search");
-
-            correctionAdd("data description language", "DDL");
-            correctionAdd("data definition language", "DDL");
-            correctionAdd("ddl", "DDL");
 
             correctionAdd("data manipulation language", "DML");
             correctionAdd("dml", "DML");
@@ -52115,76 +52423,6 @@ namespace OverflowHelper.core
             correctionAdd("Based", "based");
             correctionAdd("basd", "based");
 
-            correctionAdd("solulution", "solution");
-            correctionAdd("Solutution", "solution");
-            correctionAdd("solutution", "solution");
-            correctionAdd("sollution", "solution");
-            correctionAdd("Soloution", "solution");
-            correctionAdd("soloution", "solution");
-            correctionAdd("solutuion", "solution");
-            correctionAdd("soulution", "solution");
-            correctionAdd("soltution", "solution");
-            correctionAdd("SOLUTIION", "solution");
-            correctionAdd("solutiion", "solution");
-            correctionAdd("Sollution", "solution");
-            correctionAdd("sotlution", "solution");
-            correctionAdd("SOULUTION", "solution");
-            correctionAdd("Soulution", "solution");
-            correctionAdd("solutiuon", "solution");
-            correctionAdd("soluation", "solution");
-            correctionAdd("soltuion", "solution");
-            correctionAdd("soultion", "solution");
-            correctionAdd("Soultion", "solution");
-            correctionAdd("sulotion", "solution");
-            correctionAdd("SOLUTION", "solution");
-            correctionAdd("Solution", "solution");
-            correctionAdd("selution", "solution");
-            correctionAdd("solotion", "solution");
-            correctionAdd("solutino", "solution");
-            correctionAdd("solition", "solution");
-            correctionAdd("solución", "solution");
-            correctionAdd("solusion", "solution");
-            correctionAdd("soluiton", "solution");
-            correctionAdd("solutin", "solution");
-            correctionAdd("soluton", "solution");
-            correctionAdd("soution", "solution");
-            correctionAdd("Soution", "solution");
-            correctionAdd("soltion", "solution");
-            correctionAdd("soluion", "solution");
-            correctionAdd("soulion", "solution");
-            correctionAdd("Soltion", "solution");
-            correctionAdd("soluce", "solution");
-            correctionAdd("solt", "solution");
-            correctionAdd("soln", "solution");
-
-            correctionAdd("solutiuons", "solutions");
-            correctionAdd("Solutions", "solutions");
-            correctionAdd("soltions", "solutions");
-            correctionAdd("soluions", "solutions");
-            correctionAdd("soulions", "solutions");
-
-            correctionAdd("highs", "HiGHS");
-
-            correctionAdd("resloution", "resolution");
-            correctionAdd("resulution", "resolution");
-            correctionAdd("res", "resolution");
-
-            correctionAdd("low resolution", "low-resolution");
-            correctionAdd("low-res", "low-resolution");
-            correctionAdd("low res", "low-resolution");
-            correctionAdd("lowres", "low-resolution");
-
-            correctionAdd("High resolution", "high-resolution");
-            correctionAdd("High-resolution", "high-resolution");
-            correctionAdd("high resolution", "high-resolution");
-            correctionAdd("high-res", "high-resolution");
-            correctionAdd("high res", "high-resolution");
-            correctionAdd("hi-res", "high-resolution");
-            correctionAdd("hires", "high-resolution");
-
-            correctionAdd("higher res", "higher-resolution");
-            correctionAdd("higher-res", "higher-resolution");
-
             correctionAdd("constain", "contain");
             correctionAdd("contein", "contain");
 
@@ -52397,92 +52635,6 @@ namespace OverflowHelper.core
             correctionAdd("Classification", "classification");
 
             correctionAdd("missclassification", "misclassification");
-
-            correctionAdd("definined", "defined");
-            correctionAdd("definied", "defined");
-            correctionAdd("definded", "defined");
-            correctionAdd("definend", "defined");
-            correctionAdd("defines", "defined"); // A true typo
-            correctionAdd("difened", "defined");
-
-            correctionAdd("definining", "defining");
-            correctionAdd("definig", "defining");
-
-            correctionAdd("unidefined", "undefined");
-            correctionAdd("undefinded", "undefined");
-            correctionAdd("undefiend", "undefined");
-            correctionAdd("Undifined", "undefined");
-            correctionAdd("undifined", "undefined");
-            correctionAdd("undefied", "undefined");
-            correctionAdd("ndefined", "undefined");
-            correctionAdd("undfined", "undefined");
-            correctionAdd("undefin", "undefined");
-
-            correctionAdd("re-define", "redefine");
-            correctionAdd("redifine", "redefine");
-
-            correctionAdd("redifined", "redefined");
-
-            correctionAdd("pre-define", "predefine");
-
-            correctionAdd("pre-defines", "predefines");
-
-            correctionAdd("pre-defined", "predefined");
-            correctionAdd("Pre defined", "predefined");
-            correctionAdd("pre defined", "predefined");
-            correctionAdd("predefiend", "predefined");
-
-            correctionAdd("well defined", "well-defined");
-
-            correctionAdd("ill defined", "ill-defined");
-
-            correctionAdd("user definend", "user-defined");
-            correctionAdd("user defined", "user-defined");
-            correctionAdd("User Defined", "user-defined");
-            correctionAdd("User-Defined", "user-defined");
-            correctionAdd("User defined", "user-defined");
-
-            correctionAdd("user's", "users");
-            correctionAdd("useres", "users");
-            correctionAdd("Users", "users");
-
-            correctionAdd("power-users", "power users");
-            correctionAdd("powerusers", "power users");
-
-            correctionAdd("end-user", "end user");
-            correctionAdd("enduser", "end user");
-
-            correctionAdd("end-users", "end users");
-            correctionAdd("endusers", "end users");
-
-            correctionAdd("multi-user", "multiuser");
-            correctionAdd("multi user", "multiuser");
-
-            correctionAdd("user-base", "userbase");
-
-            correctionAdd("user friendly", "user-friendly");
-
-            correctionAdd("user-guide", "user guide");
-
-            correctionAdd("user name", "username");
-            correctionAdd("UserName", "username");
-
-            correctionAdd("user names", "usernames");
-
-            correctionAdd("User Story", "user story");
-
-            correctionAdd("User Acceptance Testing", "user acceptance testing");
-            correctionAdd("UAT", "user acceptance testing");
-
-            correctionAdd("user generated", "user-generated");
-
-            correctionAdd("user generated content", "user-generated content");
-            correctionAdd("UGC", "user-generated content");
-
-            correctionAdd("personal icon", "profile picture");
-            correctionAdd("userpic", "profile picture");
-            correctionAdd("picon", "profile picture");
-            correctionAdd("pfp", "profile picture");
 
             correctionAdd("verndor", "vendor"); // A true typo
             correctionAdd("vendour", "vendor");
@@ -56571,8 +56723,6 @@ namespace OverflowHelper.core
 
             correctionAdd("--Wconversion", "-Wconversion"); // For GCC
 
-            correctionAdd("--Wold-style-definition", "-Wold-style-definition"); // For GCC
-
             correctionAdd("--Winit-self", "-Winit-self"); // For GCC
 
             correctionAdd("--Wchar-subscripts", "-Wchar-subscripts"); // For GCC
@@ -56640,6 +56790,8 @@ namespace OverflowHelper.core
             correctionAdd("--fomit-frame-pointer", "-fomit-frame-pointer");
 
             correctionAdd("--Wmissing-format-attribute", "-Wmissing-format-attribute"); // For GCC
+
+            correctionAdd("--Wold-style-definition", "-Wold-style-definition"); // For GCC
 
             // C++
             correctionAdd("cpp reference", "cppreference.com");
@@ -57226,6 +57378,11 @@ namespace OverflowHelper.core
 
             correctionAdd("colatteral", "collateral");
             correctionAdd("colateral", "collateral");
+
+            correctionAdd("broccolli", "broccoli");
+            correctionAdd("Brocolli", "broccoli");
+            correctionAdd("brocolli", "broccoli");
+            correctionAdd("brocoli", "broccoli");
 
             correctionAdd("Qualitative", "qualitative");
 
@@ -65376,33 +65533,6 @@ namespace OverflowHelper.core
 
             correctionAdd("tiny11", "Tiny11");
 
-            correctionAdd("frame work", "framework");
-            correctionAdd("framewrok", "framework");
-            correctionAdd("freamwork", "framework");
-            correctionAdd("framwork", "framework");
-            correctionAdd("framewor", "framework");
-
-            correctionAdd("front end framework", "front-end framework");
-
-            correctionAdd("Front-end", "front end");
-            correctionAdd("front-end", "front end");
-            correctionAdd("Front-End", "front end");
-            correctionAdd("Front End", "front end");
-            correctionAdd("Front end", "front end");
-            correctionAdd("frontend", "front end");
-            correctionAdd("FrontEnd", "front end");
-            correctionAdd("frontEnd", "front end");
-            correctionAdd("frontned", "front end");
-            correctionAdd("FRONTEND", "front end");
-            correctionAdd("fronent", "front end");
-            correctionAdd("fronted", "front end");
-            correctionAdd("front", "front end");
-            correctionAdd("FE", "front end");
-
-            correctionAdd("ufront", "Ufront");
-
-            correctionAdd("frontpage", "FrontPage");
-
             correctionAdd("sake", "sale");
 
             correctionAdd("in sale", "on sale");
@@ -66308,87 +66438,6 @@ namespace OverflowHelper.core
             correctionAdd("detrement", "detriment");
 
             correctionAdd("ditrimental", "detrimental");
-
-            // Note: "definition" is in an alternative word set
-            correctionAdd("definitionss", "definitions");
-            correctionAdd("definetions", "definitions");
-            correctionAdd("defintions", "definitions");
-            correctionAdd("definitons", "definitions");
-            correctionAdd("defs", "definitions");
-
-            correctionAdd("definitiev", "definitive");
-            correctionAdd("definative", "definitive");
-            correctionAdd("definitve", "definitive");
-
-            correctionAdd("definitviely", "definitively");
-
-            correctionAdd("deffinite", "definite");
-            correctionAdd("definate", "definite");
-            correctionAdd("definit", "definite");
-
-            // Funny alternative URL: <https://d-e-f-i-n-i-t-e-l-y.com/>
-            correctionAdd("defineteley", "definitely");
-            correctionAdd("deffinetely", "definitely");
-            correctionAdd("definitetly", "definitely");
-            correctionAdd("definiately", "definitely");
-            correctionAdd("defininetly", "definitely");
-            correctionAdd("definitelly", "definitely");
-            correctionAdd("diffenately", "definitely");
-            correctionAdd("definiteley", "definitely");
-            correctionAdd("defintitely", "definitely");
-            correctionAdd("deffinately", "definitely");
-            correctionAdd("definately", "definitely");
-            correctionAdd("definantly", "definitely");
-            correctionAdd("definatley", "definitely");
-            correctionAdd("definitley", "definitely");
-            correctionAdd("definetely", "definitely");
-            correctionAdd("definively", "definitely");
-            correctionAdd("defenitely", "definitely");
-            correctionAdd("deffinetly", "definitely");
-            correctionAdd("definetily", "definitely");
-            correctionAdd("definatily", "definitely");
-            correctionAdd("definently", "definitely");
-            correctionAdd("Deffinatly", "definitely");
-            correctionAdd("deffinatly", "definitely");
-            correctionAdd("definietly", "definitely");
-            correctionAdd("Definitely", "definitely");
-            correctionAdd("definitelt", "definitely");
-            correctionAdd("deffinitly", "definitely");
-            correctionAdd("definetley", "definitely");
-            correctionAdd("defintiely", "definitely");
-            correctionAdd("DEfinitely", "definitely");
-            correctionAdd("Definetely", "definitely");
-            correctionAdd("defiantly", "definitely");
-            correctionAdd("Definitly", "definitely");
-            correctionAdd("definitly", "definitely");
-            correctionAdd("definetly", "definitely");
-            correctionAdd("Definetly", "definitely");
-            correctionAdd("definatly", "definitely");
-            correctionAdd("Definatly", "definitely");
-            correctionAdd("defenetly", "definitely");
-            correctionAdd("defintely", "definitely");
-            correctionAdd("defenatly", "definitely");
-            correctionAdd("defenitly", "definitely");
-            correctionAdd("defiently", "definitely");
-            correctionAdd("denitely", "definitely");
-            correctionAdd("Defently", "definitely");
-            correctionAdd("defently", "definitely");
-            correctionAdd("defnitly", "definitely");
-            correctionAdd("Defitely", "definitely");
-            correctionAdd("defitely", "definitely");
-            correctionAdd("deffo", "definitely"); // Slang term
-            correctionAdd("Deffo", "definitely");
-            correctionAdd("defo", "definitely");
-            correctionAdd("Defo", "definitely");
-            correctionAdd("def", "definitely");
-            correctionAdd("Def", "definitely");
-
-            correctionAdd("indefinately", "indefinitely");
-            correctionAdd("indefinetely", "indefinitely");
-            correctionAdd("indedinitely", "indefinitely");
-            correctionAdd("indefintely", "indefinitely");
-            correctionAdd("indefinetly", "indefinitely");
-            correctionAdd("indefenetly", "indefinitely");
 
             correctionAdd("schroll", "scroll");
             correctionAdd("wcroll", "scroll"); // A true typo
@@ -76393,6 +76442,9 @@ namespace OverflowHelper.core
             correctionAdd("domain driven development", "domain-driven design");
             correctionAdd("Domain Driven Design", "domain-driven design");
             correctionAdd("Domain-Driven Design", "domain-driven design");
+            correctionAdd("Domain Driven Desing", "domain-driven design");
+            correctionAdd("domain driven design", "domain-driven design");
+            correctionAdd("domain driven desing", "domain-driven design");
             correctionAdd("DDD", "domain-driven design"); // Expansion.
             correctionAdd("ddd", "domain-driven design");
 
@@ -80523,6 +80575,7 @@ namespace OverflowHelper.core
             correctionAdd("EntityFramework", "ADO.NET Entity Framework");
             correctionAdd("Enity framework", "ADO.NET Entity Framework");
             correctionAdd("Entityframework", "ADO.NET Entity Framework");
+            correctionAdd("EntityFrameWork", "ADO.NET Entity Framework");
             correctionAdd("entityframwork", "ADO.NET Entity Framework");
             correctionAdd("Entity", "ADO.NET Entity Framework");
             correctionAdd("ef", "ADO.NET Entity Framework");
@@ -82921,6 +82974,7 @@ namespace OverflowHelper.core
             correctionAdd("recetnly", "recently");
             correctionAdd("recemtly", "recently");
             correctionAdd("rexently", "recently"); // A true typo
+            correctionAdd("Recenlty", "recently");
             correctionAdd("recntly", "recently");
 
             // A computer cache strategy/algorithm
@@ -84660,6 +84714,10 @@ namespace OverflowHelper.core
             // Alternative URLs:
             //
             //   <https://www.youtube.com/watch?v=4mjjqFoGMoc&t=1m20s>
+            //     Tech failures that were ahead of their time
+            //
+            //   <https://www.youtube.com/watch?v=Z23SW_v_OvI&t=10m5s>
+            //     The words you can't spell have something in common
             //
             correctionAdd("segway", "segue");
             correctionAdd("seague", "segue");
@@ -98070,6 +98128,7 @@ namespace OverflowHelper.core
             correctionAdd("dimensinal", "dimensional");
 
             correctionAdd("dimentionality", "dimensionality");
+            correctionAdd("demensionality", "dimensionality");
             correctionAdd("dimensinality", "dimensionality");
 
             correctionAdd("0D", "zero-dimensional");
@@ -98140,8 +98199,6 @@ namespace OverflowHelper.core
             correctionAdd("multidimentional", "multidimensional");
             correctionAdd("mutidimensoinal", "multidimensional");
             correctionAdd("multi-dimm", "multidimensional");
-
-            correctionAdd("higher dimensional", "higher-dimensional");
 
             correctionAdd("OneUI", "One UI");
 
@@ -100255,10 +100312,6 @@ namespace OverflowHelper.core
 
             // Deno. JavaScript.
             correctionAdd("onyx", "Onyx");
-
-            correctionAdd("Document Type Defination", "DTD");
-            correctionAdd("Document Type Definition", "DTD");
-            correctionAdd("document type definition", "DTD");
 
             correctionAdd("absoulte", "absolute");
             correctionAdd("absolut", "absolute");
@@ -107220,10 +107273,6 @@ namespace OverflowHelper.core
 
             correctionAdd("jed", "JED");
 
-            correctionAdd("Universal Module Definition", "UMD");
-            correctionAdd("universal module definition", "UMD");
-            correctionAdd("umd", "UMD");
-
             correctionAdd("csc", "CSC");
             correctionAdd("CVC", "CSC");
             correctionAdd("cvc", "CSC");
@@ -107563,8 +107612,6 @@ namespace OverflowHelper.core
             correctionAdd("JsDelivr", "JSDelivr");
 
             correctionAdd("quarkus", "Quarkus");
-
-            correctionAdd("Brocolli", "broccoli");
 
             // A speech recognition system
             correctionAdd("cmu sphinx", "CMU Sphinx");
@@ -110498,8 +110545,6 @@ namespace OverflowHelper.core
 
             URL_Add("Ruby", "https://en.wikipedia.org/wiki/Ruby_%28programming_language%29");
 
-            URL_Add("test-driven development", "https://en.wikipedia.org/wiki/Test-driven_development");
-
             URL_Add("Wi-Fi", "https://en.wikipedia.org/wiki/Wi-Fi");
 
             URL_Add("Emacs", "https://en.wikipedia.org/wiki/Emacs");
@@ -111581,8 +111626,6 @@ namespace OverflowHelper.core
 
             URL_Add("PyCharm", "https://en.wikipedia.org/wiki/JetBrains#IDEs"); // Old: <https://en.wikipedia.org/wiki/PyCharm>
 
-            URL_Add("behavior-driven development", "https://en.wikipedia.org/wiki/Behavior-driven_development");
-
             URL_Add("apparently", "https://en.wiktionary.org/wiki/apparently#Adverb");
 
             URL_Add("Digi-Key", "https://en.wikipedia.org/wiki/Digi-Key");
@@ -111616,8 +111659,6 @@ namespace OverflowHelper.core
             URL_Add("theoretically", "https://en.wiktionary.org/wiki/theoretically#Adverb");
 
             URL_Add("OllyDbg", "https://en.wikipedia.org/wiki/OllyDbg");
-
-            URL_Add("domain-driven design", "https://en.wikipedia.org/wiki/Domain-driven_design");
 
             URL_Add("MIPS", "https://en.wikipedia.org/wiki/MIPS_architecture");
 
@@ -113628,10 +113669,6 @@ namespace OverflowHelper.core
             URL_Add("Y combinator", "https://en.wikipedia.org/wiki/Fixed-point_combinator#Y_combinator");
 
             URL_Add("intentionally", "https://en.wiktionary.org/wiki/intentionally#Adverb");
-
-            URL_Add("higher", "https://en.wiktionary.org/wiki/higher#Adverb");
-
-            URL_Add("indefinitely", "https://en.wiktionary.org/wiki/indefinitely#Adverb");
 
             URL_Add("last", "https://en.wiktionary.org/wiki/last#Adjective");
 
@@ -116831,8 +116868,6 @@ namespace OverflowHelper.core
 
             URL_Add("Lost", "https://en.wikipedia.org/wiki/Lost_(TV_series)");
 
-            URL_Add("high definition", "https://en.wiktionary.org/wiki/high_definition#Noun");
-
             URL_Add("self-contained", "https://en.wiktionary.org/wiki/self-contained#Adjective");
 
             URL_Add("Brillouin zone", "https://en.wikipedia.org/wiki/Brillouin_zone");
@@ -117626,8 +117661,6 @@ namespace OverflowHelper.core
             URL_Add("DBMS", "https://en.wikipedia.org/wiki/Database#Database_management_system");
 
             URL_Add("JupyterLab", "https://en.wikipedia.org/wiki/Project_Jupyter#Applications"); // Old: https://en.wikipedia.org/wiki/Project_Jupyter#Jupyter_Notebook_Applications Old: https://en.wikipedia.org/wiki/Project_Jupyter#Jupyter_Notebook
-
-            URL_Add("broccoli", "https://en.wikipedia.org/wiki/Broccoli");
 
             URL_Add("extract", "https://en.wiktionary.org/wiki/extract#Verb");
 
@@ -122130,6 +122163,8 @@ namespace OverflowHelper.core
             URL_Add("iterate", "https://en.wiktionary.org/wiki/iterate#Verb");
 
             URL_Add("collateral", "https://en.wiktionary.org/wiki/collateral#Adjective");
+
+            URL_Add("broccoli", "https://en.wikipedia.org/wiki/Broccoli");
 
             URL_Add("retrieved", "https://en.wiktionary.org/wiki/retrieve#Verb");
 
@@ -127982,20 +128017,6 @@ namespace OverflowHelper.core
             URL_Add("Ansible", "https://en.wikipedia.org/wiki/Ansible_(software)");
 
             URL_Add("Ansible playbook", "https://en.wikipedia.org/wiki/Ansible_(software)#Playbooks");
-
-            URL_Add("correlation", "https://en.wiktionary.org/wiki/correlation#Noun");
-
-            URL_Add("correlated", "https://en.wiktionary.org/wiki/correlated#Adjective");
-
-            URL_Add("decorrelation", "https://en.wiktionary.org/wiki/decorrelation#Noun");
-
-            URL_Add("autocorrelation", "https://en.wikipedia.org/wiki/Autocorrelation");
-
-            URL_Add("time-correlated", "https://en.wikipedia.org/wiki/Ultrafast_laser_spectroscopy#Ultrafast_transient_absorption");
-
-            URL_Add("Pearson correlation coefficient", "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient");
-
-            URL_Add("Zwicky Transient Facility", "https://en.wikipedia.org/wiki/Zwicky_Transient_Facility");
 
             URL_Add("hybrid", "https://en.wiktionary.org/wiki/hybrid#Adjective");
 
@@ -135171,41 +135192,7 @@ namespace OverflowHelper.core
 
             URL_Add("LSS", "https://en.wikipedia.org/wiki/CANopen#Predefined_Connection_Set[7]");
 
-            URL_Add("defined", "https://en.wiktionary.org/wiki/defined#Adjective");
-
-            URL_Add("definitely", "https://en.wiktionary.org/wiki/definitely#Adverb"); // Funny alternative URL: <http://d-e-f-i-n-i-t-e-l-y.com/>. Old: https://en.wiktionary.org/wiki/definately
-
-            URL_Add("definitions", "https://en.wiktionary.org/wiki/definition#Noun");
-
-            URL_Add("defensibility", "https://en.wiktionary.org/wiki/defensibility#Noun");
-
-            URL_Add("defence", "https://en.wiktionary.org/wiki/defence#Noun");
-
-            URL_Add("definitive", "https://en.wiktionary.org/wiki/definitive#Adjective");
-
-            URL_Add("definitively", "https://en.wiktionary.org/wiki/definitively#Adverb");
-
-            URL_Add("defective", "https://en.wiktionary.org/wiki/defective#Adjective");
-
-            URL_Add("deficiency", "https://en.wiktionary.org/wiki/deficiency#Noun");
-
-            URL_Add("defensive programming", "https://en.wikipedia.org/wiki/Defensive_programming");
-
-            URL_Add("defining", "https://en.wiktionary.org/wiki/define#Verb");
-
-            URL_Add("deficiencies", "https://en.wiktionary.org/wiki/deficiency#Noun");
-
             URL_Add("defunct", "https://en.wiktionary.org/wiki/defunct#Adjective");
-
-            URL_Add("definite", "https://en.wiktionary.org/wiki/definite#Adjective");
-
-            URL_Add("defer", "https://en.wiktionary.org/wiki/defer#Verb");
-
-            URL_Add("deferred", "https://en.wiktionary.org/wiki/defer#Verb");
-
-            URL_Add("deficient", "https://en.wiktionary.org/wiki/deficient#Adjective");
-
-            URL_Add("deferring", "https://en.wiktionary.org/wiki/defer#Verb");
 
             URL_Add("intermediate", "https://en.wiktionary.org/wiki/intermediate#Adjective");
 
@@ -139902,6 +139889,24 @@ namespace OverflowHelper.core
 
             URL_Add("permanent account number", "https://en.wikipedia.org/wiki/Permanent_account_number");
 
+            URL_Add("correlation", "https://en.wiktionary.org/wiki/correlation#Noun");
+
+            URL_Add("correlated", "https://en.wiktionary.org/wiki/correlated#Adjective");
+
+            URL_Add("decorrelation", "https://en.wiktionary.org/wiki/decorrelation#Noun");
+
+            URL_Add("autocorrelation", "https://en.wikipedia.org/wiki/Autocorrelation");
+
+            URL_Add("time-correlated", "https://en.wikipedia.org/wiki/Ultrafast_laser_spectroscopy#Ultrafast_transient_absorption");
+
+            URL_Add("Pearson correlation coefficient", "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient");
+
+            URL_Add("transient", "https://en.wiktionary.org/wiki/transient#Adjective");
+
+            URL_Add("Zwicky Transient Facility", "https://en.wikipedia.org/wiki/Zwicky_Transient_Facility");
+
+            URL_Add("transient voltage suppressor", "https://en.wikipedia.org/wiki/Surge_protector"); // Old: <https://en.wikipedia.org/wiki/Transient_voltage_suppressor>
+
             URL_Add("battery", "https://en.wikipedia.org/wiki/Electric_battery");
 
             URL_Add("batteries", "https://en.wiktionary.org/wiki/battery#Noun");
@@ -139955,8 +139960,6 @@ namespace OverflowHelper.core
             URL_Add("voltage standing wave ratio", "https://en.wikipedia.org/wiki/Standing_wave_ratio");
 
             URL_Add("voltage regulator", "https://en.wikipedia.org/wiki/Voltage_regulator");
-
-            URL_Add("Transient voltage suppressor", "https://en.wikipedia.org/wiki/Transient_voltage_suppressor");
 
             URL_Add("photovoltaics", "https://en.wikipedia.org/wiki/Photovoltaics");
 
@@ -143254,14 +143257,6 @@ namespace OverflowHelper.core
 
             URL_Add("comply", "https://en.wiktionary.org/wiki/comply#Verb");
 
-            URL_Add("complain", "https://en.wiktionary.org/wiki/complain#Verb");
-
-            URL_Add("complaining", "https://en.wiktionary.org/wiki/complain#Verb");
-
-            URL_Add("complaints", "https://en.wiktionary.org/wiki/complaint#Noun");
-
-            URL_Add("complaint-driven development", "https://www.reddit.com/r/Keychron/comments/1ezuv5b/comment/lkpw7r5/");
-
             URL_Add("complementing", "https://en.wiktionary.org/wiki/complement#Verb");
 
             URL_Add("complementary", "https://en.wiktionary.org/wiki/complementary#Adjective");
@@ -144531,6 +144526,10 @@ namespace OverflowHelper.core
             URL_Add("von Neumann machine", "https://en.wikipedia.org/wiki/Von_Neumann_architecture");
 
             URL_Add("machine learning", "https://en.wikipedia.org/wiki/Machine_learning");
+
+            URL_Add("automated machine learning", "https://en.wikipedia.org/wiki/Automated_machine_learning");
+
+            URL_Add("orthonormal", "https://en.wiktionary.org/wiki/orthonormal#Adjective");
 
             URL_Add("Standard for machine learning questions", "https://meta.stackoverflow.com/questions/380942/standard-for-machine-learning-questions");
 
@@ -146798,6 +146797,8 @@ namespace OverflowHelper.core
 
             URL_Add("rescale", "https://en.wiktionary.org/wiki/rescale#Verb");
 
+            URL_Add("Likert scale", "https://en.wikipedia.org/wiki/Likert_scale");
+
             URL_Add("reboot", "https://en.wiktionary.org/wiki/reboot#Verb");
 
             URL_Add("rebound", "https://en.wiktionary.org/wiki/rebind#Verb");
@@ -148474,8 +148475,6 @@ namespace OverflowHelper.core
 
             URL_Add("Bose-Einstein condensate", "https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate");
 
-            URL_Add("The definition of insanity is doing the same thing over and over again, but expecting different results (misattributed to Einstein)", "https://quoteinvestigator.com/2017/03/23/same/");
-
             URL_Add("photoelectric effect", "https://en.wikipedia.org/wiki/Photoelectric_effect");
 
             URL_Add("backscatter", "https://en.wikipedia.org/wiki/Backscatter");
@@ -148503,8 +148502,6 @@ namespace OverflowHelper.core
             URL_Add("six-dimensional", "https://en.wikipedia.org/wiki/Six-dimensional_space");
 
             URL_Add("n-dimensional", "https://en.wiktionary.org/wiki/n-dimensional#Adjective");
-
-            URL_Add("higher-dimensional", "https://en.wikipedia.org/wiki/Higher-dimensional_algebra");
 
             URL_Add("multidimensional", "https://en.wiktionary.org/wiki/multidimensional#Adjective");
 
@@ -152986,6 +152983,62 @@ namespace OverflowHelper.core
 
             URL_Add("David Attenborough", "https://en.wikipedia.org/wiki/David_Attenborough");
 
+            URL_Add("defer", "https://en.wiktionary.org/wiki/defer#Verb");
+
+            URL_Add("deferred", "https://en.wiktionary.org/wiki/defer#Verb");
+
+            URL_Add("deficient", "https://en.wiktionary.org/wiki/deficient#Adjective");
+
+            URL_Add("deferring", "https://en.wiktionary.org/wiki/defer#Verb");
+
+            URL_Add("definite", "https://en.wiktionary.org/wiki/definite#Adjective");
+
+            URL_Add("definitely", "https://en.wiktionary.org/wiki/definitely#Adverb"); // Funny alternative URL: <http://d-e-f-i-n-i-t-e-l-y.com/>. Old: https://en.wiktionary.org/wiki/definately
+
+            URL_Add("indefinitely", "https://en.wiktionary.org/wiki/indefinitely#Adverb");
+
+            URL_Add("defined", "https://en.wiktionary.org/wiki/defined#Adjective");
+
+            URL_Add("definitions", "https://en.wiktionary.org/wiki/definition#Noun");
+
+            URL_Add("defensibility", "https://en.wiktionary.org/wiki/defensibility#Noun");
+
+            URL_Add("defence", "https://en.wiktionary.org/wiki/defence#Noun");
+
+            URL_Add("definitive", "https://en.wiktionary.org/wiki/definitive#Adjective");
+
+            URL_Add("definitively", "https://en.wiktionary.org/wiki/definitively#Adverb");
+
+            URL_Add("defective", "https://en.wiktionary.org/wiki/defective#Adjective");
+
+            URL_Add("deficiency", "https://en.wiktionary.org/wiki/deficiency#Noun");
+
+            URL_Add("defensive programming", "https://en.wikipedia.org/wiki/Defensive_programming");
+
+            URL_Add("defining", "https://en.wiktionary.org/wiki/define#Verb");
+
+            URL_Add("deficiencies", "https://en.wiktionary.org/wiki/deficiency#Noun");
+
+            URL_Add("higher", "https://en.wiktionary.org/wiki/higher#Adverb");
+
+            URL_Add("high definition", "https://en.wiktionary.org/wiki/high_definition#Noun");
+
+            URL_Add("The definition of insanity is doing the same thing over and over again, but expecting different results (misattributed to Einstein)", "https://quoteinvestigator.com/2017/03/23/same/");
+
+            URL_Add("complain", "https://en.wiktionary.org/wiki/complain#Verb");
+
+            URL_Add("complaining", "https://en.wiktionary.org/wiki/complain#Verb");
+
+            URL_Add("complaints", "https://en.wiktionary.org/wiki/complaint#Noun");
+
+            URL_Add("complaint-driven development", "https://www.reddit.com/r/Keychron/comments/1ezuv5b/comment/lkpw7r5/");
+
+            URL_Add("test-driven development", "https://en.wikipedia.org/wiki/Test-driven_development");
+
+            URL_Add("behavior-driven development", "https://en.wikipedia.org/wiki/Behavior-driven_development");
+
+            URL_Add("domain-driven design", "https://en.wikipedia.org/wiki/Domain-driven_design");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -154372,6 +154425,7 @@ namespace OverflowHelper.core
             correctionAdd("hadndle_", "handle_");
             correctionAdd("handel_", "handle_");
             correctionAdd("hangle_", "handle_");
+            correctionAdd("hanle_", "handle_");
 
             // The adverb (not the keyboard layout)
             correctionAdd("hands-down_", "hands down_");
@@ -169710,6 +169764,9 @@ namespace OverflowHelper.core
             correctionAdd("Radare_", "Radare2_");
             correctionAdd("r2_", "Radare2_");
 
+            correctionAdd("higher dimensional_", "higher-dimensional_");
+            correctionAdd("HD_", "higher-dimensional_");
+
             // C. A book
             //
             // Authors: Brian Kernighan and Dennis Ritchie
@@ -171833,8 +171890,6 @@ namespace OverflowHelper.core
 
             URL_Add("HashiCorp Configuration Language_", "https://en.wikipedia.org/wiki/Terraform_(software)");
 
-            URL_Add("data-driven configuration_", "https://docs.qmk.fm/data_driven_config#data-driven-configuration"); // Old: <https://docs.qmk.fm/#/data_driven_config>
-
             URL_Add("Microsoft Access_", "https://en.wikipedia.org/wiki/Microsoft_Access");
 
             URL_Add("account_", "https://en.wiktionary.org/wiki/account#Noun");
@@ -171935,8 +171990,6 @@ namespace OverflowHelper.core
 
             URL_Add("boilerplate_", "https://en.wiktionary.org/wiki/boilerplate#Noun");
 
-            URL_Add("Twitter_", "https://en.wikipedia.org/wiki/Twitter");
-
             URL_Add("household_", "https://en.wiktionary.org/wiki/household#Noun");
 
             URL_Add("better_", "https://en.wiktionary.org/wiki/better#Adjective");
@@ -172002,8 +172055,6 @@ namespace OverflowHelper.core
             URL_Add("web developer_", "https://en.wiktionary.org/wiki/web_developer#Noun");
 
             URL_Add("game development_", "https://en.wikipedia.org/wiki/Video_game_development");
-
-            URL_Add("Twitter-driven development_", "https://meta.stackexchange.com/questions/19478/the-many-memes-of-meta/318341#318341");
 
             URL_Add("architecture_", "https://en.wikipedia.org/wiki/Computer_architecture");
 
@@ -174511,6 +174562,14 @@ namespace OverflowHelper.core
 
             URL_Add("thorough_", "https://en.wiktionary.org/wiki/thorough#Adjective");
 
+            URL_Add("Twitter_", "https://en.wikipedia.org/wiki/Twitter");
+
+            URL_Add("Twitter-driven development_", "https://meta.stackexchange.com/questions/19478/the-many-memes-of-meta/318341#318341");
+
+            URL_Add("data-driven configuration_", "https://docs.qmk.fm/data_driven_config#data-driven-configuration"); // Old: <https://docs.qmk.fm/#/data_driven_config>
+
+            URL_Add("higher-dimensional_", "https://en.wikipedia.org/wiki/Higher-dimensional_algebra");
+
         } //addLookupData_alternativeWordSet()
 
 
@@ -174878,6 +174937,8 @@ namespace OverflowHelper.core
             // A unit (of length)
             //
             correctionAdd("&nbsp;feet__", "&nbsp;′__");
+
+            correctionAdd("Scale__", "scale__");
 
             // A point on a education grade scale used in United States
             //
@@ -181340,6 +181401,8 @@ namespace OverflowHelper.core
             URL_Add("branch confusion in Keychron's fork__", "https://www.reddit.com/r/Keychron/comments/1rtjrf8/comment/oafa144/");
 
             URL_Add("Keychron's changes to debounce settings in the V Max and Q Max series weren't necessary__", "https://www.reddit.com/r/Keychron/comments/1j092s2/comment/mmc9ttg/");
+
+            URL_Add("scale__", "https://en.wiktionary.org/wiki/scale#Noun");
 
         } //addLookupData_alternativeWordSet2()
 
