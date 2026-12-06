@@ -3307,6 +3307,7 @@ namespace OverflowHelper.core
 
             correctionAdd("breakoutboard", "breakout board");
 
+            correctionAdd("daughter boards", "daughterboard"); // Not 100% correct (plural)
             correctionAdd("daughter board", "daughterboard");
             correctionAdd("Daughter Board", "daughterboard");
             correctionAdd("daughter PCB", "daughterboard");
@@ -7898,6 +7899,93 @@ namespace OverflowHelper.core
 
             correctionAdd("break through", "breakthrough");
 
+            // A film
+            correctionAdd("War Games", "WarGames");
+            correctionAdd("war games", "WarGames");
+            correctionAdd("WARGAMES", "WarGames");
+            correctionAdd("wargames", "WarGames");
+
+            // A film. Or rather a series of films
+            correctionAdd("resident evil", "Resident Evil");
+
+            // A film
+            correctionAdd("Dr. Strangelove", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
+            correctionAdd("Stop Worrying", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
+            correctionAdd("stop worrying", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
+            correctionAdd("Strangelove", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
+
+            // A film
+            correctionAdd("highlander", "Highlander");
+
+            // A film
+            correctionAdd("the martian", "The Martian");
+
+            // A film
+            correctionAdd("top gun", "Top Gun");
+
+            // A film
+            correctionAdd("Shindler's list", "Schindler's List");
+
+            // Quote from a film. Simulated intelligence
+            correctionAdd("it is not human", "It is not human");
+            correctionAdd("not human", "It is not human");
+
+            // A quote from 'Top Gun'
+            //
+            // Alternatively URLs:
+            //
+            //   <https://www.youtube.com/watch?v=iI9Hfqbuzso&t=20s>
+            //     2 minutes
+            //   <https://www.youtube.com/watch?v=TwjQU58GX3Q>
+            //     1 minute
+            //   <https://www.youtube.com/watch?v=CFT0jGibz80&t=52s>
+            //     6 minutes
+            //
+            correctionAdd("Long and distinguished", "the list is long, but distinguished");
+            correctionAdd("long and distinguished", "the list is long, but distinguished");
+
+            // Sort of a quote from 'Top Gun'
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=CFT0jGibz80&t=1m47s>
+            //
+            correctionAdd("lucky and famous", "notorious");
+
+            correctionAdd("destinguish", "distinguish");
+            correctionAdd("distiguich", "distinguish");
+            correctionAdd("distiguish", "distinguish");
+            correctionAdd("distinguis", "distinguish");
+            correctionAdd("distingish", "distinguish");
+
+            correctionAdd("distiguishing", "distinguishing");
+
+            correctionAdd("Distinguished", "distinguished");
+            correctionAdd("destinguished", "distinguished");
+            correctionAdd("distinguised", "distinguished");
+
+            correctionAdd("distinguasable", "distinguishable");
+            correctionAdd("distinguable", "distinguishable");
+
+            correctionAdd("indistinguable", "indistinguishable");
+
+            correctionAdd("dinstinction", "distinction");
+            correctionAdd("distiction", "distinction");
+
+            correctionAdd("Distinct", "distinct");
+            correctionAdd("disting", "distinct");
+
+            correctionAdd("Distcc", "distcc");
+
+            correctionAdd("lake", "lack"); // An autocorrect "masterpiece"?
+            correctionAdd("lck", "lack");
+
+            correctionAdd("lackthereof", "lack thereof");
+
+            correctionAdd("luckluster", "lackluster");
+
+            correctionAdd("slack", "Slack");
+
             // Note: "fall" (the verb) is in an alternative word set
             correctionAdd("faliing", "falling");
 
@@ -7923,10 +8011,6 @@ namespace OverflowHelper.core
             // Idiomatic
             correctionAdd("fall through the crack", "fall through the cracks");
 
-            // Proverb. Idiomatic?
-            correctionAdd("Luck fallow braves", "fortune favours the brave");
-            correctionAdd("luck fallow braves", "fortune favours the brave");
-
             // Idiomatic
             //
             // Alternative URLs:
@@ -7938,6 +8022,27 @@ namespace OverflowHelper.core
             correctionAdd("through hoops", "jump through hoops");
 
             correctionAdd("from another lens", "through another lens");
+
+            // Proverb. Idiomatic?
+            correctionAdd("Luck fallow braves", "fortune favours the brave");
+            correctionAdd("luck fallow braves", "fortune favours the brave");
+
+            correctionAdd("luick", "luck");
+
+            correctionAdd("unlcuky", "unlucky");
+
+            correctionAdd("luckely", "luckily");
+            correctionAdd("Luckely", "luckily");
+            correctionAdd("luckyli", "luckily");
+            correctionAdd("Luckily", "luckily");
+
+            correctionAdd("Though luck", "tough luck");
+            correctionAdd("though luck", "tough luck");
+            correctionAdd("Tough luck", "tough luck");
+
+            correctionAdd("Lots of Luck", "lots of luck");
+            correctionAdd("Rotsa Ruck", "lots of luck");
+            correctionAdd("rotsa ruck", "lots of luck");
 
             // Note: "thorough" is in an alternative word set
             correctionAdd("throroughouly", "thoroughly");
@@ -8588,19 +8693,6 @@ namespace OverflowHelper.core
             correctionAdd("tie break", "tiebreak");
 
             correctionAdd("circuit-breaker", "circuit breaker");
-
-            correctionAdd("luick", "luck");
-
-            correctionAdd("unlcuky", "unlucky");
-
-            correctionAdd("luckely", "luckily");
-            correctionAdd("Luckely", "luckily");
-            correctionAdd("luckyli", "luckily");
-            correctionAdd("Luckily", "luckily");
-
-            correctionAdd("Though luck", "tough luck");
-            correctionAdd("though luck", "tough luck");
-            correctionAdd("Tough luck", "tough luck");
 
             correctionAdd("abysmal", "abysmally");
 
@@ -24189,6 +24281,8 @@ namespace OverflowHelper.core
             correctionAdd("self discipline", "self-discipline");
             correctionAdd("selfdiscipline", "self-discipline");
 
+            correctionAdd("sub-discipline", "subdiscipline");
+
             correctionAdd("hommage", "homage"); // Though 'hommage' is also valid (with different meaning?)
 
             correctionAdd("thow", "how");
@@ -32737,6 +32831,7 @@ namespace OverflowHelper.core
             correctionAdd("idiomic", "idiomatic");
 
             correctionAdd("idiosyncracies", "idiosyncrasies");
+            correctionAdd("Idiosyncrasies", "idiosyncrasies");
 
             correctionAdd("idiott", "idiot");
             correctionAdd("idoit", "idiot");
@@ -37271,6 +37366,7 @@ namespace OverflowHelper.core
             correctionAdd("right-clic", "right-click");
             correctionAdd("Rightclick", "right-click");
             correctionAdd("rightclick", "right-click");
+            correctionAdd("right clic", "right-click");
             correctionAdd("rt-click", "right-click");
 
             correctionAdd("right clicking", "right-clicking");
@@ -37694,6 +37790,8 @@ namespace OverflowHelper.core
             correctionAdd("inbuilt", "built-in");
             correctionAdd("Builtin", "built-in");
             correctionAdd("buil-in", "built-in");
+
+            correctionAdd("builter", "builder");
 
             correctionAdd("build up", "buildup");
 
@@ -50020,6 +50118,7 @@ namespace OverflowHelper.core
 
             // Idiomatic. British.
             correctionAdd("takes the bisket", "takes the biscuit");
+            correctionAdd("bakes my biscuit", "takes the biscuit");
 
             correctionAdd("leaiding", "leading");
             correctionAdd("leadin", "leading");
@@ -75831,6 +75930,7 @@ namespace OverflowHelper.core
             correctionAdd("bslieve", "believe");
             correctionAdd("beileve", "believe");
             correctionAdd("Beleive", "believe");
+            correctionAdd("beliebe", "believe"); // A true typo
             correctionAdd("belive", "believe");
             correctionAdd("beleve", "believe");
             correctionAdd("belief", "believe"); // The corresponding noun (used incorrectly in a particular context)
@@ -79103,15 +79203,6 @@ namespace OverflowHelper.core
             correctionAdd("clearcase", "ClearCase");
             correctionAdd("Clearcase", "ClearCase");
 
-            correctionAdd("lake", "lack"); // An autocorrect "masterpiece"?
-            correctionAdd("lck", "lack");
-
-            correctionAdd("lackthereof", "lack thereof");
-
-            correctionAdd("luckluster", "lackluster");
-
-            correctionAdd("slack", "Slack");
-
             correctionAdd("suffiicent", "sufficient");
             correctionAdd("suffisient", "sufficient");
             correctionAdd("suffcient", "sufficient");
@@ -79226,84 +79317,6 @@ namespace OverflowHelper.core
             correctionAdd("acomplished", "accomplished");
 
             correctionAdd("acomplishment", "accomplishment");
-
-            // A film
-            correctionAdd("War Games", "WarGames");
-            correctionAdd("war games", "WarGames");
-            correctionAdd("WARGAMES", "WarGames");
-            correctionAdd("wargames", "WarGames");
-
-            // A film. Or rather a series of films
-            correctionAdd("resident evil", "Resident Evil");
-
-            // A film
-            correctionAdd("Dr. Strangelove", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
-            correctionAdd("Stop Worrying", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
-            correctionAdd("stop worrying", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
-            correctionAdd("Strangelove", "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb");
-
-            // A film
-            correctionAdd("highlander", "Highlander");
-
-            // A film
-            correctionAdd("the martian", "The Martian");
-
-            // A film
-            correctionAdd("top gun", "Top Gun");
-
-            // A film
-            correctionAdd("Shindler's list", "Schindler's List");
-
-            // Quote from a film. Simulated intelligence
-            correctionAdd("it is not human", "It is not human");
-            correctionAdd("not human", "It is not human");
-
-            // Sort of a quote from 'Top Gun'
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.youtube.com/watch?v=CFT0jGibz80&t=1m47s>
-            //
-            correctionAdd("lucky and famous", "notorious");
-
-            // A quote from 'Top Gun'
-            //
-            // Alternatively URLs:
-            //
-            //   <https://www.youtube.com/watch?v=iI9Hfqbuzso&t=20s>
-            //     2 minutes
-            //   <https://www.youtube.com/watch?v=TwjQU58GX3Q>
-            //     1 minute
-            //   <https://www.youtube.com/watch?v=CFT0jGibz80&t=52s>
-            //     6 minutes
-            //
-            correctionAdd("Long and distinguished", "the list is long, but distinguished");
-            correctionAdd("long and distinguished", "the list is long, but distinguished");
-
-            correctionAdd("destinguish", "distinguish");
-            correctionAdd("distiguich", "distinguish");
-            correctionAdd("distiguish", "distinguish");
-            correctionAdd("distinguis", "distinguish");
-            correctionAdd("distingish", "distinguish");
-
-            correctionAdd("distiguishing", "distinguishing");
-
-            correctionAdd("Distinguished", "distinguished");
-            correctionAdd("destinguished", "distinguished");
-            correctionAdd("distinguised", "distinguished");
-
-            correctionAdd("distinguasable", "distinguishable");
-            correctionAdd("distinguable", "distinguishable");
-
-            correctionAdd("indistinguable", "indistinguishable");
-
-            correctionAdd("dinstinction", "distinction");
-            correctionAdd("distiction", "distinction");
-
-            correctionAdd("Distinct", "distinct");
-            correctionAdd("disting", "distinct");
-
-            correctionAdd("Distcc", "distcc");
 
             correctionAdd("Base line", "baseline");
             correctionAdd("Baseline", "baseline");
@@ -83499,7 +83512,34 @@ namespace OverflowHelper.core
 
             correctionAdd("zalando", "Zalando");
 
+            correctionAdd("Elastic Learned Sparse EncodeR", "ELSER");
+
             correctionAdd("Elasticsearch, Logstash, and Kibana", "ELK");
+
+            // Note: "AWS" is in an alternative word set
+            //
+            correctionAdd("Amazon EKS", "Amazon Elastic Kubernetes Service");
+            correctionAdd("AWS EKS", "Amazon Elastic Kubernetes Service");
+            correctionAdd("eks", "Amazon Elastic Kubernetes Service");
+            correctionAdd("EKS", "Amazon Elastic Kubernetes Service");
+
+            correctionAdd("AWS elastic beanstalk", "AWS Elastic Beanstalk");
+            correctionAdd("elastic ebeanstalk", "AWS Elastic Beanstalk");
+            correctionAdd("elastic beanstalk", "AWS Elastic Beanstalk");
+            correctionAdd("Elastic Beanstalk", "AWS Elastic Beanstalk");
+            correctionAdd("Elastic beanstalk", "AWS Elastic Beanstalk");
+            correctionAdd("Beanstalk", "AWS Elastic Beanstalk");
+            correctionAdd("beanstalk", "AWS Elastic Beanstalk");
+            correctionAdd("EB", "AWS Elastic Beanstalk");
+            correctionAdd("eb", "AWS Elastic Beanstalk");
+
+            correctionAdd("Amazon ECS", "Amazon Elastic Container Service");
+            correctionAdd("ECS", "Amazon Elastic Container Service");
+
+            correctionAdd("ECR", "Amazon Elastic Container Registry");
+
+            correctionAdd("AWS ELB", "Amazon AWS Elastic Load Balancing");
+            correctionAdd("ELB", "Amazon AWS Elastic Load Balancing");
 
             correctionAdd("Bezo's company", "Amazon DOT com");
             correctionAdd("Bezos' company", "Amazon DOT com");
@@ -83518,13 +83558,6 @@ namespace OverflowHelper.core
             correctionAdd("AMZ", "Amazon DOT com");
             correctionAdd("amz", "Amazon DOT com");
 
-            // Note: "AWS" is in an alternative word set
-            //
-            correctionAdd("Amazon EKS", "Amazon Elastic Kubernetes Service");
-            correctionAdd("AWS EKS", "Amazon Elastic Kubernetes Service");
-            correctionAdd("eks", "Amazon Elastic Kubernetes Service");
-            correctionAdd("EKS", "Amazon Elastic Kubernetes Service");
-
             // AWS-related
             correctionAdd("minio", "MinIO");
 
@@ -83535,21 +83568,6 @@ namespace OverflowHelper.core
             //   <https://www.localstack.cloud/>
             //
             correctionAdd("localstack", "LocalStack");
-
-            correctionAdd("AWS elastic beanstalk", "AWS Elastic Beanstalk");
-            correctionAdd("elastic ebeanstalk", "AWS Elastic Beanstalk");
-            correctionAdd("elastic beanstalk", "AWS Elastic Beanstalk");
-            correctionAdd("Elastic Beanstalk", "AWS Elastic Beanstalk");
-            correctionAdd("Elastic beanstalk", "AWS Elastic Beanstalk");
-            correctionAdd("Beanstalk", "AWS Elastic Beanstalk");
-            correctionAdd("beanstalk", "AWS Elastic Beanstalk");
-            correctionAdd("EB", "AWS Elastic Beanstalk");
-            correctionAdd("eb", "AWS Elastic Beanstalk");
-
-            correctionAdd("Amazon ECS", "Amazon Elastic Container Service");
-            correctionAdd("ECS", "Amazon Elastic Container Service");
-
-            correctionAdd("ECR", "Amazon Elastic Container Registry");
 
             correctionAdd("Amazon EC3", "Amazon S3");
             correctionAdd("amazon s3", "Amazon S3");
@@ -83661,9 +83679,6 @@ namespace OverflowHelper.core
 
             // Amazon AWS
             correctionAdd("Lambda Edge", "Lambda@Edge");
-
-            correctionAdd("AWS ELB", "Amazon AWS Elastic Load Balancing");
-            correctionAdd("ELB", "Amazon AWS Elastic Load Balancing");
 
             correctionAdd("AWS Aurora", "Amazon Aurora");
             correctionAdd("Aurora", "Amazon Aurora");
@@ -109565,6 +109580,9 @@ namespace OverflowHelper.core
             correctionAdd("enSH*Tification", "enshittification");
             correctionAdd("ensh*tification", "enshittification");
 
+            correctionAdd("SOL", "shit out of luck");
+            correctionAdd("SoL", "shit out of luck");
+
             // Note: "shit" is in an alternative word set
             correctionAdd("p.o.s", "piece of shit");
             correctionAdd("POS", "piece of shit");
@@ -109600,9 +109618,6 @@ namespace OverflowHelper.core
             correctionAdd("shitppsting", "shitposting");
             correctionAdd("SH!TPOSTING", "shitposting");
             correctionAdd("sh!tposting", "shitposting");
-
-            correctionAdd("SOL", "shit out of luck");
-            correctionAdd("SoL", "shit out of luck");
 
             correctionAdd("shit hit the fan", "the shit hit the fan");
             correctionAdd("SHTF", "the shit hit the fan");
@@ -109816,6 +109831,8 @@ namespace OverflowHelper.core
             correctionAdd("pedo", "pedophile");
 
             correctionAdd("sleeping forever", "dead");
+            correctionAdd("unalive", "dead");
+            correctionAdd("Dead", "dead");
             correctionAdd("ded", "dead");
 
             correctionAdd("dedly", "deadly");
@@ -110756,13 +110773,61 @@ namespace OverflowHelper.core
 
             URL_Add("SUSE Linux", "https://en.wikipedia.org/wiki/SUSE_Linux"); // Old: https://en.wikipedia.org/wiki/SUSE_Linux_distributions
 
-            URL_Add("separate", "https://en.wiktionary.org/wiki/separate#Adjective"); // Old: https://en.wiktionary.org/wiki/seperate
-
             URL_Add("Amazon EC2", "https://en.wikipedia.org/wiki/Amazon_Elastic_Compute_Cloud");
+
+            URL_Add("ELSER", "https://www.elastic.co/docs/explore-analyze/machine-learning/nlp/ml-nlp-elser");
+
+            URL_Add("ELK", "https://www.elastic.co/what-is/elk-stack");
+
+            URL_Add("Amazon Elastic Kubernetes Service", "https://aws.amazon.com/eks/");
+
+            URL_Add("Amazon Elastic Container Registry", "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html");
+
+            URL_Add("Amazon AWS Elastic Load Balancing", "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html");
+
+            URL_Add("Amazon Elastic Container Service", "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html");
+
+            URL_Add("AWS Elastic Beanstalk", "https://en.wikipedia.org/wiki/AWS_Elastic_Beanstalk");
+
+            URL_Add("Amazon CloudWatch", "https://en.wikipedia.org/wiki/Amazon_Elastic_Compute_Cloud#Amazon_CloudWatch");
+
+            URL_Add("Filebeat", "https://en.wikiversity.org/wiki/ElasticSearch/Filebeat");
 
             URL_Add("Amazon RDS", "https://en.wikipedia.org/wiki/Amazon_Relational_Database_Service"); // Old: https://en.wikipedia.org/wiki/Amazon_RDS
 
             URL_Add("Amazon S3", "https://en.wikipedia.org/wiki/Amazon_S3");
+
+            URL_Add("Amazon SNS", "https://en.wikipedia.org/wiki/Amazon_Simple_Notification_Service");
+
+            URL_Add("Amazon SQS", "https://en.wikipedia.org/wiki/Amazon_Simple_Queue_Service");
+
+            URL_Add("AWS Application Load Balancer", "https://en.wikipedia.org/wiki/Amazon_Web_Services#Application_Load_Balancer_security_issue");
+
+            URL_Add("AWS Amplify", "https://aws.amazon.com/amplify/");
+
+            URL_Add("AWS Systems Manager Agent", "https://docs.aws.amazon.com/systems-manager/latest/userguide/ssm-agent.html");
+
+            URL_Add("AWS OpsWorks", "https://docs.aws.amazon.com/opsworks/latest/userguide/welcome.html");
+
+            URL_Add("Amazon API Gateway", "https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html");
+
+            URL_Add("AWS CloudFormation", "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html");
+
+            URL_Add("AWS Lambda", "https://en.wikipedia.org/wiki/AWS_Lambda");
+
+            URL_Add("Lambda@Edge", "https://aws.amazon.com/lambda/edge/");
+
+            URL_Add("AWS CodePipeline", "https://aws.amazon.com/codepipeline/");
+
+            URL_Add("AWS Command Line Interface", "https://aws.amazon.com/cli/");
+
+            URL_Add("AWS Bedrock", "https://en.wikipedia.org/wiki/Amazon_Bedrock");
+
+            URL_Add("Elastic Cloud", "https://cloud.google.com/architecture/deploying-migrating-elastic-cloud-kubernetes-to-google-cloud");
+
+            URL_Add("kubectl", "https://en.wikipedia.org/wiki/Kubernetes#API_clients");
+
+            URL_Add("Minikube", "https://kubernetes.io/docs/tasks/tools/install-minikube/");
 
             URL_Add("XML", "https://en.wikipedia.org/wiki/XML");
 
@@ -111696,6 +111761,14 @@ namespace OverflowHelper.core
 
             URL_Add("believe", "https://en.wiktionary.org/wiki/believe#Verb");
 
+            URL_Add("believes", "https://en.wiktionary.org/wiki/believe#Verb");
+
+            URL_Add("believable", "https://en.wiktionary.org/wiki/believable#Adjective");
+
+            URL_Add("believed", "https://en.wiktionary.org/wiki/believe#Verb");
+
+            URL_Add("unbelievable", "https://en.wiktionary.org/wiki/unbelievable#Adjective");
+
             URL_Add("pronunciation", "https://en.wiktionary.org/wiki/pronunciation#Noun"); // Old: https://en.wiktionary.org/wiki/pronounciation
 
             URL_Add("particular", "https://en.wiktionary.org/wiki/particular#Adjective"); // Old: https://en.wiktionary.org/wiki/particular
@@ -111887,8 +111960,6 @@ namespace OverflowHelper.core
             URL_Add("hierarchical", "https://en.wiktionary.org/wiki/hierarchical#Adjective");
 
             URL_Add("procedure", "https://en.wiktionary.org/wiki/procedure#Noun");
-
-            URL_Add("separately", "https://en.wiktionary.org/wiki/separately#Adverb");
 
             URL_Add("title", "https://en.wiktionary.org/wiki/title#Noun");
 
@@ -113266,8 +113337,6 @@ namespace OverflowHelper.core
 
             URL_Add("prime number", "https://en.wiktionary.org/wiki/prime_number#Noun");
 
-            URL_Add("separated", "https://en.wiktionary.org/wiki/separated#Adjective");
-
             URL_Add("tic-tac-toe", "https://en.wikipedia.org/wiki/Tic-tac-toe");
 
             URL_Add("Træfik", "https://traefik.io/");
@@ -113371,8 +113440,6 @@ namespace OverflowHelper.core
             URL_Add("Tampermonkey", "https://en.wikipedia.org/wiki/Tampermonkey");
 
             URL_Add("Y Combinator", "https://en.wikipedia.org/wiki/Y_Combinator");
-
-            URL_Add("fortune favours the brave", "https://en.wiktionary.org/wiki/fortune_favours_the_brave#Proverb"); // Old: https://en.wiktionary.org/wiki/fortune_favours_the_brave#English
 
             URL_Add("tilde", "https://en.wiktionary.org/wiki/tilde#Noun");
 
@@ -113967,8 +114034,6 @@ namespace OverflowHelper.core
             URL_Add("Schindler's List", "https://en.wikipedia.org/wiki/Schindler's_List");
 
             URL_Add("Scrum master", "https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master");
-
-            URL_Add("believes", "https://en.wiktionary.org/wiki/believe#Verb");
 
             URL_Add("hierarchies", "https://en.wiktionary.org/wiki/hierarchy#Noun");
 
@@ -114944,8 +115009,6 @@ namespace OverflowHelper.core
 
             URL_Add("percentage point", "https://en.wikipedia.org/wiki/Percentage_point");
 
-            URL_Add("undisciplined", "https://en.wiktionary.org/wiki/undisciplined#Adjective");
-
             URL_Add("GNUstep", "https://en.wikipedia.org/wiki/GNUstep");
 
             URL_Add("JSGI", "https://en.wikipedia.org/wiki/JSGI");
@@ -115769,8 +115832,6 @@ namespace OverflowHelper.core
             URL_Add("Vladislav Artemiev", "https://en.wikipedia.org/wiki/Vladislav_Artemiev");
 
             URL_Add("algebra", "https://en.wikipedia.org/wiki/Algebra");
-
-            URL_Add("believable", "https://en.wiktionary.org/wiki/believable#Adjective");
 
             URL_Add("bilingual", "https://en.wiktionary.org/wiki/bilingual#Adjective");
 
@@ -116796,8 +116857,6 @@ namespace OverflowHelper.core
 
             URL_Add("extend", "https://en.wiktionary.org/wiki/extend#Verb");
 
-            URL_Add("luckily", "https://en.wiktionary.org/wiki/luckily#Adverb");
-
             URL_Add("professionality", "https://en.wiktionary.org/wiki/professionality#Noun");
 
             URL_Add("ip addr", "https://en.wikipedia.org/wiki/Iproute2");
@@ -117596,8 +117655,6 @@ namespace OverflowHelper.core
 
             URL_Add("attachment", "https://en.wiktionary.org/wiki/attachment#Noun");
 
-            URL_Add("build", "https://en.wiktionary.org/wiki/build#Verb");
-
             URL_Add("whistleblowing", "https://en.wiktionary.org/wiki/whistleblowing#Noun");
 
             URL_Add("Electric Fence", "https://en.wikipedia.org/wiki/Electric_Fence");
@@ -117782,8 +117839,6 @@ namespace OverflowHelper.core
 
             URL_Add("saving", "https://en.wiktionary.org/wiki/save#Verb");
 
-            URL_Add("Amazon CloudWatch", "https://en.wikipedia.org/wiki/Amazon_Elastic_Compute_Cloud#Amazon_CloudWatch");
-
             URL_Add("Bharti Airtel", "https://en.wikipedia.org/wiki/Bharti_Airtel");
 
             URL_Add("DTD", "https://en.wikipedia.org/wiki/Document_type_definition");
@@ -117911,8 +117966,6 @@ namespace OverflowHelper.core
             URL_Add("a means of", "https://en.wiktionary.org/wiki/means#Noun_2");
 
             URL_Add("hubris", "https://en.wiktionary.org/wiki/hubris#Noun");
-
-            URL_Add("self-discipline", "https://en.wiktionary.org/wiki/self-discipline#Noun");
 
             URL_Add("Chromebook", "https://en.wikipedia.org/wiki/Chromebook");
 
@@ -119967,8 +120020,6 @@ namespace OverflowHelper.core
             URL_Add("Islamophobic", "https://en.wiktionary.org/wiki/Islamophobic#Adjective");
 
             URL_Add("SparkyLinux", "https://en.wikipedia.org/wiki/SparkyLinux");
-
-            URL_Add("building", "https://en.wiktionary.org/wiki/build#Verb");
 
             URL_Add("edX", "https://en.wikipedia.org/wiki/EdX");
 
@@ -122052,8 +122103,6 @@ namespace OverflowHelper.core
 
             URL_Add("xinput", "https://wiki.archlinux.org/title/Xinput");
 
-            URL_Add("believed", "https://en.wiktionary.org/wiki/believe#Verb");
-
             URL_Add("includes", "https://en.wiktionary.org/wiki/include#Verb");
 
             URL_Add("Oryx", "https://www.zsa.io/oryx");
@@ -122273,8 +122322,6 @@ namespace OverflowHelper.core
             URL_Add("nonemployee", "https://en.wiktionary.org/wiki/nonemployee#Noun");
 
             URL_Add("quadruple", "https://en.wiktionary.org/wiki/quadruple#Verb");
-
-            URL_Add("tough luck", "https://en.wiktionary.org/wiki/tough_luck#Noun");
 
             URL_Add("joyride", "https://en.wiktionary.org/wiki/joyride#Noun");
 
@@ -122967,8 +123014,6 @@ namespace OverflowHelper.core
             URL_Add("GNU cflow", "https://en.wikipedia.org/wiki/GNU_cflow");
 
             URL_Add("HMAC", "https://en.wikipedia.org/wiki/HMAC");
-
-            URL_Add("unbelievable", "https://en.wiktionary.org/wiki/unbelievable#Adjective");
 
             URL_Add("metaclass", "https://en.wiktionary.org/wiki/metaclass#Noun");
 
@@ -124324,8 +124369,6 @@ namespace OverflowHelper.core
 
             URL_Add("warrant", "https://en.wiktionary.org/wiki/warrant#Verb");
 
-            URL_Add("builds", "https://en.wiktionary.org/wiki/build#Verb");
-
             URL_Add("Zalando", "https://en.wikipedia.org/wiki/Zalando");
 
             URL_Add("dual-use", "https://en.wiktionary.org/wiki/dual-use#Adjective");
@@ -125154,6 +125197,16 @@ namespace OverflowHelper.core
 
             URL_Add("luck", "https://en.wiktionary.org/wiki/luck#Noun");
 
+            URL_Add("luckily", "https://en.wiktionary.org/wiki/luckily#Adverb");
+
+            URL_Add("unlucky", "https://en.wiktionary.org/wiki/unlucky#Adjective");
+
+            URL_Add("tough luck", "https://en.wiktionary.org/wiki/tough_luck#Noun");
+
+            URL_Add("lots of luck", "https://idioms.thefreedictionary.com/Lots+of+luck!");
+
+            URL_Add("fortune favours the brave", "https://en.wiktionary.org/wiki/fortune_favours_the_brave#Proverb"); // Old: https://en.wiktionary.org/wiki/fortune_favours_the_brave#English
+
             URL_Add("factory", "https://en.wiktionary.org/wiki/factory#Noun");
 
             URL_Add("Marvel Rivals", "https://en.wikipedia.org/wiki/Marvel_Rivals");
@@ -125323,8 +125376,6 @@ namespace OverflowHelper.core
             URL_Add("obfuscate", "https://en.wiktionary.org/wiki/obfuscate#Verb");
 
             URL_Add("System Preferences", "https://en.wikipedia.org/wiki/System_Settings#System_Preferences_(Mac_OS_X)");
-
-            URL_Add("unlucky", "https://en.wiktionary.org/wiki/unlucky#Adjective");
 
             URL_Add("unscrupulous", "https://en.wiktionary.org/wiki/unscrupulous#Adjective");
 
@@ -126211,8 +126262,6 @@ namespace OverflowHelper.core
             URL_Add("JAR file", "https://en.wikipedia.org/wiki/JAR_%28file_format%29");
 
             URL_Add("JAR files", "https://en.wikipedia.org/wiki/JAR_%28file_format%29");
-
-            URL_Add("buildable", "https://en.wiktionary.org/wiki/buildable#Adjective");
 
             URL_Add("cout", "https://en.wikipedia.org/wiki/Input/output_%28C%2B%2B%29#Input/output_streams");
 
@@ -127632,6 +127681,16 @@ namespace OverflowHelper.core
 
             URL_Add("disciplines", "https://en.wiktionary.org/wiki/discipline#Noun");
 
+            URL_Add("undisciplined", "https://en.wiktionary.org/wiki/undisciplined#Adjective");
+
+            URL_Add("crossdisciplinary", "https://en.wiktionary.org/wiki/crossdisciplinary#Adjective");
+
+            URL_Add("interdisciplinary", "https://en.wiktionary.org/wiki/interdisciplinary#Adjective");
+
+            URL_Add("self-discipline", "https://en.wiktionary.org/wiki/self-discipline#Noun");
+
+            URL_Add("subdiscipline", "https://en.wiktionary.org/wiki/subdiscipline#Noun");
+
             URL_Add("GIL", "https://en.wikipedia.org/wiki/Global_interpreter_lock");
 
             URL_Add("dramatic reading", "https://en.wikipedia.org/wiki/Oral_interpretation");
@@ -127653,8 +127712,6 @@ namespace OverflowHelper.core
             URL_Add("visionary", "https://en.wiktionary.org/wiki/visionary#Noun");
 
             URL_Add("solitary", "https://en.wiktionary.org/wiki/solitary#Adjective");
-
-            URL_Add("crossdisciplinary", "https://en.wiktionary.org/wiki/crossdisciplinary#Adjective");
 
             URL_Add("voluntary", "https://en.wiktionary.org/wiki/voluntary#Adjective");
 
@@ -127689,8 +127746,6 @@ namespace OverflowHelper.core
             URL_Add("quandary", "https://en.wiktionary.org/wiki/quandary#Noun");
 
             URL_Add("auxiliary", "https://en.wiktionary.org/wiki/auxiliary#Adjective");
-
-            URL_Add("interdisciplinary", "https://en.wiktionary.org/wiki/interdisciplinary#Adjective");
 
             URL_Add("monetary", "https://en.wiktionary.org/wiki/monetary#Adjective");
 
@@ -129780,8 +129835,6 @@ namespace OverflowHelper.core
 
             URL_Add("DXVK", "https://en.wikipedia.org/wiki/Proton_(software)#Overview");
 
-            URL_Add("ELK", "https://www.elastic.co/what-is/elk-stack");
-
             URL_Add("Akiba Rubinstein", "https://en.wikipedia.org/wiki/Akiba_Rubinstein");
 
             URL_Add("arranging", "https://en.wiktionary.org/wiki/arrange#Verb");
@@ -130504,15 +130557,7 @@ namespace OverflowHelper.core
 
             URL_Add("Helm", "https://en.wikipedia.org/wiki/Kubernetes#History");
 
-            URL_Add("kubectl", "https://en.wikipedia.org/wiki/Kubernetes#API_clients");
-
-            URL_Add("Minikube", "https://kubernetes.io/docs/tasks/tools/install-minikube/");
-
-            URL_Add("Amazon Elastic Kubernetes Service", "https://aws.amazon.com/eks/");
-
             URL_Add("Stolon", "https://www.datazoom.io/setting-up-postgresql-on-kubernetes-using-stolon/");
-
-            URL_Add("Elastic Cloud", "https://cloud.google.com/architecture/deploying-migrating-elastic-cloud-kubernetes-to-google-cloud");
 
             URL_Add("input", "https://en.wiktionary.org/wiki/input#Noun");
 
@@ -131323,8 +131368,6 @@ namespace OverflowHelper.core
             URL_Add("rereport", "https://en.wiktionary.org/wiki/rereport#Verb");
 
             URL_Add("gist", "https://en.wiktionary.org/wiki/gist#Noun");
-
-            URL_Add("Amazon Elastic Container Registry", "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html");
 
             URL_Add("surrender", "https://en.wiktionary.org/wiki/surrender#Verb");
 
@@ -134608,8 +134651,6 @@ namespace OverflowHelper.core
 
             URL_Add("broken English", "https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us");
 
-            URL_Add("Filebeat", "https://en.wikiversity.org/wiki/ElasticSearch/Filebeat");
-
             URL_Add("SETI", "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence");
 
             URL_Add("Kagi", "https://en.wikipedia.org/wiki/Kagi_(search_engine)");
@@ -137765,12 +137806,6 @@ namespace OverflowHelper.core
 
             URL_Add("RabbitMQ", "https://en.wikipedia.org/wiki/RabbitMQ");
 
-            URL_Add("Amazon SNS", "https://en.wikipedia.org/wiki/Amazon_Simple_Notification_Service");
-
-            URL_Add("Amazon SQS", "https://en.wikipedia.org/wiki/Amazon_Simple_Queue_Service");
-
-            URL_Add("Amazon AWS Elastic Load Balancing", "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html");
-
             URL_Add("Gross–Pitaevskii equation", "https://en.wikipedia.org/wiki/Gross%E2%80%93Pitaevskii_equation");
 
             URL_Add("NAPI", "https://en.wikipedia.org/wiki/New_API");
@@ -138528,32 +138563,6 @@ namespace OverflowHelper.core
             URL_Add("verification", "https://en.wiktionary.org/wiki/verification#Noun");
 
             URL_Add("Application Verifier", "https://learn.microsoft.com/en-us/windows/win32/win7appqual/application-verifier"); // Old: <http://msdn.microsoft.com/en-us/library/windows/desktop/dd371695%28v=vs.85%29.aspx>
-
-            URL_Add("AWS Application Load Balancer", "https://en.wikipedia.org/wiki/Amazon_Web_Services#Application_Load_Balancer_security_issue");
-
-            URL_Add("AWS Amplify", "https://aws.amazon.com/amplify/");
-
-            URL_Add("AWS Elastic Beanstalk", "https://en.wikipedia.org/wiki/AWS_Elastic_Beanstalk");
-
-            URL_Add("AWS Systems Manager Agent", "https://docs.aws.amazon.com/systems-manager/latest/userguide/ssm-agent.html");
-
-            URL_Add("AWS OpsWorks", "https://docs.aws.amazon.com/opsworks/latest/userguide/welcome.html");
-
-            URL_Add("Amazon API Gateway", "https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html");
-
-            URL_Add("AWS CloudFormation", "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html");
-
-            URL_Add("Amazon Elastic Container Service", "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html");
-
-            URL_Add("AWS Lambda", "https://en.wikipedia.org/wiki/AWS_Lambda");
-
-            URL_Add("Lambda@Edge", "https://aws.amazon.com/lambda/edge/");
-
-            URL_Add("AWS CodePipeline", "https://aws.amazon.com/codepipeline/");
-
-            URL_Add("AWS Command Line Interface", "https://aws.amazon.com/cli/");
-
-            URL_Add("AWS Bedrock", "https://en.wikipedia.org/wiki/Amazon_Bedrock");
 
             URL_Add("old", "https://en.wiktionary.org/wiki/old#Adjective");
 
@@ -142967,6 +142976,12 @@ namespace OverflowHelper.core
 
             URL_Add("HVAC", "https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning");
 
+            URL_Add("separate", "https://en.wiktionary.org/wiki/separate#Adjective"); // Old: https://en.wiktionary.org/wiki/seperate
+
+            URL_Add("separately", "https://en.wiktionary.org/wiki/separately#Adverb");
+
+            URL_Add("separated", "https://en.wiktionary.org/wiki/separated#Adjective");
+
             URL_Add("separate the wheat from the chaff", "https://en.wiktionary.org/wiki/separate_the_wheat_from_the_chaff#Verb");
 
             URL_Add("theater", "https://en.wiktionary.org/wiki/theater#Noun");
@@ -145765,7 +145780,17 @@ namespace OverflowHelper.core
 
             URL_Add("s/PATTERN/REPLACEMENT/msixpodualngcer", "https://perldoc.perl.org/perlop.html#s%2f_PATTERN_%2f_REPLACEMENT_%2fmsixpodualngcer");
 
+            URL_Add("build", "https://en.wiktionary.org/wiki/build#Verb");
+
+            URL_Add("builds", "https://en.wiktionary.org/wiki/build#Verb");
+
+            URL_Add("building", "https://en.wiktionary.org/wiki/build#Verb");
+
+            URL_Add("buildable", "https://en.wiktionary.org/wiki/buildable#Adjective");
+
             URL_Add("built-in", "https://en.wiktionary.org/wiki/built-in#Adjective");
+
+            URL_Add("builder", "https://en.wiktionary.org/wiki/builder#Noun");
 
             URL_Add("prebuilt", "https://en.wiktionary.org/wiki/prebuilt#Adjective");
 
@@ -150029,6 +150054,8 @@ namespace OverflowHelper.core
 
             URL_Add("position-independent executable", "https://en.wikipedia.org/wiki/Position-independent_code");
 
+            URL_Add("shit out of luck", "https://en.wiktionary.org/wiki/shit_out_of_luck#Adjective");
+
             URL_Add("piece of shit", "https://en.wiktionary.org/wiki/POS#Noun");
 
             URL_Add("enshittify", "https://en.wiktionary.org/wiki/enshittify#Verb");
@@ -150054,8 +150081,6 @@ namespace OverflowHelper.core
             URL_Add("shitposting", "https://en.wikipedia.org/wiki/Shitposting");
 
             URL_Add("holy shit", "https://en.wiktionary.org/wiki/holy_shit#Interjection");
-
-            URL_Add("shit out of luck", "https://en.wiktionary.org/wiki/shit_out_of_luck#Adjective");
 
             URL_Add("Landau and Lifshitz (text book)", "https://en.wikipedia.org/wiki/Course_of_Theoretical_Physics");
 
@@ -154305,6 +154330,23 @@ namespace OverflowHelper.core
             correctionAdd("NPP_", "nuclear power plant_");
             correctionAdd("APS_", "nuclear power plant_");
 
+            correctionAdd("Good Luck_", "good luck_");
+            correctionAdd("Goodluck_", "good luck_");
+            correctionAdd("goodluck_", "good luck_");
+            correctionAdd("GL_", "good luck_");
+
+            // In 'The Hitchhiker's Guide to the Galaxy' (Vogon poetry)
+            //
+            // The reference is broken now...
+            //
+            // 'unlucky' (and 'lucky'): At 07 min 30 secs
+            //
+            correctionAdd("if you are unlucky_", "if you are very lucky, I will read some of my poetry first_");
+            correctionAdd("if you are lucky_", "if you are very lucky, I will read some of my poetry first_");
+            correctionAdd("are lucky_", "if you are very lucky, I will read some of my poetry first_");
+            correctionAdd("unlucky_", "if you are very lucky, I will read some of my poetry first_");
+            correctionAdd("lucky_", "if you are very lucky, I will read some of my poetry first_");
+
             // Idiomatic
             //
             correctionAdd("making all the molecules of hostesses' undergarments leap simultaneously one foot to the left_", "out of thin air_"); // For the cross-reference
@@ -154337,18 +154379,6 @@ namespace OverflowHelper.core
             correctionAdd("masochist on a diet_", "So I am a masochist on a diet, am I?_");
             correctionAdd("masochist_", "So I am a masochist on a diet, am I?_");
             correctionAdd("on a diet_", "So I am a masochist on a diet, am I?_");
-
-            // In 'The Hitchhiker's Guide to the Galaxy' (Vogon poetry)
-            //
-            // The reference is broken now...
-            //
-            // 'unlucky' (and 'lucky'): At 07 min 30 secs
-            //
-            correctionAdd("if you are unlucky_", "if you are very lucky, I will read some of my poetry first_");
-            correctionAdd("if you are lucky_", "if you are very lucky, I will read some of my poetry first_");
-            correctionAdd("are lucky_", "if you are very lucky, I will read some of my poetry first_");
-            correctionAdd("unlucky_", "if you are very lucky, I will read some of my poetry first_");
-            correctionAdd("lucky_", "if you are very lucky, I will read some of my poetry first_");
 
             // In 'The Hitchhiker's Guide to the Galaxy'. The book.
             correctionAdd("time travel_", "The main problem in time travel is that of grammar_");
@@ -166561,6 +166591,7 @@ namespace OverflowHelper.core
             correctionAdd("pic_", "picture_");
 
             correctionAdd("picutures_", "pictures_");
+            correctionAdd("pictured_", "pictures_"); // A true typo
             correctionAdd("pics_", "pictures_");
             correctionAdd("pix_", "pictures_");
 
@@ -168398,11 +168429,6 @@ namespace OverflowHelper.core
             correctionAdd("va_", "vs._"); // A true typo
             correctionAdd("Vs_", "vs._");
             correctionAdd("cs_", "vs._"); // A true typo
-
-            correctionAdd("Good Luck_", "good luck_");
-            correctionAdd("Goodluck_", "good luck_");
-            correctionAdd("goodluck_", "good luck_");
-            correctionAdd("GL_", "good luck_");
 
             correctionAdd("had_", "bad_");
 
@@ -170466,10 +170492,6 @@ namespace OverflowHelper.core
 
             URL_Add("disaster recovery_", "https://en.wikipedia.org/wiki/Disaster_recovery");
 
-            URL_Add("belief_", "https://en.wiktionary.org/wiki/belief#Noun");
-
-            URL_Add("beliefs_", "https://en.wiktionary.org/wiki/belief#Noun");
-
             URL_Add("enthusiasts_", "https://en.wiktionary.org/wiki/enthusiast#Noun");
 
             URL_Add("bra–ket notation_", "https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation");
@@ -170767,8 +170789,6 @@ namespace OverflowHelper.core
             URL_Add("vs._", "https://en.wiktionary.org/wiki/vs.#Preposition");
 
             URL_Add("solve_", "https://en.wiktionary.org/wiki/solve#Verb");
-
-            URL_Add("good luck_", "https://en.wiktionary.org/wiki/good_luck#Interjection");
 
             URL_Add("bad_", "https://en.wiktionary.org/wiki/bad#Adjective");
 
@@ -173022,6 +173042,10 @@ namespace OverflowHelper.core
 
             URL_Add("teenie-tiny_", "https://www.youtube.com/watch?v=ICkWjdQuK7Q");
 
+            URL_Add("good luck_", "https://en.wiktionary.org/wiki/good_luck#Interjection");
+
+            URL_Add("if you are very lucky, I will read some of my poetry first_", "https://www.youtube.com/watch?v=F5P3lZu4xeI&list=PLSoD2CcPrumFUOPyA8aLONTz5jr-IQFu5&index=6&t=0m47s");
+
             URL_Add("a leading theory_", "https://www.youtube.com/watch?v=UuCqeg4zV_o&list=PLSoD2CcPrumFJREVL6RmMnZP5U7sGYYi2&t=51s");
 
             URL_Add("out of thin air_", "https://en.wiktionary.org/wiki/out_of_thin_air#Adverb");
@@ -173035,8 +173059,6 @@ namespace OverflowHelper.core
             URL_Add("dying for a cup of tea_", "https://www.youtube.com/watch?v=V_mR4UN6RVA&t=3m10s");
 
             URL_Add("So I am a masochist on a diet, am I?_", "https://www.youtube.com/watch?v=eAswvg60FnY&t=1m23s");
-
-            URL_Add("if you are very lucky, I will read some of my poetry first_", "https://www.youtube.com/watch?v=F5P3lZu4xeI&list=PLSoD2CcPrumFUOPyA8aLONTz5jr-IQFu5&index=6&t=0m47s");
 
             URL_Add("Git branch_", "https://en.wikipedia.org/wiki/Git#Data_structures");
 
@@ -173271,8 +173293,6 @@ namespace OverflowHelper.core
             URL_Add("falling into a trap_", "https://en.wiktionary.org/wiki/fall_into_a_trap#Verb");
 
             URL_Add("downfall_", "https://en.wiktionary.org/wiki/downfall#Noun");
-
-            URL_Add("We believe that Internet Explorer is a really good browser._", "https://www.youtube.com/watch?v=ZCCvKlrHB7k&t=13m21s");
 
             URL_Add("simulated intelligence hallucination_", "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)");
 
@@ -174569,6 +174589,12 @@ namespace OverflowHelper.core
             URL_Add("data-driven configuration_", "https://docs.qmk.fm/data_driven_config#data-driven-configuration"); // Old: <https://docs.qmk.fm/#/data_driven_config>
 
             URL_Add("higher-dimensional_", "https://en.wikipedia.org/wiki/Higher-dimensional_algebra");
+
+            URL_Add("belief_", "https://en.wiktionary.org/wiki/belief#Noun");
+
+            URL_Add("beliefs_", "https://en.wiktionary.org/wiki/belief#Noun");
+
+            URL_Add("We believe that Internet Explorer is a really good browser._", "https://www.youtube.com/watch?v=ZCCvKlrHB7k&t=13m21s");
 
         } //addLookupData_alternativeWordSet()
 
