@@ -2322,6 +2322,7 @@ namespace OverflowHelper.core
 
             correctionAdd("venn diagram", "Venn diagram");
 
+            correctionAdd("multiplicate", "multiply");
             correctionAdd("Multiply", "multiply");
             correctionAdd("mutliply", "multiply");
 
@@ -2885,6 +2886,9 @@ namespace OverflowHelper.core
             correctionAdd("beutifull", "beautiful");
             correctionAdd("beatiful", "beautiful");
             correctionAdd("beutiful", "beautiful");
+
+            correctionAdd("Action", "action");
+            correctionAdd("ation", "action");
 
             correctionAdd("beat the whole purpose", "defeat the purpose");
 
@@ -3779,6 +3783,9 @@ namespace OverflowHelper.core
             // Electronics
             correctionAdd("TO220", "TO-220");
 
+            correctionAdd("Thin Shrink Small Outline Package", "TSSOP");
+            correctionAdd("thin shrink small outline package", "TSSOP");
+
             // Electronics
             correctionAdd("BJT", "bipolar junction transistor");
             correctionAdd("bip", "bipolar junction transistor");
@@ -4235,8 +4242,8 @@ namespace OverflowHelper.core
             correctionAdd("ASIX", "ASIC"); // A true typo
 
             // Electronics
-            correctionAdd("system-on-chip", "system on a chip");
             correctionAdd("system-on-a-chip", "system on a chip");
+            correctionAdd("system-on-chip", "system on a chip");
             correctionAdd("SoCs", "system on a chip"); // Not 100% correct - plural.
             correctionAdd("SoC", "system on a chip");
 
@@ -6240,6 +6247,7 @@ namespace OverflowHelper.core
             // Note: "STMicroelectronics" is in an alternative word set
             //
             correctionAdd("STM32Cube MX", "STM32CubeMX");
+            correctionAdd("STM32 CubeMX", "STM32CubeMX");
             correctionAdd("stm32cubemx", "STM32CubeMX");
             correctionAdd("stm32CUBEMX", "STM32CubeMX");
             correctionAdd("STM32cubemx", "STM32CubeMX");
@@ -6567,6 +6575,7 @@ namespace OverflowHelper.core
             correctionAdd("trail and error", "trial and error");
             correctionAdd("try and error", "trial and error");
             correctionAdd("trial & error", "trial and error");
+            correctionAdd("trial-n-error", "trial and error");
             correctionAdd("try & error", "trial and error");
 
             correctionAdd("erroronious", "erroneous");
@@ -17735,6 +17744,7 @@ namespace OverflowHelper.core
 
             correctionAdd("particopation", "participation");
             correctionAdd("partipication", "participation");
+            correctionAdd("participacion", "participation");
             correctionAdd("particpation", "participation");
 
             // We need a better reference...
@@ -35310,11 +35320,15 @@ namespace OverflowHelper.core
             correctionAdd("coverup", "cover-up");
 
             correctionAdd("recovert", "recover");
+            correctionAdd("Recorver", "recover");
+            correctionAdd("recorver", "recover");
 
             correctionAdd("non-recoverable", "nonrecoverable");
             correctionAdd("non recoverable", "nonrecoverable");
 
             correctionAdd("unreconverable", "unrecoverable");
+
+            correctionAdd("recovation", "revocation");
 
             correctionAdd("dicovered", "discovered");
             correctionAdd("discoverd", "discovered");
@@ -36747,6 +36761,64 @@ namespace OverflowHelper.core
             correctionAdd("nservicebus", "NServiceBus");
 
             correctionAdd("Unstructured Supplementary Service Data", "USSD");
+
+            correctionAdd("esacape", "escape");
+            correctionAdd("escapce", "escape");
+            correctionAdd("espaced", "escape");
+            correctionAdd("Escape", "escape");
+            correctionAdd("Esacpe", "escape");
+            correctionAdd("esacpe", "escape");
+            correctionAdd("excape", "escape");
+            correctionAdd("esapce", "escape");
+            correctionAdd("scape", "escape");
+
+            correctionAdd("escapeing", "escaping");
+            correctionAdd("scaping", "escaping");
+
+            correctionAdd("un-escape", "unescape");
+
+            correctionAdd("un-escaped", "unescaped");
+
+            correctionAdd("Inckscape", "Inkscape");
+            correctionAdd("inkscape", "Inkscape");
+            correctionAdd("InkScape", "Inkscape");
+            correctionAdd("incscape", "Inkscape");
+            correctionAdd("Incscape", "Inkscape");
+            correctionAdd("Inkspace", "Inkscape");
+            correctionAdd("inkspace", "Inkscape");
+            correctionAdd("Inskape", "Inkscape");
+            correctionAdd("Inscape", "Inkscape");
+
+            correctionAdd("scape goat", "scapegoat");
+
+            correctionAdd("landet", "landed");
+
+            correctionAdd("landsapce", "landscape");
+
+            correctionAdd("realestate", "real estate");
+
+            correctionAdd("landord", "landlord");
+
+            correctionAdd("land owner", "landowner");
+
+            // Real estate
+            correctionAdd("Realtor", "realtor");
+
+            correctionAdd("grap", "grab");
+
+            correctionAdd("grabed", "grabbed");
+
+            correctionAdd("graber", "grabber");
+
+            correctionAdd("land-grab", "landgrab");
+
+            correctionAdd("attention grabbing", "attention-grabbing");
+
+            correctionAdd("attenttion", "attention");
+            correctionAdd("atenttion", "attention");
+            correctionAdd("Attantion", "attention");
+            correctionAdd("attantion", "attention");
+            correctionAdd("attetion", "attention");
 
             correctionAdd("tiring", "tiering");
 
@@ -61774,18 +61846,21 @@ namespace OverflowHelper.core
             correctionAdd("Wiki", "wiki");
             correctionAdd("WiKi", "wiki");
 
-            correctionAdd("wiktionary", "Wiktionary");
-            correctionAdd("Wikitionary", "Wiktionary");
-
-            correctionAdd("wikibooks", "Wikibooks");
-
-            correctionAdd("wikimedia commons", "Wikimedia Commons");
+            correctionAdd("tiddlywiki.com", "TiddlyWiki");
+            correctionAdd("tiddlywiki", "TiddlyWiki");
 
             correctionAdd("Media Wiki", "MediaWiki");
             correctionAdd("mediaiwiki", "MediaWiki");
             correctionAdd("mediawiki", "MediaWiki");
             correctionAdd("MEDIAWIKI", "MediaWiki");
             correctionAdd("Mediawiki", "MediaWiki");
+
+            correctionAdd("wiktionary", "Wiktionary");
+            correctionAdd("Wikitionary", "Wiktionary");
+
+            correctionAdd("wikibooks", "Wikibooks");
+
+            correctionAdd("wikimedia commons", "Wikimedia Commons");
 
             correctionAdd("Wiki Media", "Wikimedia Foundation");
             correctionAdd("wikimedia", "Wikimedia Foundation");
@@ -64781,6 +64856,7 @@ namespace OverflowHelper.core
             correctionAdd("delusionial", "delusional");
 
             correctionAdd("bait and switch", "bait-and-switch");
+            correctionAdd("bait-n-switch", "bait-and-switch");
 
             correctionAdd("strick", "strict");
 
@@ -79971,63 +80047,7 @@ namespace OverflowHelper.core
 
             // A password manager
             correctionAdd("bitwarden", "Bitwarden");
-
-            correctionAdd("esacape", "escape");
-            correctionAdd("escapce", "escape");
-            correctionAdd("espaced", "escape");
-            correctionAdd("Escape", "escape");
-            correctionAdd("Esacpe", "escape");
-            correctionAdd("esacpe", "escape");
-            correctionAdd("excape", "escape");
-            correctionAdd("esapce", "escape");
-
-            correctionAdd("escapeing", "escaping");
-            correctionAdd("scaping", "escaping");
-
-            correctionAdd("un-escape", "unescape");
-
-            correctionAdd("un-escaped", "unescaped");
-
-            correctionAdd("Inckscape", "Inkscape");
-            correctionAdd("inkscape", "Inkscape");
-            correctionAdd("InkScape", "Inkscape");
-            correctionAdd("incscape", "Inkscape");
-            correctionAdd("Incscape", "Inkscape");
-            correctionAdd("Inkspace", "Inkscape");
-            correctionAdd("inkspace", "Inkscape");
-            correctionAdd("Inskape", "Inkscape");
-            correctionAdd("Inscape", "Inkscape");
-
-            correctionAdd("scape goat", "scapegoat");
-
-            correctionAdd("landet", "landed");
-
-            correctionAdd("landsapce", "landscape");
-
-            correctionAdd("realestate", "real estate");
-
-            correctionAdd("landord", "landlord");
-
-            correctionAdd("land owner", "landowner");
-
-            // Real estate
-            correctionAdd("Realtor", "realtor");
-
-            correctionAdd("grap", "grab");
-
-            correctionAdd("grabed", "grabbed");
-
-            correctionAdd("graber", "grabber");
-
-            correctionAdd("land-grab", "landgrab");
-
-            correctionAdd("attention grabbing", "attention-grabbing");
-
-            correctionAdd("attenttion", "attention");
-            correctionAdd("atenttion", "attention");
-            correctionAdd("Attantion", "attention");
-            correctionAdd("attantion", "attention");
-            correctionAdd("attetion", "attention");
+            correctionAdd("bitwatden", "Bitwarden"); // A true typo of the misspelling 'bitwarden'
 
             correctionAdd("boycot", "boycott");
             correctionAdd("BOWCOT", "boycott");
@@ -102182,6 +102202,7 @@ namespace OverflowHelper.core
             correctionAdd("Phillosofy", "philosophy");
             correctionAdd("phillosofy", "philosophy");
             correctionAdd("philosofy", "philosophy");
+            correctionAdd("philsophy", "philosophy");
             correctionAdd("philophy", "philosophy");
 
             correctionAdd("phylosopher", "philosopher");
@@ -107471,8 +107492,6 @@ namespace OverflowHelper.core
 
             correctionAdd("MU-MIMO", "Multi-user MIMO");
 
-            correctionAdd("ation", "action");
-
             correctionAdd("Spider Oak", "SpiderOak");
 
             correctionAdd("gdal", "GDAL");
@@ -108022,8 +108041,6 @@ namespace OverflowHelper.core
             correctionAdd("psiphon", "Psiphon");
 
             correctionAdd("snyk", "Snyk");
-
-            correctionAdd("recovation", "revocation");
 
             correctionAdd("cardano", "Cardano");
             correctionAdd("Cardono", "Cardano");
@@ -112565,6 +112582,8 @@ namespace OverflowHelper.core
             URL_Add("Mediterranean", "https://en.wiktionary.org/wiki/Mediterranean#Adjective");
 
             URL_Add("Medium", "https://en.wikipedia.org/wiki/Medium_(website)");
+
+            URL_Add("TiddlyWiki", "https://en.wikipedia.org/wiki/TiddlyWiki");
 
             URL_Add("MediaWiki", "https://en.wikipedia.org/wiki/MediaWiki");
 
@@ -118032,6 +118051,8 @@ namespace OverflowHelper.core
 
             URL_Add("TO-220", "https://en.wikipedia.org/wiki/TO-220");
 
+            URL_Add("TSSOP", "https://en.wikipedia.org/wiki/Thin_shrink_small_outline_package");
+
             URL_Add("The Home Depot", "https://en.wikipedia.org/wiki/The_Home_Depot");
 
             URL_Add("gallery", "https://en.wiktionary.org/wiki/gallery#Noun");
@@ -118185,8 +118206,6 @@ namespace OverflowHelper.core
             URL_Add("dereferencing", "https://en.wiktionary.org/wiki/dereference#Verb");
 
             URL_Add("noncommitted", "https://en.wiktionary.org/wiki/noncommitted#Adjective");
-
-            URL_Add("nonrecoverable", "https://en.wiktionary.org/wiki/nonrecoverable#Adjective");
 
             URL_Add("Alzheimer's disease", "https://en.wikipedia.org/wiki/Alzheimer's_disease");
 
@@ -121903,8 +121922,6 @@ namespace OverflowHelper.core
             URL_Add("corner case", "https://en.wiktionary.org/wiki/corner_case#Noun");
 
             URL_Add("ProLiant", "https://en.wikipedia.org/wiki/ProLiant");
-
-            URL_Add("unrecoverable", "https://en.wiktionary.org/wiki/unrecoverable#Adjective");
 
             URL_Add("predate", "https://en.wiktionary.org/wiki/predate#Verb");
 
@@ -146813,6 +146830,12 @@ namespace OverflowHelper.core
 
             URL_Add("recover", "https://en.wiktionary.org/wiki/recover#Verb");
 
+            URL_Add("unrecoverable", "https://en.wiktionary.org/wiki/unrecoverable#Adjective");
+
+            URL_Add("nonrecoverable", "https://en.wiktionary.org/wiki/nonrecoverable#Adjective");
+
+            URL_Add("Recovery Time Objective", "https://en.wikipedia.org/wiki/Disaster_recovery#Recovery_Time_Objective");
+
             URL_Add("reconvert", "https://en.wiktionary.org/wiki/reconvert#Verb");
 
             URL_Add("reconsider", "https://en.wiktionary.org/wiki/reconsider#Verb");
@@ -147066,8 +147089,6 @@ namespace OverflowHelper.core
             URL_Add("Retrofit", "https://square.github.io/retrofit/"); // Old: <http://square.github.io/retrofit/>
 
             URL_Add("Recoil", "https://recoiljs.org/");
-
-            URL_Add("Recovery Time Objective", "https://en.wikipedia.org/wiki/Disaster_recovery#Recovery_Time_Objective");
 
             URL_Add("Reykjavík", "https://en.wikipedia.org/wiki/Reykjav%C3%ADk");
 
@@ -165350,7 +165371,7 @@ namespace OverflowHelper.core
             correctionAdd("Experience_", "experience_");
             correctionAdd("experiance_", "experience_");
             correctionAdd("experinece_", "experience_");
-            correctionAdd("experaince_", "experience_");
+            correctionAdd("experaince_", "experience_"); // A true typo of the misspelling 'experiance'
             correctionAdd("experince_", "experience_");
             correctionAdd("expirians_", "experience_");
             correctionAdd("Eperience_", "experience_");
@@ -168070,6 +168091,7 @@ namespace OverflowHelper.core
             correctionAdd("Responce_", "response_");
             correctionAdd("responce_", "response_");
             correctionAdd("resposne_", "response_");
+            correctionAdd("repsonse_", "response_"); // A true typo
             correctionAdd("reponse_", "response_");
             correctionAdd("Reponse_", "response_");
             correctionAdd("respond_", "response_");
@@ -170537,8 +170559,6 @@ namespace OverflowHelper.core
             URL_Add("Mrs_", "https://en.wiktionary.org/wiki/Mrs#Noun");
 
             URL_Add("Gulag_", "https://en.wikipedia.org/wiki/Gulag");
-
-            URL_Add("disaster recovery_", "https://en.wikipedia.org/wiki/Disaster_recovery");
 
             URL_Add("enthusiasts_", "https://en.wiktionary.org/wiki/enthusiast#Noun");
 
@@ -174650,6 +174670,8 @@ namespace OverflowHelper.core
 
             URL_Add("Moscow time zone_", "https://en.wikipedia.org/wiki/Moscow_Time");
 
+            URL_Add("disaster recovery_", "https://en.wikipedia.org/wiki/Disaster_recovery");
+
         } //addLookupData_alternativeWordSet()
 
 
@@ -176954,6 +176976,7 @@ namespace OverflowHelper.core
             // Electronics. Integrated circuit (ICs)
             //
             //  AKA SOIC. Though there is confusion.
+            correctionAdd("small outline package__", "SOP__");
             correctionAdd("sop__", "SOP__");
 
             // The adjective (not electronics)
@@ -184191,6 +184214,8 @@ namespace OverflowHelper.core
             correctionAdd("September___", "2001 September 11 terrorist attacks___"); // For the cross-reference
             correctionAdd("9/11___", "2001 September 11 terrorist attacks___");
 
+            correctionAdd("ES___", "event sourcing___");
+
             // Of the "B" programming language (also by Dennis Ritchie)
             //
             // Alternative URLs:
@@ -184669,39 +184694,9 @@ namespace OverflowHelper.core
 
             URL_Add("Microsoft___", "https://en.wikipedia.org/wiki/Microsoft");
 
-            URL_Add("RGB_RED (0xFF0000)___", "https://github.com/qmk/qmk_firmware/blob/master/quantum/color.h#L41");
-
-            URL_Add("Cherry MX Green switches___", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
-
             URL_Add("BlackBerry___", "https://en.wikipedia.org/wiki/BlackBerry");
 
-            URL_Add("Redragon___", "https://switchandclick.com/is-redragon-good-budget-meets-performance/");
-
             URL_Add("subreddit___", "https://en.wikipedia.org/wiki/Reddit#Subreddits");
-
-            URL_Add("Keychron Via clone (AKA Keychron Launcher) bug bricking the Bluetooth module by flashing completely wrong firmware___", "https://www.reddit.com/r/Keychron/comments/1buwibx/comment/lafqz99/");
-
-            URL_Add("weird behaviour in QMK-based keyboard if not resetting to factory defaults___", "https://www.reddit.com/r/Keychron/comments/1dwocvh/comment/lioza8e/");
-
-            URL_Add("extra information may be required to recover from bricking the main firmware of a Keychron keyboard___", "https://www.reddit.com/r/Keychron/comments/1dwocvh/comment/lby5g3e/");
-
-            URL_Add("the first step in troubleshooting a mechanical keyboard is reseating (and only reseating)___", "https://www.reddit.com/r/Keychron/comments/1i5flhz/comment/mhl8w41/");
-
-            URL_Add("QMK debounce methods/algorithms___", "https://docs.qmk.fm/feature_debounce_type#debounce-method");
-
-            URL_Add("key combinations___", "https://en.wikipedia.org/wiki/Keyboard_shortcut");
-
-            URL_Add("NKRO_ENABLE___", "https://docs.qmk.fm/config_options#usb-endpoint-limitations");
-
-            URL_Add("nRF5340___", "https://en.wikipedia.org/wiki/Nordic_Semiconductor#nRF53_Series_SoC");
-
-            URL_Add("nRF52840___", "https://en.wikipedia.org/wiki/Nordic_Semiconductor#nRF52_Series_SoCs");
-
-            URL_Add("lubrication___", "https://en.wiktionary.org/wiki/lubrication#Noun");
-
-            URL_Add("Keychron '2.4 GHz' dongle firmware___", "https://www.keychron.com/pages/how-to-flash-the-firmware-for-the-keychron-receiver");
-
-            URL_Add("Monkeytype___", "https://github.com/monkeytypegame/monkeytype");
 
             URL_Add("stored procedure___", "https://en.wikipedia.org/wiki/Stored_procedure");
 
@@ -184826,6 +184821,38 @@ namespace OverflowHelper.core
             URL_Add("stop-loss order___", "https://en.wikipedia.org/wiki/Order_(exchange)#Stop_orders");
 
             URL_Add("period___", "https://en.wiktionary.org/wiki/period#Noun");
+
+            URL_Add("RGB_RED (0xFF0000)___", "https://github.com/qmk/qmk_firmware/blob/master/quantum/color.h#L41");
+
+            URL_Add("Cherry MX Green switches___", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
+
+            URL_Add("Redragon___", "https://switchandclick.com/is-redragon-good-budget-meets-performance/");
+
+            URL_Add("Keychron Via clone (AKA Keychron Launcher) bug bricking the Bluetooth module by flashing completely wrong firmware___", "https://www.reddit.com/r/Keychron/comments/1buwibx/comment/lafqz99/");
+
+            URL_Add("weird behaviour in QMK-based keyboard if not resetting to factory defaults___", "https://www.reddit.com/r/Keychron/comments/1dwocvh/comment/lioza8e/");
+
+            URL_Add("the first step in troubleshooting a mechanical keyboard is reseating (and only reseating)___", "https://www.reddit.com/r/Keychron/comments/1i5flhz/comment/mhl8w41/");
+
+            URL_Add("QMK debounce methods/algorithms___", "https://docs.qmk.fm/feature_debounce_type#debounce-method");
+
+            URL_Add("key combinations___", "https://en.wikipedia.org/wiki/Keyboard_shortcut");
+
+            URL_Add("NKRO_ENABLE___", "https://docs.qmk.fm/config_options#usb-endpoint-limitations");
+
+            URL_Add("nRF5340___", "https://en.wikipedia.org/wiki/Nordic_Semiconductor#nRF53_Series_SoC");
+
+            URL_Add("nRF52840___", "https://en.wikipedia.org/wiki/Nordic_Semiconductor#nRF52_Series_SoCs");
+
+            URL_Add("lubrication___", "https://en.wiktionary.org/wiki/lubrication#Noun");
+
+            URL_Add("Keychron '2.4 GHz' dongle firmware___", "https://www.keychron.com/pages/how-to-flash-the-firmware-for-the-keychron-receiver");
+
+            URL_Add("Monkeytype___", "https://github.com/monkeytypegame/monkeytype");
+
+            URL_Add("extra information may be required to recover from bricking the main firmware of a Keychron keyboard___", "https://www.reddit.com/r/Keychron/comments/1dwocvh/comment/lby5g3e/");
+
+            URL_Add("event sourcing___", "https://en.wikipedia.org/wiki/Single_source_of_truth#Architectures_or_architectural_features");
 
         } //addLookupData_alternativeWordSet3()
 
