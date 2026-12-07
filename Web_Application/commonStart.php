@@ -69,7 +69,7 @@
     #
     function get_EditOverflowID()
     {
-        return "Edit Overflow v. 1.1.52a417 2026-12-06T232811+0";
+        return "Edit Overflow v. 1.1.52a418 2026-12-07T023709Z+0";
     }
 
 
