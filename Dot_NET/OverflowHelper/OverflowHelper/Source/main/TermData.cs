@@ -1161,6 +1161,30 @@ namespace OverflowHelper.core
             correctionAdd("Windows Nano server", "Microsoft Nano Server");
             correctionAdd("Windows Nano", "Microsoft Nano Server");
 
+            correctionAdd("binded", "bound");
+
+            correctionAdd("bouding", "bounding");
+
+            correctionAdd("unbinded", "unbound");
+
+            correctionAdd("rebinded", "rebound");
+
+            correctionAdd("boundry", "boundary");
+
+            correctionAdd("boundries", "boundaries");
+
+            correctionAdd("outbount", "outbound");
+
+            correctionAdd("out of bound", "out-of-bounds");
+            correctionAdd("out Of Bound", "out-of-bounds");
+            correctionAdd("outOfBound", "out-of-bounds");
+
+            correctionAdd("bouding box", "bounding box");
+
+            correctionAdd("Axis-Aligned Bounding Box", "AABB");
+            correctionAdd("axis-aligned bounding box", "AABB");
+            correctionAdd("aabb", "AABB");
+
             // The common noun
             correctionAdd("foramate", "format");
             correctionAdd("formate", "format");
@@ -3783,6 +3807,10 @@ namespace OverflowHelper.core
             // Electronics
             correctionAdd("TO220", "TO-220");
 
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Small_outline_integrated_circuit#Thin-shrink_small-outline_package_(TSSOP)>
+            //
             correctionAdd("Thin Shrink Small Outline Package", "TSSOP");
             correctionAdd("thin shrink small outline package", "TSSOP");
 
@@ -6383,6 +6411,7 @@ namespace OverflowHelper.core
             correctionAdd("gorrilla", "gorilla");
 
             correctionAdd("frame work", "framework");
+            correctionAdd("faramework", "framework");
             correctionAdd("framewrok", "framework");
             correctionAdd("freamwork", "framework");
             correctionAdd("FrameWork", "framework");
@@ -13857,6 +13886,8 @@ namespace OverflowHelper.core
             correctionAdd("Dependancy", "dependency");
             correctionAdd("dependecie", "dependency");
             correctionAdd("dependenci", "dependency");
+            correctionAdd("Depencency", "dependency");
+            correctionAdd("depencency", "dependency");
             correctionAdd("depedency", "dependency");
             correctionAdd("dependeci", "dependency");
             correctionAdd("dependecy", "dependency");
@@ -55665,19 +55696,6 @@ namespace OverflowHelper.core
             correctionAdd("clion", "CLion");
             correctionAdd("Clion", "CLion");
 
-            // An IDE. C, C++, and Fortran.
-            correctionAdd("Code::blocks", "Code::Blocks");
-            correctionAdd("code::blocks", "Code::Blocks");
-            correctionAdd("Code Blocks", "Code::Blocks");
-            correctionAdd("code::block", "Code::Blocks");
-            correctionAdd("code blocks", "Code::Blocks");
-            correctionAdd("code:blocks", "Code::Blocks");
-            correctionAdd("Code::Block", "Code::Blocks");
-            correctionAdd("CodeBlocks", "Code::Blocks");
-            correctionAdd("codeblocks", "Code::Blocks");
-            correctionAdd("Codeblocks", "Code::Blocks");
-            correctionAdd("codeblock", "Code::Blocks");
-
             // A cross-platform IDE. E.g., Python, Perl, PHP, Ruby, and Tcl.
             correctionAdd("Komodo ide", "Komodo IDE");
             correctionAdd("Komodo", "Komodo IDE");
@@ -61846,6 +61864,10 @@ namespace OverflowHelper.core
             correctionAdd("Wiki", "wiki");
             correctionAdd("WiKi", "wiki");
 
+            // Alternative URLs:
+            //
+            //   <https://tiddlywiki.com/>
+            //
             correctionAdd("tiddlywiki.com", "TiddlyWiki");
             correctionAdd("tiddlywiki", "TiddlyWiki");
 
@@ -61855,8 +61877,8 @@ namespace OverflowHelper.core
             correctionAdd("MEDIAWIKI", "MediaWiki");
             correctionAdd("Mediawiki", "MediaWiki");
 
-            correctionAdd("wiktionary", "Wiktionary");
             correctionAdd("Wikitionary", "Wiktionary");
+            correctionAdd("wiktionary", "Wiktionary");
 
             correctionAdd("wikibooks", "Wikibooks");
 
@@ -63803,6 +63825,8 @@ namespace OverflowHelper.core
             correctionAdd("listenting", "listening");
             correctionAdd("listerning", "listening");
             correctionAdd("listeting", "listening");
+            correctionAdd("Litsening", "listening");
+            correctionAdd("litsening", "listening");
 
             correctionAdd("listner", "listener");
 
@@ -75278,24 +75302,6 @@ namespace OverflowHelper.core
             correctionAdd("charset", "character set");
             correctionAdd("chaset", "character set");
 
-            correctionAdd("binded", "bound");
-
-            correctionAdd("bouding", "bounding");
-
-            correctionAdd("unbinded", "unbound");
-
-            correctionAdd("rebinded", "rebound");
-
-            correctionAdd("out of bound", "out-of-bounds");
-            correctionAdd("out Of Bound", "out-of-bounds");
-            correctionAdd("outOfBound", "out-of-bounds");
-
-            correctionAdd("bouding box", "bounding box");
-
-            correctionAdd("Axis-Aligned Bounding Box", "AABB");
-            correctionAdd("axis-aligned bounding box", "AABB");
-            correctionAdd("aabb", "AABB");
-
             correctionAdd("LSOF", "lsof");
 
             correctionAdd("a mean of", "a means of");
@@ -80523,6 +80529,7 @@ namespace OverflowHelper.core
             correctionAdd("signal r", "SignalR");
             correctionAdd("Signal R", "SignalR");
             correctionAdd("SingnalR", "SignalR");
+            correctionAdd("singnalR", "SignalR");
             correctionAdd("signalr", "SignalR");
             correctionAdd("signalR", "SignalR");
             correctionAdd("Signalr", "SignalR");
@@ -80872,6 +80879,7 @@ namespace OverflowHelper.core
             correctionAdd("Blazer", "Blazor");
             correctionAdd("blazor", "Blazor");
             correctionAdd("blazer", "Blazor");
+            correctionAdd("balzor", "Blazor");
 
             // .NET
             correctionAdd("SOS", "SOS (Son of Strike)");
@@ -83732,8 +83740,6 @@ namespace OverflowHelper.core
             correctionAdd("Correto", "Amazon Corretto");
             correctionAdd("correto", "Amazon Corretto");
 
-            correctionAdd("boundries", "boundaries");
-
             correctionAdd("SoftPedia", "Softpedia");
 
             correctionAdd("supper", "super");
@@ -84515,6 +84521,7 @@ namespace OverflowHelper.core
             correctionAdd("cosnt", "constant");
             correctionAdd("const", "constant");
 
+            correctionAdd("constently", "constantly");
             correctionAdd("costantly", "constantly");
 
             correctionAdd("non-constant", "nonconstant");
@@ -100115,6 +100122,11 @@ namespace OverflowHelper.core
             correctionAdd("ocassionly", "occasionally");
             correctionAdd("ocasionly", "occasionally");
 
+            correctionAdd("presist", "persist");
+
+            correctionAdd("persistes", "persists");
+            correctionAdd("presists", "persists");
+
             correctionAdd("persistance", "persistence");
             correctionAdd("Persistance", "persistence");
             correctionAdd("persitance", "persistence");
@@ -100124,9 +100136,6 @@ namespace OverflowHelper.core
             correctionAdd("persitant", "persistent");
             correctionAdd("persistet", "persistent");
             correctionAdd("peristant", "persistent"); // A true typo (double typo, swap and missing letter) of the homonym ('persistant')...
-
-            correctionAdd("persistes", "persists");
-            correctionAdd("presists", "persists");
 
             correctionAdd("non-persistent", "nonpersistent");
 
@@ -109380,8 +109389,6 @@ namespace OverflowHelper.core
             // Software security
             correctionAdd("imperva", "Imperva");
 
-            correctionAdd("boundry", "boundary");
-
             correctionAdd("demande", "demand");
 
             correctionAdd("by demand", "on demand");
@@ -113897,8 +113904,6 @@ namespace OverflowHelper.core
 
             URL_Add("toolchain", "https://en.wiktionary.org/wiki/toolchain#Noun");
 
-            URL_Add("boundaries", "https://en.wiktionary.org/wiki/boundary#Noun");
-
             URL_Add("trick", "https://en.wiktionary.org/wiki/trick#Noun");
 
             URL_Add("monolithic repository", "https://en.wikipedia.org/wiki/Monorepo");
@@ -114684,8 +114689,6 @@ namespace OverflowHelper.core
             URL_Add("moment", "https://en.wiktionary.org/wiki/moment#Noun");
 
             URL_Add("Symantec Endpoint Protection", "https://en.wikipedia.org/wiki/Symantec_Endpoint_Protection");
-
-            URL_Add("bound", "https://en.wiktionary.org/wiki/bind#Verb");
 
             URL_Add("brevity", "https://en.wiktionary.org/wiki/brevity#Noun");
 
@@ -120009,7 +120012,19 @@ namespace OverflowHelper.core
 
             URL_Add("system on a chip", "https://en.wikipedia.org/wiki/System_on_a_chip");
 
+            URL_Add("bound", "https://en.wiktionary.org/wiki/bind#Verb");
+
             URL_Add("bounding", "https://en.wiktionary.org/wiki/bounding#Noun");
+
+            URL_Add("unbound", "https://en.wiktionary.org/wiki/unbind#Verb");
+
+            URL_Add("rebound", "https://en.wiktionary.org/wiki/rebind#Verb");
+
+            URL_Add("boundary", "https://en.wiktionary.org/wiki/boundary#Noun");
+
+            URL_Add("boundaries", "https://en.wiktionary.org/wiki/boundary#Noun");
+
+            URL_Add("outbound", "https://en.wiktionary.org/wiki/outbound#Adjective");
 
             URL_Add("bounding box", "https://en.wikipedia.org/wiki/Minimum_bounding_box");
 
@@ -122108,8 +122123,6 @@ namespace OverflowHelper.core
             URL_Add("plural", "https://en.wiktionary.org/wiki/plural#Noun");
 
             URL_Add("singular", "https://en.wiktionary.org/wiki/singular#Noun");
-
-            URL_Add("unbound", "https://en.wiktionary.org/wiki/unbind#Verb");
 
             URL_Add("xinput", "https://wiki.archlinux.org/title/Xinput");
 
@@ -127756,8 +127769,6 @@ namespace OverflowHelper.core
             URL_Add("scary", "https://en.wiktionary.org/wiki/scary#Adjective");
 
             URL_Add("obituary", "https://en.wiktionary.org/wiki/obituary#Noun");
-
-            URL_Add("boundary", "https://en.wiktionary.org/wiki/boundary#Noun");
 
             URL_Add("preliminary", "https://en.wiktionary.org/wiki/preliminary#Adjective");
 
@@ -137806,6 +137817,8 @@ namespace OverflowHelper.core
 
             URL_Add("tera", "https://en.wiktionary.org/wiki/tera-#Prefix");
 
+            URL_Add("persist", "https://en.wiktionary.org/wiki/persist#Verb");
+
             URL_Add("persists", "https://en.wiktionary.org/wiki/persist#Verb");
 
             URL_Add("persistent", "https://en.wiktionary.org/wiki/persistant#Adjective");
@@ -144818,8 +144831,6 @@ namespace OverflowHelper.core
 
             URL_Add("blockchain", "https://en.wikipedia.org/wiki/Blockchain");
 
-            URL_Add("Code::Blocks", "https://en.wikipedia.org/wiki/Code::Blocks");
-
             URL_Add("uBlock Origin", "https://en.wikipedia.org/wiki/UBlock_Origin");
 
             URL_Add("search", "https://en.wiktionary.org/wiki/search#Verb");
@@ -146769,8 +146780,6 @@ namespace OverflowHelper.core
             URL_Add("Likert scale", "https://en.wikipedia.org/wiki/Likert_scale");
 
             URL_Add("reboot", "https://en.wiktionary.org/wiki/reboot#Verb");
-
-            URL_Add("rebound", "https://en.wiktionary.org/wiki/rebind#Verb");
 
             URL_Add("reemergence", "https://en.wiktionary.org/wiki/reemergence#Noun");
 
@@ -180164,6 +180173,20 @@ namespace OverflowHelper.core
 
             correctionAdd("junior devs__", "junior software developers__");
 
+            // An IDE. C, C++, and Fortran.
+            correctionAdd("Code::blocks__", "Code::Blocks__");
+            correctionAdd("code::blocks__", "Code::Blocks__");
+            correctionAdd("Code Blocks__", "Code::Blocks__");
+            correctionAdd("code::block__", "Code::Blocks__");
+            correctionAdd("code blocks__", "Code::Blocks__");
+            correctionAdd("code:blocks__", "Code::Blocks__");
+            correctionAdd("Code::Block__", "Code::Blocks__");
+            correctionAdd("CodeBlocks__", "Code::Blocks__");
+            correctionAdd("codeblocks__", "Code::Blocks__");
+            correctionAdd("Codeblocks__", "Code::Blocks__");
+            correctionAdd("codeblock__", "Code::Blocks__");
+            correctionAdd("CB__", "Code::Blocks__");
+
             // A book. For the reverse
             //
             // We need a better reference...
@@ -181508,6 +181531,8 @@ namespace OverflowHelper.core
             URL_Add("scale__", "https://en.wiktionary.org/wiki/scale#Noun");
 
             URL_Add("Time Machine__", "https://en.wikipedia.org/wiki/Time_Machine_(macOS)");
+
+            URL_Add("Code::Blocks__", "https://en.wikipedia.org/wiki/Code::Blocks");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -184214,6 +184239,12 @@ namespace OverflowHelper.core
             correctionAdd("September___", "2001 September 11 terrorist attacks___"); // For the cross-reference
             correctionAdd("9/11___", "2001 September 11 terrorist attacks___");
 
+            // Alternative URLs:
+            //
+            //   <https://developer.ibm.com/articles/event-sourcing-introduction/>
+            //   <https://www.youtube.com/watch?v=gwgEyHvk__E&t=5m52s>
+            //   <https://de.wikipedia.org/wiki/Event_Sourcing>
+            //
             correctionAdd("ES___", "event sourcing___");
 
             // Of the "B" programming language (also by Dennis Ritchie)
