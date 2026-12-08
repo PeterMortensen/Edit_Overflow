@@ -1169,6 +1169,8 @@ namespace OverflowHelper.core
 
             correctionAdd("rebinded", "rebound");
 
+            correctionAdd("INBOUND", "inbound");
+
             correctionAdd("boundry", "boundary");
 
             correctionAdd("boundries", "boundaries");
@@ -10552,6 +10554,8 @@ namespace OverflowHelper.core
 
             correctionAdd("sort-of", "sort of");
             correctionAdd("sorta", "sort of");
+
+            correctionAdd("mis sorted", "missorted");
 
             // The noun
             correctionAdd("sording", "sorting");
@@ -34570,87 +34574,6 @@ namespace OverflowHelper.core
 
             correctionAdd("systematilly", "systematically");
 
-            correctionAdd("expellative", "expletive");
-            correctionAdd("explitive", "expletive");
-
-            correctionAdd("bollocs", "bollocks");
-            correctionAdd("bollox", "bollocks");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wiktionary.org/wiki/for_the_love_of#Preposition>
-            //
-            correctionAdd("for the love of fire and water", "for the love of God");
-            correctionAdd("for the love of god", "for the love of God");
-            correctionAdd("For the love of god", "for the love of God");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wiktionary.org/wiki/ISTG#Phrase>
-            //
-            correctionAdd("Istg", "I swear to God");
-            correctionAdd("ISTG", "I swear to God");
-            correctionAdd("istg", "I swear to God");
-
-            correctionAdd("svear", "swear");
-
-            correctionAdd("swearword", "swear word");
-
-            correctionAdd("frivilous", "frivolous");
-
-            correctionAdd("Damn", "damn");
-            correctionAdd("d--m", "damn");
-            correctionAdd("d--n", "damn");
-            correctionAdd("dam", "damn");
-            correctionAdd("Dam", "damn");
-
-            correctionAdd("damded", "damned");
-            correctionAdd("darn", "damned");
-
-            correctionAdd("Damnit", "damn it");
-            correctionAdd("damnit", "damn it");
-
-            correctionAdd("god damn", "goddamn");
-
-            // Idiomatic
-            correctionAdd("damn rite", "damn right");
-            correctionAdd("dam right", "damn right");
-            correctionAdd("Dam riTe", "damn right");
-            correctionAdd("dam rite", "damn right");
-
-            correctionAdd("give a jam", "give a damn");
-
-            correctionAdd("PDQ", "pretty damned quick");
-
-            correctionAdd("preatty", "pretty");
-            correctionAdd("preety", "pretty");
-            correctionAdd("preaty", "pretty");
-            correctionAdd("prety", "pretty");
-            correctionAdd("petty", "pretty");
-            correctionAdd("prty", "pretty");
-
-            correctionAdd("prettyfied", "prettified");
-
-            // A code formatter for web development:
-            // JavaScript, HTML, CSS, YAML, GraphQL,
-            // and Markdown (with extensions for Java,
-            // PHP, Rust, TOML, XML and more)
-            //
-            // Note: "prettier" is in an alternative word set
-            //
-            correctionAdd("PRETTIER", "Prettier");
-            correctionAdd("prettier", "Prettier");
-
-            // Styling of code (in HTML) in C, C++, Java, Python,
-            // Bash, SQL, HTML, XML, CSS, JavaScript, Makefile,
-            // and Rust (not a code formatter(?))
-            //
-            // Also Ruby, PHP, Visual Basic, AWK, Perl, and Ruby
-            //
-            // As of 2019, no longer maintained
-            //
-            correctionAdd("prettify", "Prettify");
-
             correctionAdd("pessism", "pessimism");
 
             correctionAdd("expresibility", "expressibility");
@@ -45139,6 +45062,15 @@ namespace OverflowHelper.core
             correctionAdd("potentically", "potentially");
             correctionAdd("potentialy", "potentially");
 
+            correctionAdd("warnning", "warning");
+            correctionAdd("waring", "warning");
+            correctionAdd("waning", "warning"); // It could be some computer game reference (misspelling in a game)
+            correctionAdd("WANING", "warning");
+            correctionAdd("warg", "warning");
+
+            correctionAdd("WANED", "warned");
+            correctionAdd("waned", "warned");
+
             correctionAdd("indentitation", "indentation");
             correctionAdd("indendation", "indentation");
             correctionAdd("Indentation", "indentation");
@@ -46746,12 +46678,14 @@ namespace OverflowHelper.core
 
             correctionAdd("unhidding", "unhiding");
 
+            correctionAdd("HIIIIIIIDEOUS", "hideous");
             correctionAdd("Hideious", "hideous");
             correctionAdd("hideious", "hideous");
             correctionAdd("hideoous", "hideous");
             correctionAdd("hedious", "hideous");
             correctionAdd("hedeous", "hideous");
             correctionAdd("hidious", "hideous");
+            correctionAdd("HIDEOUS", "hideous");
 
             correctionAdd("setling", "settling");
 
@@ -54298,6 +54232,7 @@ namespace OverflowHelper.core
             correctionAdd("prange", "prange()"); // Cython
 
             // Python. Machine learning library
+            correctionAdd("sci-kit learn", "scikit-learn");
             correctionAdd("Scikit-learn", "scikit-learn");
             correctionAdd("Scikit-Learn", "scikit-learn");
             correctionAdd("scikit learn", "scikit-learn");
@@ -69369,6 +69304,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("Macro key board", "macro keyboard");
             correctionAdd("macro key board", "macro keyboard");
+            correctionAdd("Macro keyboard", "macro keyboard");
             correctionAdd("macrokeyboard", "macro keyboard");
             correctionAdd("macro keys", "macro keyboard");
             correctionAdd("macro key", "macro keyboard");
@@ -82325,12 +82261,6 @@ namespace OverflowHelper.core
             correctionAdd("Asparagus", "asparagus");
             correctionAdd("aspargus", "asparagus");
 
-            correctionAdd("warnning", "warning");
-            correctionAdd("waring", "warning");
-            correctionAdd("waning", "warning");
-            correctionAdd("WANING", "warning");
-            correctionAdd("warg", "warning");
-
             correctionAdd("plea-bargain", "plea bargain");
             correctionAdd("plea deal", "plea bargain");
 
@@ -89731,6 +89661,7 @@ namespace OverflowHelper.core
             correctionAdd("Keychron V1 Ultra 8K", "Keychron V1 Ultra 8K (80%)");
             correctionAdd("KEYCHRON VI ULTRA 8k", "Keychron V1 Ultra 8K (80%)");
             correctionAdd("Keychron V1 Ultra", "Keychron V1 Ultra 8K (80%)");
+            correctionAdd("Keychron v1 ultra", "Keychron V1 Ultra 8K (80%)");
             correctionAdd("V1 Ultra 8K", "Keychron V1 Ultra 8K (80%)");
             correctionAdd("V1 Ultra 8k", "Keychron V1 Ultra 8K (80%)");
             correctionAdd("v1 Ultra 8k", "Keychron V1 Ultra 8K (80%)");
@@ -97411,6 +97342,14 @@ namespace OverflowHelper.core
             correctionAdd("corsair k95", "Corsair K95 RGB (115%)");
             correctionAdd("K95", "Corsair K95 RGB (115%)");
 
+            // A keyboard
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=mfzJvJoDxG8&t=2m10s>
+            //
+            correctionAdd("beerraider", "BeeRaider");
+
             correctionAdd("thats's", "that’s");
             correctionAdd("Thant's", "that’s");
             correctionAdd("thant's", "that’s");
@@ -99721,6 +99660,12 @@ namespace OverflowHelper.core
             correctionAdd("BM25", "Keychron BM25");
             correctionAdd("bm25", "Keychron BM25");
 
+            // A wired and wireless (both Bluetooth
+            // and '2.4 GHz') mouse from Keychron.
+            //
+            correctionAdd("G6 HE", "Keychron G6 HE");
+            correctionAdd("g6 he", "Keychron G6 HE");
+
             // A trackball from Keychron
             //
             // Nape Pro user manual:
@@ -100122,7 +100067,7 @@ namespace OverflowHelper.core
             correctionAdd("ocassionly", "occasionally");
             correctionAdd("ocasionly", "occasionally");
 
-            correctionAdd("presist", "persist");
+            correctionAdd("presist", "persist"); // A true typo
 
             correctionAdd("persistes", "persists");
             correctionAdd("presists", "persists");
@@ -109613,6 +109558,90 @@ namespace OverflowHelper.core
             correctionAdd("Rest In Peace", "rest in peace");
             correctionAdd("RIP", "rest in peace");
 
+            correctionAdd("preatty", "pretty");
+            correctionAdd("preety", "pretty");
+            correctionAdd("preaty", "pretty");
+            correctionAdd("prety", "pretty");
+            correctionAdd("petty", "pretty");
+            correctionAdd("prty", "pretty");
+
+            correctionAdd("prettyfied", "prettified");
+
+            // A code formatter for web development:
+            // JavaScript, HTML, CSS, YAML, GraphQL,
+            // and Markdown (with extensions for Java,
+            // PHP, Rust, TOML, XML and more)
+            //
+            // Note: "prettier" is in an alternative word set
+            //
+            correctionAdd("PRETTIER", "Prettier");
+            correctionAdd("prettier", "Prettier");
+
+            // Styling of code (in HTML) in C, C++, Java, Python,
+            // Bash, SQL, HTML, XML, CSS, JavaScript, Makefile,
+            // and Rust (not a code formatter(?))
+            //
+            // Also Ruby, PHP, Visual Basic, AWK, Perl, and Ruby
+            //
+            // As of 2019, no longer maintained
+            //
+            correctionAdd("prettify", "Prettify");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/for_the_love_of#Preposition>
+            //
+            correctionAdd("for the love of fire and water", "for the love of God");
+            correctionAdd("for the love of god", "for the love of God");
+            correctionAdd("For the love of god", "for the love of God");
+
+            correctionAdd("expellative", "expletive");
+            correctionAdd("explitive", "expletive");
+
+            correctionAdd("svear", "swear");
+
+            correctionAdd("svearing", "swearing");
+
+            // The noun
+            correctionAdd("SWEARS", "swears");
+            correctionAdd("svears", "swears");
+
+            correctionAdd("swearword", "swear word");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/ISTG#Phrase>
+            //
+            correctionAdd("Istg", "I swear to God");
+            correctionAdd("ISTG", "I swear to God");
+            correctionAdd("istg", "I swear to God");
+
+            correctionAdd("frivilous", "frivolous");
+
+            correctionAdd("Damn", "damn");
+            correctionAdd("d--m", "damn");
+            correctionAdd("d--n", "damn");
+            correctionAdd("dam", "damn");
+            correctionAdd("Dam", "damn");
+
+            correctionAdd("damded", "damned");
+            correctionAdd("darn", "damned");
+
+            correctionAdd("Damnit", "damn it");
+            correctionAdd("damnit", "damn it");
+
+            correctionAdd("god damn", "goddamn");
+
+            // Idiomatic
+            correctionAdd("damn rite", "damn right");
+            correctionAdd("dam right", "damn right");
+            correctionAdd("Dam riTe", "damn right");
+            correctionAdd("dam rite", "damn right");
+
+            correctionAdd("give a jam", "give a damn");
+
+            correctionAdd("PDQ", "pretty damned quick");
+
             correctionAdd("enshitify", "enshittify");
 
             correctionAdd("enshittificated", "enshittified");
@@ -109655,6 +109684,9 @@ namespace OverflowHelper.core
             correctionAdd("Shitshow", "shit show");
             correctionAdd("sh*tshow", "shit show");
             correctionAdd("shitshow", "shit show");
+
+            correctionAdd("bollocs", "bollocks");
+            correctionAdd("bollox", "bollocks");
 
             correctionAdd("bullsh*tting", "bullshitting");
 
@@ -112916,8 +112948,6 @@ namespace OverflowHelper.core
 
             URL_Add("intend", "https://en.wiktionary.org/wiki/intend#Verb");
 
-            URL_Add("CPU-bound", "https://en.wikipedia.org/wiki/CPU-bound");
-
             URL_Add("Mailchimp", "https://en.wikipedia.org/wiki/Mailchimp");
 
             URL_Add("Meltdown", "https://en.wikipedia.org/wiki/Meltdown_(security_vulnerability)");
@@ -113421,8 +113451,6 @@ namespace OverflowHelper.core
             URL_Add("conquer", "https://en.wiktionary.org/wiki/conquer#Verb");
 
             URL_Add("obsessive", "https://en.wiktionary.org/wiki/obsessive#Adjective");
-
-            URL_Add("swear", "https://en.wiktionary.org/wiki/swear#Verb");
 
             URL_Add("Cobra", "https://en.wikipedia.org/wiki/Cobra_(programming_language)");
 
@@ -116343,8 +116371,6 @@ namespace OverflowHelper.core
             URL_Add("influenza", "https://en.wikipedia.org/wiki/Influenza");
 
             URL_Add("scenario", "https://en.wiktionary.org/wiki/scenario#Noun");
-
-            URL_Add("warning", "https://en.wiktionary.org/wiki/warning#Noun");
 
             URL_Add("etymology", "https://en.wiktionary.org/wiki/etymology#Noun");
 
@@ -120020,13 +120046,23 @@ namespace OverflowHelper.core
 
             URL_Add("rebound", "https://en.wiktionary.org/wiki/rebind#Verb");
 
+            URL_Add("inbound", "https://en.wiktionary.org/wiki/inbound#Adjective");
+
+            URL_Add("outbound", "https://en.wiktionary.org/wiki/outbound#Adjective");
+
+            URL_Add("out-of-bounds", "https://en.wiktionary.org/wiki/out-of-bounds#Adjective");
+
+            URL_Add("CPU-bound", "https://en.wikipedia.org/wiki/CPU-bound");
+
+            URL_Add("I/O bound", "https://en.wikipedia.org/wiki/I/O_bound");
+
             URL_Add("boundary", "https://en.wiktionary.org/wiki/boundary#Noun");
 
             URL_Add("boundaries", "https://en.wiktionary.org/wiki/boundary#Noun");
 
-            URL_Add("outbound", "https://en.wiktionary.org/wiki/outbound#Adjective");
-
             URL_Add("bounding box", "https://en.wikipedia.org/wiki/Minimum_bounding_box");
+
+            URL_Add("AABB", "https://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box");
 
             URL_Add("discernible", "https://en.wiktionary.org/wiki/discernible#Adjective");
 
@@ -120143,8 +120179,6 @@ namespace OverflowHelper.core
             URL_Add("out of my depth", "https://en.wiktionary.org/wiki/out_of_one%27s_depth#Adjective");
 
             URL_Add("floppy disk", "https://en.wikipedia.org/wiki/Floppy_disk");
-
-            URL_Add("out-of-bounds", "https://en.wiktionary.org/wiki/out-of-bounds#Adjective");
 
             URL_Add("preempt", "https://en.wiktionary.org/wiki/preempt#Verb");
 
@@ -123835,8 +123869,6 @@ namespace OverflowHelper.core
             URL_Add("off-by-one error", "https://en.wikipedia.org/wiki/Off-by-one_error");
 
             URL_Add("descriptor", "https://en.wiktionary.org/wiki/descriptor#Noun");
-
-            URL_Add("I/O bound", "https://en.wikipedia.org/wiki/I/O_bound");
 
             URL_Add("pcap", "https://en.wikipedia.org/wiki/Pcap");
 
@@ -130287,8 +130319,6 @@ namespace OverflowHelper.core
             URL_Add("WebStorm", "https://en.wikipedia.org/wiki/JetBrains#WebStorm");
 
             URL_Add("Lego Mindstorms", "https://en.wikipedia.org/wiki/Lego_Mindstorms");
-
-            URL_Add("AABB", "https://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box");
 
             URL_Add("syntaxes", "https://en.wiktionary.org/wiki/syntax#Noun");
 
@@ -142337,10 +142367,6 @@ namespace OverflowHelper.core
 
             URL_Add("Q1 version 2 special edition (SE) (80%)", "https://www.keychron.com/products/keychron-q1");
 
-            URL_Add("Keychron BM25", "https://www.keychron.com/products/keychron-bm25-wireless-mouse");
-
-            URL_Add("Keychron Nape Pro", "https://www.keychron.com/products/keychron-nape-pro-wireless-trackball-mouse");
-
             URL_Add("Keychron Q0", "https://www.keychron.com/pages/keychron-q0-customizable-mechanical-number-pad");
 
             URL_Add("Keychron Q0 Plus", "https://www.keychron.com/products/keychron-q0-plus-qmk-custom-number-pad");
@@ -142674,6 +142700,12 @@ namespace OverflowHelper.core
             URL_Add("Keychron M6", "https://www.keychron.com/products/keychron-m6-wireless-mouse");
 
             URL_Add("Keychron M7", "https://www.keychron.com/products/keychron-m7-wireless-mouse");
+
+            URL_Add("Keychron BM25", "https://www.keychron.com/products/keychron-bm25-wireless-mouse");
+
+            URL_Add("Keychron G6 HE", "https://www.keychron.com/products/keychron-g6-he-ultra-light-wireless-mouse");
+
+            URL_Add("Keychron Nape Pro", "https://www.keychron.com/products/keychron-nape-pro-wireless-trackball-mouse");
 
             URL_Add("construct", "https://en.wiktionary.org/wiki/construct#Verb");
 
@@ -143648,6 +143680,8 @@ namespace OverflowHelper.core
             URL_Add("bubble", "https://en.wiktionary.org/wiki/bubble#Noun");
 
             URL_Add("sort of", "https://en.wiktionary.org/wiki/sort_of#Adverb");
+
+            URL_Add("missorted", "https://en.wiktionary.org/wiki/missort#Verb");
 
             URL_Add("sorting", "https://en.wiktionary.org/wiki/sorting#Noun");
 
@@ -150029,6 +150063,10 @@ namespace OverflowHelper.core
 
             URL_Add("position-independent executable", "https://en.wikipedia.org/wiki/Position-independent_code");
 
+            URL_Add("swear", "https://en.wiktionary.org/wiki/swear#Verb");
+
+            URL_Add("swearing", "https://en.wiktionary.org/wiki/swear#Verb");
+
             URL_Add("shit out of luck", "https://en.wiktionary.org/wiki/shit_out_of_luck#Adjective");
 
             URL_Add("piece of shit", "https://en.wiktionary.org/wiki/POS#Noun");
@@ -153126,6 +153164,14 @@ namespace OverflowHelper.core
             URL_Add("sometimes", "https://en.wiktionary.org/wiki/sometimes#Adverb");
 
             URL_Add("oftentimes", "https://en.wiktionary.org/wiki/oftentimes#Adverb");
+
+            URL_Add("swears", "https://en.wiktionary.org/wiki/swear#Noun");
+
+            URL_Add("BeeRaider", "https://www.beeraider.com/");
+
+            URL_Add("warning", "https://en.wiktionary.org/wiki/warning#Noun");
+
+            URL_Add("warned", "https://en.wiktionary.org/wiki/warn#Verb");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -165256,6 +165302,8 @@ namespace OverflowHelper.core
             correctionAdd("LDA_", "linear discriminant analysis_");
             correctionAdd("NDA_", "linear discriminant analysis_");
 
+            correctionAdd("latent semantic analysis_", "LSA_");
+
             correctionAdd("un do_", "undo_");
 
             correctionAdd("dit_", "did_");
@@ -171433,8 +171481,6 @@ namespace OverflowHelper.core
 
             URL_Add("code golfing_", "https://en.wikipedia.org/wiki/Code_golf#History");
 
-            URL_Add("sought-after_", "https://en.wiktionary.org/wiki/sought-after#Adjective");
-
             URL_Add("SoC_", "https://en.wikipedia.org/wiki/System_on_a_chip");
 
             URL_Add("patches_", "https://en.wiktionary.org/wiki/patch#Noun");
@@ -173461,8 +173507,6 @@ namespace OverflowHelper.core
 
             URL_Add("lay out_", "https://en.wiktionary.org/wiki/lay_out#Verb");
 
-            URL_Add("sorted out_", "https://en.wiktionary.org/wiki/sort_out#Verb");
-
             URL_Add("Stack Exchange glossary_", "https://meta.stackexchange.com/questions/40353/stack-exchange-glossary-dictionary-of-commonly-used-terms");
 
             URL_Add("Stack Exchange Data Explorer_", "https://data.stackexchange.com/users/10901/peter-mortensen-resurrected");
@@ -173794,8 +173838,6 @@ namespace OverflowHelper.core
             URL_Add("marked_", "https://en.wiktionary.org/wiki/mark#Verb");
 
             URL_Add("plugging_", "https://en.wiktionary.org/wiki/plug#Verb");
-
-            URL_Add("sought_", "https://en.wiktionary.org/wiki/seek#Verb");
 
             URL_Add("think_", "https://en.wiktionary.org/wiki/think#Verb");
 
@@ -174319,6 +174361,8 @@ namespace OverflowHelper.core
 
             URL_Add("linear discriminant analysis_", "https://en.wikipedia.org/wiki/Linear_discriminant_analysis");
 
+            URL_Add("LSA_", "https://en.wikipedia.org/wiki/Latent_semantic_analysis");
+
             URL_Add("video_", "https://en.wiktionary.org/wiki/video#Noun");
 
             URL_Add("chaos theory_", "https://en.wikipedia.org/wiki/Chaos_theory#Lorenz's_pioneering_contributions_to_chaotic_modeling");
@@ -174680,6 +174724,12 @@ namespace OverflowHelper.core
             URL_Add("Moscow time zone_", "https://en.wikipedia.org/wiki/Moscow_Time");
 
             URL_Add("disaster recovery_", "https://en.wikipedia.org/wiki/Disaster_recovery");
+
+            URL_Add("sorted out_", "https://en.wiktionary.org/wiki/sort_out#Verb");
+
+            URL_Add("sought_", "https://en.wiktionary.org/wiki/seek#Verb");
+
+            URL_Add("sought-after_", "https://en.wiktionary.org/wiki/sought-after#Adjective");
 
         } //addLookupData_alternativeWordSet()
 
@@ -176674,11 +176724,13 @@ namespace OverflowHelper.core
             correctionAdd("2.4 gigahertz__", "2.4 GHz__");
             correctionAdd("2.4ghz Dongle__", "2.4 GHz__");
             correctionAdd("2.4ghz dongle__", "2.4 GHz__");
+            correctionAdd("2.4 GHz Wi-Fi__", "2.4 GHz__");
             correctionAdd("USB A dongle__", "2.4 GHz__");
             correctionAdd("WiFi dongles__", "2.4 GHz__");
             correctionAdd("usb A dongle__", "2.4 GHz__");
             correctionAdd("radio dongle__", "2.4 GHz__");
             correctionAdd("5 GHz dongle__", "2.4 GHz__");
+            correctionAdd("2.4 GHz wifi__", "2.4 GHz__");
             correctionAdd("WiFi dongle__", "2.4 GHz__");
             correctionAdd("5GHz dongle__", "2.4 GHz__");
             correctionAdd("a receiver__", "2.4 GHz__");
@@ -176687,6 +176739,7 @@ namespace OverflowHelper.core
             correctionAdd("Receiver__", "2.4 GHz__");
             correctionAdd("wireless__", "2.4 GHz__"); // Keychron's internal name for folders in the source code (e.g., 'keychron/common/wireless' (in contrast to 'keychron/bluetooth', <https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/bluetooth>), <https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/common/wireless>). But it isn't consistent; "P2P4" and "P24" is used in other places.
             correctionAdd("2.45 GHz__", "2.4 GHz__");
+            correctionAdd("2.4Wi-Fi__", "2.4 GHz__");
             correctionAdd("2 .4Ghz__", "2.4 GHz__");
             correctionAdd("2.4 gig__", "2.4 GHz__");
             correctionAdd("Keylink__", "2.4 GHz__");
@@ -176705,6 +176758,7 @@ namespace OverflowHelper.core
             correctionAdd("2.5 GHz__", "2.4 GHz__");
             correctionAdd("2.5 ghz__", "2.4 GHz__");
             correctionAdd("2.5 GHZ__", "2.4 GHz__");
+            correctionAdd("2.4wifi__", "2.4 GHz__");
             correctionAdd("2.4GHZ__", "2.4 GHz__");
             correctionAdd("2,4GHZ__", "2.4 GHz__");
             correctionAdd("2,4ghz__", "2.4 GHz__");
@@ -180185,7 +180239,7 @@ namespace OverflowHelper.core
             correctionAdd("codeblocks__", "Code::Blocks__");
             correctionAdd("Codeblocks__", "Code::Blocks__");
             correctionAdd("codeblock__", "Code::Blocks__");
-            correctionAdd("CB__", "Code::Blocks__");
+            correctionAdd("CB__", "Code::Blocks__"); // Definitely a SIA
 
             // A book. For the reverse
             //
@@ -183082,7 +183136,7 @@ namespace OverflowHelper.core
             //
             // Alternative URLs:
             //
-            //   <https://www.reddit.com/r/ErgoMechKeyboards/comments/1xs0coj/comment/19se9tar4bup0/?context=3>
+            //   <https://www.reddit.com/r/ErgoMechKeyboards/comments/1xs0coj/comment/19se9tar4bup0/>
             //
             correctionAdd("Keychron Orca Echo___", "Keychron Orca Echo (50%)___");
             correctionAdd("Keychron Orca echo___", "Keychron Orca Echo (50%)___");
@@ -183216,8 +183270,15 @@ namespace OverflowHelper.core
             correctionAdd("QHE___", "Keychron Q HE series___");
             correctionAdd("HE___", "Keychron Q HE series___");
 
+            // Alternative URLs:
+            //
+            //   <https://www.reddit.com/r/Keychron/comments/1wnc4ru/comment/pbdt7mv/>
+            //     ... has proprietary keyboard firmware,
+            //
             correctionAdd("Keychron Q6 HE 8K (105%) (proprietary keyboard firmware, not open source)___", "Keychron Q HE 8K series (proprietary keyboard firmware, not open source)___"); // For the cross-reference
+            correctionAdd("proprietary keyboard firmware___", "Keychron Q HE 8K series (proprietary keyboard firmware, not open source)___"); // For the cross-reference (does not actually exist yet)
             correctionAdd("Keychron Q HE 8K series___", "Keychron Q HE 8K series (proprietary keyboard firmware, not open source)___"); // Sort of identity mapping
+            correctionAdd("proprietary firmware___", "Keychron Q HE 8K series (proprietary keyboard firmware, not open source)___"); // For the cross-reference (does not actually exist yet)
             correctionAdd("Keychron Q6 HE 8K___", "Keychron Q HE 8K series (proprietary keyboard firmware, not open source)___"); // For the cross-reference
             correctionAdd("Q HE 8K series___", "Keychron Q HE 8K series (proprietary keyboard firmware, not open source)___");
             correctionAdd("Q6 HE 8K___", "Keychron Q HE 8K series (proprietary keyboard firmware, not open source)___"); // For the cross-reference
@@ -184711,8 +184772,6 @@ namespace OverflowHelper.core
 
             URL_Add("Raspberry Pi (Stack Exchange site)___", "https://raspberrypi.stackexchange.com/tour");
 
-            URL_Add("sort___", "https://en.wiktionary.org/wiki/sort#Verb");
-
             URL_Add("USB Low Speed___", "https://en.wikipedia.org/wiki/USB#USB_1.x");
 
             URL_Add("USB High Speed___", "https://en.wikipedia.org/wiki/USB#USB_2.0");
@@ -184884,6 +184943,8 @@ namespace OverflowHelper.core
             URL_Add("extra information may be required to recover from bricking the main firmware of a Keychron keyboard___", "https://www.reddit.com/r/Keychron/comments/1dwocvh/comment/lby5g3e/");
 
             URL_Add("event sourcing___", "https://en.wikipedia.org/wiki/Single_source_of_truth#Architectures_or_architectural_features");
+
+            URL_Add("sort___", "https://en.wiktionary.org/wiki/sort#Verb");
 
         } //addLookupData_alternativeWordSet3()
 
@@ -187420,8 +187481,6 @@ namespace OverflowHelper.core
 
             URL_Add("Software Engineering (Stack Exchange site)____", "https://softwareengineering.stackexchange.com/tour");
 
-            URL_Add("sort()____", "https://docs.python.org/3.8/library/stdtypes.html#list.sort");
-
             URL_Add("USB Full Speed____", "https://en.wikipedia.org/wiki/USB#USB_1.x");
 
             URL_Add("121GW____", "https://www.eevblog.com/product/121gw/");
@@ -187505,6 +187564,8 @@ namespace OverflowHelper.core
             URL_Add("full stop____", "https://en.wiktionary.org/wiki/full_stop#Noun");
 
             URL_Add("times____", "https://en.wiktionary.org/wiki/times#Noun");
+
+            URL_Add("sort()____", "https://docs.python.org/3.8/library/stdtypes.html#list.sort");
 
         } //addLookupData_alternativeWordSet4()
 
