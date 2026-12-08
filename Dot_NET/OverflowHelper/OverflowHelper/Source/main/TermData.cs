@@ -778,6 +778,92 @@ namespace OverflowHelper.core
 
             correctionAdd("facorty", "factory");
 
+            correctionAdd("tech lead", "technical lead");
+            correctionAdd("Tech lead", "technical lead");
+
+            correctionAdd("mannage", "manage");
+            correctionAdd("mangage", "manage");
+            correctionAdd("menage", "manage");
+            correctionAdd("mange", "manage");
+
+            correctionAdd("manamgement", "management");
+            correctionAdd("mangagement", "management");
+            correctionAdd("Management", "management");
+            correctionAdd("managament", "management");
+            correctionAdd("maangement", "management"); // A true typo
+            correctionAdd("managememt", "management");
+            correctionAdd("managment", "management");
+            correctionAdd("mangement", "management");
+            correctionAdd("Manament", "management");
+            correctionAdd("manament", "management");
+            correctionAdd("mngt", "management");
+            correctionAdd("Mgmt", "management");
+            correctionAdd("mgmt", "management");
+
+            correctionAdd("micro-manage", "micromanage");
+
+            correctionAdd("micro management", "micromanagement");
+
+            correctionAdd("micro managing", "micromanaging");
+            correctionAdd("micro-managing", "micromanaging");
+
+            correctionAdd("managebility", "manageability");
+
+            correctionAdd("managable", "manageable");
+            correctionAdd("manageble", "manageable");
+            correctionAdd("maganable", "manageable");
+            correctionAdd("mangeable", "manageable");
+
+            correctionAdd("mananger", "manager");
+            correctionAdd("managaer", "manager");
+            correctionAdd("Manager", "manager");
+            correctionAdd("manger", "manager");
+
+            correctionAdd("line-manager", "line manager");
+            correctionAdd("linemanager", "line manager");
+
+            correctionAdd("supervisior", "supervisor");
+            correctionAdd("supervior", "supervisor");
+
+            correctionAdd("co-supervisor", "cosupervisor");
+
+            correctionAdd("personell", "personnel");
+            correctionAdd("personel", "personnel");
+
+            correctionAdd("commericial", "commercial");
+
+            correctionAdd("commercically", "commercially");
+            correctionAdd("commerically", "commercially");
+
+            correctionAdd("non commercial", "noncommercial");
+
+            correctionAdd("off the shelf", "off-the-shelf");
+            correctionAdd("off-the shelf", "off-the-shelf");
+            correctionAdd("offtheshelf", "off-the-shelf");
+            correctionAdd("oftheshelf", "off-the-shelf");
+
+            correctionAdd("commercially available off-the-shelf", "commercial off-the-shelf");
+            correctionAdd("COTS", "commercial off-the-shelf");
+
+            correctionAdd("SITES-AVAILABLE", "sites-available");
+
+            correctionAdd("no awail", "no avail");
+            correctionAdd("awail", "no avail");
+
+            correctionAdd("with no avail", "to no avail");
+
+            correctionAdd("in veil", "in vain"); // Perhaps "to no avail" was meant
+            correctionAdd("no vain", "in vain"); // Perhaps "to no avail" was meant
+
+            // Alternative URLs:
+            //
+            //   <https://english.stackexchange.com/questions/167641>
+            //     "in the same vein as" vs.
+            //     "in a similar vein to" vs.
+            //     "along a similar vein"
+            //
+            correctionAdd("in the same vain", "in the same vein");
+
             // The adjective
             correctionAdd("manufacturered", "manufactured");
 
@@ -1479,6 +1565,7 @@ namespace OverflowHelper.core
             correctionAdd("ChatGPT 3", "ChatGPT");
             correctionAdd("the genie", "ChatGPT");
             correctionAdd("GPT-Chat", "ChatGPT");
+            correctionAdd("GPT chat", "ChatGPT");
             correctionAdd("GPT Chat", "ChatGPT");
             correctionAdd("cChatGPT", "ChatGPT");
             correctionAdd("Chat-GPT", "ChatGPT");
@@ -1487,6 +1574,7 @@ namespace OverflowHelper.core
             correctionAdd("chat.gpt", "ChatGPT");
             correctionAdd("Chat-gpt", "ChatGPT");
             correctionAdd("chat-gpt", "ChatGPT");
+            correctionAdd("Chat_GPT", "ChatGPT");
             correctionAdd("chat gbt", "ChatGPT");
             correctionAdd("chat got", "ChatGPT");
             correctionAdd("chat GPT", "ChatGPT");
@@ -1495,8 +1583,7 @@ namespace OverflowHelper.core
             correctionAdd("CHAT GPT", "ChatGPT");
             correctionAdd("Chat gpt", "ChatGPT");
             correctionAdd("chat Gpt", "ChatGPT");
-            correctionAdd("Chat_GPT", "ChatGPT");
-            correctionAdd("GPT chat", "ChatGPT");
+            correctionAdd("Chat Gpt", "ChatGPT");
             correctionAdd("chat gtp", "ChatGPT");
             correctionAdd("Chat GTP", "ChatGPT"); // Partly a true typo
             correctionAdd("chat GTP", "ChatGPT"); // Partly a true typo
@@ -6390,8 +6477,13 @@ namespace OverflowHelper.core
             correctionAdd("nan", "NaN");
             correctionAdd("Nan", "NaN");
 
+            correctionAdd("Giga Flops", "GFLOPS");
+            correctionAdd("giga flops", "GFLOPS");
             correctionAdd("gigaFLOPS", "GFLOPS");
+            correctionAdd("GigaFlops", "GFLOPS");
+            correctionAdd("gigaflops", "GFLOPS");
             correctionAdd("gflops", "GFLOPS");
+            correctionAdd("Gflops", "GFLOPS");
             correctionAdd("gflop", "GFLOPS");
 
             // A library. Incl. floating-point number rounding
@@ -9624,6 +9716,7 @@ namespace OverflowHelper.core
             correctionAdd("Fine Tuning", "fine-tuning");
             correctionAdd("Fine-tuning", "fine-tuning");
             correctionAdd("finetuning", "fine-tuning");
+            correctionAdd("Finetuning", "fine-tuning");
 
             correctionAdd("fortune 500", "Fortune 500");
             correctionAdd("Fortune 50", "Fortune 500");
@@ -9896,6 +9989,7 @@ namespace OverflowHelper.core
             correctionAdd("multi threading", "multithreading");
             correctionAdd("multi-threading", "multithreading");
             correctionAdd("Multithreading", "multithreading");
+            correctionAdd("multitreading", "multithreading");
             correctionAdd("MT", "multithreading");
 
             correctionAdd("therad pool", "thread pool");
@@ -14427,6 +14521,8 @@ namespace OverflowHelper.core
             correctionAdd("Compleated", "completed");
             correctionAdd("compelete", "completed");
             correctionAdd("copleted", "completed");
+            correctionAdd("Comleted", "completed");
+            correctionAdd("comleted", "completed");
 
             correctionAdd("completition", "completion");
             correctionAdd("Completion", "completion");
@@ -19548,6 +19644,7 @@ namespace OverflowHelper.core
             correctionAdd("memory leakage", "memory leak");
             correctionAdd("Memory Leak", "memory leak");
             correctionAdd("memory-leak", "memory leak");
+            correctionAdd("mem leak", "memory leak");
 
             correctionAdd("in memory", "in-memory");
 
@@ -22968,6 +23065,11 @@ namespace OverflowHelper.core
             correctionAdd("100 f", "37.8 °C");
             correctionAdd("38 C", "37.8 °C");
 
+            correctionAdd("110 °F", "43.3 °C");
+            correctionAdd("110 F", "43.3 °C");
+            correctionAdd("110 f", "43.3 °C");
+            correctionAdd("43 C", "43.3 °C");
+
             // Weller Magnastat system: #5 (?)
             //
             // Alternative URLs:
@@ -23160,91 +23262,6 @@ namespace OverflowHelper.core
             correctionAdd("Teamcity", "TeamCity");
             correctionAdd("teamcity", "TeamCity");
             correctionAdd("temacity", "TeamCity");
-
-            correctionAdd("tech lead", "technical lead");
-            correctionAdd("Tech lead", "technical lead");
-
-            correctionAdd("mannage", "manage");
-            correctionAdd("mangage", "manage");
-            correctionAdd("menage", "manage");
-            correctionAdd("mange", "manage");
-
-            correctionAdd("manamgement", "management");
-            correctionAdd("mangagement", "management");
-            correctionAdd("Management", "management");
-            correctionAdd("managament", "management");
-            correctionAdd("maangement", "management"); // A true typo
-            correctionAdd("managment", "management");
-            correctionAdd("mangement", "management");
-            correctionAdd("Manament", "management");
-            correctionAdd("manament", "management");
-            correctionAdd("mngt", "management");
-            correctionAdd("Mgmt", "management");
-            correctionAdd("mgmt", "management");
-
-            correctionAdd("micro-manage", "micromanage");
-
-            correctionAdd("micro management", "micromanagement");
-
-            correctionAdd("micro managing", "micromanaging");
-            correctionAdd("micro-managing", "micromanaging");
-
-            correctionAdd("managebility", "manageability");
-
-            correctionAdd("managable", "manageable");
-            correctionAdd("manageble", "manageable");
-            correctionAdd("maganable", "manageable");
-            correctionAdd("mangeable", "manageable");
-
-            correctionAdd("mananger", "manager");
-            correctionAdd("managaer", "manager");
-            correctionAdd("Manager", "manager");
-            correctionAdd("manger", "manager");
-
-            correctionAdd("line-manager", "line manager");
-            correctionAdd("linemanager", "line manager");
-
-            correctionAdd("supervisior", "supervisor");
-            correctionAdd("supervior", "supervisor");
-
-            correctionAdd("co-supervisor", "cosupervisor");
-
-            correctionAdd("personell", "personnel");
-            correctionAdd("personel", "personnel");
-
-            correctionAdd("commericial", "commercial");
-
-            correctionAdd("commercically", "commercially");
-            correctionAdd("commerically", "commercially");
-
-            correctionAdd("non commercial", "noncommercial");
-
-            correctionAdd("off the shelf", "off-the-shelf");
-            correctionAdd("off-the shelf", "off-the-shelf");
-            correctionAdd("offtheshelf", "off-the-shelf");
-            correctionAdd("oftheshelf", "off-the-shelf");
-
-            correctionAdd("commercially available off-the-shelf", "commercial off-the-shelf");
-            correctionAdd("COTS", "commercial off-the-shelf");
-
-            correctionAdd("SITES-AVAILABLE", "sites-available");
-
-            correctionAdd("no awail", "no avail");
-            correctionAdd("awail", "no avail");
-
-            correctionAdd("with no avail", "to no avail");
-
-            correctionAdd("in veil", "in vain"); // Perhaps "to no avail" was meant
-            correctionAdd("no vain", "in vain"); // Perhaps "to no avail" was meant
-
-            // Alternative URLs:
-            //
-            //   <https://english.stackexchange.com/questions/167641>
-            //     "in the same vein as" vs.
-            //     "in a similar vein to" vs.
-            //     "along a similar vein"
-            //
-            correctionAdd("in the same vain", "in the same vein");
 
             correctionAdd("fromer", "former");
             correctionAdd("formet", "former");
@@ -40556,6 +40573,7 @@ namespace OverflowHelper.core
             correctionAdd("Tic Tac To", "tic-tac-toe");
             correctionAdd("tictac toe", "tic-tac-toe");
             correctionAdd("tictactoe", "tic-tac-toe");
+            correctionAdd("TicTacToe", "tic-tac-toe");
 
             // Not really a game, more like a simulation
             correctionAdd("game of life", "Game of Life");
@@ -83709,6 +83727,8 @@ namespace OverflowHelper.core
 
             correctionAdd("deliveres", "delivers");
 
+            correctionAdd("deliveried", "delivered");
+
             correctionAdd("deliverys", "deliveries");
 
             correctionAdd("eliptical", "elliptical");
@@ -99459,6 +99479,7 @@ namespace OverflowHelper.core
             correctionAdd("google Drive", "Google Drive");
             correctionAdd("GoogleDrive", "Google Drive");
             correctionAdd("g-drive", "Google Drive");
+            correctionAdd("gdrive", "Google Drive");
             correctionAdd("Drive", "Google Drive");
 
             // Windows
@@ -115994,8 +116015,6 @@ namespace OverflowHelper.core
 
             URL_Add("8.3 filename", "https://en.wikipedia.org/wiki/8.3_filename");
 
-            URL_Add("deliveries", "https://en.wiktionary.org/wiki/delivery#Noun");
-
             URL_Add("Pfizer", "https://en.wikipedia.org/wiki/Pfizer");
 
             URL_Add("Pfizer–BioNTech COVID-19 vaccine (BNT162b2)", "https://en.wikipedia.org/wiki/Pfizer%E2%80%93BioNTech_COVID-19_vaccine");
@@ -123488,8 +123507,6 @@ namespace OverflowHelper.core
 
             URL_Add("activist", "https://en.wiktionary.org/wiki/activist#Noun");
 
-            URL_Add("HostBill", "https://www.hostingadvice.com/blog/hostbill-delivers-robust-hosting-billing-and-automation-services/");
-
             URL_Add("digressively", "https://en.wiktionary.org/wiki/digressively#Adverb");
 
             URL_Add("baffles", "https://en.wiktionary.org/wiki/baffle#Verb");
@@ -124771,8 +124788,6 @@ namespace OverflowHelper.core
             URL_Add("typoed", "https://en.wiktionary.org/wiki/typo#Verb");
 
             URL_Add("backslashes", "https://en.wiktionary.org/wiki/backslash#Noun");
-
-            URL_Add("delivers", "https://en.wiktionary.org/wiki/deliver#Verb");
 
             URL_Add("cleverer", "https://en.wiktionary.org/wiki/clever#Adjective");
 
@@ -135828,8 +135843,6 @@ namespace OverflowHelper.core
             URL_Add("terms and conditions", "https://en.wiktionary.org/wiki/terms_and_conditions#Noun");
 
             URL_Add("terms of service", "https://en.wiktionary.org/wiki/TOS#Noun");
-
-            URL_Add("CDN", "https://en.wikipedia.org/wiki/Content_delivery_network");
 
             URL_Add("rapid", "https://en.wikipedia.org/wiki/Fast_chess#Rapid_(FIDE),_quick_(USCF),_or_active"); // Old: <https://en.wikipedia.org/wiki/Fast_chess#Rapid_(FIDE)_or_quick_(USCF)>
 
@@ -150239,13 +150252,23 @@ namespace OverflowHelper.core
 
             URL_Add("hypocritical", "https://en.wiktionary.org/wiki/hypocritical#Adjective");
 
-            URL_Add("integration testing", "https://en.wikipedia.org/wiki/Integration_testing");
+            URL_Add("delivers", "https://en.wiktionary.org/wiki/deliver#Verb");
+
+            URL_Add("delivered", "https://en.wiktionary.org/wiki/deliver#Verb");
+
+            URL_Add("deliveries", "https://en.wiktionary.org/wiki/delivery#Noun");
 
             URL_Add("continuous integration/continuous delivery", "https://en.wikipedia.org/wiki/Continuous_integration#Deploy_an_artefact_from_CI");
 
             URL_Add("continuous integration", "https://en.wikipedia.org/wiki/Continuous_integration");
 
             URL_Add("continuous deployment", "https://en.wikipedia.org/wiki/Continuous_delivery#Relationship_to_continuous_deployment");
+
+            URL_Add("integration testing", "https://en.wikipedia.org/wiki/Integration_testing");
+
+            URL_Add("CDN", "https://en.wikipedia.org/wiki/Content_delivery_network");
+
+            URL_Add("HostBill", "https://www.hostingadvice.com/blog/hostbill-delivers-robust-hosting-billing-and-automation-services/");
 
             URL_Add("dotnet run", "https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-run");
 
@@ -151045,6 +151068,8 @@ namespace OverflowHelper.core
             URL_Add("32.2 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
 
             URL_Add("37.8 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
+
+            URL_Add("43.3 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
 
             URL_Add("260 °C", "https://en.wikipedia.org/wiki/Temperature_conversion#Conversion_table_between_the_different_temperature_units");
 
@@ -163301,10 +163326,7 @@ namespace OverflowHelper.core
             correctionAdd("flagging_", "flagging (chess)_");
 
             // Chess
-            correctionAdd("passed pawns_", "passed pawn_");
-            correctionAdd("past pawns_", "passed pawn_");
             correctionAdd("past pawn_", "passed pawn_");
-            correctionAdd("passers_", "passed pawn_"); // Not 100% correct - plural/singular.
             correctionAdd("passer_", "passed pawn_");
             correctionAdd("pawn_", "passed pawn_"); // For the cross-reference
 
@@ -163808,6 +163830,7 @@ namespace OverflowHelper.core
             correctionAdd("Mac M1 Pro_", "MacBook Pro M1_");
             correctionAdd("Macbook M1_", "MacBook Pro M1_");
             correctionAdd("Mac Pro M1_", "MacBook Pro M1_"); // May be inaccurate and refer to 'Mac Pro' (desktop)
+            correctionAdd("macbook m1_", "MacBook Pro M1_");
             correctionAdd("2021 M1_", "MacBook Pro M1_");
             correctionAdd("Mac Pro_", "MacBook Pro M1_"); // May be inaccurate and refer to 'Mac Pro' (desktop)
             correctionAdd("MBP M1_", "MacBook Pro M1_");
@@ -165395,6 +165418,13 @@ namespace OverflowHelper.core
 
             correctionAdd("cake_", "Cake_");
 
+            correctionAdd("enrtiry_", "entity_");
+            correctionAdd("entitiy_", "entity_");
+
+            // Through it is more likely a shorthand for 'entity characters'
+            correctionAdd("enitities_", "entities_");
+            correctionAdd("entites_", "entities_");
+
             correctionAdd("Managed Identities_", "managed identities_");
             correctionAdd("managed identity_", "managed identities_");
             correctionAdd("MI_", "managed identities_");
@@ -166544,6 +166574,7 @@ namespace OverflowHelper.core
             correctionAdd("whick_", "which_");
             correctionAdd("Whicu_", "which_"); // A true typo...
             correctionAdd("whicu_", "which_"); // A true typo...
+            correctionAdd("thich_", "which_");
             correctionAdd("wich_", "which_");
             correctionAdd("whch_", "which_");
             correctionAdd("woch_", "which_");
@@ -167668,6 +167699,7 @@ namespace OverflowHelper.core
 
             correctionAdd("key chain_", "keychain_");
             correctionAdd("key-chain_", "keychain_");
+            correctionAdd("Keychain_", "keychain_");
 
             // Alternative URL: <https://en.wiktionary.org/wiki/supply_chain#Noun>
             correctionAdd("Supply Chain_", "supply chain_");
@@ -169262,12 +169294,6 @@ namespace OverflowHelper.core
             correctionAdd("TBird_", "Thunderbird_");
             correctionAdd("TB_", "Thunderbird_"); // Will conflict in many other contexts! E.g., "terrabyte"
             correctionAdd("tb_", "Thunderbird_");
-
-            correctionAdd("enrtiry_", "entity_");
-            correctionAdd("entitiy_", "entity_");
-
-            // Through it is more likely a shorthand for 'entity characters'
-            correctionAdd("entites_", "entities_");
 
             correctionAdd("preceeding_", "preceding_");
             correctionAdd("precedent_", "preceding_"); // More word choice than misspelling
@@ -179625,6 +179651,12 @@ namespace OverflowHelper.core
             correctionAdd("intent__", "for all intents and purposes__");
 
             // Chess
+            correctionAdd("passed pawn__", "passed pawns__"); // For the cross-reference
+            correctionAdd("past pawns__", "passed pawns__");
+            correctionAdd("passers__", "passed pawns__");
+            correctionAdd("pawns__", "passed pawns__"); // For the cross-reference
+
+            // Chess
             correctionAdd("CM__", "Candidate Master__");
 
             // Chess engine
@@ -181587,6 +181619,8 @@ namespace OverflowHelper.core
             URL_Add("Time Machine__", "https://en.wikipedia.org/wiki/Time_Machine_(macOS)");
 
             URL_Add("Code::Blocks__", "https://en.wikipedia.org/wiki/Code::Blocks");
+
+            URL_Add("passed pawns__", "https://en.wiktionary.org/wiki/passed_pawn#Noun");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -185483,6 +185517,9 @@ namespace OverflowHelper.core
             correctionAdd("37.8 °C____", "100 °F____");
             correctionAdd("38____", "100 °F____"); // Nearest whole Celcius value
 
+            correctionAdd("43.3 °C____", "110 °F____");
+            correctionAdd("43____", "110 °F____");
+
             // Weller Magnastat system: #5
             //
             correctionAdd("260 °C____", "500 °F____");
@@ -187332,6 +187369,8 @@ namespace OverflowHelper.core
             URL_Add("90 °F____", "https://en.wikipedia.org/wiki/Fahrenheit#Definition_and_conversion");
 
             URL_Add("100 °F____", "https://en.wikipedia.org/wiki/Fahrenheit#Definition_and_conversion");
+
+            URL_Add("110 °F____", "https://en.wikipedia.org/wiki/Fahrenheit#Definition_and_conversion");
 
             URL_Add("500 °F____", "https://en.wikipedia.org/wiki/Fahrenheit#Definition_and_conversion");
 
