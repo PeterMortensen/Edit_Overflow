@@ -33502,6 +33502,7 @@ namespace OverflowHelper.core
             correctionAdd("nonesense", "nonsense");
             correctionAdd("nonsens", "nonsense");
 
+            correctionAdd("essentinally", "essentially");
             correctionAdd("essnetially", "essentially");
             correctionAdd("essemtially", "essentially");
             correctionAdd("eseentially", "essentially");
@@ -63616,6 +63617,8 @@ namespace OverflowHelper.core
 
             // The noun
             correctionAdd("check sum", "checksum");
+            correctionAdd("Check sum", "checksum");
+            correctionAdd("Checksum", "checksum");
 
             // For a sort of one-digit CRC for numbers / digits.
             correctionAdd("Luhn's Algorithm", "Luhn algorithm");
@@ -75772,6 +75775,7 @@ namespace OverflowHelper.core
             correctionAdd("privilages", "privileges");
             correctionAdd("privelages", "privileges");
             correctionAdd("priviliges", "privileges");
+            correctionAdd("previleges", "privileges");
             correctionAdd("privilges", "privileges");
             correctionAdd("privs", "privileges");
 
@@ -78416,6 +78420,7 @@ namespace OverflowHelper.core
             correctionAdd("convient", "convenient");
 
             correctionAdd("inconveniente", "inconvenient");
+            correctionAdd("incovenient", "inconvenient");
 
             correctionAdd("convienience", "convenience");
             correctionAdd("convinience", "convenience");
