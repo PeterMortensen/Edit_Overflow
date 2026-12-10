@@ -15,7 +15,7 @@
 
             LMDE 7                       netcoreapp10.0
         -->
-        <TargetFramework>netcoreapp3.1</TargetFramework>
+        <TargetFramework>netcoreapp10.0</TargetFramework>
 
         <!--
             Meta: Some rules for XML comments:

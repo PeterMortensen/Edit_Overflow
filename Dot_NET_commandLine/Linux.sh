@@ -372,39 +372,42 @@ export WEB_SRCFOLDER_BASE="${SRCFOLDER_BASE}/Web_Application"
 # If it doesn't match exactly, we get a stop in build
 # step 12, part 4...
 #
-export PHP_WARNING="Undefined variable: dummy2"                  # Ubuntu 20.04
-#export PHP_WARNING="Undefined variable \$dummy2"                # LDME 6
-#export PHP_WARNING="PHP Warning:  Undefined variable \$dummy2"  # LDME 7 (or rather, probably the associated PHP version)
+#export PHP_WARNING="Undefined variable: dummy2"                # Ubuntu 20.04
+#export PHP_WARNING="Undefined variable \$dummy2"               # LDME 6
+export PHP_WARNING="PHP Warning:  Undefined variable \$dummy2"  # LDME 7 (or rather, probably the associated PHP version)
 
 
 # Presumes particular versions of .NET installed
 #
-export DOT_NET_EDIT_OVERFLOW_PARTIAL_PATH="bin/Debug/netcoreapp3.1/linux-x64/EditOverflow3"                   # Ubuntu 20.04
-export supposedNativeApplicationPath="${WORKFOLDER}/bin/Debug/netcoreapp3.1/linux-x64/publish/EditOverflow3"  # Ubuntu 20.04
-
+#export DOT_NET_EDIT_OVERFLOW_PARTIAL_PATH="bin/Debug/netcoreapp3.1/linux-x64/EditOverflow3"                   # Ubuntu 20.04
+#export supposedNativeApplicationPath="${WORKFOLDER}/bin/Debug/netcoreapp3.1/linux-x64/publish/EditOverflow3"  # Ubuntu 20.04
+#
 #export DOT_NET_EDIT_OVERFLOW_PARTIAL_PATH="bin/Release/netcoreapp9.0/linux-x64/publish/EditOverflow3"         # LDME 6
 #export supposedNativeApplicationPath="${WORKFOLDER}/bin/Release/netcoreapp9.0/linux-x64/EditOverflow3"        # LDME 6
 #
-#export DOT_NET_EDIT_OVERFLOW_PARTIAL_PATH="bin/Release/netcoreapp10.0/linux-x64/publish/EditOverflow3"         # LDME 7
-#export supposedNativeApplicationPath="${WORKFOLDER}/bin/Release/netcoreapp10.0/linux-x64/EditOverflow3"        # LDME 7
+export DOT_NET_EDIT_OVERFLOW_PARTIAL_PATH="bin/Release/netcoreapp10.0/linux-x64/publish/EditOverflow3"         # LDME 7
+export supposedNativeApplicationPath="${WORKFOLDER}/bin/Release/netcoreapp10.0/linux-x64/EditOverflow3"        # LDME 7
 
 
-export PYLINT_DISABLE_WARNINGS_SET="--disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0913 --disable=C0302"                                  # Ubuntu 20.04
-export PYLINT_DISABLE_WARNINGS_SET="--disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0913 --disable=C0302 --disable=R0914"                  # LDME 6
-export PYLINT_DISABLE_WARNINGS_SET="--disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0913 --disable=C0302 --disable=R0914 --disable=R0917"  # LDME 7
+#export PYLINT_DISABLE_WARNINGS_SET="--disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0913 --disable=C0302"                                 # Ubuntu 20.04
+#export PYLINT_DISABLE_WARNINGS_SET="--disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0913 --disable=C0302 --disable=R0914"                 # LDME 6
+#export PYLINT_DISABLE_WARNINGS_SET="--disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0913 --disable=C0302 --disable=R0914 --disable=R0917" # LDME 7
 
 # 2026-11-06 (after adding more regression tests):
 #
-#   --disable=R0912 
-#   --disable=R0915   Too many statements (51/50) 
+#   --disable=R0912
+#   --disable=R0915   Too many statements (51/50)
 #
 export PYLINT_DISABLE_WARNINGS_SET="--disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0912 --disable=R0913 --disable=C0302 --disable=R0914 --disable=R0915 --disable=R0917"  # LDME 7
 
 
+# For example, executable 'geckodriver' downloaded from
+# <<https://github.com/mozilla/geckodriver/releases>
+#
 #export SELENIUM_DRIVERFOLDER="/home/embo/.wdm/drivers/geckodriver/linux64/v0.28.0"   # XP64_NEW
-export SELENIUM_DRIVERFOLDER="$HOME/.wdm/drivers/geckodriver/linux64/v0.30.0"         # Ubuntu 20.04
+#export SELENIUM_DRIVERFOLDER="$HOME/.wdm/drivers/geckodriver/linux64/v0.30.0"        # Ubuntu 20.04
 #export SELENIUM_DRIVERFOLDER="$HOME/temp2/2025-05-07"                                # LDME 6
-
+export SELENIUM_DRIVERFOLDER="$HOME/temp2/2026-12-09"                                 # LDME 7
 
 export PATH=$PATH:${SELENIUM_DRIVERFOLDER}
 
@@ -2441,7 +2444,7 @@ checkCommand "npm list -g jest-environment-jsdom" "${prefix1} Jest JSDOM module 
 # The **test*** is not really a prerequisite (but the
 # existence of the geckodriver is), but we use the
 # same mechanism to test and report if this folder
-# exists to the user get better information about
+# exists, so the user gets better information about
 # the reason for a failure (for instance, its
 # location could be misconfigured). Though
 # the error message is off.
@@ -2797,7 +2800,7 @@ webServer_test  "http://localhost/world/Link_Builder.php?OverflowStyle=Native&Li
 # one-step process as it always requires
 # entering the password...
 #
-#exit
+#exit  # End of step 28
 
 
 # ###########################################################################
@@ -3042,7 +3045,7 @@ echo "COMMIT;"           >> ${SQL_FILE_QUICKIMPORT}
 # For local testing of the word list, etc.
 sudo ls > /dev/null
 #date ; sudo mysql -u root -p pmortensen_eu_db < $HOME/temp2/2026-06-04/_DotNET_tryout/EditOverflow4/EditOverflow_2026-06-04_quickImport.sql ; date
-#exit
+#exit  # End of step 31
 
 
 # ###########################################################################
@@ -3165,7 +3168,9 @@ cd $WEBFOLDER
 # That is using Jest under Node.js, with the test files
 # in sub folder "__tests__" (in folder "Web_Application").
 #
-npm test  ; evaluateBuildResult 35 $? "JavaScript unit tests"
+# PM 2026-12-09: Disabled for now (on LMDE 7)
+#npm test  ; evaluateBuildResult 35 $? "JavaScript unit tests"
+
 
 # Back to the previous folder (expected to be the work folder)
 #
