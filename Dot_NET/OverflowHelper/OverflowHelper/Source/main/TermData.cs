@@ -5248,8 +5248,12 @@ namespace OverflowHelper.core
             correctionAdd("peizo", "piezo"); // A true typo
             correctionAdd("pizo", "piezo");
 
+            correctionAdd("Speakers", "speakers");
+
             correctionAdd("frequency modulation", "FM");
             correctionAdd("fm", "FM");
+
+            correctionAdd("Amplitude", "amplitude");
 
             correctionAdd("AM modulation", "amplitude modulation");
 
@@ -9545,6 +9549,7 @@ namespace OverflowHelper.core
             correctionAdd("shoulda", "should have");
             correctionAdd("shoulve", "should have");
 
+            correctionAdd("musse", "must");
             correctionAdd("muss", "must");
             correctionAdd("mast", "must");
             correctionAdd("mudt", "must");
@@ -12236,14 +12241,18 @@ namespace OverflowHelper.core
             // Released 2015-05-26.
             correctionAdd("Fedora Linux 22", "Fedora 22");
 
+            // Released 2019-04-30
+            correctionAdd("Fedora Linux 30", "Fedora 30");
+
             // Released 2021-04-27
             correctionAdd("Fedora Linux 34", "Fedora 34");
 
             correctionAdd("Fedora Linux 36", "Fedora 36");
 
+            // Released 2022-11-15
             correctionAdd("Fedora Linux 37", "Fedora 37");
 
-            // 2024-11
+            // Released 2024-10-29
             //
             // "FC" for "Fedora Core"?
             //
@@ -13577,6 +13586,7 @@ namespace OverflowHelper.core
             // A Linux distribution
             correctionAdd("Amazon AWS Linux", "Amazon Linux 2");
             correctionAdd("Amazon Linux", "Amazon Linux 2");
+            correctionAdd("Amazon-linux", "Amazon Linux 2");
             correctionAdd("AWS Linux", "Amazon Linux 2");
             correctionAdd("aws linux", "Amazon Linux 2");
             correctionAdd("Linux 2", "Amazon Linux 2");
@@ -14987,6 +14997,21 @@ namespace OverflowHelper.core
             correctionAdd("knowledgelbe", "knowledgeable");
             correctionAdd("knowleaged", "knowledgeable");
             correctionAdd("knowledged", "knowledgeable");
+
+            // Alternative URLs:
+            //
+            //   <https://dictionary.cambridge.org/dictionary/english/fount-of-all-knowledge-gossip-wisdom-etc>
+            //     the fount of all knowledge, gossip, wisdom, etc.
+            //
+            //   <https://www.thesaurus.com/articles/font-vs-fount-when-do-you-use-each-one>
+            //     “Font” vs. “Fount”: When do you use each one?
+            //
+            //     Also:
+            //
+            //       <https://oneminuteenglish.org/fount-or-font-of-knowledge/>
+            //
+            correctionAdd("font of all knowledge", "fount of all knowledge");
+            correctionAdd("fount of all wisdom", "fount of all knowledge");
 
             correctionAdd("knowledge-base", "knowledge base");
             correctionAdd("knowledgebase", "knowledge base");
@@ -25966,6 +25991,56 @@ namespace OverflowHelper.core
             //
             correctionAdd("once again", "yet again");
 
+            correctionAdd("smart TVs", "smart TV"); // Not 100% correct - plural.
+
+            correctionAdd("set top box", "set-top box");
+            correctionAdd("STB", "set-top box");
+
+            correctionAdd("CCTV", "closed-circuit television");
+            correctionAdd("cctv", "closed-circuit television");
+
+            correctionAdd("itv", "ITV");
+
+            correctionAdd("visiable", "visible");
+            correctionAdd("visable", "visible");
+            correctionAdd("visibel", "visible");
+            correctionAdd("visble", "visible");
+
+            correctionAdd("invisble", "invisible");
+
+            correctionAdd("non visible", "nonvisible");
+
+            correctionAdd("visibiltiy", "visibility");
+            correctionAdd("visibilty", "visibility");
+            correctionAdd("Visiblity", "visibility");
+            correctionAdd("visiblity", "visibility");
+
+            correctionAdd("visualy", "visually");
+
+            correctionAdd("visaualize", "visualise");
+            correctionAdd("visualize", "visualise");
+
+            correctionAdd("visualizeable", "visualizable");
+
+            correctionAdd("visualization", "visualisation");
+            correctionAdd("visualastion", "visualisation");
+            correctionAdd("visulisation", "visualisation");
+            correctionAdd("visu", "visualisation");
+
+            correctionAdd("visual force", "Visualforce");
+            correctionAdd("visualforce", "Visualforce");
+
+            correctionAdd("visual-foxpro", "Visual FoxPro");
+            correctionAdd("Visual Foxpro", "Visual FoxPro");
+            correctionAdd("visual foxpro", "Visual FoxPro");
+            correctionAdd("Vfp", "Visual FoxPro");
+            correctionAdd("vfp", "Visual FoxPro");
+            correctionAdd("VFP", "Visual FoxPro");
+
+            correctionAdd("visual Micro", "Visual Micro");
+            correctionAdd("VisualMicro", "Visual Micro");
+            correctionAdd("vMicro", "Visual Micro");
+
             // A computer game. For Windows.
             correctionAdd("Microsoft flight simulator", "Microsoft Flight Simulator");
             correctionAdd("MSFS Flightsimulator", "Microsoft Flight Simulator");
@@ -34066,6 +34141,12 @@ namespace OverflowHelper.core
             //
             // Parent: <https://en.wikipedia.org/wiki/List_of_Unix_commands>
             //
+            // Show only the first match (though it may match more than
+            // once on a particular line and return more than one
+            // match in that case):
+            //
+            //   -m 1
+            //
             // Alternative URL:
             //
             //   <https://linux.die.net/man/1/grep>
@@ -34087,6 +34168,28 @@ namespace OverflowHelper.core
             correctionAdd("XARGS", "xargs");
 
             // The Linux/Unix command
+            //
+            // Modification dates:
+            //
+            //   One way is printing out the
+            //   date. Add option:
+            //
+            //     -printf "%TY-%Tm-%TdT%TT %p\n"
+            //
+            //     But it will not work with xargs
+            //     (unless it is filtered out)
+            //
+            //   Using -mtime (days) or -mmin (minutes)
+            //
+            //   Back this much time (only newest files, not old ones):
+            //
+            //     24 hours:    -mtime  -1
+            //
+            //      2 hours:    -mmin -120
+            //
+            //     30 minutes:  -mmin  -30
+            //
+            //     40 minutes:  -mmin  -40
             //
             // Alternative URL:
             //
@@ -37373,13 +37476,15 @@ namespace OverflowHelper.core
 
             correctionAdd("Temperamental", "temperamental");
 
+            correctionAdd("halluzinate", "hallucinate");
+
+            correctionAdd("hallucitnating", "hallucinating");
+            correctionAdd("halucinating", "hallucinating");
+
             // Also simulated intelligence
             correctionAdd("halucination", "hallucination");
             correctionAdd("halluciation", "hallucination");
             correctionAdd("haluciation", "hallucination");
-
-            correctionAdd("hallucitnating", "hallucinating");
-            correctionAdd("halucinating", "hallucinating");
 
             correctionAdd("ptsd", "post-traumatic stress disorder");
             correctionAdd("PTSD", "post-traumatic stress disorder");
@@ -40492,6 +40597,25 @@ namespace OverflowHelper.core
 
             // A computer game
             correctionAdd("vintage story", "Vintage Story");
+
+            // A computer game (or rather a series)
+            correctionAdd("FEAR", "F.E.A.R.");
+            correctionAdd("Fear", "F.E.A.R.");
+
+            // A computer game
+            //
+            // Presuming the latest, from 2008 (the
+            // sequel to the 2005 original)
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Condemned:_Criminal_Origins>
+            //      Condemned: Criminal Origins
+            //
+            //      The original from 2005
+            //
+            correctionAdd("Condemned 2", "Condemned 2: Bloodshot");
+            correctionAdd("Condemned", "Condemned 2: Bloodshot");
 
             // A tabletop and digital collectible card game
             correctionAdd("M:tG cards", "Magic: The Gathering");
@@ -47691,149 +47815,6 @@ namespace OverflowHelper.core
 
             correctionAdd("palletes", "palettes");
 
-            // Alternative URLs:
-            //
-            //   <https://code.visualstudio.com/updates/v1_128>
-            //     Change logs, 1.128 (2026-07-08) in this example.
-            //
-            //   <https://www.keychron.com/blogs/news/vscode-keyboard-shortcuts>
-            //
-            //   <https://code.visualstudio.com/updates/v1_117>
-            //     Visual Studio Code 1.117. 2026-04-23.
-            //
-            //   <https://code.visualstudio.com/blogs>
-            //     Blog
-            //
-            //     Flooded with simulated intelligence-related
-            //     blogposts since November 2024
-            //
-            //   <https://github.com/Microsoft/vscode>
-            //     At GitHub
-            //
-            //   <https://github.com/microsoft/vscode/issues>
-            //     GitHub "Issues"
-            //
-            //     <https://github.com/microsoft/vscode/wiki/Submitting-Bugs-and-Suggestions>
-            //       A guide for submitting an issue
-            //
-            //   <https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf>
-            //     Visual Studio Code. Keyboard shortcuts for Windows.
-            //
-            correctionAdd("Visusal Studio Code", "Visual Studio Code");
-            correctionAdd("visual studios code", "Visual Studio Code");
-            correctionAdd("vertual studio code", "Visual Studio Code");
-            correctionAdd("Visual Studio code", "Visual Studio Code");
-            correctionAdd("visual studio code", "Visual Studio Code");
-            correctionAdd("Visual studio code", "Visual Studio Code");
-            correctionAdd("Visual studio Code", "Visual Studio Code");
-            correctionAdd("Visual Studio CODE", "Visual Studio Code");
-            correctionAdd("visual studio Code", "Visual Studio Code");
-            correctionAdd("visual sutdio code", "Visual Studio Code");
-            correctionAdd("Visual code studio", "Visual Studio Code");
-            correctionAdd("visual code studio", "Visual Studio Code");
-            correctionAdd("visual-studio-code", "Visual Studio Code");
-            correctionAdd("Visualstudio Code", "Visual Studio Code");
-            correctionAdd("VisualStudioCode", "Visual Studio Code");
-            correctionAdd("visualstudiocode", "Visual Studio Code");
-            correctionAdd("VS code studio", "Visual Studio Code");
-            correctionAdd("visual code", "Visual Studio Code");
-            correctionAdd("Visual Code", "Visual Studio Code");
-            correctionAdd("Visual code", "Visual Studio Code");
-            correctionAdd("VSCommunity", "Visual Studio Code");
-            correctionAdd("VSC Code", "Visual Studio Code");
-            correctionAdd("the code", "Visual Studio Code");
-            correctionAdd("vs.code", "Visual Studio Code");
-            correctionAdd("VS_Code", "Visual Studio Code");
-            correctionAdd("viscode", "Visual Studio Code");
-            correctionAdd("VS Code", "Visual Studio Code");
-            correctionAdd("vs code", "Visual Studio Code");
-            correctionAdd("VS code", "Visual Studio Code");
-            correctionAdd("vs Code", "Visual Studio Code");
-            correctionAdd("VS CODE", "Visual Studio Code");
-            correctionAdd("Vs Code", "Visual Studio Code");
-            correctionAdd("Vs code", "Visual Studio Code");
-            correctionAdd("VC Code", "Visual Studio Code");
-            correctionAdd("VS Core", "Visual Studio Code"); // Though, out of context, it could be for Visual Studio (for .NET Core). Or it could be a typo of "VC Code"...
-            correctionAdd("vs-code", "Visual Studio Code");
-            correctionAdd("VS-Code", "Visual Studio Code");
-            correctionAdd("VS-code", "Visual Studio Code");
-            correctionAdd("v-scode", "Visual Studio Code");
-            correctionAdd("VS Oce", "Visual Studio Code"); // Multiple typos of the misspelling "VS Code"
-            correctionAdd("VSCode", "Visual Studio Code");
-            correctionAdd("vscode", "Visual Studio Code");
-            correctionAdd("VsCode", "Visual Studio Code");
-            correctionAdd("vsCode", "Visual Studio Code");
-            correctionAdd("Vscode", "Visual Studio Code");
-            correctionAdd("VScode", "Visual Studio Code");
-            correctionAdd("VSCODE", "Visual Studio Code");
-            correctionAdd("vScode", "Visual Studio Code");
-            correctionAdd("VSCod", "Visual Studio Code");
-            correctionAdd("MSVSC", "Visual Studio Code");
-            correctionAdd("CODE", "Visual Studio Code");
-            correctionAdd("Code", "Visual Studio Code");
-            correctionAdd("code", "Visual Studio Code");
-            correctionAdd("vss", "Visual Studio Code");
-            correctionAdd("VSC", "Visual Studio Code");
-            correctionAdd("vsc", "Visual Studio Code");
-
-            // Related to Visual Studio Code
-            correctionAdd("VS Codium", "VSCodium");
-            correctionAdd("vscodium", "VSCodium");
-            correctionAdd("Vscodium", "VSCodium");
-            correctionAdd("VScodium", "VSCodium");
-            correctionAdd("VSCODIUM", "VSCodium");
-            correctionAdd("codium", "VSCodium");
-            correctionAdd("Codium", "VSCodium");
-
-            correctionAdd("Visual Studio Code Insiders build", "Visual Studio Code Insiders");
-            correctionAdd("VS code insiders", "Visual Studio Code Insiders");
-            correctionAdd("VS Code Insiders", "Visual Studio Code Insiders");
-            correctionAdd("VSCode insiders", "Visual Studio Code Insiders");
-            correctionAdd("VS code insider", "Visual Studio Code Insiders");
-            correctionAdd("VSCode Insiders", "Visual Studio Code Insiders");
-            correctionAdd("insiders build", "Visual Studio Code Insiders");
-            correctionAdd("VSCode insider", "Visual Studio Code Insiders");
-            correctionAdd("Insiders Build", "Visual Studio Code Insiders");
-            correctionAdd("vscode insider", "Visual Studio Code Insiders");
-            correctionAdd("code-insiders", "Visual Studio Code Insiders");
-            correctionAdd("code-insider", "Visual Studio Code Insiders");
-            correctionAdd("insiders", "Visual Studio Code Insiders");
-
-            // Visual Studio Code
-            //
-            // Shift + Ctrl + P
-            //
-            correctionAdd("command pallette", "Command Palette");
-            correctionAdd("Command Pallette", "Command Palette");
-            correctionAdd("command pallete", "Command Palette");
-            correctionAdd("command palette", "Command Palette");
-            correctionAdd("Command Pallete", "Command Palette");
-            correctionAdd("command Pallete", "Command Palette");
-            correctionAdd("Command pallete", "Command Palette");
-            correctionAdd("command pallet", "Command Palette");
-            correctionAdd("Command pallet", "Command Palette");
-            correctionAdd("command palett", "Command Palette");
-
-            // A Visual Studio Code configuration file
-            correctionAdd("jsconfig", "jsconfig.json");
-
-            // A Visual Studio Code configuration file
-            correctionAdd("lauch.json", "launch.json");
-
-            // A Visual Studio Code configuration file
-            correctionAdd("Visual Studio Code settings", "settings.json");
-            correctionAdd(".vscode\\settings.json", "settings.json");
-            correctionAdd("settings json", "settings.json");
-            correctionAdd("Settings.json", "settings.json");
-            correctionAdd("setting.json", "settings.json");
-            correctionAdd("settings.xml", "settings.json");
-
-            // A Visual Studio Code configuration file
-            correctionAdd("task.json", "tasks.json");
-
-            // A Visual Studio Code configuration file
-            correctionAdd("keybinding.json", "keybindings.json");
-
             correctionAdd("key word", "keyword");
             correctionAdd("keywort", "keyword");
             correctionAdd("Keyword", "keyword");
@@ -50252,6 +50233,8 @@ namespace OverflowHelper.core
 
             correctionAdd("leaiding", "leading");
             correctionAdd("leadin", "leading");
+
+            correctionAdd("mealeading", "misleading");
 
             correctionAdd("misleaded", "misled");
 
@@ -56216,6 +56199,149 @@ namespace OverflowHelper.core
             correctionAdd("Sharpdevelop", "SharpDevelop");
             correctionAdd("sharpdevelop", "SharpDevelop");
 
+            // Alternative URLs:
+            //
+            //   <https://code.visualstudio.com/updates/v1_128>
+            //     Change logs, 1.128 (2026-07-08) in this example.
+            //
+            //   <https://www.keychron.com/blogs/news/vscode-keyboard-shortcuts>
+            //
+            //   <https://code.visualstudio.com/updates/v1_117>
+            //     Visual Studio Code 1.117. 2026-04-23.
+            //
+            //   <https://code.visualstudio.com/blogs>
+            //     Blog
+            //
+            //     Flooded with simulated intelligence-related
+            //     blogposts since November 2024
+            //
+            //   <https://github.com/Microsoft/vscode>
+            //     At GitHub
+            //
+            //   <https://github.com/microsoft/vscode/issues>
+            //     GitHub "Issues"
+            //
+            //     <https://github.com/microsoft/vscode/wiki/Submitting-Bugs-and-Suggestions>
+            //       A guide for submitting an issue
+            //
+            //   <https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf>
+            //     Visual Studio Code. Keyboard shortcuts for Windows.
+            //
+            correctionAdd("Visusal Studio Code", "Visual Studio Code");
+            correctionAdd("visual studios code", "Visual Studio Code");
+            correctionAdd("vertual studio code", "Visual Studio Code");
+            correctionAdd("Visual Studio code", "Visual Studio Code");
+            correctionAdd("visual studio code", "Visual Studio Code");
+            correctionAdd("Visual studio code", "Visual Studio Code");
+            correctionAdd("Visual studio Code", "Visual Studio Code");
+            correctionAdd("Visual Studio CODE", "Visual Studio Code");
+            correctionAdd("visual studio Code", "Visual Studio Code");
+            correctionAdd("visual sutdio code", "Visual Studio Code");
+            correctionAdd("Visual code studio", "Visual Studio Code");
+            correctionAdd("visual code studio", "Visual Studio Code");
+            correctionAdd("visual-studio-code", "Visual Studio Code");
+            correctionAdd("Visualstudio Code", "Visual Studio Code");
+            correctionAdd("VisualStudioCode", "Visual Studio Code");
+            correctionAdd("visualstudiocode", "Visual Studio Code");
+            correctionAdd("VS code studio", "Visual Studio Code");
+            correctionAdd("visual code", "Visual Studio Code");
+            correctionAdd("Visual Code", "Visual Studio Code");
+            correctionAdd("Visual code", "Visual Studio Code");
+            correctionAdd("VSCommunity", "Visual Studio Code");
+            correctionAdd("VSC Code", "Visual Studio Code");
+            correctionAdd("the code", "Visual Studio Code");
+            correctionAdd("vs.code", "Visual Studio Code");
+            correctionAdd("VS_Code", "Visual Studio Code");
+            correctionAdd("viscode", "Visual Studio Code");
+            correctionAdd("VS Code", "Visual Studio Code");
+            correctionAdd("vs code", "Visual Studio Code");
+            correctionAdd("VS code", "Visual Studio Code");
+            correctionAdd("vs Code", "Visual Studio Code");
+            correctionAdd("VS CODE", "Visual Studio Code");
+            correctionAdd("Vs Code", "Visual Studio Code");
+            correctionAdd("Vs code", "Visual Studio Code");
+            correctionAdd("VC Code", "Visual Studio Code");
+            correctionAdd("VS Core", "Visual Studio Code"); // Though, out of context, it could be for Visual Studio (for .NET Core). Or it could be a typo of "VC Code"...
+            correctionAdd("vs-code", "Visual Studio Code");
+            correctionAdd("VS-Code", "Visual Studio Code");
+            correctionAdd("VS-code", "Visual Studio Code");
+            correctionAdd("v-scode", "Visual Studio Code");
+            correctionAdd("VS Oce", "Visual Studio Code"); // Multiple typos of the misspelling "VS Code"
+            correctionAdd("VSCode", "Visual Studio Code");
+            correctionAdd("vscode", "Visual Studio Code");
+            correctionAdd("VsCode", "Visual Studio Code");
+            correctionAdd("vsCode", "Visual Studio Code");
+            correctionAdd("Vscode", "Visual Studio Code");
+            correctionAdd("VScode", "Visual Studio Code");
+            correctionAdd("VSCODE", "Visual Studio Code");
+            correctionAdd("vScode", "Visual Studio Code");
+            correctionAdd("VSCod", "Visual Studio Code");
+            correctionAdd("MSVSC", "Visual Studio Code");
+            correctionAdd("CODE", "Visual Studio Code");
+            correctionAdd("Code", "Visual Studio Code");
+            correctionAdd("code", "Visual Studio Code");
+            correctionAdd("vss", "Visual Studio Code");
+            correctionAdd("VSC", "Visual Studio Code");
+            correctionAdd("vsc", "Visual Studio Code");
+
+            // Related to Visual Studio Code
+            correctionAdd("VS Codium", "VSCodium");
+            correctionAdd("vscodium", "VSCodium");
+            correctionAdd("Vscodium", "VSCodium");
+            correctionAdd("VScodium", "VSCodium");
+            correctionAdd("VSCODIUM", "VSCodium");
+            correctionAdd("codium", "VSCodium");
+            correctionAdd("Codium", "VSCodium");
+
+            correctionAdd("Visual Studio Code Insiders build", "Visual Studio Code Insiders");
+            correctionAdd("VS code insiders", "Visual Studio Code Insiders");
+            correctionAdd("VS Code Insiders", "Visual Studio Code Insiders");
+            correctionAdd("VSCode insiders", "Visual Studio Code Insiders");
+            correctionAdd("VS code insider", "Visual Studio Code Insiders");
+            correctionAdd("VSCode Insiders", "Visual Studio Code Insiders");
+            correctionAdd("insiders build", "Visual Studio Code Insiders");
+            correctionAdd("VSCode insider", "Visual Studio Code Insiders");
+            correctionAdd("Insiders Build", "Visual Studio Code Insiders");
+            correctionAdd("vscode insider", "Visual Studio Code Insiders");
+            correctionAdd("code-insiders", "Visual Studio Code Insiders");
+            correctionAdd("code-insider", "Visual Studio Code Insiders");
+            correctionAdd("insiders", "Visual Studio Code Insiders");
+
+            // Visual Studio Code
+            //
+            // Shift + Ctrl + P
+            //
+            correctionAdd("command pallette", "Command Palette");
+            correctionAdd("Command Pallette", "Command Palette");
+            correctionAdd("command pallete", "Command Palette");
+            correctionAdd("command palette", "Command Palette");
+            correctionAdd("Command Pallete", "Command Palette");
+            correctionAdd("command Pallete", "Command Palette");
+            correctionAdd("Command pallete", "Command Palette");
+            correctionAdd("command pallet", "Command Palette");
+            correctionAdd("Command pallet", "Command Palette");
+            correctionAdd("command palett", "Command Palette");
+
+            // A Visual Studio Code configuration file
+            correctionAdd("jsconfig", "jsconfig.json");
+
+            // A Visual Studio Code configuration file
+            correctionAdd("lauch.json", "launch.json");
+
+            // A Visual Studio Code configuration file
+            correctionAdd("Visual Studio Code settings", "settings.json");
+            correctionAdd(".vscode\\settings.json", "settings.json");
+            correctionAdd("settings json", "settings.json");
+            correctionAdd("Settings.json", "settings.json");
+            correctionAdd("setting.json", "settings.json");
+            correctionAdd("settings.xml", "settings.json");
+
+            // A Visual Studio Code configuration file
+            correctionAdd("task.json", "tasks.json");
+
+            // A Visual Studio Code configuration file
+            correctionAdd("keybinding.json", "keybindings.json");
+
             // A C compiler, derived from LCC
             correctionAdd("pelles c", "Pelles C");
             correctionAdd("Pelles", "Pelles C");
@@ -57427,6 +57553,7 @@ namespace OverflowHelper.core
             //
             //   <https://en.wiktionary.org/wiki/one-liner#Noun>
             //
+            correctionAdd("single liner", "one-liner");
             correctionAdd("one linear", "one-liner");
             correctionAdd("one liner", "one-liner");
             correctionAdd("One Liner", "one-liner");
@@ -61105,6 +61232,18 @@ namespace OverflowHelper.core
             correctionAdd("Dsl", "domain-specific language");
             correctionAdd("dsl", "domain-specific language");
             correctionAdd("DSL", "domain-specific language");
+
+            correctionAdd("missings", "missing");
+            correctionAdd("mising", "missing");
+            correctionAdd("Mising", "missing");
+
+            correctionAdd("non-missing", "nonmissing");
+
+            correctionAdd("fear-ful", "fearful");
+
+            correctionAdd("FOMO", "fear of missing out");
+
+            correctionAdd("fud", "FUD");
 
             // Stack Overflow / Stack Exchange
             correctionAdd("the meta effect", "meta effect");
@@ -65963,54 +66102,6 @@ namespace OverflowHelper.core
             correctionAdd("actovist", "activist");
 
             correctionAdd("provissions", "provisions");
-
-            correctionAdd("smart TVs", "smart TV"); // Not 100% correct - plural.
-
-            correctionAdd("set top box", "set-top box");
-            correctionAdd("STB", "set-top box");
-
-            correctionAdd("CCTV", "closed-circuit television");
-            correctionAdd("cctv", "closed-circuit television");
-
-            correctionAdd("itv", "ITV");
-
-            correctionAdd("visiable", "visible");
-            correctionAdd("visable", "visible");
-            correctionAdd("visibel", "visible");
-            correctionAdd("visble", "visible");
-
-            correctionAdd("invisble", "invisible");
-
-            correctionAdd("non visible", "nonvisible");
-
-            correctionAdd("visibiltiy", "visibility");
-            correctionAdd("visibilty", "visibility");
-            correctionAdd("Visiblity", "visibility");
-            correctionAdd("visiblity", "visibility");
-
-            correctionAdd("visaualize", "visualise");
-            correctionAdd("visualize", "visualise");
-
-            correctionAdd("visualizeable", "visualizable");
-
-            correctionAdd("visualization", "visualisation");
-            correctionAdd("visualastion", "visualisation");
-            correctionAdd("visulisation", "visualisation");
-            correctionAdd("visu", "visualisation");
-
-            correctionAdd("visual force", "Visualforce");
-            correctionAdd("visualforce", "Visualforce");
-
-            correctionAdd("visual-foxpro", "Visual FoxPro");
-            correctionAdd("Visual Foxpro", "Visual FoxPro");
-            correctionAdd("visual foxpro", "Visual FoxPro");
-            correctionAdd("Vfp", "Visual FoxPro");
-            correctionAdd("vfp", "Visual FoxPro");
-            correctionAdd("VFP", "Visual FoxPro");
-
-            correctionAdd("visual Micro", "Visual Micro");
-            correctionAdd("VisualMicro", "Visual Micro");
-            correctionAdd("vMicro", "Visual Micro");
 
             correctionAdd("dirver", "driver");
             correctionAdd("drover", "driver");
@@ -78453,6 +78544,18 @@ namespace OverflowHelper.core
 
             correctionAdd("for convenience sake", "for the sake of convenience");
 
+            // Alternative URL:
+            //
+            //   <https://thecontentauthority.com/blog/how-to-use-for-completeness-sake-in-a-sentence>
+            //
+            correctionAdd("for completeness shake", "for the sake of completeness");
+            correctionAdd("completeness shake", "for the sake of completeness");
+            correctionAdd("completeness' sake", "for the sake of completeness");
+            correctionAdd("completeness sake", "for the sake of completeness");
+
+            correctionAdd("for sake of", "for the sake of");
+            correctionAdd("in sake of", "for the sake of");
+
             // Microsoft Access (file format)
             correctionAdd("mdb", "MDB");
 
@@ -78665,6 +78768,12 @@ namespace OverflowHelper.core
             correctionAdd("task-bar", "Taskbar");
             correctionAdd("taskbar", "Taskbar");
 
+            // A C# wrapper for OpenGL, OpenAL, and OpenCL
+            //
+            // Alternative URLs:
+            //
+            //   <https://nl.wikipedia.org/wiki/OpenTK>
+            //
             correctionAdd("opentk", "OpenTK");
 
             // Note: "Qt" is in an alternative word set
@@ -79467,15 +79576,6 @@ namespace OverflowHelper.core
             correctionAdd("emultaor", "emulator");
 
             correctionAdd("Emulation", "emulation");
-
-            // Alternative URL:
-            //
-            //   <https://thecontentauthority.com/blog/how-to-use-for-completeness-sake-in-a-sentence>
-            //
-            correctionAdd("for completeness shake", "for the sake of completeness");
-            correctionAdd("completeness shake", "for the sake of completeness");
-            correctionAdd("completeness' sake", "for the sake of completeness");
-            correctionAdd("completeness sake", "for the sake of completeness");
 
             // Though "deck out" may be more correct:
             //
@@ -81319,12 +81419,14 @@ namespace OverflowHelper.core
             correctionAdd("intervalls", "intervals");
 
             correctionAdd("interal", "internal");
+            correctionAdd("interne", "internal");
 
             correctionAdd("interna", "internals");
 
             correctionAdd("extrenal", "external");
             correctionAdd("exernal", "external");
             correctionAdd("extrnal", "external");
+            correctionAdd("externe", "external");
 
             correctionAdd("dreafully", "dreadfully");
 
@@ -81782,6 +81884,11 @@ namespace OverflowHelper.core
 
             correctionAdd("meating", "meeting");
             correctionAdd("Meeting", "meeting");
+
+            correctionAdd("meet-up", "meetup");
+            correctionAdd("meet up", "meetup");
+
+            correctionAdd("nice to meat you", "nice to meet you");
 
             correctionAdd("daily standup", "daily stand-up meeting");
             correctionAdd("stand-up", "daily stand-up meeting");
@@ -97462,9 +97569,6 @@ namespace OverflowHelper.core
 
             correctionAdd("kindle", "Kindle");
 
-            correctionAdd("for sake of", "for the sake of");
-            correctionAdd("in sake of", "for the sake of");
-
             correctionAdd("End-Of-File", "EOF");
             correctionAdd("end-of-file", "EOF");
             correctionAdd("end of file", "EOF");
@@ -97584,9 +97688,6 @@ namespace OverflowHelper.core
             correctionAdd("mark up", "markup");
 
             correctionAdd("digged up", "dug up");
-
-            correctionAdd("meet-up", "meetup");
-            correctionAdd("meet up", "meetup");
 
             correctionAdd("messed-up", "messed up");
             correctionAdd("messed", "messed up");
@@ -99026,16 +99127,6 @@ namespace OverflowHelper.core
             correctionAdd("multy", "multiple");
 
             correctionAdd("multiplicty", "multiplicity");
-
-            correctionAdd("missings", "missing");
-            correctionAdd("mising", "missing");
-            correctionAdd("Mising", "missing");
-
-            correctionAdd("non-missing", "nonmissing");
-
-            correctionAdd("FOMO", "fear of missing out");
-
-            correctionAdd("fear-ful", "fearful");
 
             correctionAdd("bouncint", "bouncing");
 
@@ -100525,6 +100616,7 @@ namespace OverflowHelper.core
 
             // Java
             correctionAdd("Beanshell", "BeanShell");
+            correctionAdd("beanshell", "BeanShell");
 
             correctionAdd("Java Server Pages", "JSP");
             correctionAdd("java server pages", "JSP");
@@ -108555,8 +108647,6 @@ namespace OverflowHelper.core
 
             correctionAdd("anuga", "ANUGA");
 
-            correctionAdd("fud", "FUD");
-
             correctionAdd("ghdl", "GHDL");
 
             correctionAdd("excrusiating", "excruciating");
@@ -109867,6 +109957,8 @@ namespace OverflowHelper.core
             correctionAdd("STFU", "shut the fuck up");
             correctionAdd("stfu", "shut the fuck up");
 
+            correctionAdd("For f*ck's sake", "for fuck's sake");
+            correctionAdd("for f*ck's sake", "for fuck's sake");
             correctionAdd("FFS", "for fuck's sake");
             correctionAdd("Ffs", "for fuck's sake");
             correctionAdd("ffs", "for fuck's sake");
@@ -111204,8 +111296,6 @@ namespace OverflowHelper.core
             URL_Add("Javadoc", "https://en.wikipedia.org/wiki/Javadoc");
 
             URL_Add("AKA", "https://en.wiktionary.org/wiki/AKA#Adverb"); // Old: https://en.wiktionary.org/wiki/AKA
-
-            URL_Add("PWM", "https://en.wikipedia.org/wiki/Pulse-width_modulation");
 
             URL_Add("MariaDB", "https://en.wikipedia.org/wiki/MariaDB");
 
@@ -116676,8 +116766,6 @@ namespace OverflowHelper.core
             URL_Add("Shlemiel the painter’s algorithm", "https://www.joelonsoftware.com/2001/12/11/back-to-basics/"); // Old: https://en.wikipedia.org/wiki/Joel_Spolsky#Schlemiel_the_Painter's_algorithm
 
             URL_Add("factorial", "https://en.wikipedia.org/wiki/Factorial");
-
-            URL_Add("FM", "https://en.wikipedia.org/wiki/Frequency_modulation");
 
             URL_Add("Nemerle", "https://en.wikipedia.org/wiki/Nemerle");
 
@@ -123319,10 +123407,6 @@ namespace OverflowHelper.core
 
             URL_Add("unspent transaction output", "https://en.wikipedia.org/wiki/Unspent_transaction_output");
 
-            URL_Add("accelerating", "https://en.wiktionary.org/wiki/accelerate#Verb");
-
-            URL_Add("amplitude modulation", "https://en.wikipedia.org/wiki/Amplitude_modulation");
-
             URL_Add("sloppiness", "https://en.wiktionary.org/wiki/sloppiness#Noun");
 
             URL_Add("SoX", "https://en.wikipedia.org/wiki/SoX");
@@ -126677,8 +126761,6 @@ namespace OverflowHelper.core
 
             URL_Add("precisest", "https://en.wiktionary.org/wiki/precise#Adjective");
 
-            URL_Add("pulsewidth", "https://en.wiktionary.org/wiki/pulsewidth#Noun");
-
             URL_Add("investigate", "https://en.wiktionary.org/wiki/investigate#Verb");
 
             URL_Add("investigated", "https://en.wiktionary.org/wiki/investigate#Verb");
@@ -126704,8 +126786,6 @@ namespace OverflowHelper.core
             URL_Add("WD-40", "https://en.wikipedia.org/wiki/WD-40");
 
             URL_Add("on average", "https://en.wiktionary.org/wiki/on_average#Prepositional_phrase");
-
-            URL_Add("PDM", "https://en.wikipedia.org/wiki/Pulse-density_modulation");
 
             URL_Add("Google Chrome", "https://en.wikipedia.org/wiki/Google_Chrome");
 
@@ -128013,10 +128093,6 @@ namespace OverflowHelper.core
 
             URL_Add("YAD", "https://sourceforge.net/projects/yad-dialog/");
 
-            URL_Add("hallucination", "https://en.wiktionary.org/wiki/hallucination#Noun");
-
-            URL_Add("hallucinating", "https://en.wiktionary.org/wiki/hallucinate#Verb");
-
             URL_Add("deactivate", "https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/#deactivate-a-virtual-environment");
 
             URL_Add("CRAN", "https://en.wikipedia.org/wiki/R_(programming_language)#Packages");
@@ -128832,6 +128908,8 @@ namespace OverflowHelper.core
             URL_Add("leading edge", "https://en.wiktionary.org/wiki/leading_edge#Noun");
 
             URL_Add("lead-up", "https://en.wiktionary.org/wiki/lead-up#Noun");
+
+            URL_Add("misleading", "https://en.wiktionary.org/wiki/mislead#Verb");
 
             URL_Add("misled", "https://en.wiktionary.org/wiki/mislead#Verb");
 
@@ -132079,6 +132157,8 @@ namespace OverflowHelper.core
 
             URL_Add("meetup", "https://en.wiktionary.org/wiki/meetup#Noun");
 
+            URL_Add("nice to meet you", "https://en.wiktionary.org/wiki/nice_to_meet_you#Phrase");
+
             URL_Add("daily stand-up meeting", "https://en.wikipedia.org/wiki/Stand-up_meeting#Software_development");
 
             URL_Add("Google Hangouts Meet", "https://en.wikipedia.org/wiki/Google_Hangouts#Google_Hangouts_Meet");
@@ -133055,10 +133135,6 @@ namespace OverflowHelper.core
 
             URL_Add("nine", "https://en.wiktionary.org/wiki/nine#Numeral");
 
-            URL_Add("man page", "https://en.wikipedia.org/wiki/Man_page");
-
-            URL_Add("man pages", "https://en.wikipedia.org/wiki/Man_page");
-
             URL_Add("WordPress", "https://en.wikipedia.org/wiki/WordPress");
 
             URL_Add("Contact Form 7", "https://wordpress.org/plugins/contact-form-7/");
@@ -133496,6 +133572,8 @@ namespace OverflowHelper.core
             URL_Add("thumbnail", "https://en.wiktionary.org/wiki/thumbnail#Noun");
 
             URL_Add("thumbs up", "https://en.wiktionary.org/wiki/thumbs_up#Noun");
+
+            URL_Add("visually", "https://en.wiktionary.org/wiki/visually#Adverb");
 
             URL_Add("visualise", "https://en.wiktionary.org/wiki/visualise#Verb");
 
@@ -134253,6 +134331,8 @@ namespace OverflowHelper.core
 
             URL_Add("Fedora 22", "https://en.wikipedia.org/wiki/Fedora_Linux_release_history#Fedora_22");
 
+            URL_Add("Fedora 30", "https://en.wikipedia.org/wiki/Fedora_Linux_release_history#Fedora_30");
+
             URL_Add("Fedora 34", "https://en.wikipedia.org/wiki/Fedora_Linux_release_history#Fedora_34");
 
             URL_Add("Fedora 36", "https://en.wikipedia.org/wiki/Fedora_Linux_release_history#Fedora_36");
@@ -134294,8 +134374,6 @@ namespace OverflowHelper.core
             URL_Add("bytecode", "https://en.wikipedia.org/wiki/Bytecode");
 
             URL_Add("bytestring", "https://en.wiktionary.org/wiki/bytestring#Noun");
-
-            URL_Add("duty cycle", "https://en.wikipedia.org/wiki/Duty_cycle");
 
             URL_Add("oneAPI Threading Building Blocks", "https://en.wikipedia.org/wiki/Threading_Building_Blocks");
 
@@ -135082,6 +135160,8 @@ namespace OverflowHelper.core
             URL_Add("heifers", "https://en.wiktionary.org/wiki/heifer#Noun");
 
             URL_Add("Thrustmaster", "https://en.wikipedia.org/wiki/Thrustmaster");
+
+            URL_Add("speakers", "https://en.wiktionary.org/wiki/speaker#Noun");
 
             URL_Add("piezo", "https://en.wikipedia.org/wiki/Piezoelectric_speaker");
 
@@ -136210,8 +136290,6 @@ namespace OverflowHelper.core
 
             URL_Add("feasibility", "https://en.wiktionary.org/wiki/feasibility#Noun");
 
-            URL_Add("fear of missing out", "https://en.wikipedia.org/wiki/Fear_of_missing_out");
-
             URL_Add("feat", "https://en.wiktionary.org/wiki/feat#Noun");
 
             URL_Add("feathered", "https://en.wiktionary.org/wiki/feathered#Adjective");
@@ -136221,8 +136299,6 @@ namespace OverflowHelper.core
             URL_Add("defeat the purpose", "https://en.wiktionary.org/wiki/defeat_the_purpose#Verb");
 
             URL_Add("Seattle", "https://en.wikipedia.org/wiki/Seattle");
-
-            URL_Add("fearful", "https://en.wiktionary.org/wiki/fearful#Adjective");
 
             URL_Add("Castle Windsor", "https://en.wikipedia.org/wiki/Castle_Project#Features"); // Alternative URL: <http://www.castleproject.org/container/index.html>
 
@@ -137379,8 +137455,6 @@ namespace OverflowHelper.core
             URL_Add("hsv_to_rgb()", "https://matplotlib.org/stable/api/_as_gen/matplotlib.colors.hsv_to_rgb.html#matplotlib-colors-hsv-to-rgb");
 
             URL_Add("GDK", "https://en.wikipedia.org/wiki/GDK");
-
-            URL_Add("pulse-code modulation", "https://en.wikipedia.org/wiki/Pulse-code_modulation#Encoding_for_serial_transmission");
 
             URL_Add("corruption", "https://en.wiktionary.org/wiki/corruption#Noun");
 
@@ -138780,6 +138854,12 @@ namespace OverflowHelper.core
 
             URL_Add("Flutter Flame", "https://blog.codemagic.io/flutter-flame-game-development/");
 
+            URL_Add("fearful", "https://en.wiktionary.org/wiki/fearful#Adjective");
+
+            URL_Add("fear of missing out", "https://en.wikipedia.org/wiki/Fear_of_missing_out");
+
+            URL_Add("FUD", "https://en.wikipedia.org/wiki/Fear%2C_uncertainty%2C_and_doubt#Software_producers");
+
             URL_Add("Magick.NET", "https://github.com/dlemstra/Magick.NET");
 
             URL_Add("Magic: The Gathering", "https://en.wikipedia.org/wiki/Magic:_The_Gathering");
@@ -138837,6 +138917,10 @@ namespace OverflowHelper.core
             URL_Add("Hollow Knight: Silksong", "https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong");
 
             URL_Add("Vintage Story", "https://en.wikipedia.org/wiki/Vintage_Story");
+
+            URL_Add("F.E.A.R.", "https://en.wikipedia.org/wiki/F.E.A.R.");
+
+            URL_Add("Condemned 2: Bloodshot", "https://en.wikipedia.org/wiki/Condemned_2:_Bloodshot");
 
             URL_Add("Pokémon Go", "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go");
 
@@ -139715,6 +139799,10 @@ namespace OverflowHelper.core
             URL_Add("manifest", "https://en.wiktionary.org/wiki/manifest#Noun");
 
             URL_Add("mantissa", "https://en.wiktionary.org/wiki/mantissa#Noun");
+
+            URL_Add("man page", "https://en.wikipedia.org/wiki/Man_page");
+
+            URL_Add("man pages", "https://en.wikipedia.org/wiki/Man_page");
 
             URL_Add("Man and His Symbols", "https://en.wikipedia.org/wiki/Man_and_His_Symbols");
 
@@ -150448,8 +150536,6 @@ namespace OverflowHelper.core
 
             URL_Add("consumer", "https://en.wiktionary.org/wiki/consumer#Noun");
 
-            URL_Add("FUD", "https://en.wikipedia.org/wiki/Fear%2C_uncertainty%2C_and_doubt#Software_producers");
-
             URL_Add("thereby", "https://en.wiktionary.org/wiki/thereby#Adverb");
 
             URL_Add("thereof", "https://en.wiktionary.org/wiki/thereof#Adverb");
@@ -151205,6 +151291,8 @@ namespace OverflowHelper.core
 
             URL_Add("knowledgeable", "https://en.wiktionary.org/wiki/knowledgeable#Adjective");
 
+            URL_Add("fount of all knowledge", "https://en.wiktionary.org/wiki/fount_of_all_wisdom#Noun");
+
             URL_Add("knowledge transfer", "https://en.wikipedia.org/wiki/Knowledge_transfer");
 
             URL_Add("knowledge base", "https://en.wiktionary.org/wiki/knowledge_base#Noun");
@@ -151807,6 +151895,28 @@ namespace OverflowHelper.core
 
             URL_Add("Capybara", "https://en.wikipedia.org/wiki/Capybara_(software)");
 
+            URL_Add("accelerating", "https://en.wiktionary.org/wiki/accelerate#Verb");
+
+            URL_Add("amplitude", "https://en.wiktionary.org/wiki/amplitude#Noun");
+
+            URL_Add("amplitude modulation", "https://en.wikipedia.org/wiki/Amplitude_modulation");
+
+            URL_Add("pulse-code modulation", "https://en.wikipedia.org/wiki/Pulse-code_modulation#Encoding_for_serial_transmission");
+
+            URL_Add("duty cycle", "https://en.wikipedia.org/wiki/Duty_cycle");
+
+            URL_Add("pulsewidth", "https://en.wiktionary.org/wiki/pulsewidth#Noun");
+
+            URL_Add("FM", "https://en.wikipedia.org/wiki/Frequency_modulation");
+
+            URL_Add("PWM", "https://en.wikipedia.org/wiki/Pulse-width_modulation");
+
+            URL_Add("PDM", "https://en.wikipedia.org/wiki/Pulse-density_modulation");
+
+            URL_Add("HF", "https://en.wikipedia.org/wiki/High_frequency");
+
+            URL_Add("VHF", "https://en.wikipedia.org/wiki/Very_high_frequency");
+
             URL_Add("FT8", "https://en.wikipedia.org/wiki/WSJT_(amateur_radio_software)#FT8");
 
             URL_Add("ham radio", "https://en.wikipedia.org/wiki/Amateur_radio");
@@ -151828,10 +151938,6 @@ namespace OverflowHelper.core
             URL_Add("MODIS", "https://en.wikipedia.org/wiki/Moderate_Resolution_Imaging_Spectroradiometer");
 
             URL_Add("RFID", "https://en.wikipedia.org/wiki/Radio-frequency_identification");
-
-            URL_Add("HF", "https://en.wikipedia.org/wiki/High_frequency");
-
-            URL_Add("VHF", "https://en.wikipedia.org/wiki/Very_high_frequency");
 
             URL_Add("FRB", "https://en.wikipedia.org/wiki/Fast_radio_burst");
 
@@ -153216,6 +153322,12 @@ namespace OverflowHelper.core
 
             URL_Add("warned", "https://en.wiktionary.org/wiki/warn#Verb");
 
+            URL_Add("hallucinate", "https://en.wiktionary.org/wiki/hallucinate#Verb");
+
+            URL_Add("hallucinating", "https://en.wiktionary.org/wiki/hallucinate#Verb");
+
+            URL_Add("hallucination", "https://en.wiktionary.org/wiki/hallucination#Noun");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -154400,6 +154512,7 @@ namespace OverflowHelper.core
 
             // Mostly for the cross-reference
             correctionAdd("USB-HID_", "USB HID_");
+            correctionAdd("usb hid_", "USB HID_");
             correctionAdd("HID_", "USB HID_");
 
             // SC for 'storage class'?
@@ -159036,6 +159149,7 @@ namespace OverflowHelper.core
 
             // Linux
             // For an alternative URL ('man' page)
+            correctionAdd("man grep_", "grep_");
             correctionAdd("GREP_", "grep_");
 
             // Linux / Unix
@@ -182078,7 +182192,7 @@ namespace OverflowHelper.core
             correctionAdd("aer___", "are___");
             correctionAdd("ere___", "are___");
             correctionAdd("sre___", "are___"); // A true typo
-            correctionAdd("arr___", "are___");
+            correctionAdd("arr___", "are___"); // A true typo
             correctionAdd("re___", "are___");
             correctionAdd("r___", "are___");
 
@@ -182634,6 +182748,7 @@ namespace OverflowHelper.core
 
             // The common noun
             correctionAdd("Crystal___", "crystal___");
+            correctionAdd("crsytal___", "crystal___");
 
             correctionAdd("git___", "gift___");
 
