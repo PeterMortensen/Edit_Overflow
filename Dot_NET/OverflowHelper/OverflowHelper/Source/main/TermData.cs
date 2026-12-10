@@ -4431,6 +4431,10 @@ namespace OverflowHelper.core
 
             correctionAdd("ohmeter", "ohmmeter");
 
+            correctionAdd("MMS", "multimeters");
+            correctionAdd("mms", "multimeters");
+            correctionAdd("MMs", "multimeters");
+
             // Note: "multimeter" is in an alternative word set
             //
             correctionAdd("digital multimeters", "digital multimeter");
@@ -10645,6 +10649,76 @@ namespace OverflowHelper.core
             correctionAdd("quadcore", "quad-core");
 
             correctionAdd("8 core", "8-core");
+
+            correctionAdd("quic", "QUIC");
+
+            correctionAdd("quikc", "quick");
+            correctionAdd("quck", "quick");
+
+            correctionAdd("quiker", "quicker");
+
+            correctionAdd("quickiest", "quickest");
+
+            correctionAdd("quick start", "quickstart");
+
+            correctionAdd("quick and dirty", "quick-and-dirty");
+            correctionAdd("Quick and Dirty", "quick-and-dirty");
+            correctionAdd("quick n' dirty", "quick-and-dirty");
+            correctionAdd("quick'n'dirty", "quick-and-dirty");
+            correctionAdd("quick & dirty", "quick-and-dirty");
+            correctionAdd("quick&dirty", "quick-and-dirty");
+
+            // Idiomatic
+            correctionAdd("On a quick glance", "at a glance");
+            correctionAdd("on a quick glance", "at a glance");
+            correctionAdd("on a glance", "at a glance");
+
+            correctionAdd("dirting", "dirtying");
+
+            correctionAdd("On the first glance", "at first glance");
+            correctionAdd("on the first glance", "at first glance");
+            correctionAdd("at the first glance", "at first glance");
+            correctionAdd("At a first glance", "at first glance");
+            correctionAdd("at a first glance", "at first glance");
+            correctionAdd("At first glance", "at first glance");
+            correctionAdd("in first glance", "at first glance");
+            correctionAdd("On first glance", "at first glance");
+            correctionAdd("on first glance", "at first glance");
+            correctionAdd("at first place", "at first glance");
+            correctionAdd("first glance", "at first glance");
+
+            correctionAdd("glans", "glance");
+
+            // Idiomatic
+            correctionAdd("final nail in the Coffin", "final nail in the coffin");
+
+            // Idiomatic
+            correctionAdd("in layman's language", "in layman's terms");
+            correctionAdd("In layman's terms", "in layman's terms");
+            correctionAdd("in layman’s terms", "in layman's terms");
+            correctionAdd("in laymans terms", "in layman's terms");
+            correctionAdd("in layman's term", "in layman's terms");
+            correctionAdd("in laymen terms", "in layman's terms");
+            correctionAdd("in layman terms", "in layman's terms");
+            correctionAdd("in layman words", "in layman's terms");
+            correctionAdd("In layman words", "in layman's terms");
+            correctionAdd("layman's terms", "in layman's terms");
+            correctionAdd("layman’s terms", "in layman's terms");
+            correctionAdd("Layman's terms", "in layman's terms");
+            correctionAdd("laymans terms", "in layman's terms");
+            correctionAdd("layman's term", "in layman's terms");
+            correctionAdd("Laymans terms", "in layman's terms");
+            correctionAdd("laymen terms", "in layman's terms");
+            correctionAdd("layman terms", "in layman's terms");
+            correctionAdd("layman words", "in layman's terms");
+
+            // Related to protocol "Financial Information eXchange"
+            //
+            // Alternative URLs:
+            //
+            //   <https://quickfixj.org/>
+            //
+            correctionAdd("Quickfix/J", "QuickFIX/J");
 
             correctionAdd("sort-of", "sort of");
             correctionAdd("sorta", "sort of");
@@ -24518,6 +24592,8 @@ namespace OverflowHelper.core
             correctionAdd("reviled", "revealed");
 
             // The noun
+            //
+            // Note: "Qt" is in an alternative word set
             correctionAdd("quesition", "question");
             correctionAdd("questionj", "question");
             correctionAdd("querstion", "question");
@@ -35474,79 +35550,6 @@ namespace OverflowHelper.core
             correctionAdd("Configuration Management", "configuration management");
             correctionAdd("CM", "configuration management");
 
-            correctionAdd("no harm no foul", "no harm, no foul");
-
-            correctionAdd("hamful", "harmful");
-
-            correctionAdd("go to statement considered harmful", "Go To Statement Considered Harmful");
-            correctionAdd("goto statement considered harmful", "Go To Statement Considered Harmful");
-            correctionAdd("go to considered harmful", "Go To Statement Considered Harmful");
-            correctionAdd("goto considered harmful", "Go To Statement Considered Harmful");
-            correctionAdd("considered harmful", "Go To Statement Considered Harmful");
-
-            correctionAdd("conisdering", "considering");
-
-            correctionAdd("consideres", "consider");
-            correctionAdd("concider", "consider");
-            correctionAdd("conisder", "consider");
-            correctionAdd("Consider", "consider");
-            correctionAdd("konsider", "consider");
-            correctionAdd("сonsider", "consider"); // The "c" is U+0441 (CYRILLIC SMALL LETTER ES). UTF-8: 321 201 (octal). 0xD1 0x81 (hexadecimal). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=1085&number=128>. It can be searched for using the regular expression \x{0441} ("\u0441" in Visual Studio Code and some others).
-            correctionAdd("Conside", "consider");
-            correctionAdd("conside", "consider");
-
-            correctionAdd("re-consider", "reconsider");
-
-            correctionAdd("considereable", "considerable");
-
-            correctionAdd("consedered", "considered");
-            correctionAdd("consiered", "considered");
-            correctionAdd("considerd", "considered");
-
-            correctionAdd("deicde", "decide");
-            correctionAdd("deside", "decide");
-
-            correctionAdd("decideds", "decides");
-
-            correctionAdd("decaiding", "deciding");
-
-            correctionAdd("dissided", "decided");
-            correctionAdd("desided", "decided");
-            correctionAdd("dicided", "decided");
-            correctionAdd("disided", "decided");
-            correctionAdd("deciced", "decided");
-            correctionAdd("decied", "decided");
-
-            correctionAdd("suiside", "suicide");
-
-            correctionAdd("subcided", "subsided");
-
-            correctionAdd("substract", "subtract");
-            correctionAdd("Substract", "subtract");
-            correctionAdd("Subtract", "subtract");
-            correctionAdd("subsrac", "subtract");
-
-            correctionAdd("substracting", "subtracting");
-
-            correctionAdd("substracted", "subtracted");
-
-            correctionAdd("substraction", "subtraction");
-            correctionAdd("substaction", "subtraction");
-            correctionAdd("Subtraction", "subtraction");
-
-            correctionAdd("sub string", "substring");
-            correctionAdd("sub-string", "substring");
-            correctionAdd("subsrting", "substring");
-            correctionAdd("sustring", "substring");
-
-            correctionAdd("sub strings", "substrings");
-
-            correctionAdd("substantional", "substantial");
-            correctionAdd("substancial", "substantial");
-            correctionAdd("substencial", "substantial");
-
-            correctionAdd("substack", "Substack");
-
             correctionAdd("sceteched", "sketched");
 
             // The verb
@@ -37203,6 +37206,77 @@ namespace OverflowHelper.core
 
             correctionAdd("gboard", "Gboard");
 
+            correctionAdd("no harm no foul", "no harm, no foul");
+
+            correctionAdd("hamful", "harmful");
+
+            correctionAdd("go to statement considered harmful", "Go To Statement Considered Harmful");
+            correctionAdd("goto statement considered harmful", "Go To Statement Considered Harmful");
+            correctionAdd("go to considered harmful", "Go To Statement Considered Harmful");
+            correctionAdd("goto considered harmful", "Go To Statement Considered Harmful");
+            correctionAdd("considered harmful", "Go To Statement Considered Harmful");
+
+            correctionAdd("conisdering", "considering");
+
+            correctionAdd("consideres", "consider");
+            correctionAdd("concider", "consider");
+            correctionAdd("conisder", "consider");
+            correctionAdd("Consider", "consider");
+            correctionAdd("konsider", "consider");
+            correctionAdd("сonsider", "consider"); // The "c" is U+0441 (CYRILLIC SMALL LETTER ES). UTF-8: 321 201 (octal). 0xD1 0x81 (hexadecimal). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=1085&number=128>. It can be searched for using the regular expression \x{0441} ("\u0441" in Visual Studio Code and some others).
+            correctionAdd("Conside", "consider");
+            correctionAdd("conside", "consider");
+
+            correctionAdd("re-consider", "reconsider");
+
+            correctionAdd("considereable", "considerable");
+
+            correctionAdd("consedered", "considered");
+            correctionAdd("consiered", "considered");
+            correctionAdd("considerd", "considered");
+
+            correctionAdd("deicde", "decide");
+            correctionAdd("deside", "decide");
+
+            correctionAdd("decideds", "decides");
+
+            correctionAdd("decaiding", "deciding");
+
+            correctionAdd("dissided", "decided");
+            correctionAdd("desided", "decided");
+            correctionAdd("dicided", "decided");
+            correctionAdd("disided", "decided");
+            correctionAdd("deciced", "decided");
+            correctionAdd("decied", "decided");
+
+            correctionAdd("subcided", "subsided");
+
+            correctionAdd("substract", "subtract");
+            correctionAdd("Substract", "subtract");
+            correctionAdd("Subtract", "subtract");
+            correctionAdd("subsrac", "subtract");
+
+            correctionAdd("substracting", "subtracting");
+
+            correctionAdd("substracted", "subtracted");
+
+            correctionAdd("substraction", "subtraction");
+            correctionAdd("substaction", "subtraction");
+            correctionAdd("Subtraction", "subtraction");
+
+            correctionAdd("sub string", "substring");
+            correctionAdd("sub-string", "substring");
+            correctionAdd("subsrting", "substring");
+            correctionAdd("sustring", "substring");
+
+            correctionAdd("sub strings", "substrings");
+
+            correctionAdd("substantional", "substantial");
+            correctionAdd("substancial", "substantial");
+            correctionAdd("substencial", "substantial");
+
+            correctionAdd("substack", "Substack");
+
             correctionAdd("Abelian", "abelian");
 
             correctionAdd("abelism", "ableism");
@@ -37222,6 +37296,8 @@ namespace OverflowHelper.core
 
             correctionAdd("self harm", "self-harm");
             correctionAdd("selfharm", "self-harm");
+
+            correctionAdd("suiside", "suicide");
 
             correctionAdd("suicidul", "suicidal");
             correctionAdd("sucidal", "suicidal");
@@ -37920,6 +37996,7 @@ namespace OverflowHelper.core
             correctionAdd("buildbot", "Buildbot");
 
             correctionAdd("build-system", "build system");
+            correctionAdd("buildsystem", "build system");
 
             correctionAdd("nightlies", "nightly builds");
 
@@ -44257,24 +44334,6 @@ namespace OverflowHelper.core
 
             // Related to web browsers
             correctionAdd("STANDARD MODE", "standards mode");
-
-            correctionAdd("quck", "quick");
-            correctionAdd("quikc", "quick");
-
-            correctionAdd("quiker", "quicker");
-
-            correctionAdd("quickiest", "quickest");
-
-            correctionAdd("quick start", "quickstart");
-
-            correctionAdd("quick and dirty", "quick-and-dirty");
-            correctionAdd("Quick and Dirty", "quick-and-dirty");
-            correctionAdd("quick n' dirty", "quick-and-dirty");
-            correctionAdd("quick'n'dirty", "quick-and-dirty");
-            correctionAdd("quick & dirty", "quick-and-dirty");
-            correctionAdd("quick&dirty", "quick-and-dirty");
-
-            correctionAdd("dirting", "dirtying");
 
             correctionAdd("mis-application", "misapplication");
 
@@ -65632,48 +65691,6 @@ namespace OverflowHelper.core
 
             correctionAdd("irreplacable", "irreplaceable");
 
-            correctionAdd("glans", "glance");
-
-            correctionAdd("On the first glance", "at first glance");
-            correctionAdd("on the first glance", "at first glance");
-            correctionAdd("at the first glance", "at first glance");
-            correctionAdd("At a first glance", "at first glance");
-            correctionAdd("at a first glance", "at first glance");
-            correctionAdd("At first glance", "at first glance");
-            correctionAdd("in first glance", "at first glance");
-            correctionAdd("On first glance", "at first glance");
-            correctionAdd("on first glance", "at first glance");
-            correctionAdd("at first place", "at first glance");
-            correctionAdd("first glance", "at first glance");
-
-            // Idiomatic
-            correctionAdd("On a quick glance", "at a glance");
-            correctionAdd("on a quick glance", "at a glance");
-            correctionAdd("on a glance", "at a glance");
-
-            // Idiomatic
-            correctionAdd("final nail in the Coffin", "final nail in the coffin");
-
-            // Idiomatic
-            correctionAdd("in layman's language", "in layman's terms");
-            correctionAdd("In layman's terms", "in layman's terms");
-            correctionAdd("in layman’s terms", "in layman's terms");
-            correctionAdd("in laymans terms", "in layman's terms");
-            correctionAdd("in layman's term", "in layman's terms");
-            correctionAdd("in laymen terms", "in layman's terms");
-            correctionAdd("in layman terms", "in layman's terms");
-            correctionAdd("in layman words", "in layman's terms");
-            correctionAdd("In layman words", "in layman's terms");
-            correctionAdd("layman's terms", "in layman's terms");
-            correctionAdd("layman’s terms", "in layman's terms");
-            correctionAdd("Layman's terms", "in layman's terms");
-            correctionAdd("laymans terms", "in layman's terms");
-            correctionAdd("layman's term", "in layman's terms");
-            correctionAdd("Laymans terms", "in layman's terms");
-            correctionAdd("laymen terms", "in layman's terms");
-            correctionAdd("layman terms", "in layman's terms");
-            correctionAdd("layman words", "in layman's terms");
-
             correctionAdd("Diacritic", "diacritic");
 
             correctionAdd("sensative", "sensitive");
@@ -78647,6 +78664,8 @@ namespace OverflowHelper.core
 
             correctionAdd("task-bar", "Taskbar");
             correctionAdd("taskbar", "Taskbar");
+
+            correctionAdd("opentk", "OpenTK");
 
             // Note: "Qt" is in an alternative word set
             correctionAdd("Qt5", "Qt 5");
@@ -104615,14 +104634,6 @@ namespace OverflowHelper.core
 
             correctionAdd("xfs", "XFS");
 
-            // Related to protocol "Financial Information eXchange"
-            //
-            // Alternative URLs:
-            //
-            //   <https://quickfixj.org/>
-            //
-            correctionAdd("Quickfix/J", "QuickFIX/J");
-
             correctionAdd("kerberos", "Kerberos");
 
             correctionAdd("acient", "ancient");
@@ -108222,8 +108233,6 @@ namespace OverflowHelper.core
             correctionAdd("3DNow!", "3DNow");
             correctionAdd("3Dnow!", "3DNow");
 
-            correctionAdd("quic", "QUIC");
-
             correctionAdd("Brick and Mortar store", "brick and mortar");
             correctionAdd("Brick and Mortar", "brick and mortar");
             correctionAdd("B&M", "brick and mortar");
@@ -109644,6 +109653,8 @@ namespace OverflowHelper.core
 
             correctionAdd("frivilous", "frivolous");
 
+            correctionAdd("PDQ", "pretty damned quick");
+
             correctionAdd("Damn", "damn");
             correctionAdd("d--m", "damn");
             correctionAdd("d--n", "damn");
@@ -109665,8 +109676,6 @@ namespace OverflowHelper.core
             correctionAdd("dam rite", "damn right");
 
             correctionAdd("give a jam", "give a damn");
-
-            correctionAdd("PDQ", "pretty damned quick");
 
             correctionAdd("enshitify", "enshittify");
 
@@ -115870,8 +115879,6 @@ namespace OverflowHelper.core
 
             URL_Add("sourced", "https://en.wiktionary.org/wiki/source#Verb");
 
-            URL_Add("suicide", "https://en.wiktionary.org/wiki/suicide#Noun");
-
             URL_Add("undesirable", "https://en.wiktionary.org/wiki/undesirable#Adjective");
 
             URL_Add("branch prediction", "https://en.wikipedia.org/wiki/Branch_predictor");
@@ -118989,6 +118996,8 @@ namespace OverflowHelper.core
             URL_Add("infinitesimal", "https://en.wiktionary.org/wiki/infinitesimal#Adjective");
 
             URL_Add("self-harm", "https://en.wiktionary.org/wiki/self-harm#Noun");
+
+            URL_Add("suicide", "https://en.wiktionary.org/wiki/suicide#Noun");
 
             URL_Add("suicidal", "https://en.wiktionary.org/wiki/suicidal#Adjective");
 
@@ -132532,11 +132541,13 @@ namespace OverflowHelper.core
 
             URL_Add("voltmeter", "https://en.wikipedia.org/wiki/Voltmeter");
 
-            URL_Add("digital multimeter", "https://en.wikipedia.org/wiki/Multimeter");
-
             URL_Add("ammeter", "https://en.wikipedia.org/wiki/Ammeter");
 
             URL_Add("ohmmeter", "https://en.wikipedia.org/wiki/Ohmmeter");
+
+            URL_Add("multimeters", "https://en.wiktionary.org/wiki/multimeter#Noun");
+
+            URL_Add("digital multimeter", "https://en.wikipedia.org/wiki/Multimeter");
 
             URL_Add("diode test mode", "https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-diodes");
 
@@ -149687,6 +149698,8 @@ namespace OverflowHelper.core
 
             URL_Add("PEP 668", "https://peps.python.org/pep-0668/");
 
+            URL_Add("OpenTK", "https://github.com/opentk/opentk");
+
             URL_Add("Qt 5", "https://en.wikipedia.org/wiki/Qt_version_history#Qt_5");
 
             URL_Add("Qt Creator", "https://en.wikipedia.org/wiki/Qt_Creator");
@@ -154340,9 +154353,15 @@ namespace OverflowHelper.core
             //
             // Alternative URLs:
             //
-            //  <https://www.youtube.com/watch?v=rPGoMbVSUu8>
+            //   <https://www.youtube.com/watch?v=rPGoMbVSUu8>
+            //     Collin's Lab: Multimeters #Adafruit
             //
+            //   <https://www.youtube.com/watch?v=52w3xeXrMU8>
+            //     EEVblog 1636 - Ultimate multimeter beginners guide!
+            //
+            correctionAdd("digital multimeter_", "multimeter_"); // For the cross-reference
             correctionAdd("multi meter_", "multimeter_");
+            correctionAdd("multimeters_", "multimeter_"); // For the cross-reference
             correctionAdd("Multimeter_", "multimeter_");
             correctionAdd("multineter_", "multimeter_");
             correctionAdd("moldymeter_", "multimeter_");
@@ -182059,6 +182078,7 @@ namespace OverflowHelper.core
             correctionAdd("aer___", "are___");
             correctionAdd("ere___", "are___");
             correctionAdd("sre___", "are___"); // A true typo
+            correctionAdd("arr___", "are___");
             correctionAdd("re___", "are___");
             correctionAdd("r___", "are___");
 
