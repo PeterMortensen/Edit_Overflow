@@ -20945,6 +20945,8 @@ namespace OverflowHelper.core
             correctionAdd("Exemple", "example");
             correctionAdd("exemple", "example");
             correctionAdd("Exmaple", "example");
+            correctionAdd("exemplo", "example");
+            correctionAdd("examplo", "example");
             correctionAdd("Exampe", "example");
             correctionAdd("exampe", "example");
             correctionAdd("exmple", "example");
@@ -22116,6 +22118,11 @@ namespace OverflowHelper.core
             correctionAdd("nanometer", "&nbsp;nm");
             correctionAdd("nm", "&nbsp;nm");
             correctionAdd("nanometre", "&nbsp;nm"); // The official expanded name
+
+            // A unit (of area)
+            correctionAdd("square metre", "&nbsp;square metre"); // Sort of identity mapping
+            correctionAdd("square meter", "&nbsp;square metre");
+            correctionAdd("squaremeter", "&nbsp;square metre");
 
             // A unit (of volume)
             //
@@ -38615,6 +38622,10 @@ namespace OverflowHelper.core
             correctionAdd("RTC", "real-time clock");
             correctionAdd("rtc", "real-time clock");
 
+            correctionAdd("alaram", "alarm");
+
+            correctionAdd("alamred", "alarmed");
+
             correctionAdd("alarm-clock", "alarm clock");
 
             correctionAdd("splitted", "split");
@@ -42028,6 +42039,47 @@ namespace OverflowHelper.core
 
             correctionAdd("non constructive", "nonconstructive");
 
+            correctionAdd("mis-application", "misapplication");
+
+            correctionAdd("appplication", "application"); // Misspelling.
+            correctionAdd("applicatiion", "application"); // Misspelling.
+            correctionAdd("applicattion", "application");
+            correctionAdd("aplplication", "application");
+            correctionAdd("applicaltion", "application");
+            correctionAdd("appllication", "application");
+            correctionAdd("Applicaiton", "application"); // Misspelling.
+            correctionAdd("apllication", "application"); // Misspelling.
+            correctionAdd("applicaiton", "application"); // Misspelling.
+            correctionAdd("appliaction", "application"); // Misspelling.
+            correctionAdd("applicacion", "application"); // Misspelling.
+            correctionAdd("applucation", "application"); // Misspelling.
+            correctionAdd("applciation", "application");
+            correctionAdd("Application", "application");
+            correctionAdd("appilcation", "application");
+            correctionAdd("applicati9n", "application");
+            correctionAdd("applicaiotn", "application");
+            correctionAdd("aplication", "application");
+            correctionAdd("appication", "application"); // Misspelling.
+            correctionAdd("applcation", "application"); // Misspelling.
+            correctionAdd("applicaton", "application"); // Misspelling.
+            correctionAdd("appliation", "application"); // Misspelling.
+            correctionAdd("aplicación", "application");
+            correctionAdd("applicaion", "application");
+            correctionAdd("appliction", "application");
+            correctionAdd("applicatio", "application");
+            correctionAdd("Appliction", "application");
+            correctionAdd("Appl", "application");
+            correctionAdd("appl", "application");
+            correctionAdd("appi", "application");
+            correctionAdd("appt", "application");
+            correctionAdd("app", "application");
+            correctionAdd("App", "application");
+            correctionAdd("APP", "application");
+
+            correctionAdd("appilcations", "applications");
+            correctionAdd("Apps", "applications");
+            correctionAdd("apps", "applications");
+
             correctionAdd("broserser", "browser");
             correctionAdd("browswer", "browser");
             correctionAdd("Browswer", "browser");
@@ -44567,9 +44619,9 @@ namespace OverflowHelper.core
 
             correctionAdd("quitted", "quit"); // It isn't incorrect
 
+            correctionAdd("quirck", "quirk");
             correctionAdd("querk", "quirk");
             correctionAdd("qurck", "quirk");
-            correctionAdd("quirck", "quirk");
 
             // Related to web browsers
             correctionAdd("quirk mode", "quirks mode");
@@ -44577,46 +44629,6 @@ namespace OverflowHelper.core
 
             // Related to web browsers
             correctionAdd("STANDARD MODE", "standards mode");
-
-            correctionAdd("mis-application", "misapplication");
-
-            correctionAdd("appplication", "application"); // Misspelling.
-            correctionAdd("applicatiion", "application"); // Misspelling.
-            correctionAdd("applicattion", "application");
-            correctionAdd("aplplication", "application");
-            correctionAdd("applicaltion", "application");
-            correctionAdd("appllication", "application");
-            correctionAdd("Applicaiton", "application"); // Misspelling.
-            correctionAdd("apllication", "application"); // Misspelling.
-            correctionAdd("applicaiton", "application"); // Misspelling.
-            correctionAdd("appliaction", "application"); // Misspelling.
-            correctionAdd("applicacion", "application"); // Misspelling.
-            correctionAdd("applucation", "application"); // Misspelling.
-            correctionAdd("applciation", "application");
-            correctionAdd("Application", "application");
-            correctionAdd("appilcation", "application");
-            correctionAdd("applicati9n", "application");
-            correctionAdd("applicaiotn", "application");
-            correctionAdd("aplication", "application");
-            correctionAdd("appication", "application"); // Misspelling.
-            correctionAdd("applcation", "application"); // Misspelling.
-            correctionAdd("applicaton", "application"); // Misspelling.
-            correctionAdd("appliation", "application"); // Misspelling.
-            correctionAdd("aplicación", "application");
-            correctionAdd("applicaion", "application");
-            correctionAdd("appliction", "application");
-            correctionAdd("applicatio", "application");
-            correctionAdd("Appl", "application");
-            correctionAdd("appl", "application");
-            correctionAdd("appi", "application");
-            correctionAdd("appt", "application");
-            correctionAdd("app", "application");
-            correctionAdd("App", "application");
-            correctionAdd("APP", "application");
-
-            correctionAdd("appilcations", "applications");
-            correctionAdd("Apps", "applications");
-            correctionAdd("apps", "applications");
 
             correctionAdd("Mock", "mock");
             correctionAdd("muck", "mock");
@@ -50248,7 +50260,7 @@ namespace OverflowHelper.core
 
             correctionAdd("MBaas", "MBaaS");
 
-            correctionAdd("IaaS", "infrastructure as a service");
+            correctionAdd("IaaS", "infrastructure as a service"); // The official abbr.
 
             correctionAdd("rcp", "rich client platform");
             correctionAdd("RCP", "rich client platform");
@@ -62119,9 +62131,9 @@ namespace OverflowHelper.core
             correctionAdd("opensnitch", "OpenSnitch");
 
             // A Windows firewall
-            correctionAdd("zonealarm", "ZoneAlarm");
             correctionAdd("Zone Alarm", "ZoneAlarm");
             correctionAdd("zone alarm", "ZoneAlarm");
+            correctionAdd("zonealarm", "ZoneAlarm");
 
             // A firewall for Mac
             correctionAdd("Little Snitch.app", "Little Snitch");
@@ -65463,6 +65475,7 @@ namespace OverflowHelper.core
             correctionAdd("caluclation", "calculation");
             correctionAdd("caculations", "calculation");
             correctionAdd("calcualtion", "calculation");
+            correctionAdd("calulcation", "calculation");
             correctionAdd("calulation", "calculation");
             correctionAdd("caculation", "calculation");
 
@@ -69669,6 +69682,7 @@ namespace OverflowHelper.core
 
             correctionAdd("keyboard-shortcuts", "keyboard shortcuts");
             correctionAdd("key combinations", "keyboard shortcuts");
+            correctionAdd("key-bindings", "keyboard shortcuts");
             correctionAdd("key combos", "keyboard shortcuts");
             correctionAdd("keycombos", "keyboard shortcuts");
             correctionAdd("keybinds", "keyboard shortcuts");
@@ -74836,7 +74850,7 @@ namespace OverflowHelper.core
             correctionAdd("xemacs", "XEmacs");
 
             correctionAdd("elpa", "Emacs Lisp Package Archive");
-            correctionAdd("ELPA", "Emacs Lisp Package Archive");
+            correctionAdd("ELPA", "Emacs Lisp Package Archive"); // Official abbr.
 
             // Emacs. A package manager
             correctionAdd("elpaca", "Elpaca");
@@ -85546,6 +85560,7 @@ namespace OverflowHelper.core
             // Note: Not to be confused with "Steam Deck"
             //       (without the "r"), a gaming console.
             //
+            correctionAdd("El Gato Stream Deck", "Elgato Stream Deck");
             correctionAdd("Stream Deck", "Elgato Stream Deck");
             correctionAdd("stream deck", "Elgato Stream Deck");
 
@@ -108496,8 +108511,6 @@ namespace OverflowHelper.core
             correctionAdd("vercel", "Vercel");
             correctionAdd("verce", "Vercel");
 
-            correctionAdd("alamred", "alarmed");
-
             correctionAdd("modolus", "modulus");
 
             correctionAdd("UNXZ", "unxz");
@@ -119134,8 +119147,6 @@ namespace OverflowHelper.core
 
             URL_Add("UTF-16LE", "https://en.wikipedia.org/wiki/UTF-16#Byte-order_encoding_schemes");
 
-            URL_Add("ZoneAlarm", "https://en.wikipedia.org/wiki/ZoneAlarm");
-
             URL_Add("sanitizing", "https://en.wiktionary.org/wiki/sanitize#Verb");
 
             URL_Add("tip of the iceberg", "https://en.wiktionary.org/wiki/tip_of_the_iceberg#Noun");
@@ -119519,8 +119530,6 @@ namespace OverflowHelper.core
             URL_Add("coercion", "https://en.wiktionary.org/wiki/coercion#Noun");
 
             URL_Add("gatekeeping", "https://en.wiktionary.org/wiki/gatekeep#Verb");
-
-            URL_Add("alarmed", "https://en.wiktionary.org/wiki/alarm#Verb");
 
             URL_Add("bobby-dazzler", "https://www.lexico.com/definition/bobby_dazzler");
 
@@ -121700,7 +121709,13 @@ namespace OverflowHelper.core
 
             URL_Add("intellectually", "https://en.wiktionary.org/wiki/intellectually#Adverb");
 
+            URL_Add("alarm", "https://en.wiktionary.org/wiki/alarm#Noun");
+
+            URL_Add("alarmed", "https://en.wiktionary.org/wiki/alarm#Verb");
+
             URL_Add("alarm clock", "https://en.wiktionary.org/wiki/alarm_clock#Noun");
+
+            URL_Add("ZoneAlarm", "https://en.wikipedia.org/wiki/ZoneAlarm");
 
             URL_Add("best friend forever", "https://en.wiktionary.org/wiki/BFF#Noun");
 
@@ -134117,6 +134132,8 @@ namespace OverflowHelper.core
             URL_Add("&nbsp;μm", "https://en.wikipedia.org/wiki/Micrometre");
 
             URL_Add("&nbsp;nm", "https://en.wikipedia.org/wiki/Nanometre");
+
+            URL_Add("&nbsp;square metre", "https://en.wiktionary.org/wiki/square_metre#Noun");
 
             URL_Add("&nbsp;l", "https://en.wikipedia.org/wiki/Litre");
 
