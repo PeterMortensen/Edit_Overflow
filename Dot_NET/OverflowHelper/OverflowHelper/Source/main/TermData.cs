@@ -9317,6 +9317,7 @@ namespace OverflowHelper.core
             correctionAdd("Cpuld", "could"); // A true typo
             correctionAdd("coukd", "could"); // A true typo
             correctionAdd("colud", "could"); // A true typo
+            correctionAdd("Could", "could");
             correctionAdd("coul", "could");
             correctionAdd("coud", "could");
             correctionAdd("Coul", "could");
@@ -19164,6 +19165,7 @@ namespace OverflowHelper.core
 
             correctionAdd("unidefined", "undefined");
             correctionAdd("undefinded", "undefined");
+            correctionAdd("undefinied", "undefined");
             correctionAdd("undefiend", "undefined");
             correctionAdd("Undifined", "undefined");
             correctionAdd("undifined", "undefined");
@@ -19171,6 +19173,14 @@ namespace OverflowHelper.core
             correctionAdd("ndefined", "undefined");
             correctionAdd("undfined", "undefined");
             correctionAdd("undefin", "undefined");
+
+            correctionAdd("Undefined Behaviour", "undefined behaviour");
+            correctionAdd("Undefined Behavior", "undefined behaviour");
+            correctionAdd("undefined behavior", "undefined behaviour");
+            correctionAdd("Undefined behavior", "undefined behaviour");
+            correctionAdd("undefin behavior", "undefined behaviour");
+            correctionAdd("ub", "undefined behaviour");
+            correctionAdd("UB", "undefined behaviour");
 
             correctionAdd("re-define", "redefine");
             correctionAdd("redifine", "redefine");
@@ -19189,6 +19199,26 @@ namespace OverflowHelper.core
             correctionAdd("well defined", "well-defined");
 
             correctionAdd("ill defined", "ill-defined");
+
+            correctionAdd("beheaviour", "behaviour");
+            correctionAdd("bahaviour", "behaviour");
+            correctionAdd("vehaviour", "behaviour");
+            correctionAdd("behaveour", "behaviour");
+            correctionAdd("behavoiur", "behaviour");
+            correctionAdd("behavoir", "behaviour");
+            correctionAdd("behavior", "behaviour");
+            correctionAdd("BEHAVOIR", "behaviour");
+            correctionAdd("behavour", "behaviour");
+            correctionAdd("behaviur", "behaviour");
+            correctionAdd("Behavior", "behaviour");
+            correctionAdd("behvior", "behaviour");
+            correctionAdd("behavor", "behaviour");
+
+            correctionAdd("misbehavior", "misbehaviour");
+
+            correctionAdd("undesiriable", "undesirable");
+            correctionAdd("undesireable", "undesirable");
+            correctionAdd("undesiarable", "undesirable");
 
             correctionAdd("user definend", "user-defined");
             correctionAdd("user defined", "user-defined");
@@ -35136,6 +35166,7 @@ namespace OverflowHelper.core
             correctionAdd("un-initialized", "uninitialised");
             correctionAdd("uninitialized", "uninitialised");
             correctionAdd("uninitialzied", "uninitialised");
+            correctionAdd("unintialised", "uninitialised");
             correctionAdd("unitialised", "uninitialised");
             correctionAdd("unitialized", "uninitialised");
 
@@ -43172,6 +43203,94 @@ namespace OverflowHelper.core
             correctionAdd("commnds", "commands");
             correctionAdd("coands", "commands");
 
+            correctionAdd("meating", "meeting");
+            correctionAdd("Meeting", "meeting");
+
+            correctionAdd("meet-up", "meetup");
+            correctionAdd("meet up", "meetup");
+
+            correctionAdd("nice to meat you", "nice to meet you");
+
+            correctionAdd("daily standup", "daily stand-up meeting");
+            correctionAdd("stand-up", "daily stand-up meeting");
+            correctionAdd("standup", "daily stand-up meeting");
+
+            correctionAdd("town hall", "town hall meeting");
+            correctionAdd("townhall", "town hall meeting");
+
+            correctionAdd("grown up", "grownup");
+            correctionAdd("grown-up", "grownup");
+
+            correctionAdd("homless", "homeless");
+
+            correctionAdd("home baked", "homebaked");
+
+            correctionAdd("home grown", "home-grown");
+
+            correctionAdd("home-made", "homemade");
+
+            correctionAdd("custom made", "custom-made");
+
+            // The adjective
+            correctionAdd("custome", "custom");
+            correctionAdd("costume", "custom");
+            correctionAdd("coustom", "custom");
+            correctionAdd("customs", "custom");
+            correctionAdd("costom", "custom");
+            correctionAdd("costum", "custom");
+            correctionAdd("custum", "custom");
+            correctionAdd("kustom", "custom");
+            correctionAdd("Custom", "custom");
+            correctionAdd("Custum", "custom");
+            correctionAdd("cuatom", "custom");
+            correctionAdd("cutsom", "custom");
+            correctionAdd("kusto", "custom");
+            correctionAdd("Cutom", "custom");
+            correctionAdd("cutom", "custom");
+
+            // Note: "customise" is in an alternative word set
+            correctionAdd("customizing", "customising");
+            correctionAdd("Customising", "customising");
+            correctionAdd("ustomizing", "customising");
+
+            correctionAdd("customizated", "customised");
+            correctionAdd("customized", "customised");
+            correctionAdd("COSTIMIZED", "customised");
+            correctionAdd("costimized", "customised");
+            correctionAdd("costomized", "customised");
+            correctionAdd("custimized", "customised");
+            correctionAdd("Custimized", "customised");
+            correctionAdd("Customized", "customised");
+            correctionAdd("customed", "customised");
+            correctionAdd("cust", "customised"); // A shorthand
+
+            correctionAdd("customization", "customisation");
+            correctionAdd("custimization", "customisation");
+            correctionAdd("custumisation", "customisation");
+            correctionAdd("custumization", "customisation");
+            correctionAdd("costumization", "customisation");
+            correctionAdd("customasation", "customisation");
+            correctionAdd("customation", "customisation");
+
+            correctionAdd("custumizations", "customisations");
+            correctionAdd("costumizations", "customisations");
+            correctionAdd("customizations", "customisations");
+            correctionAdd("customasations", "customisations");
+
+            correctionAdd("customizable", "customisable");
+            correctionAdd("customasible", "customisable");
+
+            correctionAdd("customiseablility", "customisability");
+
+            correctionAdd("costomer", "customer");
+            correctionAdd("costumer", "customer");
+            correctionAdd("costumet", "customer");
+
+            correctionAdd("costumary", "customary");
+
+            correctionAdd("accoustumed", "accustomed");
+            correctionAdd("acqustumed", "accustomed");
+
             // A programming language
             //
             // Alternative URLs:
@@ -45033,6 +45152,12 @@ namespace OverflowHelper.core
             correctionAdd("reqd", "required");
 
             correctionAdd("unrequired", "nonrequired");
+
+            // A templating language (to generate
+            // HTML content) with JavaScript
+            correctionAdd("ejss", "EJS");
+            correctionAdd("Ejs", "EJS");
+            correctionAdd("ejs", "EJS");
 
             correctionAdd("require.js", "RequireJS");
             correctionAdd("Require.js", "RequireJS");
@@ -53132,6 +53257,7 @@ namespace OverflowHelper.core
             correctionAdd("semplicity", "simplicity");
 
             correctionAdd("simplyfied", "simplified");
+            correctionAdd("Simplified", "simplified");
 
             correctionAdd("over-simplify", "oversimplify");
 
@@ -56560,6 +56686,7 @@ namespace OverflowHelper.core
             correctionAdd("10.2", "GCC 10.2 (2020-07-23)");
 
             correctionAdd("GCC 11.1", "GCC 11.1 (2021-04-27)");
+            correctionAdd("GCC-11.1", "GCC 11.1 (2021-04-27)");
             correctionAdd("gcc 11", "GCC 11.1 (2021-04-27)"); // 2021-04-27
             correctionAdd("GCC 11", "GCC 11.1 (2021-04-27)");
 
@@ -56752,9 +56879,6 @@ namespace OverflowHelper.core
             correctionAdd("--Wparentheses", "-Wparentheses"); // For GCC
 
             correctionAdd("--Wsign-compare", "-Wsign-compare"); // For GCC
-
-            correctionAdd("--Wundef", "-Wundef"); // For GCC
-            correctionAdd("-undef", "-Wundef");
 
             correctionAdd("--Wunused-parameter", "-Wunused-parameter"); // For GCC
 
@@ -57056,10 +57180,6 @@ namespace OverflowHelper.core
 
             correctionAdd("--fgcse-after-reload", "-fgcse-after-reload"); // For GCC
 
-            // For GCC
-            correctionAdd("--fsanitize=undefined", "-fsanitize=undefined");
-            correctionAdd("=undefined", "-fsanitize=undefined");
-
             correctionAdd("--Wmisleading-indentation", "-Wmisleading-indentation"); // For GCC
 
             correctionAdd("--Warith-conversion", "-Warith-conversion"); // For GCC
@@ -57135,6 +57255,13 @@ namespace OverflowHelper.core
             correctionAdd("--Wmissing-format-attribute", "-Wmissing-format-attribute"); // For GCC
 
             correctionAdd("--Wold-style-definition", "-Wold-style-definition"); // For GCC
+
+            // For GCC
+            correctionAdd("--fsanitize=undefined", "-fsanitize=undefined");
+            correctionAdd("=undefined", "-fsanitize=undefined");
+
+            correctionAdd("--Wundef", "-Wundef"); // For GCC
+            correctionAdd("-undef", "-Wundef");
 
             // C++
             correctionAdd("cpp reference", "cppreference.com");
@@ -57808,6 +57935,7 @@ namespace OverflowHelper.core
             correctionAdd("jpg", "JPEG");
             correctionAdd("JPG", "JPEG");
             correctionAdd("Jpg", "JPEG");
+            correctionAdd("jpf", "JPEG"); // A true typo (not considering case and the real name of the format)
 
             correctionAdd("Jpeg 2000", "JPEG 2000");
 
@@ -65704,6 +65832,7 @@ namespace OverflowHelper.core
             correctionAdd("deteriouting", "deteriorating");
 
             correctionAdd("determinate", "determine");
+            correctionAdd("deteremine", "determine");
             correctionAdd("determint", "determine");
             correctionAdd("determent", "determine");
             correctionAdd("determin", "determine");
@@ -69525,24 +69654,25 @@ namespace OverflowHelper.core
             //
             //   <https://en.wikipedia.org/wiki/Keyboard_shortcut>
             //
-            correctionAdd("keyboard-shortcuts", "keyboard shortcut");
             correctionAdd("keyboard-shortcut", "keyboard shortcut");
-            correctionAdd("key combinations", "keyboard shortcut");
             correctionAdd("Key-Binding", "keyboard shortcut");
             correctionAdd("key binding", "keyboard shortcut");
             correctionAdd("key-binding", "keyboard shortcut");
             correctionAdd("keybindding", "keyboard shortcut");
             correctionAdd("keybinding", "keyboard shortcut");
-            correctionAdd("key combos", "keyboard shortcut");
             correctionAdd("key combo", "keyboard shortcut");
-            correctionAdd("keycombos", "keyboard shortcut");
-            correctionAdd("keybinds", "keyboard shortcut");
             correctionAdd("keybind", "keyboard shortcut");
             correctionAdd("hot key", "keyboard shortcut");
             correctionAdd("binding", "keyboard shortcut");
             correctionAdd("hotkey", "keyboard shortcut");
-            correctionAdd("binds", "keyboard shortcut");
             correctionAdd("bind", "keyboard shortcut");
+
+            correctionAdd("keyboard-shortcuts", "keyboard shortcuts");
+            correctionAdd("key combinations", "keyboard shortcuts");
+            correctionAdd("key combos", "keyboard shortcuts");
+            correctionAdd("keycombos", "keyboard shortcuts");
+            correctionAdd("keybinds", "keyboard shortcuts");
+            correctionAdd("binds", "keyboard shortcuts");
 
             correctionAdd("Latency", "latency");
             correctionAdd("LATANCY", "latency");
@@ -77609,6 +77739,8 @@ namespace OverflowHelper.core
             correctionAdd("overide", "override");
             correctionAdd("Overide", "override");
 
+            correctionAdd("overides", "overrides");
+
             correctionAdd("over riding", "overriding");
             correctionAdd("over-riding", "overriding");
             correctionAdd("ovrerriding", "overriding");
@@ -79237,6 +79369,12 @@ namespace OverflowHelper.core
 
             correctionAdd("Transmac", "TransMac");
 
+            correctionAdd("fascilitate", "facilitate");
+
+            correctionAdd("fascilitates", "facilitates");
+
+            correctionAdd("fascilitating", "facilitating");
+
             correctionAdd("facilites", "facilities");
             correctionAdd("faculties", "facilities"); // Multiple typos... Possibly also autocorrect
 
@@ -79419,9 +79557,6 @@ namespace OverflowHelper.core
             correctionAdd("despite common belief", "contrary to popular belief");
             correctionAdd("common believe", "contrary to popular belief");
             correctionAdd("common belief", "contrary to popular belief");
-
-            correctionAdd("Ejs", "EJS");
-            correctionAdd("ejs", "EJS");
 
             correctionAdd("Emergancy", "emergency");
             correctionAdd("emergancy", "emergency");
@@ -81882,93 +82017,7 @@ namespace OverflowHelper.core
 
             correctionAdd("entreprenurship", "entrepreneurship");
 
-            correctionAdd("meating", "meeting");
-            correctionAdd("Meeting", "meeting");
-
-            correctionAdd("meet-up", "meetup");
-            correctionAdd("meet up", "meetup");
-
-            correctionAdd("nice to meat you", "nice to meet you");
-
-            correctionAdd("daily standup", "daily stand-up meeting");
-            correctionAdd("stand-up", "daily stand-up meeting");
-            correctionAdd("standup", "daily stand-up meeting");
-
-            correctionAdd("town hall", "town hall meeting");
-            correctionAdd("townhall", "town hall meeting");
-
-            correctionAdd("grown up", "grownup");
-            correctionAdd("grown-up", "grownup");
-
-            correctionAdd("homless", "homeless");
-
-            correctionAdd("home baked", "homebaked");
-
-            correctionAdd("home grown", "home-grown");
-
-            correctionAdd("home-made", "homemade");
-
-            correctionAdd("custom made", "custom-made");
-
-            // The adjective
-            correctionAdd("custome", "custom");
-            correctionAdd("costume", "custom");
-            correctionAdd("coustom", "custom");
-            correctionAdd("customs", "custom");
-            correctionAdd("costom", "custom");
-            correctionAdd("costum", "custom");
-            correctionAdd("custum", "custom");
-            correctionAdd("kustom", "custom");
-            correctionAdd("Custom", "custom");
-            correctionAdd("Custum", "custom");
-            correctionAdd("cuatom", "custom");
-            correctionAdd("cutsom", "custom");
-            correctionAdd("kusto", "custom");
-            correctionAdd("Cutom", "custom");
-            correctionAdd("cutom", "custom");
-
-            // Note: "customise" is in an alternative word set
-            correctionAdd("customizing", "customising");
-            correctionAdd("Customising", "customising");
-            correctionAdd("ustomizing", "customising");
-
-            correctionAdd("customizated", "customised");
-            correctionAdd("customized", "customised");
-            correctionAdd("COSTIMIZED", "customised");
-            correctionAdd("costimized", "customised");
-            correctionAdd("costomized", "customised");
-            correctionAdd("custimized", "customised");
-            correctionAdd("Custimized", "customised");
-            correctionAdd("Customized", "customised");
-            correctionAdd("customed", "customised");
-            correctionAdd("cust", "customised"); // A shorthand
-
-            correctionAdd("customization", "customisation");
-            correctionAdd("custimization", "customisation");
-            correctionAdd("custumisation", "customisation");
-            correctionAdd("custumization", "customisation");
-            correctionAdd("costumization", "customisation");
-            correctionAdd("customasation", "customisation");
-            correctionAdd("customation", "customisation");
-
-            correctionAdd("custumizations", "customisations");
-            correctionAdd("costumizations", "customisations");
-            correctionAdd("customizations", "customisations");
-            correctionAdd("customasations", "customisations");
-
-            correctionAdd("customizable", "customisable");
-            correctionAdd("customasible", "customisable");
-
-            correctionAdd("customiseablility", "customisability");
-
-            correctionAdd("costomer", "customer");
-            correctionAdd("costumer", "customer");
-            correctionAdd("costumet", "customer");
-
-            correctionAdd("costumary", "customary");
-
-            correctionAdd("accoustumed", "accustomed");
-            correctionAdd("acqustumed", "accustomed");
+            correctionAdd("meat", "meet");
 
             correctionAdd("credibibility", "credibility");
             correctionAdd("credability", "credibility");
@@ -101331,34 +101380,6 @@ namespace OverflowHelper.core
 
             correctionAdd("undampened", "undamped");
 
-            correctionAdd("beheaviour", "behaviour");
-            correctionAdd("bahaviour", "behaviour");
-            correctionAdd("vehaviour", "behaviour");
-            correctionAdd("behaveour", "behaviour");
-            correctionAdd("behavoiur", "behaviour");
-            correctionAdd("behavoir", "behaviour");
-            correctionAdd("behavior", "behaviour");
-            correctionAdd("BEHAVOIR", "behaviour");
-            correctionAdd("behavour", "behaviour");
-            correctionAdd("behaviur", "behaviour");
-            correctionAdd("Behavior", "behaviour");
-            correctionAdd("behvior", "behaviour");
-            correctionAdd("behavor", "behaviour");
-
-            correctionAdd("misbehavior", "misbehaviour");
-
-            correctionAdd("Undefined Behaviour", "undefined behaviour");
-            correctionAdd("Undefined Behavior", "undefined behaviour");
-            correctionAdd("undefined behavior", "undefined behaviour");
-            correctionAdd("Undefined behavior", "undefined behaviour");
-            correctionAdd("undefin behavior", "undefined behaviour");
-            correctionAdd("ub", "undefined behaviour");
-            correctionAdd("UB", "undefined behaviour");
-
-            correctionAdd("undesiriable", "undesirable");
-            correctionAdd("undesireable", "undesirable");
-            correctionAdd("undesiarable", "undesirable");
-
             correctionAdd("ideone", "Ideone");
 
             correctionAdd("Tag", "tag");
@@ -105962,6 +105983,9 @@ namespace OverflowHelper.core
             correctionAdd("The Proven One", "Javokhir Sindarov");
             correctionAdd("the proven one", "Javokhir Sindarov");
             correctionAdd("Sindarov", "Javokhir Sindarov");
+            correctionAdd("sindarov", "Javokhir Sindarov");
+            correctionAdd("WINDAROV", "Javokhir Sindarov");
+            correctionAdd("Windarov", "Javokhir Sindarov");
 
             // Chess
             correctionAdd("Reshevsky", "Samuel Reshevsky");
@@ -108139,6 +108163,7 @@ namespace OverflowHelper.core
             correctionAdd("squigly", "squiggly");
 
             correctionAdd("campute", "compute");
+            correctionAdd("Compute", "compute");
 
             correctionAdd("flame bait", "flamebait");
 
@@ -116305,7 +116330,19 @@ namespace OverflowHelper.core
 
             URL_Add("HipHop for PHP", "https://en.wikipedia.org/wiki/HipHop_for_PHP");
 
+            URL_Add("facilitate", "https://en.wiktionary.org/wiki/facilitate#Verb");
+
+            URL_Add("facilitates", "https://en.wiktionary.org/wiki/facilitate#Verb");
+
+            URL_Add("facilitating", "https://en.wiktionary.org/wiki/facilitate#Verb");
+
             URL_Add("facilities", "https://en.wiktionary.org/wiki/facility#Noun");
+
+            URL_Add("Zwicky Transient Facility", "https://en.wikipedia.org/wiki/Zwicky_Transient_Facility");
+
+            URL_Add("transient", "https://en.wiktionary.org/wiki/transient#Adjective");
+
+            URL_Add("transient voltage suppressor", "https://en.wikipedia.org/wiki/Surge_protector"); // Old: <https://en.wikipedia.org/wiki/Transient_voltage_suppressor>
 
             URL_Add("genuine", "https://en.wiktionary.org/wiki/genuine#Adjective");
 
@@ -132153,6 +132190,8 @@ namespace OverflowHelper.core
 
             URL_Add("Microsoft Word 2010", "https://en.wikipedia.org/wiki/History_of_Microsoft_Word#Word_2010");
 
+            URL_Add("meet", "https://en.wiktionary.org/wiki/meet#Verb");
+
             URL_Add("meeting", "https://en.wiktionary.org/wiki/meeting#Noun");
 
             URL_Add("meetup", "https://en.wiktionary.org/wiki/meetup#Noun");
@@ -136968,8 +137007,6 @@ namespace OverflowHelper.core
 
             URL_Add("-fgcse-after-reload", "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html#index-fgcse-after-reload");
 
-            URL_Add("-fsanitize=undefined", "https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html#index-fsanitize_003dundefined");
-
             URL_Add("#pragma GCC diagnostic", "https://gcc.gnu.org/onlinedocs/gcc/Diagnostic-Pragmas.html#index-pragma_002c-diagnostic");
 
             URL_Add("-w", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-w");
@@ -137077,8 +137114,6 @@ namespace OverflowHelper.core
             URL_Add("-Wtraditional", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtraditional");
 
             URL_Add("-Wtrigraphs", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtrigraphs");
-
-            URL_Add("-Wundef", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wundef");
 
             URL_Add("-Wuninitialized", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wuninitialized");
 
@@ -137217,6 +137252,10 @@ namespace OverflowHelper.core
             URL_Add("-ftabstop", "https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html#index-ftabstop");
 
             URL_Add("-nostartfiles", "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html#index-nostartfiles");
+
+            URL_Add("-fsanitize=undefined", "https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html#index-fsanitize_003dundefined");
+
+            URL_Add("-Wundef", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wundef");
 
             URL_Add("collect2: error: ld returned 1 exit status", "https://stackoverflow.com/questions/16437383/linker-error-gcc");
 
@@ -140018,12 +140057,6 @@ namespace OverflowHelper.core
 
             URL_Add("Pearson correlation coefficient", "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient");
 
-            URL_Add("transient", "https://en.wiktionary.org/wiki/transient#Adjective");
-
-            URL_Add("Zwicky Transient Facility", "https://en.wikipedia.org/wiki/Zwicky_Transient_Facility");
-
-            URL_Add("transient voltage suppressor", "https://en.wikipedia.org/wiki/Surge_protector"); // Old: <https://en.wikipedia.org/wiki/Transient_voltage_suppressor>
-
             URL_Add("battery", "https://en.wikipedia.org/wiki/Electric_battery");
 
             URL_Add("batteries", "https://en.wiktionary.org/wiki/battery#Noun");
@@ -141961,6 +141994,8 @@ namespace OverflowHelper.core
             URL_Add("velvet gloves", "https://www.youtube.com/watch?v=rjECbQ1r-k0&t=10m48s");
 
             URL_Add("keyboard shortcut", "https://en.wiktionary.org/wiki/keyboard_shortcut#Noun"); // Old: https://en.wiktionary.org/wiki/keyboard_shortcut
+
+            URL_Add("keyboard shortcuts", "https://en.wiktionary.org/wiki/keyboard_shortcut#Noun"); // Old: https://en.wiktionary.org/wiki/keyboard_shortcut
 
             URL_Add("Type Fu", "https://www.softpedia.com/reviews/mac/Type-Fu-Review-410186.shtml");
 
@@ -146289,6 +146324,8 @@ namespace OverflowHelper.core
             URL_Add("overreacted", "https://en.wiktionary.org/wiki/overreact#Verb");
 
             URL_Add("override", "https://en.wiktionary.org/wiki/override#Verb");
+
+            URL_Add("overrides", "https://en.wiktionary.org/wiki/override#Verb");
 
             URL_Add("overriding", "https://en.wiktionary.org/wiki/override#Verb");
 
@@ -163436,6 +163473,8 @@ namespace OverflowHelper.core
             correctionAdd("Mustache_", "Magnus Carlsen_");
             correctionAdd("mustache_", "Magnus Carlsen_");
             correctionAdd("Carlssen_", "Magnus Carlsen_");
+            correctionAdd("the Goat_", "Magnus Carlsen_");
+            correctionAdd("the goat_", "Magnus Carlsen_");
             correctionAdd("Carlsen_", "Magnus Carlsen_");
             correctionAdd("karlsen_", "Magnus Carlsen_");
             correctionAdd("Karlsen_", "Magnus Carlsen_");
@@ -182748,7 +182787,7 @@ namespace OverflowHelper.core
 
             // The common noun
             correctionAdd("Crystal___", "crystal___");
-            correctionAdd("crsytal___", "crystal___");
+            correctionAdd("crsytal___", "crystal___"); // A true typo
 
             correctionAdd("git___", "gift___");
 
