@@ -737,7 +737,7 @@ namespace OverflowHelper.core
             // Not to be confused with 'tomsguide.com',
             // which may or may not be deceptive.
             //
-            // Note: "hardware" is in an alternative word set...
+            // Note: "hardware" is in an alternative word set
             //
             correctionAdd("Toms Hardware", "Tom's Hardware");
 
@@ -1459,7 +1459,7 @@ namespace OverflowHelper.core
             //
             // Relies on AI hardware, Tensor cores(?).
             //
-            // Note: "deep learning" is in an alternative word set...
+            // Note: "deep learning" is in an alternative word set
             //
             correctionAdd("Deep Learning Super Sampling", "deep learning super sampling");
             correctionAdd("dlss", "deep learning super sampling");
@@ -2945,7 +2945,7 @@ namespace OverflowHelper.core
 
             correctionAdd("Smart quotes", "smart quotes");
 
-            // Note: "single quote" is in an alternative word set...
+            // Note: "single quote" is in an alternative word set
             correctionAdd("single quotas", "single quotes");
             correctionAdd("single-quotes", "single quotes");
             correctionAdd("Single Quotes", "single quotes");
@@ -8984,7 +8984,7 @@ namespace OverflowHelper.core
 
             correctionAdd("step father", "stepfather");
 
-            // Note: "brother" and "sibling" are in an alternative word set...
+            // Note: "brother" and "sibling" are in an alternative word set
             correctionAdd("daugther", "daughter");
 
             correctionAdd("grand-daughter", "granddaughter");
@@ -9014,7 +9014,7 @@ namespace OverflowHelper.core
             correctionAdd("Bob's you uncle", "Bob’s your uncle");
             correctionAdd("B's ur uncle", "Bob’s your uncle");
 
-            // Note: "men" is in an alternative word set...
+            // Note: "men" is in an alternative word set
             correctionAdd("beta-male", "beta male");
             correctionAdd("betamale", "beta male");
 
@@ -14713,7 +14713,7 @@ namespace OverflowHelper.core
 
             correctionAdd("well made", "well-made");
 
-            // Note: "make" is in an alternative word set...
+            // Note: "make" is in an alternative word set
             correctionAdd("males", "makes"); // A true typo
 
             correctionAdd("makeing", "making");
@@ -14916,7 +14916,7 @@ namespace OverflowHelper.core
 
             correctionAdd("Minimax", "minimax");
 
-            // Note: "minimum" is in an alternative word set...
+            // Note: "minimum" is in an alternative word set
             correctionAdd("minimize", "minimise");
 
             correctionAdd("minimized", "minimised");
@@ -16227,7 +16227,7 @@ namespace OverflowHelper.core
             // Note: "undo" is in an alternative word set
             correctionAdd("un did", "undid");
 
-            // Note: "have" is in an alternative word set...
+            // Note: "have" is in an alternative word set
             correctionAdd("I'ive", "I’ve");
             correctionAdd("I 've", "I’ve");
             correctionAdd("i 've", "I’ve");
@@ -16249,7 +16249,7 @@ namespace OverflowHelper.core
             correctionAdd("iv", "I’ve");
             correctionAdd("Iv", "I’ve");
 
-            // Note: "have" is in an alternative word set...
+            // Note: "have" is in an alternative word set
             correctionAdd("haas", "has");
             correctionAdd("ha,s", "has");
             correctionAdd("hast", "has");
@@ -16276,7 +16276,7 @@ namespace OverflowHelper.core
             correctionAdd("havng", "having");
             correctionAdd("aving", "having");
 
-            // Note: "have" is in an alternative word set...
+            // Note: "have" is in an alternative word set
             correctionAdd("hade", "had");
             correctionAdd("hads", "had");
             correctionAdd("hasd", "had");
@@ -16285,7 +16285,7 @@ namespace OverflowHelper.core
             correctionAdd("hadn't", "hadn’t");
             correctionAdd("hadnt", "hadn’t");
 
-            // Note: "have" is in an alternative word set...
+            // Note: "have" is in an alternative word set
             correctionAdd("have n't", "haven’t");
             correctionAdd("haven´t", "haven’t");
             correctionAdd("haven't", "haven’t");
@@ -16334,7 +16334,7 @@ namespace OverflowHelper.core
 
             correctionAdd("Maker", "maker");
 
-            // Note: "money" is in an alternative word set...
+            // Note: "money" is in an alternative word set
             correctionAdd("moneys", "monies");
             correctionAdd("moneis", "monies"); // A true typo
 
@@ -16448,7 +16448,7 @@ namespace OverflowHelper.core
             correctionAdd("Super Marker", "supermarket");
             correctionAdd("super marker", "supermarket");
 
-            // Note: "set" is in an alternative word set...
+            // Note: "set" is in an alternative word set
             correctionAdd("sub set", "subset");
             correctionAdd("sub-set", "subset");
 
@@ -19349,12 +19349,12 @@ namespace OverflowHelper.core
 
             correctionAdd("re-save", "resave");
 
-            // Note: "safe" is in an alternative word set...
+            // Note: "safe" is in an alternative word set
             correctionAdd("more safe", "safer");
 
             correctionAdd("most safe", "safest");
 
-            // Note: "safe" is in an alternative word set...
+            // Note: "safe" is in an alternative word set
             correctionAdd("unsave", "unsafe");
 
             correctionAdd("safefly", "safely");
@@ -22634,7 +22634,7 @@ namespace OverflowHelper.core
             // A unit (of time)
             //
             // Note: "&nbsp;w" (shorthand of "&nbsp;week")
-            //       is in an alternative word set...
+            //       is in an alternative word set
             //
             correctionAdd("weeks", "&nbsp;weeks"); // Sort of identity mapping
             correctionAdd("weaks", "&nbsp;weeks");
@@ -22807,7 +22807,7 @@ namespace OverflowHelper.core
 
             // A unit (of time)
             //
-            // Note: "picosecond" is in an alternative word set...
+            // Note: "picosecond" is in an alternative word set
             //
             correctionAdd("Nanoseconds", "&nbsp;nanoseconds");
             correctionAdd("nanoseconds", "&nbsp;nanoseconds");
@@ -22944,7 +22944,7 @@ namespace OverflowHelper.core
 
             // A unit
             // Note: "&nbsp;b" (the short singular form of "bit")
-            //       is in an alternative word set...
+            //       is in an alternative word set
             //
             correctionAdd("btis", "&nbsp;bits");
             correctionAdd("bits", "&nbsp;bits");
@@ -27251,6 +27251,28 @@ namespace OverflowHelper.core
 
             correctionAdd("plm", "Programmer Lives Matter"); // From a single TechLead video
             correctionAdd("PLM", "Programmer Lives Matter");
+
+            correctionAdd("exstaggerate", "exaggerate");
+            correctionAdd("exxagerate", "exaggerate");
+            correctionAdd("exagerate", "exaggerate");
+
+            correctionAdd("exaggarates", "exaggerates");
+
+            correctionAdd("exstaggerated", "exaggerated");
+            correctionAdd("exagerrated", "exaggerated");
+            correctionAdd("excagurated", "exaggerated");
+
+            correctionAdd("exageration", "exaggeration");
+            correctionAdd("exaduration", "exaggeration");
+
+            correctionAdd("demice", "demise");
+
+            correctionAdd("deathh", "death");
+
+            correctionAdd("death throws", "death throes");
+
+            // Mark Twain quote
+            correctionAdd("IPv4 demise", "The report of my death was an exaggeration.");
 
             correctionAdd("Transverse", "transverse");
 
@@ -36630,7 +36652,12 @@ namespace OverflowHelper.core
             correctionAdd("fellow swoop", "one fell swoop");
             correctionAdd("fellow sweep", "one fell swoop");
 
+            // The noun
+            correctionAdd("tinkerer", "tinker");
             correctionAdd("thinker", "tinker");
+
+            // The noun
+            correctionAdd("tinkerers", "tinkers");
 
             correctionAdd("thinkg", "thing");
             correctionAdd("thang", "thing");
@@ -38058,7 +38085,7 @@ namespace OverflowHelper.core
             // The verb
             //
             // Note: "built" (simple past and past participle of build)
-            //       is in an alternative word set...
+            //       is in an alternative word set
             correctionAdd("buidl", "build");
             correctionAdd("Build", "build");
             correctionAdd("biuld", "build");
@@ -43049,6 +43076,47 @@ namespace OverflowHelper.core
             correctionAdd("typo'd", "typoed");
             correctionAdd("typod", "typoed");
 
+            correctionAdd("somme", "some");
+            correctionAdd("somi", "some");
+            correctionAdd("sime", "some");
+            correctionAdd("same", "some");
+            correctionAdd("spme", "some");
+            correctionAdd("soms", "some");
+            correctionAdd("somw", "some");
+            correctionAdd("osme", "some");
+            correctionAdd("SOme", "some");
+            correctionAdd("Some", "some");
+            correctionAdd("sind", "some"); // Triple typos
+            correctionAdd("Soma", "some");
+            correctionAdd("soma", "some");
+            correctionAdd("dome", "some"); // A true typo
+            correctionAdd("sum", "some");
+            correctionAdd("som", "some"); // E.g., typo (swap) with space
+
+            correctionAdd("gridsome", "Gridsome");
+
+            correctionAdd("cumbsome", "cumbersome");
+
+            correctionAdd("trouble-some", "troublesome");
+
+            correctionAdd("some what", "somewhat");
+            correctionAdd("somehwat", "somewhat");
+
+            correctionAdd("some how", "somehow");
+            correctionAdd("Some how", "somehow");
+            correctionAdd("Somehowe", "somehow");
+            correctionAdd("somehowe", "somehow");
+            correctionAdd("someway", "somehow");
+            correctionAdd("somewhy", "somehow"); // Could be a true typo (multiple typos)
+            correctionAdd("sumhow", "somehow");
+            correctionAdd("smh", "somehow");
+
+            correctionAdd("aswesome", "awesome");
+            correctionAdd("aweosme", "awesome");
+            correctionAdd("awseome", "awesome");
+            correctionAdd("awsome", "awesome");
+            correctionAdd("ossum", "awesome");
+
             // Alternative URLs:
             //
             //   <https://conferences.computer.org/eurosp/pdfs/EuroSPW2020-7k9FlVRX4z43j4uE2SeXU0/859700a508/859700a508.pdf>
@@ -43083,6 +43151,86 @@ namespace OverflowHelper.core
             correctionAdd("keming", "kerning");
 
             correctionAdd("Typography", "typography");
+
+            correctionAdd("fon", "font");
+
+            // A font
+            correctionAdd("font awesome", "Font Awesome");
+            correctionAdd("font-awesome", "Font Awesome");
+            correctionAdd("fontawesome", "Font Awesome");
+            correctionAdd("FontAwesome", "Font Awesome");
+            correctionAdd("fontAwesome", "Font Awesome");
+            correctionAdd("fontawsome", "Font Awesome");
+
+            // A Windows font
+            correctionAdd("lucida console", "Lucida Console");
+
+            // A font
+            correctionAdd("Cascadia", "Cascadia Code");
+            correctionAdd("cascadia", "Cascadia Code");
+
+            // A font
+            correctionAdd("consolas", "Consolas");
+
+            // A font
+            correctionAdd("octicons", "Octicons");
+
+            // A font
+            correctionAdd("San Francisco", "San Francisco Mono");
+            correctionAdd("SF Mono", "San Francisco Mono");
+
+            // A font
+            correctionAdd("comic sans", "Comic Sans");
+
+            // A font
+            correctionAdd("clear type", "ClearType");
+            correctionAdd("clear-type", "ClearType");
+            correctionAdd("cleartype", "ClearType");
+
+            // A font?
+            //
+            // See also:
+            //   <https://ostechnix.com/install-nerd-fonts-to-add-glyphs-in-your-code-on-linux/>
+            //   <https://www.nerdfonts.com/#features>
+            //
+            correctionAdd("Nerd Fonts Hack", "Hack Nerd Font");
+            correctionAdd("Hack nerd fonts", "Hack Nerd Font");
+            correctionAdd("hack nerd fonts", "Hack Nerd Font");
+            correctionAdd("hack nerd font", "Hack Nerd Font");
+            correctionAdd("Hack", "Hack Nerd Font");
+
+            // A font?
+            correctionAdd("nerd fonts", "Nerd Fonts");
+            correctionAdd("Nerd font", "Nerd Fonts");
+
+            // A font?
+            correctionAdd("Free UCS Outline Fonts", "GNU FreeFont");
+            correctionAdd("GNU Free Fonts", "GNU FreeFont");
+            correctionAdd("GNU FreeFonts", "GNU FreeFont");
+
+            // A font
+            correctionAdd("Arial font", "Arial");
+            correctionAdd("arial", "Arial");
+
+            // A font
+            correctionAdd("courier", "Courier");
+
+            // A font
+            correctionAdd("fira code", "Fira Code");
+
+            correctionAdd("MaterialIcon", "Material Icons");
+
+            // A font?
+            correctionAdd("Web Open Font Format", "WOFF");
+            correctionAdd("woff", "WOFF");
+
+            // A font
+            //
+            // Alternative URLs:
+            //
+            //   <https://freefonts.co/fonts/baskerville-old-face-regular>
+            //
+            correctionAdd("Baskerville", "Baskerville Old Face");
 
             correctionAdd("rigamarole", "rigmarole");
 
@@ -44475,7 +44623,7 @@ namespace OverflowHelper.core
             correctionAdd("operaton", "operation");
             correctionAdd("operaion", "operation");
 
-            // Note: "operating" is in an alternative word set...
+            // Note: "operating" is in an alternative word set
             correctionAdd("opearations", "operations");
             correctionAdd("operatings", "operations");
             correctionAdd("operatins", "operations");
@@ -47407,7 +47555,7 @@ namespace OverflowHelper.core
 
             // Adjective
             //
-            // Note: "better" is in an alternative word set...
+            // Note: "better" is in an alternative word set
             correctionAdd("better of", "better off");
 
             // But does the reference actually support that??
@@ -47435,7 +47583,7 @@ namespace OverflowHelper.core
             correctionAdd("awfull", "awful");
             correctionAdd("aweful", "awful");
 
-            // Note: "bad" is in an alternative word set...
+            // Note: "bad" is in an alternative word set
             correctionAdd("poor-faith", "bad faith");
             correctionAdd("poor faith", "bad faith");
             correctionAdd("bad-faith", "bad faith");
@@ -47973,7 +48121,7 @@ namespace OverflowHelper.core
             correctionAdd("Varely", "barely");
             correctionAdd("varely", "barely");
 
-            // Note: "actual" is in an alternative word set...
+            // Note: "actual" is in an alternative word set
             correctionAdd("ackchyually", "actually");
             correctionAdd("Ackchyually", "actually");
             correctionAdd("AKCHUALLYYY", "actually");
@@ -48189,122 +48337,6 @@ namespace OverflowHelper.core
             correctionAdd("what-not", "what not");
             correctionAdd("wherenot", "what not");
             correctionAdd("whatnot", "what not");
-
-            correctionAdd("somme", "some");
-            correctionAdd("somi", "some");
-            correctionAdd("sime", "some");
-            correctionAdd("same", "some");
-            correctionAdd("spme", "some");
-            correctionAdd("soms", "some");
-            correctionAdd("somw", "some");
-            correctionAdd("osme", "some");
-            correctionAdd("SOme", "some");
-            correctionAdd("Some", "some");
-            correctionAdd("sind", "some"); // Triple typos
-            correctionAdd("Soma", "some");
-            correctionAdd("soma", "some");
-            correctionAdd("dome", "some"); // A true typo
-            correctionAdd("sum", "some");
-            correctionAdd("som", "some"); // E.g., typo (swap) with space
-
-            correctionAdd("gridsome", "Gridsome");
-
-            correctionAdd("cumbsome", "cumbersome");
-
-            correctionAdd("trouble-some", "troublesome");
-
-            correctionAdd("some what", "somewhat");
-            correctionAdd("somehwat", "somewhat");
-
-            correctionAdd("some how", "somehow");
-            correctionAdd("Some how", "somehow");
-            correctionAdd("Somehowe", "somehow");
-            correctionAdd("somehowe", "somehow");
-            correctionAdd("someway", "somehow");
-            correctionAdd("somewhy", "somehow"); // Could be a true typo (multiple typos)
-            correctionAdd("sumhow", "somehow");
-            correctionAdd("smh", "somehow");
-
-            correctionAdd("aswesome", "awesome");
-            correctionAdd("aweosme", "awesome");
-            correctionAdd("awseome", "awesome");
-            correctionAdd("awsome", "awesome");
-            correctionAdd("ossum", "awesome");
-
-            correctionAdd("fon", "font");
-
-            // A font
-            correctionAdd("font awesome", "Font Awesome");
-            correctionAdd("font-awesome", "Font Awesome");
-            correctionAdd("fontawesome", "Font Awesome");
-            correctionAdd("FontAwesome", "Font Awesome");
-            correctionAdd("fontAwesome", "Font Awesome");
-            correctionAdd("fontawsome", "Font Awesome");
-
-            // A Windows font
-            correctionAdd("lucida console", "Lucida Console");
-
-            // A font
-            correctionAdd("Cascadia", "Cascadia Code");
-            correctionAdd("cascadia", "Cascadia Code");
-
-            // A font
-            correctionAdd("consolas", "Consolas");
-
-            // A font
-            correctionAdd("octicons", "Octicons");
-
-            // A font
-            correctionAdd("San Francisco", "San Francisco Mono");
-            correctionAdd("SF Mono", "San Francisco Mono");
-
-            // A font
-            correctionAdd("comic sans", "Comic Sans");
-
-            // A font
-            correctionAdd("clear type", "ClearType");
-            correctionAdd("clear-type", "ClearType");
-            correctionAdd("cleartype", "ClearType");
-
-            // A font?
-            //
-            // See also:
-            //   <https://ostechnix.com/install-nerd-fonts-to-add-glyphs-in-your-code-on-linux/>
-            //   <https://www.nerdfonts.com/#features>
-            //
-            correctionAdd("Nerd Fonts Hack", "Hack Nerd Font");
-            correctionAdd("Hack nerd fonts", "Hack Nerd Font");
-            correctionAdd("hack nerd fonts", "Hack Nerd Font");
-            correctionAdd("hack nerd font", "Hack Nerd Font");
-            correctionAdd("Hack", "Hack Nerd Font");
-
-            // A font?
-            correctionAdd("nerd fonts", "Nerd Fonts");
-            correctionAdd("Nerd font", "Nerd Fonts");
-
-            // A font?
-            correctionAdd("Free UCS Outline Fonts", "GNU FreeFont");
-            correctionAdd("GNU Free Fonts", "GNU FreeFont");
-            correctionAdd("GNU FreeFonts", "GNU FreeFont");
-
-            // A font
-            correctionAdd("Arial font", "Arial");
-            correctionAdd("arial", "Arial");
-
-            // A font
-            correctionAdd("fira code", "Fira Code");
-
-            // A font?
-            correctionAdd("Web Open Font Format", "WOFF");
-            correctionAdd("woff", "WOFF");
-
-            // A font
-            //
-            // Alternative URLs:
-            //
-            //   <https://freefonts.co/fonts/baskerville-old-face-regular>
-            //
-            correctionAdd("Baskerville", "Baskerville Old Face");
 
             correctionAdd("make over", "makeover");
 
@@ -50531,6 +50563,7 @@ namespace OverflowHelper.core
             correctionAdd("eigs", "eigenvalues");
 
             correctionAdd("eigen vector", "eigenvector");
+            correctionAdd("Eigen Vector", "eigenvector");
 
             correctionAdd("eigen vectors", "eigenvectors");
             correctionAdd("Eigen vectors", "eigenvectors");
@@ -58152,7 +58185,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("brown bag lunch", "brown-bag lunch");
 
-            // Note: "red" and "blue" are in an alternative word set...
+            // Note: "red" and "blue" are in an alternative word set
             //
             // Alternative URLs:
             //
@@ -58963,7 +58996,7 @@ namespace OverflowHelper.core
             correctionAdd("clime", "climb");
 
             // Note: "descending" and "ascending" are
-            //       in an alternative word set...
+            //       in an alternative word set
             //
             correctionAdd("descendngly", "descendingly");
 
@@ -61631,7 +61664,7 @@ namespace OverflowHelper.core
             // Web sites and applications (e.g., Geany)
             correctionAdd("darkmode", "dark mode");
 
-            // Note: "classes" is in an alternative word set...
+            // Note: "classes" is in an alternative word set
             correctionAdd("classe", "class");
             correctionAdd("Classs", "class");
             correctionAdd("classs", "class");
@@ -61745,7 +61778,7 @@ namespace OverflowHelper.core
 
             correctionAdd("control-flow", "control flow");
 
-            // Note: "imperative programming" is in an alternative word set...
+            // Note: "imperative programming" is in an alternative word set
             correctionAdd("Procedural programming", "procedural programming");
             correctionAdd("Procedural Programming", "procedural programming");
 
@@ -61829,7 +61862,7 @@ namespace OverflowHelper.core
             correctionAdd("seperation of duty", "separation of duties");
             correctionAdd("SoD", "separation of duties");
 
-            // Note: "reactive programming" is in an alternative word set...
+            // Note: "reactive programming" is in an alternative word set
             correctionAdd("Constraint Programming", "constraint programming");
 
             correctionAdd("Integer Programming", "integer programming");
@@ -62373,7 +62406,7 @@ namespace OverflowHelper.core
             correctionAdd("synched", "synchronised");
             correctionAdd("sync'd", "synchronised");
 
-            // Note: "synchronisation" is in an alternative word set...
+            // Note: "synchronisation" is in an alternative word set
             correctionAdd("synchroniuous", "synchronous");
             correctionAdd("synchronious", "synchronous");
             correctionAdd("syncroniuous", "synchronous");
@@ -65874,22 +65907,6 @@ namespace OverflowHelper.core
 
             correctionAdd("substrate", "Substrate");
 
-            correctionAdd("exstaggerate", "exaggerate");
-            correctionAdd("exxagerate", "exaggerate");
-            correctionAdd("exagerate", "exaggerate");
-
-            correctionAdd("exaggarates", "exaggerates");
-
-            correctionAdd("exstaggerated", "exaggerated");
-            correctionAdd("exagerrated", "exaggerated");
-            correctionAdd("excagurated", "exaggerated");
-
-            correctionAdd("exageration", "exaggeration");
-            correctionAdd("exaduration", "exaggeration");
-
-            // Mark Twain quote
-            correctionAdd("IPv4 demise", "The report of my death was an exaggeration.");
-
             correctionAdd("intervine", "intervene");
 
             // Note: "compensate" is in an alternative word set
@@ -67451,8 +67468,12 @@ namespace OverflowHelper.core
             //
             // Based on the Zephyr RTOS.
             //
-            // Not to be confused with Zone Master Key. See,
-            // e.g., <https://stackoverflow.com/questions/42433426>
+            // Not to be confused with:
+            //
+            //   * Zone Master Key. See, e.g.,
+            //     <https://stackoverflow.com/questions/42433426>
+            //
+            //   * The currency of Zambia...
             //
             // Alternative URLs:
             //
@@ -67644,6 +67665,14 @@ namespace OverflowHelper.core
             //
             // Alternative URLs:
             //
+            //   <https://wiki.keyboard.gay/KITS.html#claims-for-qmkvia-support-with-wireless>
+            //     "...the QMK maintainers refuse to merge support for
+            //      keyboards that run QMK on one microcontroller and
+            //      offload wireless connections to a separate chip."
+            //
+            //   <https://en.wikipedia.org/wiki/QMK>
+            //     QMK
+            //
             //   <https://github.com/qmk/qmk_firmware/pull/22751#issuecomment-2404173539>
             //     [Keyboard] Add nuphy air75 v2 keyboard#22751
             //
@@ -67728,11 +67757,6 @@ namespace OverflowHelper.core
             //       * Zuoya. Not "zuoya" or "ZUOYA"
             //
             //     2024-07-10. Block list. Hall of shame.
-            //
-            //   <https://wiki.keyboard.gay/KITS.html#claims-for-qmkvia-support-with-wireless>
-            //     "...the QMK maintainers refuse to merge support for
-            //      keyboards that run QMK on one microcontroller and
-            //      offload wireless connections to a separate chip."
             //
             //   <https://www.reddit.com/r/olkb/comments/q61lkx/comment/hgb7w0b/>
             //     An explanation of why QMK has trouble
@@ -71058,12 +71082,14 @@ namespace OverflowHelper.core
             correctionAdd("ergo mech keyboard", "ergonomic mechanical keyboard");
             correctionAdd("Ergonomic Keyboard", "ergonomic mechanical keyboard");
             correctionAdd("ergo mechkeyboard", "ergonomic mechanical keyboard");
+            correctionAdd("ergomech keyboard", "ergonomic mechanical keyboard");
             correctionAdd("ErgoMechKeyboard", "ergonomic mechanical keyboard");
             correctionAdd("ergomec keyboard", "ergonomic mechanical keyboard");
             correctionAdd("Ergo Mechanical", "ergonomic mechanical keyboard");
             correctionAdd("ergo mechanical", "ergonomic mechanical keyboard");
             correctionAdd("ergonomic keeb", "ergonomic mechanical keyboard");
             correctionAdd("ergo mech keeb", "ergonomic mechanical keyboard");
+            correctionAdd("ergomech board", "ergonomic mechanical keyboard");
             correctionAdd("ergo keyboard", "ergonomic mechanical keyboard");
             correctionAdd("Erfo Keyboard", "ergonomic mechanical keyboard");
             correctionAdd("Ergo Keyboard", "ergonomic mechanical keyboard");
@@ -71262,6 +71288,7 @@ namespace OverflowHelper.core
             correctionAdd("orholinear", "ortholinear mechanical keyboard");
             correctionAdd("Otholinear", "ortholinear mechanical keyboard");
             correctionAdd("otholinear", "ortholinear mechanical keyboard");
+            correctionAdd("ortolinear", "ortholinear mechanical keyboard");
             correctionAdd("orthoish", "ortholinear mechanical keyboard"); // Not 100% correct - plural.
             correctionAdd("orthos", "ortholinear mechanical keyboard"); // Not 100% correct - plural.
             correctionAdd("Ortho", "ortholinear mechanical keyboard");
@@ -71370,6 +71397,7 @@ namespace OverflowHelper.core
             correctionAdd("ColemakDH", "Colemak-DH keyboard layout");
             correctionAdd("Colmak DH", "Colemak-DH keyboard layout");
             correctionAdd("Colmak Dh", "Colemak-DH keyboard layout");
+            correctionAdd("colemakdh", "Colemak-DH keyboard layout");
             correctionAdd("C-DH", "Colemak-DH keyboard layout");
             correctionAdd("-DH", "Colemak-DH keyboard layout");
             correctionAdd("DH", "Colemak-DH keyboard layout");
@@ -71388,6 +71416,7 @@ namespace OverflowHelper.core
             correctionAdd("Colemak dhm", "Colemak Mod-DH keyboard layout");
             correctionAdd("Colemak-DHm", "Colemak Mod-DH keyboard layout");
             correctionAdd("Colemak-dhm", "Colemak Mod-DH keyboard layout");
+            correctionAdd("Colemak-DHk", "Colemak Mod-DH keyboard layout"); // Probably "k" is a true typo of "m"
             correctionAdd("DH mod", "Colemak Mod-DH keyboard layout");
 
             // A keyboard layout (transition to Colemak)
@@ -76924,10 +76953,6 @@ namespace OverflowHelper.core
 
             correctionAdd("column ar", "columnar");
 
-            correctionAdd("deathh", "death");
-
-            correctionAdd("death throws", "death throes");
-
             // The verb
             correctionAdd("upgrage", "upgrade");
             correctionAdd("Upgrade", "upgrade");
@@ -79422,7 +79447,7 @@ namespace OverflowHelper.core
             correctionAdd("non-Native", "non-native");
             correctionAdd("nonnative", "non-native");
 
-            // Note: "it" (the pronoun) is in an alternative word set...
+            // Note: "it" (the pronoun) is in an alternative word set
             //
             correctionAdd("iIf", "if");
             correctionAdd("of", "if");
@@ -79478,7 +79503,7 @@ namespace OverflowHelper.core
 
             correctionAdd("self guided", "self-guided");
 
-            // Note: "capitalise" is in an alternative word set...
+            // Note: "capitalise" is in an alternative word set
             //
             correctionAdd("capitalsed", "capitalised");
 
@@ -80216,6 +80241,8 @@ namespace OverflowHelper.core
             //   <https://getreuer.info/posts/keyboards/thumb-ergo/index.html>
             //     PSA: Thumbs can get overuse injuries
             //
+            // Note: "RSI" is in an alternative word set
+            //
             correctionAdd("Carpal tunnel syndrome", "carpal tunnel syndrome");
             correctionAdd("carpel tunnel syndrome", "carpal tunnel syndrome");
             correctionAdd("Carpel Tunnel Syndrome", "carpal tunnel syndrome");
@@ -80237,6 +80264,9 @@ namespace OverflowHelper.core
             correctionAdd("cubital tunnel", "cubital tunnel syndrome");
             correctionAdd("cubital tunbel", "cubital tunnel syndrome");
             correctionAdd("Cubital tunnel", "cubital tunnel syndrome");
+
+            correctionAdd("tendonitis", "tendinopathy"); // A true typo of 'tendinitis'
+            correctionAdd("tendinitis", "tendinopathy");
 
             correctionAdd("hEDS", "hypermobile Ehlers–Danlos syndrome");
             correctionAdd("heds", "hypermobile Ehlers–Danlos syndrome");
@@ -80535,7 +80565,7 @@ namespace OverflowHelper.core
             correctionAdd("vbnet", "VB.NET");
             correctionAdd("VBNet", "VB.NET");
 
-            // Note: "Visual Basic" is in an alternative word set...
+            // Note: "Visual Basic" is in an alternative word set
             correctionAdd("visual basic 6.0", "Visual Basic 6.0");
             correctionAdd("Visual basic 6.0", "Visual Basic 6.0");
             correctionAdd("visual basic 6", "Visual Basic 6.0");
@@ -81330,7 +81360,7 @@ namespace OverflowHelper.core
 
             correctionAdd("interchangably", "interchangeably");
 
-            // Note: "integer" is in an alternative word set...
+            // Note: "integer" is in an alternative word set
             correctionAdd("intergers", "integers");
             correctionAdd("ingeters", "integers");
             correctionAdd("intgers", "integers");
@@ -86348,9 +86378,13 @@ namespace OverflowHelper.core
             correctionAdd("korne keyboard", "Corne keyboard (40%)");
             correctionAdd("Corne Keyboard", "Corne keyboard (40%)");
             correctionAdd("korn keyboard", "Corne keyboard (40%)");
+            correctionAdd("Unicorne LP", "Corne keyboard (40%)"); // A Corne keyboard with an aluminium case
+            correctionAdd("unicorne LP", "Corne keyboard (40%)"); // A Corne keyboard with an aluminium case
             correctionAdd("the Corne", "Corne keyboard (40%)");
             correctionAdd("the corne", "Corne keyboard (40%)");
             correctionAdd("the corn", "Corne keyboard (40%)");
+            correctionAdd("Unicorne", "Corne keyboard (40%)"); // A Corne keyboard with an aluminium case
+            correctionAdd("unicorne", "Corne keyboard (40%)"); // A Corne keyboard with an aluminium case
             correctionAdd("corneish", "Corne keyboard (40%)");
             correctionAdd("foostan", "Corne keyboard (40%)"); // The GitHub user name
             correctionAdd("foosten", "Corne keyboard (40%)"); // A gross misspelling of the GitHub user name - <https://www.reddit.com/r/ErgoMechKeyboards/comments/1qk20oh/comment/o13rwa6/>
@@ -86759,6 +86793,7 @@ namespace OverflowHelper.core
             correctionAdd("sofle v2", "Sofle Keyboard (55%)");
             correctionAdd("souffle", "Sofle Keyboard (55%)"); // An autocorrect "masterpiece"?
             correctionAdd("Sofles", "Sofle Keyboard (55%)");
+            correctionAdd("Soflie", "Sofle Keyboard (55%)");
             correctionAdd("sofle", "Sofle Keyboard (55%)");
             correctionAdd("Sofle", "Sofle Keyboard (55%)");
             correctionAdd("SOFLE", "Sofle Keyboard (55%)");
@@ -89084,6 +89119,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("ZSA Moonlander Mark I", "ZSA Moonlander Mark I (75%)");
             correctionAdd("Moonlander Mark I", "ZSA Moonlander Mark I (75%)");
+            correctionAdd("ZSA moon lander", "ZSA Moonlander Mark I (75%)");
             correctionAdd("moonlander mk1", "ZSA Moonlander Mark I (75%)");
             correctionAdd("Zsa moonlander", "ZSA Moonlander Mark I (75%)");
             correctionAdd("ZSA Moonlander", "ZSA Moonlander Mark I (75%)");
@@ -95594,6 +95630,7 @@ namespace OverflowHelper.core
             correctionAdd("Microsoft Natural Keyboard", "Microsoft Natural Keyboard (100%)");
             correctionAdd("Microsoft Natural keyboard", "Microsoft Natural Keyboard (100%)");
             correctionAdd("Microsoft natural keyboard", "Microsoft Natural Keyboard (100%)");
+            correctionAdd("Microsoft Natural keeb", "Microsoft Natural Keyboard (100%)");
             correctionAdd("ms natural keyboard", "Microsoft Natural Keyboard (100%)");
             correctionAdd("M$ Natural keyboard", "Microsoft Natural Keyboard (100%)");
             correctionAdd("Microsoft Natural", "Microsoft Natural Keyboard (100%)");
@@ -97471,8 +97508,14 @@ namespace OverflowHelper.core
             //
             //     B Pro series. B6 Pro. B2 Pro. PCB. Antenna. Reset button.
             //
+            //   <https://www.keychron.com/blogs/archived/how-to-use-the-launcher-web-app-or-manually-flash-firmware-for-your-b-pro-series-keyboard>
+            //      ... manually flash firmware for your B Pro series
+            //      keyboard
+            //
+            //      Covered in "B6 Pro flashing instructions" above.
+            //
             //   <https://www.reddit.com/r/Keychron/comments/1j77m44/comment/mgv3t8j/>
-            //     My own review of ISO Keychron B6 PRO
+            //     'My own review of ISO Keychron B6 Pro'
             //
             //     A comment contains information about the
             //     missing NKRO (or 6KRO for that matter).
@@ -97494,6 +97537,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("Keychron B6 Pro", "Keychron B6 Pro (105%)");
             correctionAdd("Keychron b6 pro", "Keychron B6 Pro (105%)");
+            correctionAdd("Keychron B6 PRO", "Keychron B6 Pro (105%)");
             correctionAdd("B Pro series", "Keychron B6 Pro (105%)"); // Not 100% correct, but a representative of that Keychron keyboard series
             correctionAdd("keychron B6", "Keychron B6 Pro (105%)");
             correctionAdd("B6 Pro ISO", "Keychron B6 Pro (105%)");
@@ -102202,8 +102246,6 @@ namespace OverflowHelper.core
             correctionAdd("jsperf", "jsPerf");
 
             correctionAdd("calrity", "clarity");
-
-            correctionAdd("MaterialIcon", "Material Icons");
 
             // Not to be confused with eMMC
             correctionAdd("NVM Express", "NVMe"); // The official expanded name
@@ -112901,8 +112943,6 @@ namespace OverflowHelper.core
 
             URL_Add("quotation", "https://en.wiktionary.org/wiki/quotation#Noun");
 
-            URL_Add("Arial", "https://en.wikipedia.org/wiki/Arial");
-
             URL_Add("CodeRush", "https://en.wikipedia.org/wiki/CodeRush");
 
             URL_Add("HyperTerminal", "https://en.wikipedia.org/wiki/HyperACCESS");
@@ -113496,10 +113536,6 @@ namespace OverflowHelper.core
             URL_Add("EMMS", "https://en.wikipedia.org/wiki/EMMS_(media_player)");
 
             URL_Add("LXQt", "https://en.wikipedia.org/wiki/LXQt");
-
-            URL_Add("NERD tree", "https://www.vim.org/scripts/script.php?script_id=1658");
-
-            URL_Add("Neo Tree", "https://www.emacswiki.org/emacs/NeoTree");
 
             URL_Add("essence", "https://en.wiktionary.org/wiki/essence#Noun");
 
@@ -114797,10 +114833,6 @@ namespace OverflowHelper.core
 
             URL_Add("GSM", "https://en.wikipedia.org/wiki/GSM");
 
-            URL_Add("font", "https://en.wiktionary.org/wiki/font#Noun_2");
-
-            URL_Add("organic chemistry", "https://en.wikipedia.org/wiki/Organic_chemistry");
-
             URL_Add("sandbox", "https://en.wikipedia.org/wiki/Sandbox_(computer_security)");
 
             URL_Add("paradigm", "https://en.wiktionary.org/wiki/paradigm#Noun");
@@ -114972,8 +115004,6 @@ namespace OverflowHelper.core
             URL_Add("Vue Native", "https://vue-native.io/");
 
             URL_Add("VuePress", "https://vuepress.vuejs.org/");
-
-            URL_Add("awesome", "https://en.wiktionary.org/wiki/awesome#Adjective");
 
             URL_Add("drivel", "https://en.wiktionary.org/wiki/drivel#Noun");
 
@@ -116619,8 +116649,6 @@ namespace OverflowHelper.core
 
             URL_Add("tcsh", "https://en.wikipedia.org/wiki/Tcsh");
 
-            URL_Add("Font Awesome", "https://en.wikipedia.org/wiki/Font_Awesome");
-
             URL_Add("encoding", "https://en.wiktionary.org/wiki/encoding#Noun");
 
             URL_Add("insisting", "https://en.wiktionary.org/wiki/insist#Verb");
@@ -116801,8 +116829,6 @@ namespace OverflowHelper.core
 
             URL_Add("majority", "https://en.wiktionary.org/wiki/majority#Noun");
 
-            URL_Add("ClearType", "https://en.wikipedia.org/wiki/ClearType");
-
             URL_Add("Oxford comma", "https://en.wikipedia.org/wiki/Serial_comma");
 
             URL_Add("happening", "https://en.wiktionary.org/wiki/happen#Verb");
@@ -116905,11 +116931,7 @@ namespace OverflowHelper.core
 
             URL_Add("Basilisk", "https://en.wikipedia.org/wiki/Pale_Moon#UXP_(Basilisk)"); // Old: https://en.wikipedia.org/wiki/Basilisk_(web_browser)
 
-            URL_Add("Cascadia Code", "https://en.wikipedia.org/wiki/Cascadia_Code");
-
             URL_Add("extra", "https://en.wiktionary.org/wiki/extra#Adjective");
-
-            URL_Add("glyph", "https://en.wiktionary.org/wiki/glyph#Noun");
 
             URL_Add("pulling", "https://en.wiktionary.org/wiki/pull#Verb");
 
@@ -118777,8 +118799,6 @@ namespace OverflowHelper.core
 
             URL_Add("self-documenting", "https://en.wiktionary.org/wiki/self-documenting#Adjective");
 
-            URL_Add("Consolas", "https://en.wikipedia.org/wiki/Consolas");
-
             URL_Add("DocBlock", "https://en.wikipedia.org/wiki/Docblock#PHP");
 
             URL_Add("bookkeeping", "https://en.wiktionary.org/wiki/bookkeeping#Noun");
@@ -119232,8 +119252,6 @@ namespace OverflowHelper.core
             URL_Add("key-value", "https://en.wiktionary.org/wiki/key-value#Noun");
 
             URL_Add("surveilled", "https://en.wiktionary.org/wiki/surveil#Verb");
-
-            URL_Add("San Francisco Mono", "https://en.wikipedia.org/wiki/San_Francisco_(sans-serif_typeface)#SF_Mono");
 
             URL_Add("SOCKS", "https://en.wikipedia.org/wiki/SOCKS");
 
@@ -121343,8 +121361,6 @@ namespace OverflowHelper.core
 
             URL_Add("layout", "https://en.wiktionary.org/wiki/layout#Noun");
 
-            URL_Add("Material Icons", "https://fonts.google.com/icons?icon.set=Material+Icons");
-
             URL_Add("nonsignificant", "https://en.wiktionary.org/wiki/nonsignificant#Adjective");
 
             URL_Add("Jaxen", "https://github.com/jaxen-xpath/jaxen");
@@ -123183,6 +123199,8 @@ namespace OverflowHelper.core
 
             URL_Add("tinker", "https://en.wiktionary.org/wiki/tinker#Noun");
 
+            URL_Add("tinkers", "https://en.wiktionary.org/wiki/tinker#Noun");
+
             URL_Add("digression", "https://en.wiktionary.org/wiki/digression#Noun");
 
             URL_Add("pay-off", "https://en.wiktionary.org/wiki/pay-off#Noun");
@@ -123962,8 +123980,6 @@ namespace OverflowHelper.core
             URL_Add("layouts", "https://en.wiktionary.org/wiki/layout#Noun");
 
             URL_Add("censored", "https://en.wiktionary.org/wiki/censored#Adjective");
-
-            URL_Add("Fira Code", "https://en.wikipedia.org/wiki/Fira_(typeface)#Fira_Code");
 
             URL_Add("Snipping Tool", "https://en.wikipedia.org/wiki/Snipping_Tool");
 
@@ -124880,8 +124896,6 @@ namespace OverflowHelper.core
             URL_Add("ergonomics", "https://en.wikipedia.org/wiki/Ergonomics#Physical_ergonomics");
 
             URL_Add("smoke and mirrors", "https://en.wiktionary.org/wiki/smoke_and_mirrors#Noun");
-
-            URL_Add("nerd", "https://en.wiktionary.org/wiki/nerd#Noun");
 
             URL_Add("superglue", "https://en.wikipedia.org/wiki/Cyanoacrylate");
 
@@ -126627,8 +126641,6 @@ namespace OverflowHelper.core
 
             URL_Add("Serenity BDD Framework", "https://experitest.com/mobile-app-testing/working-with-serenity-bdd-framework-an-overview/");
 
-            URL_Add("hero header", "https://www.webdesign.org/15-templates-with-awesome-hero-headers.22573.html");
-
             URL_Add("CH552G", "https://hackaday.com/2023/03/03/all-the-usb-you-can-do-with-a-ch552/");
 
             URL_Add("Sicilian Defence, Rossolimo Variation", "https://en.wikipedia.org/wiki/Sicilian_Defence#2...Nc6_without_3.d4");
@@ -127128,8 +127140,6 @@ namespace OverflowHelper.core
             URL_Add("reopening", "https://en.wiktionary.org/wiki/reopen#Verb");
 
             URL_Add("reopened", "https://en.wiktionary.org/wiki/reopen#Verb");
-
-            URL_Add("WOFF", "https://en.wikipedia.org/wiki/Web_Open_Font_Format");
 
             URL_Add("ODBC", "https://en.wikipedia.org/wiki/Open_Database_Connectivity");
 
@@ -127737,8 +127747,6 @@ namespace OverflowHelper.core
 
             URL_Add("JConsole", "https://en.wikipedia.org/wiki/JConsole");
 
-            URL_Add("Lucida Console", "https://en.wikipedia.org/wiki/Lucida#Lucida_Console");
-
             URL_Add("JP Software", "https://en.wikipedia.org/wiki/Take_Command_Console");
 
             URL_Add("Magisk", "https://en.wikipedia.org/wiki/Magisk_(software)");
@@ -127932,8 +127940,6 @@ namespace OverflowHelper.core
             URL_Add("Freenode", "https://en.wikipedia.org/wiki/Freenode");
 
             URL_Add("FreeCommander", "https://freecommander.com/en/summary/");
-
-            URL_Add("GNU FreeFont", "https://en.wikipedia.org/wiki/GNU_FreeFont");
 
             URL_Add("extraordinary", "https://en.wiktionary.org/wiki/extraordinary#Adjective");
 
@@ -129633,8 +129639,6 @@ namespace OverflowHelper.core
 
             URL_Add("LeetHub", "https://github.com/QasimWani/LeetHub");
 
-            URL_Add("Octicons", "https://github.com/primer/octicons");
-
             URL_Add("RailsCasts", "https://github.com/railscasts");
 
             URL_Add("Syntastic", "https://github.com/vim-syntastic/syntastic/blob/master/README.markdown");
@@ -130190,8 +130194,6 @@ namespace OverflowHelper.core
             URL_Add("Google News & Weather", "https://en.wikipedia.org/wiki/Google_News_%26_Weather");
 
             URL_Add("leather", "https://en.wiktionary.org/wiki/leather#Noun");
-
-            URL_Add("BSoD", "https://en.wikipedia.org/wiki/Blue_screen_of_death"); // Old: <https://en.wikipedia.org/wiki/Blue_Screen_of_Death>
 
             URL_Add("CumulusCI", "https://github.com/SFDO-Tooling/CumulusCI");
 
@@ -130971,6 +130973,8 @@ namespace OverflowHelper.core
 
             URL_Add("cubital tunnel syndrome", "https://en.wikipedia.org/wiki/Idiopathic_Ulnar_neuropathy_at_the_elbow#Cubital_tunnel_syndrome");
 
+            URL_Add("tendinopathy", "https://en.wikipedia.org/wiki/Tendinopathy");
+
             URL_Add("hypermobile Ehlers–Danlos syndrome", "https://en.wikipedia.org/wiki/Ehlers%E2%80%93Danlos_syndrome");
 
             URL_Add("Source Code Pro", "https://en.wikipedia.org/wiki/Source_Code_Pro");
@@ -131224,16 +131228,6 @@ namespace OverflowHelper.core
             URL_Add("Iran", "https://en.wikipedia.org/wiki/Iran");
 
             URL_Add("Strait of Hormuz", "https://en.wikipedia.org/wiki/Strait_of_Hormuz");
-
-            URL_Add("exaggerate", "https://en.wiktionary.org/wiki/exaggerate#Verb");
-
-            URL_Add("exaggerates", "https://en.wiktionary.org/wiki/exaggerate#Verb");
-
-            URL_Add("exaggerated", "https://en.wiktionary.org/wiki/exaggerated#Adjective");
-
-            URL_Add("exaggeration", "https://en.wiktionary.org/wiki/exaggeration#Noun");
-
-            URL_Add("The report of my death was an exaggeration.", "https://en.wikipedia.org/wiki/Mark_Twain#Later_life_and_death");
 
             URL_Add("swap", "https://en.wiktionary.org/wiki/swap#Verb");
 
@@ -132368,14 +132362,6 @@ namespace OverflowHelper.core
             URL_Add("jQuery Mobile", "https://en.wikipedia.org/wiki/JQuery_Mobile");
 
             URL_Add("jQuery Isotope", "https://isotope.metafizzy.co/docs/introduction.html");
-
-            URL_Add("Half-Life", "https://en.wikipedia.org/wiki/Half-Life_(video_game)");
-
-            URL_Add("Half-Life 2", "https://en.wikipedia.org/wiki/Half-Life_2");
-
-            URL_Add("Half-Life: Alyx", "https://en.wikipedia.org/wiki/Half-Life:_Alyx");
-
-            URL_Add("Half-Life 2: Deathmatch", "https://en.wikipedia.org/wiki/Half-Life_2:_Deathmatch");
 
             URL_Add("SARS-CoV-2", "https://en.wikipedia.org/wiki/SARS-CoV2");
 
@@ -136370,8 +136356,6 @@ namespace OverflowHelper.core
 
             URL_Add("If This Then That", "https://en.wikipedia.org/wiki/IFTTT#Features");
 
-            URL_Add("Nerd Fonts", "https://www.nerdfonts.com/#features");
-
             URL_Add("intriguing", "https://en.wiktionary.org/wiki/intriguing#Adjective");
 
             URL_Add("intrigued", "https://en.wiktionary.org/wiki/intrigue#Verb");
@@ -137532,8 +137516,6 @@ namespace OverflowHelper.core
 
             URL_Add("Adobe ColdFusion Builder", "https://en.wikipedia.org/wiki/Adobe_ColdFusion_Builder");
 
-            URL_Add("Baskerville Old Face", "https://en.wikipedia.org/wiki/Baskerville#Digital_versions");
-
             URL_Add("Old School RuneScape", "https://en.wikipedia.org/wiki/Old_School_RuneScape");
 
             URL_Add("Golden Shield Project", "https://en.wikipedia.org/wiki/Golden_Shield_Project");
@@ -138078,26 +138060,6 @@ namespace OverflowHelper.core
 
             URL_Add("clear", "https://en.wiktionary.org/wiki/clear#Adjective");
 
-            URL_Add("protein", "https://en.wikipedia.org/wiki/Protein");
-
-            URL_Add("peptide", "https://en.wikipedia.org/wiki/Peptide");
-
-            URL_Add("amino acid", "https://en.wikipedia.org/wiki/Amino_acid");
-
-            URL_Add("amino acids", "https://en.wikipedia.org/wiki/Amino_acid");
-
-            URL_Add("side chain", "https://en.wikipedia.org/wiki/Side_chain");
-
-            URL_Add("pI", "https://en.wikipedia.org/wiki/Isoelectric_point");
-
-            URL_Add("alanine", "https://en.wikipedia.org/wiki/Alanine");
-
-            URL_Add("glycine", "https://en.wikipedia.org/wiki/Glycine");
-
-            URL_Add("tryptophan", "https://en.wikipedia.org/wiki/Tryptophan");
-
-            URL_Add("PyMOL", "https://en.wikipedia.org/wiki/PyMOL");
-
             URL_Add("plain old data structure", "https://en.wikipedia.org/wiki/Passive_data_structure"); // Old: https://en.wikipedia.org/wiki/Plain_old_data_structure
 
             URL_Add("plain old Dart object", "https://www.oreilly.com/library/view/the-complete-flutter/9781800563322/video20_8.html");
@@ -138401,12 +138363,6 @@ namespace OverflowHelper.core
             URL_Add("qpdfview", "https://github.com/bendikro/qpdfview");
 
             URL_Add("JavaScripture", "https://github.com/nkronlage/JavaScripture");
-
-            URL_Add("death", "https://en.wiktionary.org/wiki/death#Noun");
-
-            URL_Add("death throes", "https://en.wiktionary.org/wiki/death_throe#Noun");
-
-            URL_Add("Death Valley", "https://en.wikipedia.org/wiki/Death_Valley");
 
             URL_Add("Pillow", "https://en.wikipedia.org/wiki/Python_Imaging_Library");
 
@@ -143560,8 +143516,6 @@ namespace OverflowHelper.core
 
             URL_Add("Commodore 128", "https://en.wikipedia.org/wiki/Commodore_128");
 
-            URL_Add("Comic Sans", "https://en.wikipedia.org/wiki/Comic_Sans");
-
             URL_Add("Herschel Walker", "https://en.wikipedia.org/wiki/Herschel_Walker");
 
             URL_Add("COM apartment threading", "https://en.wikipedia.org/wiki/Component_Object_Model#Threading");
@@ -146222,8 +146176,6 @@ namespace OverflowHelper.core
 
             URL_Add("Hacker Public Radio", "https://hackerpublicradio.org/about.html#about");
 
-            URL_Add("Hack Nerd Font", "https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/Hack#linux");
-
             URL_Add("Hackintosh", "https://en.wikipedia.org/wiki/Hackintosh");
 
             URL_Add("over", "https://en.wiktionary.org/wiki/over#Adverb");
@@ -147565,8 +147517,6 @@ namespace OverflowHelper.core
             URL_Add("black-body radiation", "https://en.wikipedia.org/wiki/Black-body_radiation");
 
             URL_Add("black hole", "https://en.wikipedia.org/wiki/Black_hole");
-
-            URL_Add("Black Death", "https://en.wikipedia.org/wiki/Black_Death");
 
             URL_Add("grayed out", "https://en.wiktionary.org/wiki/grayed_out#Adjective");
 
@@ -150098,7 +150048,37 @@ namespace OverflowHelper.core
 
             URL_Add("Hubble tension", "https://en.wikipedia.org/wiki/Hubble%27s_law#Hubble_tension");
 
+            URL_Add("demise", "https://en.wiktionary.org/wiki/demise#Noun");
+
+            URL_Add("death", "https://en.wiktionary.org/wiki/death#Noun");
+
+            URL_Add("death throes", "https://en.wiktionary.org/wiki/death_throe#Noun");
+
+            URL_Add("Death Valley", "https://en.wikipedia.org/wiki/Death_Valley");
+
+            URL_Add("Black Death", "https://en.wikipedia.org/wiki/Black_Death");
+
             URL_Add("heat death of the universe", "https://en.wikipedia.org/wiki/Heat_death_of_the_universe");
+
+            URL_Add("The report of my death was an exaggeration.", "https://en.wikipedia.org/wiki/Mark_Twain#Later_life_and_death");
+
+            URL_Add("Half-Life 2: Deathmatch", "https://en.wikipedia.org/wiki/Half-Life_2:_Deathmatch");
+
+            URL_Add("BSoD", "https://en.wikipedia.org/wiki/Blue_screen_of_death"); // Old: <https://en.wikipedia.org/wiki/Blue_Screen_of_Death>
+
+            URL_Add("Half-Life", "https://en.wikipedia.org/wiki/Half-Life_(video_game)");
+
+            URL_Add("Half-Life 2", "https://en.wikipedia.org/wiki/Half-Life_2");
+
+            URL_Add("Half-Life: Alyx", "https://en.wikipedia.org/wiki/Half-Life:_Alyx");
+
+            URL_Add("exaggerate", "https://en.wiktionary.org/wiki/exaggerate#Verb");
+
+            URL_Add("exaggerates", "https://en.wiktionary.org/wiki/exaggerate#Verb");
+
+            URL_Add("exaggerated", "https://en.wiktionary.org/wiki/exaggerated#Adjective");
+
+            URL_Add("exaggeration", "https://en.wiktionary.org/wiki/exaggeration#Noun");
 
             URL_Add("azimuth", "https://en.wiktionary.org/wiki/azimuth#Noun");
 
@@ -153382,6 +153362,76 @@ namespace OverflowHelper.core
 
             URL_Add("hallucination", "https://en.wiktionary.org/wiki/hallucination#Noun");
 
+            URL_Add("nerd", "https://en.wiktionary.org/wiki/nerd#Noun");
+
+            URL_Add("NERD tree", "https://www.vim.org/scripts/script.php?script_id=1658");
+
+            URL_Add("Neo Tree", "https://www.emacswiki.org/emacs/NeoTree");
+
+            URL_Add("hero header", "https://www.webdesign.org/15-templates-with-awesome-hero-headers.22573.html");
+
+            URL_Add("awesome", "https://en.wiktionary.org/wiki/awesome#Adjective");
+
+            URL_Add("glyph", "https://en.wiktionary.org/wiki/glyph#Noun");
+
+            URL_Add("font", "https://en.wiktionary.org/wiki/font#Noun_2");
+
+            URL_Add("Font Awesome", "https://en.wikipedia.org/wiki/Font_Awesome");
+
+            URL_Add("Lucida Console", "https://en.wikipedia.org/wiki/Lucida#Lucida_Console");
+
+            URL_Add("Cascadia Code", "https://en.wikipedia.org/wiki/Cascadia_Code");
+
+            URL_Add("Consolas", "https://en.wikipedia.org/wiki/Consolas");
+
+            URL_Add("Octicons", "https://github.com/primer/octicons");
+
+            URL_Add("San Francisco Mono", "https://en.wikipedia.org/wiki/San_Francisco_(sans-serif_typeface)#SF_Mono");
+
+            URL_Add("Comic Sans", "https://en.wikipedia.org/wiki/Comic_Sans");
+
+            URL_Add("ClearType", "https://en.wikipedia.org/wiki/ClearType");
+
+            URL_Add("Hack Nerd Font", "https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/Hack#linux");
+
+            URL_Add("Nerd Fonts", "https://www.nerdfonts.com/#features");
+
+            URL_Add("GNU FreeFont", "https://en.wikipedia.org/wiki/GNU_FreeFont");
+
+            URL_Add("Arial", "https://en.wikipedia.org/wiki/Arial");
+
+            URL_Add("Courier", "https://en.wikipedia.org/wiki/Courier_(typeface)");
+
+            URL_Add("Fira Code", "https://en.wikipedia.org/wiki/Fira_(typeface)#Fira_Code");
+
+            URL_Add("Material Icons", "https://fonts.google.com/icons?icon.set=Material+Icons");
+
+            URL_Add("WOFF", "https://en.wikipedia.org/wiki/Web_Open_Font_Format");
+
+            URL_Add("Baskerville Old Face", "https://en.wikipedia.org/wiki/Baskerville#Digital_versions");
+
+            URL_Add("organic chemistry", "https://en.wikipedia.org/wiki/Organic_chemistry");
+
+            URL_Add("protein", "https://en.wikipedia.org/wiki/Protein");
+
+            URL_Add("peptide", "https://en.wikipedia.org/wiki/Peptide");
+
+            URL_Add("amino acid", "https://en.wikipedia.org/wiki/Amino_acid");
+
+            URL_Add("amino acids", "https://en.wikipedia.org/wiki/Amino_acid");
+
+            URL_Add("side chain", "https://en.wikipedia.org/wiki/Side_chain");
+
+            URL_Add("pI", "https://en.wikipedia.org/wiki/Isoelectric_point");
+
+            URL_Add("alanine", "https://en.wikipedia.org/wiki/Alanine");
+
+            URL_Add("glycine", "https://en.wikipedia.org/wiki/Glycine");
+
+            URL_Add("tryptophan", "https://en.wikipedia.org/wiki/Tryptophan");
+
+            URL_Add("PyMOL", "https://en.wikipedia.org/wiki/PyMOL");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -156311,6 +156361,12 @@ namespace OverflowHelper.core
             //
             //   <https://www.youtube.com/watch?v=YwsutNf1WRA&t=9m12s>
             //
+            //   <https://www.reddit.com/r/ErgoMechKeyboards/comments/1ygnrgb/comment/19tv0tnfqukkh/>
+            //     Combo misfires
+            //
+            //     Recommends lowering the time
+            //     from 50 ms to about 30 ms
+            //
             correctionAdd("Combo keys_", "combo keys_");
             correctionAdd("QMK combos_", "combo keys_");
             correctionAdd("key combos_", "combo keys_");
@@ -157170,11 +157226,15 @@ namespace OverflowHelper.core
             correctionAdd("split ergonomic ortholinear mechanical keyboard_", "split ortholinear mechanical keyboard_");
             correctionAdd("ortholinear mechanical keyboard_", "split ortholinear mechanical keyboard_"); // For the cross-reference
             correctionAdd("ergonomic mechanical keyboard_", "split ortholinear mechanical keyboard_"); // For the cross-reference
+            correctionAdd("split ortho keyboards_", "split ortholinear mechanical keyboard_");
             correctionAdd("ortho split keyboard_", "split ortholinear mechanical keyboard_");
+            correctionAdd("split ortho keyboard_", "split ortholinear mechanical keyboard_");
             correctionAdd("split Ortho linear_", "split ortholinear mechanical keyboard_");
             correctionAdd("split ortho linear_", "split ortholinear mechanical keyboard_");
+            correctionAdd("split ortho boards_", "split ortholinear mechanical keyboard_");
             correctionAdd("split Ortholinear_", "split ortholinear mechanical keyboard_");
             correctionAdd("split ortholinear_", "split ortholinear mechanical keyboard_");
+            correctionAdd("split ortho board_", "split ortholinear mechanical keyboard_");
             correctionAdd("Split orthos_", "split ortholinear mechanical keyboard_");
             correctionAdd("split orthog_", "split ortholinear mechanical keyboard_");
             correctionAdd("split orthos_", "split ortholinear mechanical keyboard_");
@@ -163344,6 +163404,7 @@ namespace OverflowHelper.core
             correctionAdd("Quality Assurance_", "QA_");
             correctionAdd("qa_", "QA_");
 
+            correctionAdd("r/now_", "right now_");
             correctionAdd("rn_", "right now_");
 
             // Alternative URLs:
@@ -171583,8 +171644,6 @@ namespace OverflowHelper.core
 
             URL_Add("alternative_", "https://en.wiktionary.org/wiki/alternative#Noun");
 
-            URL_Add("deathmatch_", "https://en.wikipedia.org/wiki/Deathmatch_(video_games)");
-
             URL_Add("any way_", "https://en.wiktionary.org/wiki/any_way#Adverb");
 
             URL_Add("400_", "https://chmodcommand.com/chmod-400/");
@@ -174905,12 +174964,6 @@ namespace OverflowHelper.core
 
             URL_Add("thorough_", "https://en.wiktionary.org/wiki/thorough#Adjective");
 
-            URL_Add("Twitter_", "https://en.wikipedia.org/wiki/Twitter");
-
-            URL_Add("Twitter-driven development_", "https://meta.stackexchange.com/questions/19478/the-many-memes-of-meta/318341#318341");
-
-            URL_Add("data-driven configuration_", "https://docs.qmk.fm/data_driven_config#data-driven-configuration"); // Old: <https://docs.qmk.fm/#/data_driven_config>
-
             URL_Add("higher-dimensional_", "https://en.wikipedia.org/wiki/Higher-dimensional_algebra");
 
             URL_Add("belief_", "https://en.wiktionary.org/wiki/belief#Noun");
@@ -174950,6 +175003,14 @@ namespace OverflowHelper.core
             URL_Add("sought_", "https://en.wiktionary.org/wiki/seek#Verb");
 
             URL_Add("sought-after_", "https://en.wiktionary.org/wiki/sought-after#Adjective");
+
+            URL_Add("deathmatch_", "https://en.wikipedia.org/wiki/Deathmatch_(video_games)");
+
+            URL_Add("Twitter_", "https://en.wikipedia.org/wiki/Twitter");
+
+            URL_Add("Twitter-driven development_", "https://meta.stackexchange.com/questions/19478/the-many-memes-of-meta/318341#318341");
+
+            URL_Add("data-driven configuration_", "https://docs.qmk.fm/data_driven_config#data-driven-configuration"); // Old: <https://docs.qmk.fm/#/data_driven_config>
 
         } //addLookupData_alternativeWordSet()
 
@@ -179109,6 +179170,7 @@ namespace OverflowHelper.core
             correctionAdd("repeated stress injuries__", "RSI__"); // No...
             correctionAdd("Repetitive strain injury__", "RSI__");
             correctionAdd("repetitive-strain injury__", "RSI__");
+            correctionAdd("RSIs__", "RSI__");
             correctionAdd("rsi__", "RSI__");
             correctionAdd("isr__", "RSI__");
             correctionAdd("ISR__", "RSI__");
@@ -183546,6 +183608,8 @@ namespace OverflowHelper.core
             correctionAdd("Keychron B6 Pro (105%)___", "Keychron B Pro series___"); // For the cross-reference
             correctionAdd("Keychron B6 Pro___", "Keychron B Pro series___"); // For the cross-reference
             correctionAdd("B Pro series___", "Keychron B Pro series___"); // Sort of identity mapping
+            correctionAdd("B Pro Series___", "Keychron B Pro series___");
+            correctionAdd("b pro series___", "Keychron B Pro series___");
             correctionAdd("b6 pro___", "Keychron B Pro series___"); // For the cross-reference
             correctionAdd("B Pro___", "Keychron B Pro series___");
             correctionAdd("b pro___", "Keychron B Pro series___");
@@ -186111,10 +186175,10 @@ namespace OverflowHelper.core
 
             correctionAdd("cp____", "control panel____");
 
-            correctionAdd("split ortholinear mechanical keyboard____", "split ergonomic ortholinear mechanical keyboard____");
-            correctionAdd("ortholinear mechanical keyboard____", "split ergonomic ortholinear mechanical keyboard____");
-            correctionAdd("ergonomic mechanical keyboards____", "split ergonomic ortholinear mechanical keyboard____");
-            correctionAdd("ergonomic mechanical keyboard____", "split ergonomic ortholinear mechanical keyboard____");
+            correctionAdd("split ortholinear mechanical keyboard____", "split ergonomic ortholinear mechanical keyboard____"); // For the cross-reference
+            correctionAdd("ortholinear mechanical keyboard____", "split ergonomic ortholinear mechanical keyboard____"); // For the cross-reference
+            correctionAdd("ergonomic mechanical keyboards____", "split ergonomic ortholinear mechanical keyboard____"); // For the cross-reference
+            correctionAdd("ergonomic mechanical keyboard____", "split ergonomic ortholinear mechanical keyboard____"); // For the cross-reference
             correctionAdd("ergonomic ortholinear____", "split ergonomic ortholinear mechanical keyboard____");
             correctionAdd("Ergo Ortho____", "split ergonomic ortholinear mechanical keyboard____");
             correctionAdd("ergo ortho____", "split ergonomic ortholinear mechanical keyboard____");
@@ -187710,8 +187774,6 @@ namespace OverflowHelper.core
 
             URL_Add("signal(7)____", "https://linux.die.net/man/7/signal");
 
-            URL_Add("windowed____", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
-
             URL_Add("Stack Overflow____", "https://stackoverflow.com/");
 
             URL_Add("Software Engineering (Stack Exchange site)____", "https://softwareengineering.stackexchange.com/tour");
@@ -187801,6 +187863,8 @@ namespace OverflowHelper.core
             URL_Add("times____", "https://en.wiktionary.org/wiki/times#Noun");
 
             URL_Add("sort()____", "https://docs.python.org/3.8/library/stdtypes.html#list.sort");
+
+            URL_Add("windowed____", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
 
         } //addLookupData_alternativeWordSet4()
 
@@ -189139,8 +189203,6 @@ namespace OverflowHelper.core
 
             URL_Add("the official QMK Git repository, Keychron keyboards_____", "https://github.com/qmk/qmk_firmware/tree/master/keyboards/keychron");
 
-            URL_Add("window_____", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
-
             URL_Add("Space Exploration (Stack Exchange site)_____", "https://space.stackexchange.com/tour");
 
             URL_Add("flux capacitor_____", "https://en.wikipedia.org/wiki/DeLorean_time_machine#Flux_capacitor"); // Old: https://en.wikipedia.org/wiki/DeLorean_time_machine
@@ -189150,8 +189212,6 @@ namespace OverflowHelper.core
             URL_Add("coarse_____", "https://en.wiktionary.org/wiki/coarse#Adjective");
 
             URL_Add("read_____", "https://en.wiktionary.org/wiki/read#Verb");
-
-            URL_Add("red blink of death_____", "https://www.reddit.com/r/Keychron/comments/1rsc5qp/comment/oa91ndl/");
 
             URL_Add("Git branch \"bluetooth_playground\" in Keychron's fork_____", "https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/k10_pro");
 
@@ -189174,6 +189234,10 @@ namespace OverflowHelper.core
             URL_Add("their_____", "https://www.wikihow.com/Use-There,-Their-and-They%27re");
 
             URL_Add("were_____", "https://web.archive.org/web/20151124113514/https://www.wikihow.com/Use-Where,-Were-and-We're"); // Old: <https://www.wikihow.com/Use-Where,-Were-and-We're>
+
+            URL_Add("red blink of death_____", "https://www.reddit.com/r/Keychron/comments/1rsc5qp/comment/oa91ndl/");
+
+            URL_Add("window_____", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
 
             URL_Add("&nbsp;K_____", "https://en.wikipedia.org/wiki/Kelvin");
 
@@ -189897,8 +189961,6 @@ namespace OverflowHelper.core
 
             URL_Add("probable cause______", "https://en.wikipedia.org/wiki/Probable_cause#Accident_investigation");
 
-            URL_Add("windowing______", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
-
             URL_Add("Vitaly______", "https://www.reddit.com/r/olkb/comments/1p75lee/comment/nrdobv3/"); // Old: <https://www.reddit.com/r/olkb/comments/1p75lee/comment/nr6hilt/>
 
             URL_Add("severe NKRO problems for the Keychron B Pro series______", "https://www.reddit.com/r/Keychron/comments/1j77m44/comment/mgv3t8j/");
@@ -189926,6 +189988,8 @@ namespace OverflowHelper.core
             URL_Add("than______", "https://en.wiktionary.org/wiki/than#Conjunction");
 
             URL_Add("be______", "https://en.wiktionary.org/wiki/be#Verb");
+
+            URL_Add("windowing______", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
 
         } //addLookupData_alternativeWordSet6()
 
