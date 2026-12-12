@@ -9907,6 +9907,22 @@ namespace OverflowHelper.core
             correctionAdd("ride", "rid");
             correctionAdd("rd", "rid");
 
+            correctionAdd("prominant", "prominent");
+
+            correctionAdd("promenently", "prominently");
+            correctionAdd("Promenently", "prominently");
+
+            correctionAdd("prominance", "prominence");
+            correctionAdd("promimence", "prominence");
+            correctionAdd("promince", "prominence");
+
+            correctionAdd("Promise", "promise");
+
+            correctionAdd("over-promising", "overpromising");
+
+            correctionAdd("compromized", "compromised");
+            correctionAdd("comprimised", "compromised");
+
             correctionAdd("sharted", "shared");
             correctionAdd("Shares", "shared");
             correctionAdd("shares", "shared");
@@ -15275,6 +15291,8 @@ namespace OverflowHelper.core
 
             correctionAdd("largest extend", "largest extent");
 
+            correctionAdd("full extend", "full extent");
+
             correctionAdd("ginat", "giant");
             correctionAdd("Ginat", "giant");
 
@@ -16490,11 +16508,13 @@ namespace OverflowHelper.core
             correctionAdd("over-priced", "overpriced");
             correctionAdd("oberpriced", "overpriced");
 
+            correctionAdd("unselable", "unsellable");
+
             correctionAdd("pricepoint", "price point");
 
             correctionAdd("selling-point", "selling point");
 
-            correctionAdd("unselable", "unsellable");
+            correctionAdd("sellingpoints", "selling points");
 
             correctionAdd("unique selling proposition", "unique selling point");
             correctionAdd("USP", "unique selling point");
@@ -32712,6 +32732,8 @@ namespace OverflowHelper.core
             correctionAdd("JWST", "James Webb Space Telescope");
             correctionAdd("JW", "James Webb Space Telescope");
 
+            correctionAdd("Roman Space Telescope", "Nancy Grace Roman Space Telescope");
+
             // Spacecraft / rocket
             correctionAdd("lift off", "liftoff");
 
@@ -38543,8 +38565,10 @@ namespace OverflowHelper.core
             correctionAdd("uplaod", "upload");
             correctionAdd("uoload", "upload");
             correctionAdd("uload", "upload");
+            correctionAdd("uplod", "upload");
 
             correctionAdd("uoloaded", "uploaded");
+            correctionAdd("uploded", "uploaded");
 
             correctionAdd("re-upload", "reupload");
             correctionAdd("re upload", "reupload");
@@ -38556,14 +38580,14 @@ namespace OverflowHelper.core
             correctionAdd("downaload", "download");
             correctionAdd("downlaod", "download");
             correctionAdd("donwload", "download");
-            correctionAdd("Downalod", "download");
-            correctionAdd("downalod", "download");
             correctionAdd("Dowloaad", "download");
             correctionAdd("dosnload", "download");
             correctionAdd("Download", "download");
-            correctionAdd("downlode", "download");
             correctionAdd("dowmload", "download");
             correctionAdd("downlead", "download");
+            correctionAdd("Downalod", "download");
+            correctionAdd("downalod", "download");
+            correctionAdd("downlode", "download");
             correctionAdd("dowload", "download");
             correctionAdd("Dowload", "download");
             correctionAdd("Downlad", "download");
@@ -41362,6 +41386,13 @@ namespace OverflowHelper.core
 
             // Elliptic-curve cryptography
             correctionAdd("p-256", "P-256");
+
+            correctionAdd("Post-Quantum Cryptography", "post-quantum cryptography");
+            correctionAdd("post-quantum encryption", "post-quantum cryptography");
+            correctionAdd("quantum-resistant", "post-quantum cryptography");
+            correctionAdd("quantum-proof", "post-quantum cryptography");
+            correctionAdd("quantum-safe", "post-quantum cryptography");
+            correctionAdd("PQC", "post-quantum cryptography");
 
             // Related to cryptography
             correctionAdd("OBF", "OFB");
@@ -49942,6 +49973,7 @@ namespace OverflowHelper.core
             // The verb
             correctionAdd("ecounters", "encounters");
 
+            correctionAdd("encourntering", "encountering");
             correctionAdd("encoutering", "encountering");
 
             correctionAdd("encounterd", "encountered");
@@ -50567,6 +50599,7 @@ namespace OverflowHelper.core
 
             correctionAdd("eigen vectors", "eigenvectors");
             correctionAdd("Eigen vectors", "eigenvectors");
+            correctionAdd("Eigenvectors", "eigenvectors");
 
             // Used in the computer vision for human face recognition
             correctionAdd("eigen faces", "eigenfaces");
@@ -54774,6 +54807,7 @@ namespace OverflowHelper.core
 
             correctionAdd("associatable", "associable");
 
+            correctionAdd("asssociated", "associated");
             correctionAdd("Assiciated", "associated");
             correctionAdd("assiciated", "associated");
             correctionAdd("assosiated", "associated");
@@ -64455,6 +64489,7 @@ namespace OverflowHelper.core
 
             correctionAdd("colo", "colocation centre");
 
+            correctionAdd("Hypothesises", "hypotheses");
             correctionAdd("hypothesises", "hypotheses");
             correctionAdd("hyphoteses", "hypotheses");
 
@@ -66472,13 +66507,6 @@ namespace OverflowHelper.core
             correctionAdd("priorly", "previously");
 
             correctionAdd("cameleonic", "chameleonic");
-
-            correctionAdd("Promise", "promise");
-
-            correctionAdd("over-promising", "overpromising");
-
-            correctionAdd("compromized", "compromised");
-            correctionAdd("comprimised", "compromised");
 
             correctionAdd("open hardware monitor", "Open Hardware Monitor");
 
@@ -84717,6 +84745,7 @@ namespace OverflowHelper.core
             correctionAdd("temporaryly", "temporarily");
             correctionAdd("temporalily", "temporarily");
             correctionAdd("temporality", "temporarily");
+            correctionAdd("Temporaryly", "temporarily");
             correctionAdd("temorarily", "temporarily");
             correctionAdd("temprarily", "temporarily");
             correctionAdd("Temporily", "temporarily");
@@ -101244,6 +101273,8 @@ namespace OverflowHelper.core
 
             correctionAdd("mutuable", "mutable");
 
+            correctionAdd("mutablably", "mutually");
+
             correctionAdd("manuvering", "maneuvering");
 
             correctionAdd("maneuver", "manoeuvre");
@@ -107039,10 +107070,6 @@ namespace OverflowHelper.core
 
             correctionAdd("hording", "hoarding");
 
-            correctionAdd("prominance", "prominence");
-            correctionAdd("promimence", "prominence");
-            correctionAdd("promince", "prominence");
-
             correctionAdd("werkzeug", "Werkzeug");
 
             correctionAdd("sponser", "sponsor");
@@ -108963,8 +108990,6 @@ namespace OverflowHelper.core
             correctionAdd("thrash", "trash");
 
             correctionAdd("stun", "STUN");
-
-            correctionAdd("prominant", "prominent");
 
             correctionAdd("LIBM", "libm");
 
@@ -114955,8 +114980,6 @@ namespace OverflowHelper.core
 
             URL_Add("plandemic", "https://en.wiktionary.org/wiki/plandemic#Noun");
 
-            URL_Add("promise", "https://en.wikipedia.org/wiki/Futures_and_promises");
-
             URL_Add("vaccine", "https://en.wiktionary.org/wiki/vaccine#Noun");
 
             URL_Add("angst", "https://en.wiktionary.org/wiki/angst#Noun");
@@ -115696,8 +115719,6 @@ namespace OverflowHelper.core
             URL_Add("conceptualising", "https://en.wiktionary.org/wiki/conceptualise#Verb");
 
             URL_Add("ivory tower", "https://en.wiktionary.org/wiki/ivory_tower#Noun");
-
-            URL_Add("prominence", "https://en.wiktionary.org/wiki/prominence#Noun");
 
             URL_Add("TOC", "https://en.wiktionary.org/wiki/table_of_contents#Noun");
 
@@ -116518,8 +116539,6 @@ namespace OverflowHelper.core
             URL_Add("feticist", "https://en.wiktionary.org/wiki/fetishist#Noun");
 
             URL_Add("pedophile", "https://en.wiktionary.org/wiki/pedophile#Noun");
-
-            URL_Add("immunocompromised", "https://en.wikipedia.org/wiki/Immunodeficiency");
 
             URL_Add("programmable", "https://en.wiktionary.org/wiki/programmable#Adjective");
 
@@ -120743,8 +120762,6 @@ namespace OverflowHelper.core
 
             URL_Add("STUN", "https://en.wikipedia.org/wiki/STUN");
 
-            URL_Add("prominent", "https://en.wiktionary.org/wiki/prominent#Adjective");
-
             URL_Add("needs", "https://en.wiktionary.org/wiki/need#Verb");
 
             URL_Add("dyno", "https://en.wikipedia.org/wiki/Heroku#Architecture");
@@ -122124,8 +122141,6 @@ namespace OverflowHelper.core
             URL_Add("erratic", "https://en.wiktionary.org/wiki/erratic#Adjective");
 
             URL_Add("PEX", "https://en.wikipedia.org/wiki/Cross-linked_polyethylene");
-
-            URL_Add("selling point", "https://en.wiktionary.org/wiki/selling_point#Noun");
 
             URL_Add("Buildbot", "https://en.wikipedia.org/wiki/Buildbot");
 
@@ -125176,6 +125191,8 @@ namespace OverflowHelper.core
             URL_Add("immutable", "https://en.wiktionary.org/wiki/immutable#Adjective");
 
             URL_Add("mutable", "https://en.wiktionary.org/wiki/mutable#Adjective");
+
+            URL_Add("mutually", "https://en.wiktionary.org/wiki/mutually#Adverb");
 
             URL_Add("prepopulated", "https://en.wiktionary.org/wiki/prepopulate#Verb");
 
@@ -129865,6 +129882,10 @@ namespace OverflowHelper.core
 
             URL_Add("uniqueness", "https://en.wiktionary.org/wiki/uniqueness#Noun");
 
+            URL_Add("selling point", "https://en.wiktionary.org/wiki/selling_point#Noun");
+
+            URL_Add("selling points", "https://en.wiktionary.org/wiki/selling_point#Noun");
+
             URL_Add("unique selling point", "https://en.wikipedia.org/wiki/Unique_selling_proposition");
 
             URL_Add("organizationally unique identifier", "https://en.wikipedia.org/wiki/Organizationally_unique_identifier");
@@ -130474,6 +130495,8 @@ namespace OverflowHelper.core
             URL_Add("batch file", "https://en.wikipedia.org/wiki/Batch_file");
 
             URL_Add("largest extent", "https://en.wiktionary.org/wiki/extent#Noun");
+
+            URL_Add("full extent", "https://dictionary.cambridge.org/example/english/full-extent");
 
             URL_Add("PhpStorm", "https://en.wikipedia.org/wiki/PhpStorm");
 
@@ -132213,8 +132236,6 @@ namespace OverflowHelper.core
 
             URL_Add("Jitsi Meet", "https://en.wikipedia.org/wiki/Jitsi#Jitsi_Meet");
 
-            URL_Add("Ladybird", "https://www.ghacks.net/2023/06/20/meet-ladybird-browser-a-promising-cross-platform-web-browser/");
-
             URL_Add("coalesce", "https://en.wiktionary.org/wiki/coalesce#Verb");
 
             URL_Add("coalescing", "https://en.wiktionary.org/wiki/coalesce#Verb");
@@ -133692,6 +133713,8 @@ namespace OverflowHelper.core
             URL_Add("defaultdict", "https://docs.python.org/3/library/collections.html#collections.defaultdict");
 
             URL_Add("sorted()", "https://docs.python.org/3/library/functions.html?highlight=sorted#sorted");
+
+            URL_Add("post-quantum cryptography", "https://en.wikipedia.org/wiki/Post-quantum_cryptography");
 
             URL_Add("elliptic-curve cryptography", "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography");
 
@@ -141418,8 +141441,6 @@ namespace OverflowHelper.core
 
             URL_Add("firmware version later than 2024-03-30 (for Via macros to work in wireless mode)", "https://www.reddit.com/r/Keychron/comments/19fn0j3/comment/lc3lh1p/");
 
-            URL_Add("Shortcat", "https://www.macworld.com/article/221335/mac-gems-promising-prospect-shortcat-replaces-mouse-clicks-with-keyboard-presses.html");
-
             URL_Add("AVRDUDE", "https://www.nongnu.org/avrdude/"); // Old: <http://www.nongnu.org/avrdude/>
 
             URL_Add("AVR Studio", "https://www.atmel.com/microsite/avr_studio_5/default.aspx");
@@ -143363,28 +143384,6 @@ namespace OverflowHelper.core
             URL_Add("compact", "https://en.wiktionary.org/wiki/compact#Noun");
 
             URL_Add("CompactFlash", "https://en.wikipedia.org/wiki/CompactFlash");
-
-            URL_Add("comprehending", "https://en.wiktionary.org/wiki/comprehend#Verb");
-
-            URL_Add("comprehended", "https://en.wiktionary.org/wiki/comprehend#Verb");
-
-            URL_Add("comprehensive", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
-
-            URL_Add("comprehension", "https://en.wiktionary.org/wiki/comprehension#Noun");
-
-            URL_Add("comprehensible", "https://en.wiktionary.org/wiki/comprehensible#Adjective");
-
-            URL_Add("comprehensibility", "https://en.wiktionary.org/wiki/comprehensibility#Noun");
-
-            URL_Add("compress", "https://en.wiktionary.org/wiki/compress#Verb");
-
-            URL_Add("compressional", "https://en.wiktionary.org/wiki/compressional#Adjective");
-
-            URL_Add("compression", "https://en.wiktionary.org/wiki/compression#Noun");
-
-            URL_Add("compressor", "https://en.wiktionary.org/wiki/compressor#Noun");
-
-            URL_Add("compromised", "https://en.wiktionary.org/wiki/compromise#Verb");
 
             URL_Add("compliant", "https://en.wiktionary.org/wiki/compliant#Adjective");
 
@@ -146283,8 +146282,6 @@ namespace OverflowHelper.core
             URL_Add("overpriced", "https://en.wiktionary.org/wiki/overpriced#Adjective");
 
             URL_Add("overpopulating", "https://en.wiktionary.org/wiki/overpopulate#Verb");
-
-            URL_Add("overpromising", "https://en.wiktionary.org/wiki/overpromise#Verb");
 
             URL_Add("overreported", "https://en.wiktionary.org/wiki/overreport#Verb");
 
@@ -151987,6 +151984,8 @@ namespace OverflowHelper.core
 
             URL_Add("James Webb Space Telescope", "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope");
 
+            URL_Add("Nancy Grace Roman Space Telescope", "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope");
+
             URL_Add("Very Large Telescope", "https://en.wikipedia.org/wiki/Very_Large_Telescope");
 
             URL_Add("Dobsonian telescope", "https://en.wikipedia.org/wiki/Dobsonian_telescope");
@@ -153431,6 +153430,44 @@ namespace OverflowHelper.core
             URL_Add("tryptophan", "https://en.wikipedia.org/wiki/Tryptophan");
 
             URL_Add("PyMOL", "https://en.wikipedia.org/wiki/PyMOL");
+
+            URL_Add("promise", "https://en.wikipedia.org/wiki/Futures_and_promises");
+
+            URL_Add("overpromising", "https://en.wiktionary.org/wiki/overpromise#Verb");
+
+            URL_Add("prominent", "https://en.wiktionary.org/wiki/prominent#Adjective");
+
+            URL_Add("prominently", "https://en.wiktionary.org/wiki/prominently#Adverb");
+
+            URL_Add("prominence", "https://en.wiktionary.org/wiki/prominence#Noun");
+
+            URL_Add("compromised", "https://en.wiktionary.org/wiki/compromise#Verb");
+
+            URL_Add("immunocompromised", "https://en.wikipedia.org/wiki/Immunodeficiency");
+
+            URL_Add("Ladybird", "https://www.ghacks.net/2023/06/20/meet-ladybird-browser-a-promising-cross-platform-web-browser/");
+
+            URL_Add("Shortcat", "https://www.macworld.com/article/221335/mac-gems-promising-prospect-shortcat-replaces-mouse-clicks-with-keyboard-presses.html");
+
+            URL_Add("comprehending", "https://en.wiktionary.org/wiki/comprehend#Verb");
+
+            URL_Add("comprehended", "https://en.wiktionary.org/wiki/comprehend#Verb");
+
+            URL_Add("comprehensive", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
+
+            URL_Add("comprehension", "https://en.wiktionary.org/wiki/comprehension#Noun");
+
+            URL_Add("comprehensible", "https://en.wiktionary.org/wiki/comprehensible#Adjective");
+
+            URL_Add("comprehensibility", "https://en.wiktionary.org/wiki/comprehensibility#Noun");
+
+            URL_Add("compress", "https://en.wiktionary.org/wiki/compress#Verb");
+
+            URL_Add("compressional", "https://en.wiktionary.org/wiki/compressional#Adjective");
+
+            URL_Add("compression", "https://en.wiktionary.org/wiki/compression#Noun");
+
+            URL_Add("compressor", "https://en.wiktionary.org/wiki/compressor#Noun");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -166871,14 +166908,6 @@ namespace OverflowHelper.core
             correctionAdd("fond_", "find_");
             correctionAdd("fund_", "find_");
 
-            correctionAdd("fince_", "fine_");
-            correctionAdd("fined_", "fine_");
-            correctionAdd("finde_", "fine_");
-            correctionAdd("fien_", "fine_");
-            correctionAdd("fins_", "fine_");
-            correctionAdd("fide_", "fine_"); // Probably a true typo, e.g., involving the space bar and the next word
-            correctionAdd("fin_", "fine_");
-
             correctionAdd("karnaugh map_", "Karnaugh map_");
             correctionAdd("K-map_", "Karnaugh map_");
             correctionAdd("kmap_", "Karnaugh map_");
@@ -170751,8 +170780,6 @@ namespace OverflowHelper.core
             URL_Add("pop up_", "https://en.wiktionary.org/wiki/pop_up#Verb");
 
             URL_Add("STD_", "https://en.wiktionary.org/wiki/STD#Noun");
-
-            URL_Add("fine_", "https://en.wiktionary.org/wiki/fine#Adverb");
 
             URL_Add("JDK documentation_", "https://docs.oracle.com/en/java/javase/17/");
 
@@ -187570,6 +187597,15 @@ namespace OverflowHelper.core
             // A Python function
             correctionAdd("sort____", "sort()____");
 
+            correctionAdd("fince____", "fine____");
+            correctionAdd("fined____", "fine____");
+            correctionAdd("finde____", "fine____");
+            correctionAdd("fien____", "fine____");
+            correctionAdd("fins____", "fine____");
+            correctionAdd("fide____", "fine____"); // Probably a true typo, e.g., involving the space bar and the next word
+            correctionAdd("find____", "fine____"); // A true typo
+            correctionAdd("fin____", "fine____");
+
             // URL mappings
             //
             URL_Add("NOT____", "https://en.wikipedia.org/wiki/Negation");
@@ -187865,6 +187901,8 @@ namespace OverflowHelper.core
             URL_Add("sort()____", "https://docs.python.org/3.8/library/stdtypes.html#list.sort");
 
             URL_Add("windowed____", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
+
+            URL_Add("fine____", "https://en.wiktionary.org/wiki/fine#Adverb");
 
         } //addLookupData_alternativeWordSet4()
 
