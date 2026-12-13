@@ -26307,6 +26307,7 @@ namespace OverflowHelper.core
 
             // Aviation. The noun
             correctionAdd("take off", "takeoff");
+            correctionAdd("Take off", "takeoff");
             correctionAdd("take-off", "takeoff");
             correctionAdd("Take-Off", "takeoff");
             correctionAdd("Takeoff", "takeoff");
@@ -50592,6 +50593,7 @@ namespace OverflowHelper.core
             correctionAdd("auto-covariance matrix", "covariance matrix");
             correctionAdd("dispersion matrix", "covariance matrix");
             correctionAdd("variance matrix", "covariance matrix");
+            correctionAdd("cov matrix", "covariance matrix");
 
             correctionAdd("Jacobian Matrix", "Jacobian matrix");
             correctionAdd("jacobian Matrix", "Jacobian matrix");
@@ -50674,6 +50676,7 @@ namespace OverflowHelper.core
             correctionAdd("eigen value", "eigenvalue");
             correctionAdd("Eigen value", "eigenvalue");
             correctionAdd("Eigen Value", "eigenvalue");
+            correctionAdd("eiegenvalue", "eigenvalue");
             correctionAdd("EIG", "eigenvalue");
             correctionAdd("eig", "eigenvalue");
 
@@ -50683,6 +50686,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("Eigen values", "eigenvalues");
             correctionAdd("eigen values", "eigenvalues");
+            correctionAdd("eiegenvalues", "eigenvalues");
             correctionAdd("Eigenvalues", "eigenvalues");
             correctionAdd("EIGs", "eigenvalues");
             correctionAdd("eigs", "eigenvalues");
@@ -78628,7 +78632,7 @@ namespace OverflowHelper.core
             correctionAdd("S21 ultra", "Samsung Galaxy S21 Ultra");
 
             // An Android smartphone
-            correctionAdd("S23 Ultra", "Samsung Galaxy S23");
+            correctionAdd("S23 Ultra", "Samsung Galaxy S23"); // Not 100% correct, but there isn't a separate section for S23 Ultra, only indirectly in feature tables
             correctionAdd("S23", "Samsung Galaxy S23");
 
             // An Android smartphone
@@ -85164,6 +85168,8 @@ namespace OverflowHelper.core
 
             correctionAdd("it'll", "it’ll");
             correctionAdd("it ll", "it’ll");
+            correctionAdd("It'll", "it’ll");
+            correctionAdd("It’ll", "it’ll");
             correctionAdd("itll", "it’ll");
             correctionAdd("Itll", "it’ll");
 
@@ -154811,9 +154817,17 @@ namespace OverflowHelper.core
             correctionAdd("start-of-frame_", "SOF_");
             correctionAdd("sof_", "SOF_");
 
+            correctionAdd("somewhere in the operating system_", "the USB identity can be found somewhere in the operating system_");
+            correctionAdd("somewhere_", "the USB identity can be found somewhere in the operating system_"); // For the cross-reference
+
             correctionAdd("revision code_", "USB side version_");
             correctionAdd("bcdDevice_", "USB side version_");
             correctionAdd("version_", "USB side version_");
+
+            correctionAdd("USB Power Delivery_", "USB power delivery_");
+            correctionAdd("Power Delivery_", "USB power delivery_");
+            correctionAdd("USB-PD_", "USB power delivery_");
+            correctionAdd("PD_", "USB power delivery_");
 
             // Alternative URLs:
             //
@@ -154846,11 +154860,6 @@ namespace OverflowHelper.core
             correctionAdd("summon Keychron support_", "summon Keychron support (u/Keychron-Support)_");
             correctionAdd("summon them_", "summon Keychron support (u/Keychron-Support)_");
             correctionAdd("summon_", "summon Keychron support (u/Keychron-Support)_");
-
-            correctionAdd("USB Power Delivery_", "USB power delivery_");
-            correctionAdd("Power Delivery_", "USB power delivery_");
-            correctionAdd("USB-PD_", "USB power delivery_");
-            correctionAdd("PD_", "USB power delivery_");
 
             // Electronics
             correctionAdd("power_", "electric power_");
@@ -173571,16 +173580,6 @@ namespace OverflowHelper.core
 
             URL_Add("NOR flash_", "https://en.wikipedia.org/wiki/Flash_memory");
 
-            URL_Add("loose connectors in Keychron keyboards_", "https://keychronsupport.zendesk.com/hc/en-us/articles/6266407918999-My-Q1-does-not-work-Everything-is-connected-but-there-are-no-lights-or-inputs-What-should-I-do");
-
-            URL_Add("summon Keychron support (u/Keychron-Support)_", "https://www.reddit.com/r/Keychron/comments/1hb7xcm/comment/m1grz5r/");
-
-            URL_Add("Keychron Firmware Updater_", "https://www.keychron.com/pages/how-to-flash-the-firmware-for-the-keychron-receiver");
-
-            URL_Add("hard flashing_", "https://www.keychron.com/pages/how-to-flash-k8-pro-with-entire-chip-erase");
-
-            URL_Add("wear leveling for EEPROM memory emulation in QMK_", "https://docs.qmk.fm/drivers/eeprom#eeprom-driver-configuration");
-
             URL_Add("tweak_", "https://en.wiktionary.org/wiki/tweak#Noun");
 
             URL_Add("Bottleneck_", "https://github.com/kwgoodman/bottleneck");
@@ -174463,15 +174462,27 @@ namespace OverflowHelper.core
 
             URL_Add("USB_", "https://en.wikipedia.org/wiki/USB");
 
-            URL_Add("USB side version_", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers");
-
             URL_Add("USB HID_", "https://en.wikipedia.org/wiki/USB_human_interface_device_class");
 
             URL_Add("USB MSC_", "https://en.wikipedia.org/wiki/USB_mass_storage_device_class");
 
+            URL_Add("SOF_", "https://en.wikipedia.org/wiki/USB_communications#SOF:_Start-of-frame");
+
+            URL_Add("the USB identity can be found somewhere in the operating system_", "https://www.reddit.com/r/Keychron/comments/1qsx84d/comment/o2zfi5z/");
+
+            URL_Add("USB side version_", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers");
+
             URL_Add("USB power delivery_", "https://en.wikipedia.org/wiki/USB_hardware#USB_Power_Delivery");
 
-            URL_Add("SOF_", "https://en.wikipedia.org/wiki/USB_communications#SOF:_Start-of-frame");
+            URL_Add("loose connectors in Keychron keyboards_", "https://keychronsupport.zendesk.com/hc/en-us/articles/6266407918999-My-Q1-does-not-work-Everything-is-connected-but-there-are-no-lights-or-inputs-What-should-I-do");
+
+            URL_Add("summon Keychron support (u/Keychron-Support)_", "https://www.reddit.com/r/Keychron/comments/1hb7xcm/comment/m1grz5r/");
+
+            URL_Add("Keychron Firmware Updater_", "https://www.keychron.com/pages/how-to-flash-the-firmware-for-the-keychron-receiver");
+
+            URL_Add("hard flashing_", "https://www.keychron.com/pages/how-to-flash-k8-pro-with-entire-chip-erase");
+
+            URL_Add("wear leveling for EEPROM memory emulation in QMK_", "https://docs.qmk.fm/drivers/eeprom#eeprom-driver-configuration");
 
             URL_Add("quantum Fourier transform_", "https://en.wikipedia.org/wiki/Quantum_Fourier_transform");
 

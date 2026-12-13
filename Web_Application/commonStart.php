@@ -69,7 +69,7 @@
     #
     function get_EditOverflowID()
     {
-        return "Edit Overflow v. 1.1.52a431 2026-12-13T022039Z+0";
+        return "Edit Overflow v. 1.1.52a433 2026-12-13T182020Z+0";
     }
 
 
@@ -163,7 +163,6 @@
             $aExtraTopCommentContent);
 
         echo "<h1>$someHeadline</h1>\n";
-
 
         adjustForWordPressMadness();
 
