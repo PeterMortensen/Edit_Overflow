@@ -27398,6 +27398,626 @@ namespace OverflowHelper.core
             correctionAdd("infracture", "infrastructure");
             correctionAdd("infra", "infrastructure");
 
+            correctionAdd("communikcate", "communicate");
+            correctionAdd("communciate", "communicate");
+            correctionAdd("communucate", "communicate");
+            correctionAdd("comminicate", "communicate");
+            correctionAdd("commuicate", "communicate");
+            correctionAdd("comunicate", "communicate");
+
+            correctionAdd("communites", "communicates");
+
+            correctionAdd("comminicating", "communicating");
+            correctionAdd("comunicating", "communicating");
+
+            correctionAdd("comunicative", "communicative");
+
+            correctionAdd("communications", "communication");
+            correctionAdd("ecommunication", "communication"); // A typo with space and a preceding word (swap)
+            correctionAdd("communucation", "communication");
+            correctionAdd("comunications", "communication");
+            correctionAdd("comminication", "communication");
+            correctionAdd("Communication", "communication");
+            correctionAdd("communcation", "communication");
+            correctionAdd("commnication", "communication");
+            correctionAdd("commutations", "communication");
+            correctionAdd("comunication", "communication");
+            correctionAdd("comms", "communication");
+            correctionAdd("comm", "communication");
+
+            correctionAdd("misscommunication", "miscommunication");
+
+            // Computer networking
+            correctionAdd("FDDI", "Fiber Distributed Data Interface");
+
+            correctionAdd("ethernet", "Ethernet");
+            correctionAdd("ETHERNET", "Ethernet");
+            correctionAdd("ehternet", "Ethernet");
+            correctionAdd("EtherNet", "Ethernet");
+            correctionAdd("802.3", "Ethernet");
+            correctionAdd("eth", "Ethernet");
+
+            correctionAdd("EthernetII", "Ethernet II");
+
+            correctionAdd("manchester encoding", "Manchester encoding");
+
+            // Ethernet
+            correctionAdd("Media Independent Interface", "media-independent interface");
+            correctionAdd("MII", "media-independent interface");
+
+            correctionAdd("power over Ethernet", "Power over Ethernet");
+            correctionAdd("power over ethernet", "Power over Ethernet");
+            correctionAdd("Powerline Ethernet", "Power over Ethernet");
+            correctionAdd("IEEE 802.3af", "Power over Ethernet");
+            correctionAdd("PoE", "Power over Ethernet");
+
+            correctionAdd("PPPoE", "Point-to-Point Protocol over Ethernet");
+
+            // Ethernet. Linux
+            //
+            // User-space PPPoE client
+            correctionAdd("pppoe", "pppoe(8)");
+
+            // Ethernet
+            correctionAdd("SolarFlare", "Solarflare");
+
+            correctionAdd("TokenRing", "Token Ring");
+
+            // Linux. Ethernet
+            //
+            // Alternative URLs:
+            //
+            //   <https://stackoverflow.com/questions/25641630/virtual-networking-devices-in-linux/34773334#34773334>
+            //
+            //   <https://en.wikipedia.org/wiki/TUN/TAP>
+            //     TUN/TAP
+            //
+            correctionAdd("Virtual Ethernet Device", "virtual Ethernet device");
+            correctionAdd("veth", "virtual Ethernet device");
+            correctionAdd("VETH", "virtual Ethernet device");
+
+            correctionAdd("lan", "LAN");
+            correctionAdd("Lan", "LAN");
+
+            correctionAdd("wlan", "WLAN");
+            correctionAdd("WLan", "WLAN");
+
+            correctionAdd("vlan", "VLAN");
+
+            correctionAdd("wake on LAN", "Wake-on-LAN");
+            correctionAdd("WOL", "Wake-on-LAN");
+            correctionAdd("WoL", "Wake-on-LAN");
+
+            correctionAdd("Fast Ethernet", "100BASE-TX");
+            correctionAdd("100Base-T", "100BASE-TX");
+
+            correctionAdd("Ethernet over twisted pair", "10BASE-T");
+
+            correctionAdd("gigabit ethernet", "Gigabit Ethernet");
+            correctionAdd("1000BASE-T", "Gigabit Ethernet");
+            correctionAdd("1000BaseT", "Gigabit Ethernet");
+            correctionAdd("GigE", "Gigabit Ethernet");
+            correctionAdd("GbE", "Gigabit Ethernet");
+
+            correctionAdd("10 GigE", "10 Gigabit Ethernet");
+            correctionAdd("10GbE", "10 Gigabit Ethernet");
+            correctionAdd("10gig", "10 Gigabit Ethernet");
+            correctionAdd("10GE", "10 Gigabit Ethernet");
+
+            correctionAdd("400 Gigabit Ethernet", "400 Gbit/s");
+            correctionAdd("400GbE", "400 Gbit/s");
+            correctionAdd("400GE", "400 Gbit/s");
+            correctionAdd("400ge", "400 Gbit/s");
+            correctionAdd("400G", "400 Gbit/s");
+
+            correctionAdd("wi-fi", "Wi-Fi");
+            correctionAdd("Wi-fi", "Wi-Fi");
+            correctionAdd("WI-FI", "Wi-Fi");
+            correctionAdd("Wi Fi", "Wi-Fi");
+            correctionAdd("Wi-FI", "Wi-Fi");
+            correctionAdd("wi fi", "Wi-Fi");
+            correctionAdd("WIFI", "Wi-Fi");
+            correctionAdd("WiFI", "Wi-Fi");
+            correctionAdd("WIfi", "Wi-Fi");
+            correctionAdd("Wifi", "Wi-Fi");
+            correctionAdd("WIFi", "Wi-Fi");
+            correctionAdd("WiFi", "Wi-Fi");
+            correctionAdd("wiFi", "Wi-Fi");
+            correctionAdd("wifi", "Wi-Fi");
+
+            correctionAdd("Wi-Fi Protected Setup", "WPS");
+            correctionAdd("Wi-Fi Simple Config", "WPS");
+
+            // Wi-Fi
+            correctionAdd("wpa", "WPA");
+
+            // Wi-Fi
+            correctionAdd("wpa2", "WPA2");
+
+            correctionAdd("ietf", "IETF");
+
+            correctionAdd("11ac", "802.11ac");
+
+            correctionAdd("11ax", "802.11ax");
+
+            correctionAdd("802.11 b", "802.11b");
+            correctionAdd("802.1 b", "802.11b");
+            correctionAdd("802.1b", "802.11b");
+
+            correctionAdd("802.11 g", "802.11g");
+
+            correctionAdd("802.11", "IEEE 802.11");
+            correctionAdd("80211", "IEEE 802.11");
+
+            correctionAdd("802.11 v", "802.11v");
+
+            correctionAdd("ieeetrans", "IEEEtran");
+            correctionAdd("iEEEtran", "IEEEtran");
+
+            // Wi-Fi
+            correctionAdd("ssid", "SSID");
+
+            correctionAdd("2g", "2G");
+
+            correctionAdd("3g", "3G");
+            correctionAdd("G3", "3G");
+
+            correctionAdd("LTE", "4G");
+            correctionAdd("4g", "4G");
+
+            correctionAdd("5g", "5G");
+
+            // Related to 4G
+            correctionAdd("S1AP", "S1 Application Protocol");
+
+            // A frequency band (e.g., used by Wi-Fi)
+            correctionAdd("5GHz", "5 GHz");
+
+            correctionAdd("field bus", "fieldbus");
+
+            correctionAdd("COM/serial port", "COM port");
+            correctionAdd("serial port", "COM port");
+            correctionAdd("COMM port", "COM port");
+            correctionAdd("com port", "COM port");
+            correctionAdd("Com port", "COM port");
+            correctionAdd("Com Port", "COM port");
+            correctionAdd("COM Port", "COM port");
+            correctionAdd("comport", "COM port");
+            correctionAdd("COM", "COM port");
+
+            // The computer port (for keyboards and mice)
+            correctionAdd("PS\\2", "PS/2");
+            correctionAdd("ps/2", "PS/2");
+            correctionAdd("Ps2", "PS/2");
+            correctionAdd("ps2", "PS/2");
+            correctionAdd("PS2", "PS/2");
+
+            correctionAdd("DIN-9", "DIN-5");
+            correctionAdd("DIN", "DIN-5");
+
+            // Computer hardware / electronics. Covered by IEEE 1284.
+            correctionAdd("centronics", "Centronics port");
+            correctionAdd("Centronics", "Centronics port");
+
+            // Async serial
+            correctionAdd("Uart", "UART");
+            correctionAdd("uart", "UART");
+
+            // Async serial
+            correctionAdd("uarts", "UARTs");
+
+            // Async serial / sync serial
+            correctionAdd("USARTS", "USART");
+            correctionAdd("usart", "USART");
+
+            // Asynchronous serial communication
+            correctionAdd("rts", "RTS");
+
+            // Asynchronous serial communication
+            correctionAdd("dts", "DTS");
+
+            correctionAdd("Ctrl + S", "XOFF");
+            correctionAdd("xoff", "XOFF");
+
+            correctionAdd("Ctrl + Q", "XON");
+            correctionAdd("xon", "XON");
+
+            // Protocol / communications
+            correctionAdd("AT commands", "AT command"); // Not 100% correct - plural.
+            correctionAdd("at commands", "AT command"); // Not 100% correct - plural.
+            correctionAdd("AT‑command", "AT command"); // Note: The dash is not normal. It is U+2011 (NON-BREAKING HYPHEN) (UTF-8 sequence: 342 200 221 (octal). 0xE2 0x80 0x91 (hexadecimal)). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8205&number=128>. It can be searched for using the regular expression \x{2011} ("\u2011" in Visual Studio Code and some others).
+            correctionAdd("AT-command", "AT command");
+            correctionAdd("at command", "AT command");
+
+            correctionAdd("rs-232", "RS-232");
+            correctionAdd("RS232", "RS-232");
+            correctionAdd("rs232", "RS-232");
+            correctionAdd("Rs232", "RS-232");
+
+            correctionAdd("dsub", "D-sub");
+            correctionAdd("DSub", "D-sub");
+            correctionAdd("DSUB", "D-sub");
+
+            correctionAdd("D-sub 9", "DE-9");
+            correctionAdd("dsub 9", "DE-9");
+            correctionAdd("DB-9", "DE-9");
+            correctionAdd("DE9", "DE-9");
+            correctionAdd("DB9", "DE-9");
+
+            correctionAdd("D-sub 25", "DB-25");
+            correctionAdd("DB25", "DB-25");
+
+            correctionAdd("rs-485", "RS-485");
+            correctionAdd("rs485", "RS-485");
+            correctionAdd("Rs485", "RS-485");
+            correctionAdd("RS485", "RS-485");
+            correctionAdd("485", "RS-485");
+
+            // Alternative URLs:
+            //
+            //   <https://stm32world.com/images/thumb/5/53/CAN_3.jpg/450px-CAN_3.jpg>
+            //     Carlsberg CAN bus...
+            //
+            //   <https://canbus.pages.fel.cvut.cz/>
+            //     CAN bus CTU FEE Projects
+            //
+            //   <http://esd.cs.ucr.edu/webres/can20.pdf>
+            //     CAN bus specification 2.0
+            //
+            correctionAdd("Controller Area Network", "CAN bus");
+            correctionAdd("controller area network", "CAN bus");
+            correctionAdd("CAN Bus", "CAN bus");
+            correctionAdd("CAN BUS", "CAN bus");
+            correctionAdd("can bus", "CAN bus");
+            correctionAdd("Can Bus", "CAN bus");
+            correctionAdd("Can bus", "CAN bus");
+            correctionAdd("can-bus", "CAN bus");
+            correctionAdd("Can-Bus", "CAN bus");
+            correctionAdd("Can-bus", "CAN bus");
+            correctionAdd("CAN-Bus", "CAN bus");
+            correctionAdd("CAN-bus", "CAN bus");
+            correctionAdd("CAN-BUS", "CAN bus");
+            correctionAdd("CAN‑bus", "CAN bus"); // Note: The dash is not normal. It is U+2011 (NON-BREAKING HYPHEN) (UTF-8 sequence: 342 200 221 (octal). 0xE2 0x80 0x91 (hexadecimal)). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8205&number=128>. It can be searched for using the regular expression \x{2011} ("\u2011" in Visual Studio Code and some others).
+            correctionAdd("CANbus", "CAN bus");
+            correctionAdd("CANBus", "CAN bus");
+            correctionAdd("CANBUS", "CAN bus");
+            correctionAdd("canbus", "CAN bus");
+            correctionAdd("CanBus", "CAN bus");
+            correctionAdd("CNA", "CAN bus");
+            correctionAdd("can", "CAN bus");
+            correctionAdd("CAN", "CAN bus");
+
+            correctionAdd("Controller Area Network Flexible Data-Rate", "CAN FD");
+            correctionAdd("CAN-FD", "CAN FD");
+
+            // E.g., CAN bus
+            correctionAdd("Bit Stuffing", "bit stuffing");
+            correctionAdd("bit stuffin", "bit stuffing");
+
+            // A device state for CAN bus
+            correctionAdd("BUSS OFF", "Bus Off");
+            correctionAdd("bus off", "Bus Off");
+            correctionAdd("bus-off", "Bus Off");
+            correctionAdd("BUS-OFF", "Bus Off");
+            correctionAdd("Bus-off", "Bus Off");
+            correctionAdd("BUS OFF", "Bus Off");
+
+            // CAN bus
+            //
+            // TP for transport layer
+            //
+            correctionAdd("ISO 15765-2", "ISO-TP");
+            correctionAdd("ISOTP", "ISO-TP");
+
+            // Alternative URLs:
+            //
+            //   <https://elinux.org/Bringing_CAN_interface_up>
+            //   <https://sgframework.readthedocs.io/en/latest/cantutorial.html>
+            //   <https://www.marcusfolkesson.se/til/virtual-can-interface/>
+            //   <https://github.com/linux-can/can-utils>
+            //   <https://www.pragmaticlinux.com/2021/10/how-to-create-a-virtual-can-interface-on-linux/>
+            //   <https://github.com/torvalds/linux/blob/master/drivers/net/can/vcan.c>
+            //
+            correctionAdd("vcan", "virtual CAN driver");
+
+            // CAN bus
+            correctionAdd("can open", "CANopen");
+            correctionAdd("CAN-open", "CANopen");
+            correctionAdd("can-open", "CANopen");
+            correctionAdd("CanOpen", "CANopen");
+            correctionAdd("CANOpen", "CANopen");
+            correctionAdd("canOpen", "CANopen");
+            correctionAdd("canopen", "CANopen");
+            correctionAdd("Canopen", "CANopen");
+            correctionAdd("canopan", "CANopen");
+
+            // CANopen (CAN bus)
+            correctionAdd("node-ID", "node ID");
+
+            // CAN bus
+            correctionAdd("devicenet", "DeviceNet");
+
+            // CANopen (CAN bus)
+            correctionAdd("sdo", "SDO");
+
+            // CANopen (CAN bus)
+            correctionAdd("nmt", "NMT");
+
+            // CANopen (CAN bus)
+            correctionAdd("Heartbeat", "heartbeat");
+
+            // CANopen (CAN bus)
+            correctionAdd("lss", "LSS");
+
+            // CANopen (CAN bus)
+            correctionAdd("electronic data sheet", "EDS");
+            correctionAdd("eds", "EDS");
+
+            // An open source CANopen library
+            //
+            // Alternative URLs:
+            //
+            //   <https://stackoverflow.com/questions/79735998>
+            //
+            correctionAdd("CANopennode", "CANopenNode");
+
+            // Alternative URLs:
+            //
+            //   <https://www.kernel.org/doc/html/latest/networking/j1939.html>
+            //
+            correctionAdd("SAE J1939", "J1939");
+            correctionAdd("29 bits", "J1939"); // Not 100% correct
+            correctionAdd("29-bit", "J1939");
+            correctionAdd("j1939", "J1939"); // CAN bus
+            correctionAdd("1939", "J1939");
+
+            // E.g., J1939
+            correctionAdd("SAE", "Society of Automotive Engineers");
+
+            // A CAN bus controller chip (not to be confused
+            // with the MCP2551 CAN bus transceiver)
+            correctionAdd("mcp2515", "MCP2515"); // CAN bus
+
+            // A CAN bus transceiver chip (not to be confused
+            // with the MCP2515 CAN bus controller)
+            correctionAdd("mcp2551", "MCP2551");
+
+            // An I/O expander. It isn't related to CAN bus
+            //
+            // Related:
+            //
+            //   I/O expander "MCP23017"
+            //
+            //     E.g., used with mechanical keyboards, as the I²C
+            //     connection only requires one or two wires between
+            //     the two halves of a ortholinear mechanical
+            //     keyboard...
+            //
+            //     But it is a slow I/O expander (see also entry "74HC595"):
+            //
+            //       <https://www.reddit.com/r/olkb/comments/1qm3puv/comment/o1j6fuz/>
+            //
+            correctionAdd("mcp25050", "MCP25050");
+
+            // CAN bus (though it may also be series; in version 1?)
+            //
+            // See also the "ELM327" entry.
+            //
+            // Alternative URLs:
+            //
+            //   <https://blog.perquin.com/prj/obdii/>
+            //     It has many details, e.g., response failure codes
+            //
+            //   <https://learn.sparkfun.com/tutorials/obd-ii-uart-hookup-guide/all>
+            //     OBD-II UART hookup guide
+            //
+            //   <https://cdn.sparkfun.com/assets/c/8/e/3/4/521fade6757b7fd2768b4574.pdf>
+            //     ELM327 AT Commands
+            //
+            //   <https://www.youtube.com/watch?v=TviZx2doVp8>
+            //     OBD Soft Simulator
+            //
+            // The broken elmelectronics.com link:
+            //
+            //   <http://elmelectronics.com/ELM327/AT_Commands.pdf>
+            //   <https://elmelectronics.com/ELM327/AT_Commands.pdf>
+            //
+            correctionAdd("obd II", "OBD-II");
+            correctionAdd("OBD II", "OBD-II");
+            correctionAdd("OBD-ii", "OBD-II");
+            correctionAdd("ODBII", "OBD-II"); // Partly a true typo
+            correctionAdd("OBDII", "OBD-II");
+            correctionAdd("obd 2", "OBD-II");
+            correctionAdd("OBD 2", "OBD-II");
+            correctionAdd("OBD-2", "OBD-II");
+            correctionAdd("obd-2", "OBD-II");
+            correctionAdd("ODB2", "OBD-II"); // Partly a true typo
+            correctionAdd("odb2", "OBD-II"); // Partly a true typo
+            correctionAdd("OBD2", "OBD-II");
+            correctionAdd("obd2", "OBD-II");
+            correctionAdd("ODB", "OBD-II"); // A true typo
+            correctionAdd("odb", "OBD-II"); // A true typo
+            correctionAdd("obd", "OBD-II");
+            correctionAdd("OBD", "OBD-II");
+
+            // CAN bus / OBD-II
+            //
+            // Alternative URLs:
+            //
+            //   <https://stackoverflow.com/questions/tagged/elm327>
+            //
+            //   <https://www.sparkfun.com/datasheets/Widgets/ELM327_AT_Commands.pdf>
+            //   <https://cdn.sparkfun.com/assets/c/8/e/3/4/521fade6757b7fd2768b4574.pdf>
+            //   <https://cdn.sparkfun.com/assets/4/e/5/0/2/ELM327_AT_Commands.pdf>
+            //     ELM327 AT commands (SparkFun)
+            //
+            correctionAdd("ELM 327", "ELM327");
+            correctionAdd("elm 327", "ELM327");
+            correctionAdd("ELM-327", "ELM327");
+            correctionAdd("elm327", "ELM327");
+            correctionAdd("ELM", "ELM327");
+            correctionAdd("elm", "ELM327");
+
+            // CAN bus / OBD-II
+            correctionAdd("Diagnostics Trouble Code", "Diagnostic Trouble Codes");
+            correctionAdd("DTCs", "Diagnostic Trouble Codes");
+            correctionAdd("DTC", "Diagnostic Trouble Codes"); // Not 100% correct - plural.
+
+            // OBD-II. A simulator (to avoid having
+            //         to use actual hardware)
+            //
+            correctionAdd("Obdsim", "OBDSim");
+
+            // CAN bus
+            correctionAdd("dbc", "DBC");
+
+            // CAN bus
+            correctionAdd("Flex CAN", "FlexCAN");
+
+            // Related to CAN bus
+            //
+            // Note the ambiguity for "E", for "electronic" and "engine".
+            //
+            correctionAdd("electronic control unit", "ECU");
+            correctionAdd("engine control module", "ECU");
+            correctionAdd("engine control unit", "ECU");
+            correctionAdd("ECUs", "ECU");
+            correctionAdd("ecu", "ECU");
+            correctionAdd("ECM", "ECU");
+
+            // CAN bus. Software, e.g., on Linux
+            correctionAdd("Socket CAN", "SocketCAN");
+            correctionAdd("Socket-CAN", "SocketCAN");
+            correctionAdd("socket-can", "SocketCAN");
+            correctionAdd("socket CAN", "SocketCAN");
+            correctionAdd("socket can", "SocketCAN");
+            correctionAdd("socketCan", "SocketCAN");
+            correctionAdd("SocketCan", "SocketCAN");
+            correctionAdd("socketcan", "SocketCAN");
+            correctionAdd("socketCAN", "SocketCAN");
+            correctionAdd("Socketcan", "SocketCAN");
+
+            // CAN bus. Software
+            // Related to SocketCAN, part of package 'can-utils'
+            //
+            // Note: Is not in <https://linux.die.net/man/1>
+            //
+            correctionAdd("CANDUMP", "candump");
+            correctionAdd("Candump", "candump");
+
+            // CAN bus. Software, for Windows. By PEAK.
+            correctionAdd("PCAN-view", "PCAN-View");
+
+            // CAN bus. Software
+            correctionAdd("CANOe", "CANoe");
+
+            // Alternative URLs:
+            //
+            //   <https://packages.debian.org/sid/can-utils>
+            //
+            //   <https://embedded-house.ghost.io/an005/>
+            //
+            correctionAdd("Low Level CAN Framework", "can-utils");
+            correctionAdd("low-level CAN framework", "can-utils");
+            correctionAdd("CAN-UTILS", "can-utils");
+            correctionAdd("Can-utils", "can-utils");
+            correctionAdd("canutils", "can-utils");
+            correctionAdd("LLCF", "can-utils");
+
+            correctionAdd("cyclic redundancy check", "CRC");
+            correctionAdd("crc", "CRC");
+
+            correctionAdd("crc32", "CRC-32");
+            correctionAdd("CRC32", "CRC-32");
+
+            correctionAdd("check summing", "checksumming");
+
+            // The noun
+            correctionAdd("check sum", "checksum");
+            correctionAdd("Check sum", "checksum");
+            correctionAdd("Checksum", "checksum");
+
+            // For a sort of one-digit CRC for numbers / digits.
+            correctionAdd("Luhn's Algorithm", "Luhn algorithm");
+
+            // A particular CAN bus hardware interface (a Raspberry Pi
+            // 'hat' based on the CAN bus MCP2515 controller chip)
+            // by Copperhill (Copperhill Technologies).
+            //
+            // Copperhill is not to be confused with Green Hills (C compilers).
+            //
+            correctionAdd("PICAN", "PiCAN");
+
+            // CAN bus. CAN bus hardware interfaces
+            //
+            // The company was aquired by HMS Networks (AKA HMS)
+            //
+            correctionAdd("IXXAT", "Ixxat");
+
+            // CAN bus. Includes CAN bus hardware interfaces.
+            correctionAdd("Olimex", "OLIMEX");
+
+            correctionAdd("MODBUS", "Modbus");
+            correctionAdd("modbus", "Modbus");
+
+            // For openHAB setup
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/OpenHAB>
+            //     OpenHAB = open Home Automation Bus
+            //
+            //   <https://www.openhab.org/docs/installation/openhabian.html>
+            //
+            //   <https://raspberrytips.com/openhabian-on-raspberry-pi/>
+            //
+            correctionAdd("openhabian", "openHABian");
+
+            // An intensely hated automotive embedded software
+            // development thing
+            correctionAdd("Autosar", "AUTOSAR");
+            correctionAdd("autosar", "AUTOSAR");
+            correctionAdd("AutoSAR", "AUTOSAR");
+
+            // Software related to CAN bus. By Kvaser
+            correctionAdd("canking", "CanKing");
+
+            // CAN bus. Software related to CAN bus. By Kvaser
+            //
+            // Alternative URLs:
+            //
+            //   <https://pycanlib.readthedocs.io/en/v1.30.851/>
+            //     canlib: The Python wrapper
+            //
+            correctionAdd("CANLIB", "CANlib");
+
+            // Computer hardware / electronics
+            correctionAdd("IEEE-1284", "IEEE 1284");
+
+            correctionAdd("sereal", "serial");
+            correctionAdd("Serail", "serial");
+            correctionAdd("serail", "serial");
+            correctionAdd("Serial", "serial");
+            correctionAdd("seral", "serial");
+
+            correctionAdd("async serial communication", "asynchronous serial communication");
+            correctionAdd("asynchronous serial", "asynchronous serial communication");
+            correctionAdd("Asynchronous serial communication", "asynchronous serial communication");
+            correctionAdd("async serial comms", "asynchronous serial communication");
+            correctionAdd("async serial", "asynchronous serial communication");
+            correctionAdd("Serial comms", "asynchronous serial communication");
+            correctionAdd("serial comms", "asynchronous serial communication");
+
+            correctionAdd("Null modem", "null modem");
+
+            // Software
+            correctionAdd("Zmodem", "ZMODEM");
+
+            correctionAdd("low speed", "low-speed");
+
+            correctionAdd("high speed", "high-speed");
+            correctionAdd("highspeed", "high-speed");
+
             correctionAdd("Transverse", "transverse");
 
             correctionAdd("TEM", "transverse electromagnetic");
@@ -36120,6 +36740,7 @@ namespace OverflowHelper.core
             correctionAdd("spot-check", "spot check");
             correctionAdd("spotcheck", "spot check");
 
+            correctionAdd("spoot", "spot");
             correctionAdd("apot", "spot");
 
             correctionAdd("spottet", "spotted");
@@ -36130,18 +36751,20 @@ namespace OverflowHelper.core
             correctionAdd("sweatspot", "sweet spot"); // !!!!!
             correctionAdd("sweetspot", "sweet spot");
 
+            // The noun
+            correctionAdd("spot light", "spotlight");
+
             correctionAdd("hot spot", "hotspot");
 
             correctionAdd("Hotspot", "HotSpot");
-
-            correctionAdd("hot corners", "Hot Corners");
 
             correctionAdd("Hubspot", "HubSpot");
 
             correctionAdd("blogspot", "BlogSpot");
 
-            // The noun
-            correctionAdd("spot light", "spotlight");
+            correctionAdd("spotify", "Spotify");
+
+            correctionAdd("hot corners", "Hot Corners");
 
             correctionAdd("factuallity", "factuality");
 
@@ -43630,6 +44253,35 @@ namespace OverflowHelper.core
             correctionAdd("accoustumed", "accustomed");
             correctionAdd("acqustumed", "accustomed");
 
+            // Note: "empty" is in an alternative word set
+            //
+            correctionAdd("Emptying", "emptying");
+
+            correctionAdd("emptyness", "emptiness");
+
+            correctionAdd("empty-handed", "emptyhanded");
+            correctionAdd("empty handed", "emptyhanded");
+
+            correctionAdd("non-empty", "nonempty");
+
+            correctionAdd("one handed", "one-handed");
+            correctionAdd("One Handed", "one-handed");
+            correctionAdd("onehanded", "one-handed");
+
+            correctionAdd("single handedly", "single-handedly");
+            correctionAdd("singlehandedly", "single-handedly");
+
+            correctionAdd("heavy handed", "heavy-handed");
+            correctionAdd("heave handed", "heavy-handed");
+
+            correctionAdd("heacy", "heavy");
+
+            correctionAdd("havier", "heavier");
+            correctionAdd("heaver", "heavier");
+
+            correctionAdd("heavlingy", "heavily");
+            correctionAdd("heavyly", "heavily");
+
             // A programming language
             //
             // Alternative URLs:
@@ -50591,6 +51243,7 @@ namespace OverflowHelper.core
             correctionAdd("variance-covariance matrix", "covariance matrix");
             correctionAdd("variance–covariance matrix", "covariance matrix");
             correctionAdd("auto-covariance matrix", "covariance matrix");
+            correctionAdd("covariation matrix", "covariance matrix");
             correctionAdd("dispersion matrix", "covariance matrix");
             correctionAdd("variance matrix", "covariance matrix");
             correctionAdd("cov matrix", "covariance matrix");
@@ -57006,8 +57659,6 @@ namespace OverflowHelper.core
 
             correctionAdd("--fwhole-program", "-fwhole-program"); // For GCC
 
-            correctionAdd("--Wempty-body", "-Wempty-body"); // For GCC
-
             // For GCC
             correctionAdd("--Wreturn-type", "-Wreturn-type");
             correctionAdd("return-type", "-Wreturn-type");
@@ -57438,6 +58089,8 @@ namespace OverflowHelper.core
 
             correctionAdd("--Wundef", "-Wundef"); // For GCC
             correctionAdd("-undef", "-Wundef");
+
+            correctionAdd("--Wempty-body", "-Wempty-body"); // For GCC
 
             // C++
             correctionAdd("cpp reference", "cppreference.com");
@@ -58999,6 +59652,7 @@ namespace OverflowHelper.core
             correctionAdd("abouce", "above");
             correctionAdd("abouve", "above");
             correctionAdd("Above", "above");
+            correctionAdd("avobe", "above");
 
             // The verb
             correctionAdd("mentiuon", "mention");
@@ -63617,613 +64271,6 @@ namespace OverflowHelper.core
             correctionAdd("app-note", "application note");
             correctionAdd("ANs", "application note"); // Not 100% correct - plural/singular.
             correctionAdd("AN", "application note");
-
-            correctionAdd("communikcate", "communicate");
-            correctionAdd("communciate", "communicate");
-            correctionAdd("communucate", "communicate");
-            correctionAdd("comminicate", "communicate");
-            correctionAdd("commuicate", "communicate");
-            correctionAdd("comunicate", "communicate");
-
-            correctionAdd("communites", "communicates");
-
-            correctionAdd("comminicating", "communicating");
-            correctionAdd("comunicating", "communicating");
-
-            correctionAdd("comunicative", "communicative");
-
-            correctionAdd("communications", "communication");
-            correctionAdd("ecommunication", "communication"); // A typo with space and a preceding word (swap)
-            correctionAdd("communucation", "communication");
-            correctionAdd("comunications", "communication");
-            correctionAdd("comminication", "communication");
-            correctionAdd("Communication", "communication");
-            correctionAdd("communcation", "communication");
-            correctionAdd("commnication", "communication");
-            correctionAdd("commutations", "communication");
-            correctionAdd("comunication", "communication");
-            correctionAdd("comms", "communication");
-            correctionAdd("comm", "communication");
-
-            correctionAdd("misscommunication", "miscommunication");
-
-            // Computer networking
-            correctionAdd("FDDI", "Fiber Distributed Data Interface");
-
-            correctionAdd("ethernet", "Ethernet");
-            correctionAdd("ETHERNET", "Ethernet");
-            correctionAdd("ehternet", "Ethernet");
-            correctionAdd("EtherNet", "Ethernet");
-            correctionAdd("802.3", "Ethernet");
-            correctionAdd("eth", "Ethernet");
-
-            correctionAdd("EthernetII", "Ethernet II");
-
-            correctionAdd("manchester encoding", "Manchester encoding");
-
-            // Ethernet
-            correctionAdd("Media Independent Interface", "media-independent interface");
-            correctionAdd("MII", "media-independent interface");
-
-            correctionAdd("power over Ethernet", "Power over Ethernet");
-            correctionAdd("power over ethernet", "Power over Ethernet");
-            correctionAdd("Powerline Ethernet", "Power over Ethernet");
-            correctionAdd("IEEE 802.3af", "Power over Ethernet");
-            correctionAdd("PoE", "Power over Ethernet");
-
-            correctionAdd("PPPoE", "Point-to-Point Protocol over Ethernet");
-
-            // Ethernet. Linux
-            //
-            // User-space PPPoE client
-            correctionAdd("pppoe", "pppoe(8)");
-
-            // Ethernet
-            correctionAdd("SolarFlare", "Solarflare");
-
-            correctionAdd("TokenRing", "Token Ring");
-
-            correctionAdd("lan", "LAN");
-            correctionAdd("Lan", "LAN");
-
-            correctionAdd("wlan", "WLAN");
-            correctionAdd("WLan", "WLAN");
-
-            correctionAdd("vlan", "VLAN");
-
-            correctionAdd("wake on LAN", "Wake-on-LAN");
-            correctionAdd("WOL", "Wake-on-LAN");
-            correctionAdd("WoL", "Wake-on-LAN");
-
-            correctionAdd("Fast Ethernet", "100BASE-TX");
-            correctionAdd("100Base-T", "100BASE-TX");
-
-            correctionAdd("Ethernet over twisted pair", "10BASE-T");
-
-            correctionAdd("gigabit ethernet", "Gigabit Ethernet");
-            correctionAdd("1000BASE-T", "Gigabit Ethernet");
-            correctionAdd("1000BaseT", "Gigabit Ethernet");
-            correctionAdd("GigE", "Gigabit Ethernet");
-            correctionAdd("GbE", "Gigabit Ethernet");
-
-            correctionAdd("10 GigE", "10 Gigabit Ethernet");
-            correctionAdd("10GbE", "10 Gigabit Ethernet");
-            correctionAdd("10gig", "10 Gigabit Ethernet");
-            correctionAdd("10GE", "10 Gigabit Ethernet");
-
-            correctionAdd("400 Gigabit Ethernet", "400 Gbit/s");
-            correctionAdd("400GbE", "400 Gbit/s");
-            correctionAdd("400GE", "400 Gbit/s");
-            correctionAdd("400ge", "400 Gbit/s");
-            correctionAdd("400G", "400 Gbit/s");
-
-            correctionAdd("wi-fi", "Wi-Fi");
-            correctionAdd("Wi-fi", "Wi-Fi");
-            correctionAdd("WI-FI", "Wi-Fi");
-            correctionAdd("Wi Fi", "Wi-Fi");
-            correctionAdd("Wi-FI", "Wi-Fi");
-            correctionAdd("wi fi", "Wi-Fi");
-            correctionAdd("WIFI", "Wi-Fi");
-            correctionAdd("WiFI", "Wi-Fi");
-            correctionAdd("WIfi", "Wi-Fi");
-            correctionAdd("Wifi", "Wi-Fi");
-            correctionAdd("WIFi", "Wi-Fi");
-            correctionAdd("WiFi", "Wi-Fi");
-            correctionAdd("wiFi", "Wi-Fi");
-            correctionAdd("wifi", "Wi-Fi");
-
-            correctionAdd("Wi-Fi Protected Setup", "WPS");
-            correctionAdd("Wi-Fi Simple Config", "WPS");
-
-            // Wi-Fi
-            correctionAdd("wpa", "WPA");
-
-            // Wi-Fi
-            correctionAdd("wpa2", "WPA2");
-
-            correctionAdd("ietf", "IETF");
-
-            correctionAdd("11ac", "802.11ac");
-
-            correctionAdd("11ax", "802.11ax");
-
-            correctionAdd("802.11 b", "802.11b");
-            correctionAdd("802.1 b", "802.11b");
-            correctionAdd("802.1b", "802.11b");
-
-            correctionAdd("802.11 g", "802.11g");
-
-            correctionAdd("802.11", "IEEE 802.11");
-            correctionAdd("80211", "IEEE 802.11");
-
-            correctionAdd("802.11 v", "802.11v");
-
-            correctionAdd("ieeetrans", "IEEEtran");
-            correctionAdd("iEEEtran", "IEEEtran");
-
-            // Wi-Fi
-            correctionAdd("ssid", "SSID");
-
-            correctionAdd("2g", "2G");
-
-            correctionAdd("3g", "3G");
-            correctionAdd("G3", "3G");
-
-            correctionAdd("LTE", "4G");
-            correctionAdd("4g", "4G");
-
-            correctionAdd("5g", "5G");
-
-            // Related to 4G
-            correctionAdd("S1AP", "S1 Application Protocol");
-
-            // A frequency band (e.g., used by Wi-Fi)
-            correctionAdd("5GHz", "5 GHz");
-
-            correctionAdd("field bus", "fieldbus");
-
-            correctionAdd("COM/serial port", "COM port");
-            correctionAdd("serial port", "COM port");
-            correctionAdd("COMM port", "COM port");
-            correctionAdd("com port", "COM port");
-            correctionAdd("Com port", "COM port");
-            correctionAdd("Com Port", "COM port");
-            correctionAdd("COM Port", "COM port");
-            correctionAdd("comport", "COM port");
-            correctionAdd("COM", "COM port");
-
-            // The computer port (for keyboards and mice)
-            correctionAdd("PS\\2", "PS/2");
-            correctionAdd("ps/2", "PS/2");
-            correctionAdd("Ps2", "PS/2");
-            correctionAdd("ps2", "PS/2");
-            correctionAdd("PS2", "PS/2");
-
-            correctionAdd("DIN-9", "DIN-5");
-            correctionAdd("DIN", "DIN-5");
-
-            // Computer hardware / electronics. Covered by IEEE 1284.
-            correctionAdd("centronics", "Centronics port");
-            correctionAdd("Centronics", "Centronics port");
-
-            // Async serial
-            correctionAdd("Uart", "UART");
-            correctionAdd("uart", "UART");
-
-            // Async serial
-            correctionAdd("uarts", "UARTs");
-
-            // Async serial / sync serial
-            correctionAdd("USARTS", "USART");
-            correctionAdd("usart", "USART");
-
-            // Asynchronous serial communication
-            correctionAdd("rts", "RTS");
-
-            // Asynchronous serial communication
-            correctionAdd("dts", "DTS");
-
-            correctionAdd("Ctrl + S", "XOFF");
-            correctionAdd("xoff", "XOFF");
-
-            correctionAdd("Ctrl + Q", "XON");
-            correctionAdd("xon", "XON");
-
-            // Protocol / communications
-            correctionAdd("AT commands", "AT command"); // Not 100% correct - plural.
-            correctionAdd("at commands", "AT command"); // Not 100% correct - plural.
-            correctionAdd("AT‑command", "AT command"); // Note: The dash is not normal. It is U+2011 (NON-BREAKING HYPHEN) (UTF-8 sequence: 342 200 221 (octal). 0xE2 0x80 0x91 (hexadecimal)). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8205&number=128>. It can be searched for using the regular expression \x{2011} ("\u2011" in Visual Studio Code and some others).
-            correctionAdd("AT-command", "AT command");
-            correctionAdd("at command", "AT command");
-
-            correctionAdd("rs-232", "RS-232");
-            correctionAdd("RS232", "RS-232");
-            correctionAdd("rs232", "RS-232");
-            correctionAdd("Rs232", "RS-232");
-
-            correctionAdd("dsub", "D-sub");
-            correctionAdd("DSub", "D-sub");
-            correctionAdd("DSUB", "D-sub");
-
-            correctionAdd("D-sub 9", "DE-9");
-            correctionAdd("dsub 9", "DE-9");
-            correctionAdd("DB-9", "DE-9");
-            correctionAdd("DE9", "DE-9");
-            correctionAdd("DB9", "DE-9");
-
-            correctionAdd("D-sub 25", "DB-25");
-            correctionAdd("DB25", "DB-25");
-
-            correctionAdd("rs-485", "RS-485");
-            correctionAdd("rs485", "RS-485");
-            correctionAdd("Rs485", "RS-485");
-            correctionAdd("RS485", "RS-485");
-            correctionAdd("485", "RS-485");
-
-            // Alternative URLs:
-            //
-            //   <https://stm32world.com/images/thumb/5/53/CAN_3.jpg/450px-CAN_3.jpg>
-            //     Carlsberg CAN bus...
-            //
-            //   <https://canbus.pages.fel.cvut.cz/>
-            //     CAN bus CTU FEE Projects
-            //
-            //   <http://esd.cs.ucr.edu/webres/can20.pdf>
-            //     CAN bus specification 2.0
-            //
-            correctionAdd("Controller Area Network", "CAN bus");
-            correctionAdd("controller area network", "CAN bus");
-            correctionAdd("CAN Bus", "CAN bus");
-            correctionAdd("CAN BUS", "CAN bus");
-            correctionAdd("can bus", "CAN bus");
-            correctionAdd("Can Bus", "CAN bus");
-            correctionAdd("Can bus", "CAN bus");
-            correctionAdd("can-bus", "CAN bus");
-            correctionAdd("Can-Bus", "CAN bus");
-            correctionAdd("Can-bus", "CAN bus");
-            correctionAdd("CAN-Bus", "CAN bus");
-            correctionAdd("CAN-bus", "CAN bus");
-            correctionAdd("CAN-BUS", "CAN bus");
-            correctionAdd("CAN‑bus", "CAN bus"); // Note: The dash is not normal. It is U+2011 (NON-BREAKING HYPHEN) (UTF-8 sequence: 342 200 221 (octal). 0xE2 0x80 0x91 (hexadecimal)). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8205&number=128>. It can be searched for using the regular expression \x{2011} ("\u2011" in Visual Studio Code and some others).
-            correctionAdd("CANbus", "CAN bus");
-            correctionAdd("CANBus", "CAN bus");
-            correctionAdd("CANBUS", "CAN bus");
-            correctionAdd("canbus", "CAN bus");
-            correctionAdd("CanBus", "CAN bus");
-            correctionAdd("CNA", "CAN bus");
-            correctionAdd("can", "CAN bus");
-            correctionAdd("CAN", "CAN bus");
-
-            correctionAdd("Controller Area Network Flexible Data-Rate", "CAN FD");
-            correctionAdd("CAN-FD", "CAN FD");
-
-            // E.g., CAN bus
-            correctionAdd("Bit Stuffing", "bit stuffing");
-            correctionAdd("bit stuffin", "bit stuffing");
-
-            // A device state for CAN bus
-            correctionAdd("BUSS OFF", "Bus Off");
-            correctionAdd("bus off", "Bus Off");
-            correctionAdd("bus-off", "Bus Off");
-            correctionAdd("BUS-OFF", "Bus Off");
-            correctionAdd("Bus-off", "Bus Off");
-            correctionAdd("BUS OFF", "Bus Off");
-
-            // CAN bus
-            //
-            // TP for transport layer
-            //
-            correctionAdd("ISO 15765-2", "ISO-TP");
-            correctionAdd("ISOTP", "ISO-TP");
-
-            // Alternative URLs:
-            //
-            //   <https://elinux.org/Bringing_CAN_interface_up>
-            //   <https://sgframework.readthedocs.io/en/latest/cantutorial.html>
-            //   <https://www.marcusfolkesson.se/til/virtual-can-interface/>
-            //   <https://github.com/linux-can/can-utils>
-            //   <https://www.pragmaticlinux.com/2021/10/how-to-create-a-virtual-can-interface-on-linux/>
-            //   <https://github.com/torvalds/linux/blob/master/drivers/net/can/vcan.c>
-            //
-            correctionAdd("vcan", "virtual CAN driver");
-
-            // CAN bus
-            correctionAdd("can open", "CANopen");
-            correctionAdd("CAN-open", "CANopen");
-            correctionAdd("can-open", "CANopen");
-            correctionAdd("CanOpen", "CANopen");
-            correctionAdd("CANOpen", "CANopen");
-            correctionAdd("canOpen", "CANopen");
-            correctionAdd("canopen", "CANopen");
-            correctionAdd("Canopen", "CANopen");
-            correctionAdd("canopan", "CANopen");
-
-            // CANopen (CAN bus)
-            correctionAdd("node-ID", "node ID");
-
-            // CAN bus
-            correctionAdd("devicenet", "DeviceNet");
-
-            // CANopen (CAN bus)
-            correctionAdd("sdo", "SDO");
-
-            // CANopen (CAN bus)
-            correctionAdd("nmt", "NMT");
-
-            // CANopen (CAN bus)
-            correctionAdd("Heartbeat", "heartbeat");
-
-            // CANopen (CAN bus)
-            correctionAdd("lss", "LSS");
-
-            // CANopen (CAN bus)
-            correctionAdd("electronic data sheet", "EDS");
-            correctionAdd("eds", "EDS");
-
-            // An open source CANopen library
-            //
-            // Alternative URLs:
-            //
-            //   <https://stackoverflow.com/questions/79735998>
-            //
-            correctionAdd("CANopennode", "CANopenNode");
-
-            // Alternative URLs:
-            //
-            //   <https://www.kernel.org/doc/html/latest/networking/j1939.html>
-            //
-            correctionAdd("SAE J1939", "J1939");
-            correctionAdd("29 bits", "J1939"); // Not 100% correct
-            correctionAdd("29-bit", "J1939");
-            correctionAdd("j1939", "J1939"); // CAN bus
-            correctionAdd("1939", "J1939");
-
-            // E.g., J1939
-            correctionAdd("SAE", "Society of Automotive Engineers");
-
-            // A CAN bus controller chip (not to be confused
-            // with the MCP2551 CAN bus transceiver)
-            correctionAdd("mcp2515", "MCP2515"); // CAN bus
-
-            // A CAN bus transceiver chip (not to be confused
-            // with the MCP2515 CAN bus controller)
-            correctionAdd("mcp2551", "MCP2551");
-
-            // An I/O expander. It isn't related to CAN bus
-            //
-            // Related:
-            //
-            //   I/O expander "MCP23017"
-            //
-            //     E.g., used with mechanical keyboards, as the I²C
-            //     connection only requires one or two wires between
-            //     the two halves of a ortholinear mechanical
-            //     keyboard...
-            //
-            //     But it is a slow I/O expander (see also entry "74HC595"):
-            //
-            //       <https://www.reddit.com/r/olkb/comments/1qm3puv/comment/o1j6fuz/>
-            //
-            correctionAdd("mcp25050", "MCP25050");
-
-            // CAN bus (though it may also be series; in version 1?)
-            //
-            // See also the "ELM327" entry.
-            //
-            // Alternative URLs:
-            //
-            //   <https://blog.perquin.com/prj/obdii/>
-            //     It has many details, e.g., response failure codes
-            //
-            //   <https://learn.sparkfun.com/tutorials/obd-ii-uart-hookup-guide/all>
-            //     OBD-II UART hookup guide
-            //
-            //   <https://cdn.sparkfun.com/assets/c/8/e/3/4/521fade6757b7fd2768b4574.pdf>
-            //     ELM327 AT Commands
-            //
-            //   <https://www.youtube.com/watch?v=TviZx2doVp8>
-            //     OBD Soft Simulator
-            //
-            // The broken elmelectronics.com link:
-            //
-            //   <http://elmelectronics.com/ELM327/AT_Commands.pdf>
-            //   <https://elmelectronics.com/ELM327/AT_Commands.pdf>
-            //
-            correctionAdd("obd II", "OBD-II");
-            correctionAdd("OBD II", "OBD-II");
-            correctionAdd("OBD-ii", "OBD-II");
-            correctionAdd("ODBII", "OBD-II"); // Partly a true typo
-            correctionAdd("OBDII", "OBD-II");
-            correctionAdd("obd 2", "OBD-II");
-            correctionAdd("OBD 2", "OBD-II");
-            correctionAdd("OBD-2", "OBD-II");
-            correctionAdd("obd-2", "OBD-II");
-            correctionAdd("ODB2", "OBD-II"); // Partly a true typo
-            correctionAdd("odb2", "OBD-II"); // Partly a true typo
-            correctionAdd("OBD2", "OBD-II");
-            correctionAdd("obd2", "OBD-II");
-            correctionAdd("ODB", "OBD-II"); // A true typo
-            correctionAdd("odb", "OBD-II"); // A true typo
-            correctionAdd("obd", "OBD-II");
-            correctionAdd("OBD", "OBD-II");
-
-            // CAN bus / OBD-II
-            //
-            // Alternative URLs:
-            //
-            //   <https://stackoverflow.com/questions/tagged/elm327>
-            //
-            //   <https://www.sparkfun.com/datasheets/Widgets/ELM327_AT_Commands.pdf>
-            //   <https://cdn.sparkfun.com/assets/c/8/e/3/4/521fade6757b7fd2768b4574.pdf>
-            //   <https://cdn.sparkfun.com/assets/4/e/5/0/2/ELM327_AT_Commands.pdf>
-            //     ELM327 AT commands (SparkFun)
-            //
-            correctionAdd("ELM 327", "ELM327");
-            correctionAdd("elm 327", "ELM327");
-            correctionAdd("ELM-327", "ELM327");
-            correctionAdd("elm327", "ELM327");
-            correctionAdd("ELM", "ELM327");
-            correctionAdd("elm", "ELM327");
-
-            // CAN bus / OBD-II
-            correctionAdd("Diagnostics Trouble Code", "Diagnostic Trouble Codes");
-            correctionAdd("DTCs", "Diagnostic Trouble Codes");
-            correctionAdd("DTC", "Diagnostic Trouble Codes"); // Not 100% correct - plural.
-
-            // OBD-II. A simulator (to avoid having
-            //         to use actual hardware)
-            //
-            correctionAdd("Obdsim", "OBDSim");
-
-            // CAN bus
-            correctionAdd("dbc", "DBC");
-
-            // CAN bus
-            correctionAdd("Flex CAN", "FlexCAN");
-
-            // Related to CAN bus
-            //
-            // Note the ambiguity for "E", for "electronic" and "engine".
-            //
-            correctionAdd("electronic control unit", "ECU");
-            correctionAdd("engine control module", "ECU");
-            correctionAdd("engine control unit", "ECU");
-            correctionAdd("ECUs", "ECU");
-            correctionAdd("ecu", "ECU");
-            correctionAdd("ECM", "ECU");
-
-            // CAN bus. Software, e.g., on Linux
-            correctionAdd("Socket CAN", "SocketCAN");
-            correctionAdd("Socket-CAN", "SocketCAN");
-            correctionAdd("socket-can", "SocketCAN");
-            correctionAdd("socket CAN", "SocketCAN");
-            correctionAdd("socket can", "SocketCAN");
-            correctionAdd("socketCan", "SocketCAN");
-            correctionAdd("SocketCan", "SocketCAN");
-            correctionAdd("socketcan", "SocketCAN");
-            correctionAdd("socketCAN", "SocketCAN");
-            correctionAdd("Socketcan", "SocketCAN");
-
-            // CAN bus. Software
-            // Related to SocketCAN, part of package 'can-utils'
-            //
-            // Note: Is not in <https://linux.die.net/man/1>
-            //
-            correctionAdd("CANDUMP", "candump");
-            correctionAdd("Candump", "candump");
-
-            // CAN bus. Software, for Windows. By PEAK.
-            correctionAdd("PCAN-view", "PCAN-View");
-
-            // CAN bus. Software
-            correctionAdd("CANOe", "CANoe");
-
-            // Alternative URLs:
-            //
-            //   <https://packages.debian.org/sid/can-utils>
-            //
-            //   <https://embedded-house.ghost.io/an005/>
-            //
-            correctionAdd("Low Level CAN Framework", "can-utils");
-            correctionAdd("low-level CAN framework", "can-utils");
-            correctionAdd("CAN-UTILS", "can-utils");
-            correctionAdd("Can-utils", "can-utils");
-            correctionAdd("canutils", "can-utils");
-            correctionAdd("LLCF", "can-utils");
-
-            correctionAdd("cyclic redundancy check", "CRC");
-            correctionAdd("crc", "CRC");
-
-            correctionAdd("crc32", "CRC-32");
-            correctionAdd("CRC32", "CRC-32");
-
-            correctionAdd("check summing", "checksumming");
-
-            // The noun
-            correctionAdd("check sum", "checksum");
-            correctionAdd("Check sum", "checksum");
-            correctionAdd("Checksum", "checksum");
-
-            // For a sort of one-digit CRC for numbers / digits.
-            correctionAdd("Luhn's Algorithm", "Luhn algorithm");
-
-            // A particular CAN bus hardware interface (a Raspberry Pi
-            // 'hat' based on the CAN bus MCP2515 controller chip)
-            // by Copperhill (Copperhill Technologies).
-            //
-            // Copperhill is not to be confused with Green Hills (C compilers).
-            //
-            correctionAdd("PICAN", "PiCAN");
-
-            // CAN bus. CAN bus hardware interfaces
-            //
-            // The company was aquired by HMS Networks (AKA HMS)
-            //
-            correctionAdd("IXXAT", "Ixxat");
-
-            // CAN bus. Includes CAN bus hardware interfaces.
-            correctionAdd("Olimex", "OLIMEX");
-
-            correctionAdd("MODBUS", "Modbus");
-            correctionAdd("modbus", "Modbus");
-
-            // For openHAB setup
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/OpenHAB>
-            //     OpenHAB = open Home Automation Bus
-            //
-            //   <https://www.openhab.org/docs/installation/openhabian.html>
-            //
-            //   <https://raspberrytips.com/openhabian-on-raspberry-pi/>
-            //
-            correctionAdd("openhabian", "openHABian");
-
-            // An intensely hated automotive embedded software
-            // development thing
-            correctionAdd("Autosar", "AUTOSAR");
-            correctionAdd("autosar", "AUTOSAR");
-            correctionAdd("AutoSAR", "AUTOSAR");
-
-            // Software related to CAN bus. By Kvaser
-            correctionAdd("canking", "CanKing");
-
-            // CAN bus. Software related to CAN bus. By Kvaser
-            //
-            // Alternative URLs:
-            //
-            //   <https://pycanlib.readthedocs.io/en/v1.30.851/>
-            //     canlib: The Python wrapper
-            //
-            correctionAdd("CANLIB", "CANlib");
-
-            // Computer hardware / electronics
-            correctionAdd("IEEE-1284", "IEEE 1284");
-
-            correctionAdd("sereal", "serial");
-            correctionAdd("Serail", "serial");
-            correctionAdd("serail", "serial");
-            correctionAdd("Serial", "serial");
-            correctionAdd("seral", "serial");
-
-            correctionAdd("async serial communication", "asynchronous serial communication");
-            correctionAdd("asynchronous serial", "asynchronous serial communication");
-            correctionAdd("Asynchronous serial communication", "asynchronous serial communication");
-            correctionAdd("async serial comms", "asynchronous serial communication");
-            correctionAdd("async serial", "asynchronous serial communication");
-            correctionAdd("Serial comms", "asynchronous serial communication");
-            correctionAdd("serial comms", "asynchronous serial communication");
-
-            correctionAdd("Null modem", "null modem");
-
-            // Software
-            correctionAdd("Zmodem", "ZMODEM");
-
-            correctionAdd("low speed", "low-speed");
-
-            correctionAdd("high speed", "high-speed");
-            correctionAdd("highspeed", "high-speed");
 
             correctionAdd("low power", "low-power");
 
@@ -80431,6 +80478,10 @@ namespace OverflowHelper.core
             correctionAdd("rabbit mq", "RabbitMQ");
             correctionAdd("rabbitmq", "RabbitMQ");
             correctionAdd("Rabbitmq", "RabbitMQ");
+            correctionAdd("RabitMQ", "RabbitMQ");
+            correctionAdd("Rabitmq", "RabbitMQ");
+            correctionAdd("rabitMQ", "RabbitMQ");
+            correctionAdd("rabitmq", "RabbitMQ");
 
             // Note: In the correct term, "µ" is U+00B5 (µ MICRO SIGN (seaer)).
             //
@@ -84076,33 +84127,6 @@ namespace OverflowHelper.core
 
             correctionAdd("super-heavy", "superheavy");
 
-            // Note: "empty" is in an alternative word set
-            //
-            correctionAdd("emptyness", "emptiness");
-
-            correctionAdd("non-empty", "nonempty");
-
-            correctionAdd("empty-handed", "emptyhanded");
-            correctionAdd("empty handed", "emptyhanded");
-
-            correctionAdd("one handed", "one-handed");
-            correctionAdd("One Handed", "one-handed");
-            correctionAdd("onehanded", "one-handed");
-
-            correctionAdd("single handedly", "single-handedly");
-            correctionAdd("singlehandedly", "single-handedly");
-
-            correctionAdd("heavy handed", "heavy-handed");
-            correctionAdd("heave handed", "heavy-handed");
-
-            correctionAdd("heacy", "heavy");
-
-            correctionAdd("havier", "heavier");
-            correctionAdd("heaver", "heavier");
-
-            correctionAdd("heavlingy", "heavily");
-            correctionAdd("heavyly", "heavily");
-
             correctionAdd("re-flow", "reflow");
 
             correctionAdd("deliveres", "delivers");
@@ -84884,8 +84908,6 @@ namespace OverflowHelper.core
             correctionAdd("pro-tempore", "pro tempore");
 
             correctionAdd("contomperary", "contemporary");
-
-            correctionAdd("spotify", "Spotify");
 
             correctionAdd("fan buoy", "fanboy");
             correctionAdd("fan boy", "fanboy");
@@ -110483,10 +110505,10 @@ namespace OverflowHelper.core
 
             // Coronavirus
             correctionAdd("Sputnik 5", "Sputnik V");
-            correctionAdd("spotnik v", "Sputnik V");
             correctionAdd("SPUTNIK 5", "Sputnik V");
             correctionAdd("sputnik 5", "Sputnik V");
             correctionAdd("sputnik V", "Sputnik V");
+            correctionAdd("spotnik v", "Sputnik V");
             correctionAdd("sputnic", "Sputnik V");
             correctionAdd("Sputnik", "Sputnik V");
             correctionAdd("sputnik", "Sputnik V");
@@ -111536,6 +111558,22 @@ namespace OverflowHelper.core
             URL_Add("Rockbox", "https://en.wikipedia.org/wiki/Rockbox");
 
             URL_Add("Ethernet", "https://en.wikipedia.org/wiki/Ethernet");
+
+            URL_Add("Point-to-Point Protocol over Ethernet", "https://en.wikipedia.org/wiki/Point-to-Point_Protocol_over_Ethernet");
+
+            URL_Add("virtual Ethernet device", "https://www.man7.org/linux/man-pages/man4/veth.4.html");
+
+            URL_Add("PHY", "https://en.wikipedia.org/wiki/Physical_layer");
+
+            URL_Add("Gigabit Ethernet", "https://en.wikipedia.org/wiki/Gigabit_Ethernet");
+
+            URL_Add("100BASE-TX", "https://en.wikipedia.org/wiki/Fast_Ethernet");
+
+            URL_Add("10BASE-T", "https://en.wikipedia.org/wiki/Ethernet_over_twisted_pair#History");
+
+            URL_Add("10 Gigabit Ethernet", "https://en.wikipedia.org/wiki/10_Gigabit_Ethernet");
+
+            URL_Add("400 Gbit/s", "https://en.wikipedia.org/wiki/Terabit_Ethernet");
 
             URL_Add("RSS", "https://en.wikipedia.org/wiki/RSS");
 
@@ -113569,10 +113607,6 @@ namespace OverflowHelper.core
 
             URL_Add("surprisingly", "https://en.wiktionary.org/wiki/surprisingly#Adverb");
 
-            URL_Add("BlogSpot", "https://en.wikipedia.org/wiki/Blogger_%28service%29");
-
-            URL_Add("Blogger", "https://en.wikipedia.org/wiki/Blogger_%28service%29");
-
             URL_Add("CORS", "https://en.wikipedia.org/wiki/Cross-origin_resource_sharing");
 
             URL_Add("ClojureScript", "https://en.wikipedia.org/wiki/Clojure#Platforms");
@@ -113778,8 +113812,6 @@ namespace OverflowHelper.core
             URL_Add("tank", "https://en.wikipedia.org/wiki/Tank");
 
             URL_Add("thrust", "https://en.wiktionary.org/wiki/thrust#Noun");
-
-            URL_Add("Spotify", "https://en.wikipedia.org/wiki/Spotify");
 
             URL_Add("career", "https://en.wiktionary.org/wiki/career#Noun");
 
@@ -119415,8 +119447,6 @@ namespace OverflowHelper.core
 
             URL_Add("Bangalore", "https://en.wikipedia.org/wiki/Bangalore");
 
-            URL_Add("Gigabit Ethernet", "https://en.wikipedia.org/wiki/Gigabit_Ethernet");
-
             URL_Add("MLOps", "https://en.wikipedia.org/wiki/MLOps");
 
             URL_Add("algebraic", "https://en.wiktionary.org/wiki/algebraic#Adjective");
@@ -119600,12 +119630,6 @@ namespace OverflowHelper.core
             URL_Add("tetragonal", "https://en.wiktionary.org/wiki/tetragonal#Adjective");
 
             URL_Add("Shadowsocks", "https://en.wikipedia.org/wiki/Shadowsocks");
-
-            URL_Add("100BASE-TX", "https://en.wikipedia.org/wiki/Fast_Ethernet");
-
-            URL_Add("10BASE-T", "https://en.wikipedia.org/wiki/Ethernet_over_twisted_pair#History");
-
-            URL_Add("PHY", "https://en.wikipedia.org/wiki/Physical_layer");
 
             URL_Add("facelift", "https://en.wiktionary.org/wiki/facelift#Noun");
 
@@ -122709,8 +122733,6 @@ namespace OverflowHelper.core
 
             URL_Add("HP Envy x360", "https://en.wikipedia.org/wiki/HP_Envy#HP_Envy_x360");
 
-            URL_Add("HubSpot", "https://en.wikipedia.org/wiki/HubSpot");
-
             URL_Add("luggage", "https://en.wiktionary.org/wiki/luggage#Noun");
 
             URL_Add("RivaTuner", "https://en.wikipedia.org/wiki/RivaTuner");
@@ -123483,8 +123505,6 @@ namespace OverflowHelper.core
 
             URL_Add("SOCKS5", "https://en.wikipedia.org/wiki/SOCKS#SOCKS5");
 
-            URL_Add("10 Gigabit Ethernet", "https://en.wikipedia.org/wiki/10_Gigabit_Ethernet");
-
             URL_Add("Boyce–Codd normal form", "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form");
 
             URL_Add("Debbie Downer", "https://en.wikipedia.org/wiki/Debbie_Downer");
@@ -123542,8 +123562,6 @@ namespace OverflowHelper.core
             URL_Add("acoustically", "https://en.wiktionary.org/wiki/acoustically#Adverb");
 
             URL_Add("coefficient", "https://en.wiktionary.org/wiki/coefficient#Noun");
-
-            URL_Add("blind spot", "https://en.wiktionary.org/wiki/blind_spot#Noun");
 
             URL_Add("nonflexible", "https://en.wiktionary.org/wiki/nonflexible#Adjective");
 
@@ -124371,8 +124389,6 @@ namespace OverflowHelper.core
 
             URL_Add("Servo", "https://en.wikipedia.org/wiki/Servo_(software)");
 
-            URL_Add("emptyhanded", "https://en.wiktionary.org/wiki/emptyhanded#Adjective");
-
             URL_Add("cons", "https://en.wiktionary.org/wiki/con#Noun");
 
             URL_Add("pros", "https://en.wiktionary.org/wiki/pro#Noun");
@@ -124408,8 +124424,6 @@ namespace OverflowHelper.core
             URL_Add("Counter-Strike 2", "https://en.wikipedia.org/wiki/Counter-Strike_2");
 
             URL_Add("insecure", "https://en.wiktionary.org/wiki/insecure#Adjective");
-
-            URL_Add("400 Gbit/s", "https://en.wikipedia.org/wiki/Terabit_Ethernet");
 
             URL_Add("GOG.com", "https://en.wikipedia.org/wiki/GOG.com");
 
@@ -124586,8 +124600,6 @@ namespace OverflowHelper.core
             URL_Add("professional associations", "https://en.wikipedia.org/wiki/Professional_association");
 
             URL_Add("unity gain amplifier", "https://en.wikipedia.org/wiki/Buffer_amplifier#Op-amp_implementation");
-
-            URL_Add("spot", "https://en.wiktionary.org/wiki/spot#Noun");
 
             URL_Add("mitigation", "https://en.wiktionary.org/wiki/mitigation#Noun");
 
@@ -125454,8 +125466,6 @@ namespace OverflowHelper.core
             URL_Add("prerelease", "https://en.wiktionary.org/wiki/prerelease#Noun");
 
             URL_Add("screensaver", "https://en.wikipedia.org/wiki/Screensaver");
-
-            URL_Add("spotted", "https://en.wiktionary.org/wiki/spot#Verb");
 
             URL_Add("roundabout", "https://en.wiktionary.org/wiki/roundabout#Adjective");
 
@@ -126338,8 +126348,6 @@ namespace OverflowHelper.core
             URL_Add("and other", "https://en.wiktionary.org/wiki/ao#Etymology_1");
 
             URL_Add("otherwise", "https://en.wiktionary.org/wiki/otherwise#Adverb");
-
-            URL_Add("nonempty", "https://en.wiktionary.org/wiki/nonempty#Adjective");
 
             URL_Add("cliquey", "https://en.wiktionary.org/wiki/cliquey#Adjective");
 
@@ -128479,8 +128487,6 @@ namespace OverflowHelper.core
 
             URL_Add("sprintf()", "https://www.php.net/manual/en/function.sprintf.php");
 
-            URL_Add("empty()", "https://www.php.net/manual/en/function.empty.php");
-
             URL_Add("is_null()", "https://www.php.net/manual/en/function.is-null.php");
 
             URL_Add("is_numeric()", "https://www.php.net/manual/en/function.is-numeric.php");
@@ -128646,6 +128652,8 @@ namespace OverflowHelper.core
             URL_Add("PDOStatement::fetchAll()", "https://www.php.net/manual/en/pdostatement.fetchall.php");
 
             URL_Add("PDOStatement::fetch()", "https://www.php.net/manual/en/pdostatement.fetch.php");
+
+            URL_Add("empty()", "https://www.php.net/manual/en/function.empty.php");
 
             URL_Add("in for a penny, in for a pound", "https://en.wiktionary.org/wiki/in_for_a_penny,_in_for_a_pound#Proverb");
 
@@ -130299,10 +130307,6 @@ namespace OverflowHelper.core
 
             URL_Add("caveats", "https://en.wiktionary.org/wiki/caveat#Noun");
 
-            URL_Add("sweatshop", "https://en.wiktionary.org/wiki/sweatshop#Noun");
-
-            URL_Add("sweet spot", "https://en.wiktionary.org/wiki/sweet_spot#Noun");
-
             URL_Add("weather vane", "https://en.wiktionary.org/wiki/weather_vane#Noun");
 
             URL_Add("National Weather Service", "https://en.wikipedia.org/wiki/National_Weather_Service");
@@ -130628,8 +130632,6 @@ namespace OverflowHelper.core
             URL_Add("application protocol data unit", "https://en.wikipedia.org/wiki/Smart_card_application_protocol_data_unit");
 
             URL_Add("Application-Layer Protocol Negotiation", "https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation");
-
-            URL_Add("Point-to-Point Protocol over Ethernet", "https://en.wikipedia.org/wiki/Point-to-Point_Protocol_over_Ethernet");
 
             URL_Add("specialising", "https://en.wiktionary.org/wiki/specialise#Verb");
 
@@ -131147,8 +131149,6 @@ namespace OverflowHelper.core
 
             URL_Add("Smarty", "https://en.wikipedia.org/wiki/Smarty_(template_engine)");
 
-            URL_Add("CHAOS", "https://pvm-professionalengineering.blogspot.com/2011/08/chaos-team.html");
-
             URL_Add("IETF", "https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force");
 
             URL_Add("XRegExp", "https://en.wikipedia.org/wiki/Comparison_of_regular_expression_engines#Libraries");
@@ -131364,20 +131364,6 @@ namespace OverflowHelper.core
             URL_Add("XOR swap algorithm", "https://en.wikipedia.org/wiki/XOR_swap_algorithm");
 
             URL_Add("SIM swap scam", "https://en.wikipedia.org/wiki/SIM_swap_scam");
-
-            URL_Add("hotspot", "https://en.wikipedia.org/wiki/Hotspot_%28Wi-Fi%29");
-
-            URL_Add("hotplug", "https://en.wiktionary.org/wiki/hotplug#Verb");
-
-            URL_Add("hotkeys", "https://en.wiktionary.org/wiki/hotkey#Noun");
-
-            URL_Add("hot take", "https://en.wiktionary.org/wiki/hot_take#Noun");
-
-            URL_Add("Hotmail", "https://en.wikipedia.org/wiki/Hotmail");
-
-            URL_Add("Hot Corners", "https://citymacsite.wordpress.com/2018/07/07/hot-corners-in-macos-what-they-are-and-how-to-use-them/");
-
-            URL_Add("HotSpot", "https://en.wikipedia.org/wiki/HotSpot_(virtual_machine)");
 
             URL_Add("on my mind", "https://en.wiktionary.org/wiki/what%27s_on_your_mind#Phrase");
 
@@ -131676,74 +131662,6 @@ namespace OverflowHelper.core
             URL_Add("clipping", "https://en.wiktionary.org/wiki/clipping#Noun");
 
             URL_Add("grandfather", "https://en.wiktionary.org/wiki/grandfather#Noun");
-
-            URL_Add("light", "https://en.wiktionary.org/wiki/light#Adjective");
-
-            URL_Add("lightly", "https://en.wiktionary.org/wiki/lightly#Adverb");
-
-            URL_Add("lights", "https://en.wiktionary.org/wiki/light#Noun");
-
-            URL_Add("lighting", "https://en.wiktionary.org/wiki/lighting#Noun");
-
-            URL_Add("light pipes", "https://en.wiktionary.org/wiki/light_pipe#Noun");
-
-            URL_Add("in light of", "https://en.wiktionary.org/wiki/in_light_of#Preposition");
-
-            URL_Add("bulb", "https://en.wiktionary.org/wiki/bulb#Noun");
-
-            URL_Add("light bulb", "https://en.wiktionary.org/wiki/light_bulb#Noun");
-
-            URL_Add("incandescent light bulb", "https://en.wikipedia.org/wiki/Incandescent_light_bulb");
-
-            URL_Add("spotlight", "https://en.wiktionary.org/wiki/spotlight#Noun");
-
-            URL_Add("streetlight", "https://en.wiktionary.org/wiki/streetlight#Noun");
-
-            URL_Add("light-concentrating structure", "https://www.keychron.com/products/gateron-g-pro-2-0-switch");
-
-            URL_Add("gaslight", "https://en.wiktionary.org/wiki/gaslight#Verb");
-
-            URL_Add("gaslighting", "https://en.wiktionary.org/wiki/gaslight#Verb");
-
-            URL_Add("gaslighted", "https://en.wiktionary.org/wiki/gaslight#Verb");
-
-            URL_Add("daylight", "https://en.wiktionary.org/wiki/daylight#Noun");
-
-            URL_Add("northern lights", "https://en.wikipedia.org/wiki/Aurora");
-
-            URL_Add("starlight", "https://en.wiktionary.org/wiki/starlight#Noun");
-
-            URL_Add("backlight", "https://en.wiktionary.org/wiki/backlight#Noun");
-
-            URL_Add("backlighting", "https://en.wiktionary.org/wiki/backlighting#Noun");
-
-            URL_Add("flashlight", "https://en.wiktionary.org/wiki/flashlight#Noun");
-
-            URL_Add("lightweight", "https://en.wiktionary.org/wiki/lightweight#Adjective");
-
-            URL_Add("lighttpd", "https://en.wikipedia.org/wiki/Lighttpd");
-
-            URL_Add("Lighthouse", "https://en.wikipedia.org/wiki/Google_Lighthouse");
-
-            URL_Add("Lightbox", "https://en.wikipedia.org/wiki/Lightbox_(JavaScript)");
-
-            URL_Add("Light Table", "https://en.wikipedia.org/wiki/Light_Table_(software)");
-
-            URL_Add("LED strip light", "https://en.wikipedia.org/wiki/LED_strip_light");
-
-            URL_Add("LED", "https://en.wikipedia.org/wiki/Light-emitting_diode");
-
-            URL_Add("RGB LED", "https://en.wikipedia.org/wiki/Light-emitting_diode#Application-specific");
-
-            URL_Add("per-key RGB light in QMK", "https://pmortensen.eu/world2/2023/10/02/setting-rgb-colour-for-individual-keys-in-qmk/");
-
-            URL_Add("Silverlight", "https://en.wikipedia.org/wiki/Microsoft_Silverlight"); // Associated with chemical element 47
-
-            URL_Add("slight", "https://en.wiktionary.org/wiki/slight#Adjective");
-
-            URL_Add("slightly", "https://en.wiktionary.org/wiki/slightly#Adverb");
-
-            URL_Add("slightest", "https://en.wiktionary.org/wiki/slightest#Adjective");
 
             URL_Add("monopoly", "https://en.wiktionary.org/wiki/monopoly#Noun");
 
@@ -134451,8 +134369,6 @@ namespace OverflowHelper.core
 
             URL_Add("false positive rate", "https://en.wikipedia.org/wiki/False_positive_rate");
 
-            URL_Add("pig", "https://chessskill.blogspot.com/2016/12/pigs.html");
-
             URL_Add("data types", "https://en.wiktionary.org/wiki/data_type#Noun");
 
             URL_Add("tackled", "https://en.wiktionary.org/wiki/tackle#Verb");
@@ -134542,8 +134458,6 @@ namespace OverflowHelper.core
             URL_Add("Nashville", "https://en.wikipedia.org/wiki/Nashville%2C_Tennessee");
 
             URL_Add("sidelobes", "https://en.wikipedia.org/wiki/Sidelobes");
-
-            URL_Add("Spotipy", "https://spotipy.readthedocs.io/");
 
             URL_Add("Pythran", "https://pythran.readthedocs.io/en/latest/MANUAL.html");
 
@@ -136894,122 +136808,6 @@ namespace OverflowHelper.core
 
             URL_Add("RMI", "https://en.wikipedia.org/wiki/Java_remote_method_invocation");
 
-            URL_Add("check", "https://en.wiktionary.org/wiki/check#Verb");
-
-            URL_Add("checks", "https://en.wiktionary.org/wiki/check#Verb");
-
-            URL_Add("checked", "https://en.wiktionary.org/wiki/check#Verb");
-
-            URL_Add("recheck", "https://en.wiktionary.org/wiki/recheck#Verb");
-
-            URL_Add("rechecking", "https://en.wiktionary.org/wiki/recheck#Verb");
-
-            URL_Add("rechecked", "https://en.wiktionary.org/wiki/recheck#Verb");
-
-            URL_Add("checker", "https://en.wiktionary.org/wiki/checker#Noun");
-
-            URL_Add("checklist", "https://en.wiktionary.org/wiki/checklist#Noun");
-
-            URL_Add("checklists", "https://en.wiktionary.org/wiki/checklist#Noun");
-
-            URL_Add("self-check", "https://en.wiktionary.org/wiki/self-exam#Noun");
-
-            URL_Add("checkpoint", "https://en.wiktionary.org/wiki/checkpoint#Noun");
-
-            URL_Add("checkmate", "https://en.wiktionary.org/wiki/checkmate#Noun");
-
-            URL_Add("checkmating", "https://en.wiktionary.org/wiki/checkmate#Verb");
-
-            URL_Add("checkbox", "https://en.wiktionary.org/wiki/checkbox#Noun");
-
-            URL_Add("checkboxes", "https://en.wiktionary.org/wiki/checkbox#Noun");
-
-            URL_Add("checksumming", "https://en.wiktionary.org/wiki/checksum#Verb");
-
-            URL_Add("checksum", "https://en.wiktionary.org/wiki/checksum#Noun");
-
-            URL_Add("check mark", "https://en.wiktionary.org/wiki/check_mark#Noun");
-
-            URL_Add("checks and balances", "https://en.wiktionary.org/wiki/checks_and_balances#Noun");
-
-            URL_Add("check in", "https://en.wiktionary.org/wiki/check_in#Verb");
-
-            URL_Add("check up", "https://en.wiktionary.org/wiki/check_up#Verb");
-
-            URL_Add("check out", "https://en.wiktionary.org/wiki/check_out#Verb");
-
-            URL_Add("spell-checking", "https://en.wiktionary.org/wiki/spell-check#Verb");
-
-            URL_Add("triple check", "https://en.wiktionary.org/wiki/triple_check#Verb");
-
-            URL_Add("triple checked", "https://en.wiktionary.org/wiki/triple_check#Verb");
-
-            URL_Add("type-check", "https://en.wiktionary.org/wiki/type-check#Verb");
-
-            URL_Add("type-checks", "https://en.wiktionary.org/wiki/type-check#Verb");
-
-            URL_Add("uncheck", "https://en.wiktionary.org/wiki/uncheck#Verb");
-
-            URL_Add("unchecking", "https://en.wiktionary.org/wiki/uncheck#Verb");
-
-            URL_Add("unchecked", "https://en.wiktionary.org/wiki/uncheck#Verb");
-
-            URL_Add("health check", "https://dictionary.cambridge.org/dictionary/english/health-check");
-
-            URL_Add("countercheck", "https://en.wiktionary.org/wiki/countercheck#Verb");
-
-            URL_Add("counterchecked", "https://en.wiktionary.org/wiki/countercheck#Verb");
-
-            URL_Add("cross-checked", "https://en.wiktionary.org/wiki/cross-check#Verb");
-
-            URL_Add("cross-check", "https://en.wiktionary.org/wiki/cross-check#Verb"); // Old: https://en.wiktionary.org/wiki/cross-check
-
-            URL_Add("cross checked", "https://en.wiktionary.org/wiki/cross_check#Verb");
-
-            URL_Add("double check", "https://en.wiktionary.org/wiki/double_check#Verb"); // Old: https://en.wiktionary.org/wiki/double_check
-
-            URL_Add("double checking", "https://en.wiktionary.org/wiki/double_check#Verb");
-
-            URL_Add("double checked", "https://en.wiktionary.org/wiki/double_check#Verb");
-
-            URL_Add("fact-check", "https://en.wiktionary.org/wiki/fact_check#Verb");
-
-            URL_Add("fact checked", "https://en.wiktionary.org/wiki/fact_check#Verb");
-
-            URL_Add("fact checking", "https://en.wiktionary.org/wiki/fact_check#Verb");
-
-            URL_Add("checkride", "https://en.wikipedia.org/wiki/FAA_Practical_Test");
-
-            URL_Add("spot check", "https://en.wiktionary.org/wiki/spot_check#Noun");
-
-            URL_Add("paycheck", "https://en.wiktionary.org/wiki/paycheck#Noun");
-
-            URL_Add("held in check", "https://en.wiktionary.org/wiki/in_check#Usage_notes");
-
-            URL_Add("typechecking", "https://en.wiktionary.org/wiki/typechecking#Noun");
-
-            URL_Add("typechecker", "https://en.wiktionary.org/wiki/typechecker#Noun");
-
-            URL_Add("spellcheck", "https://en.wiktionary.org/wiki/spellcheck#Noun"); // Old: https://en.wiktionary.org/wiki/spellcheck#English
-
-            URL_Add("spell checker", "https://en.wiktionary.org/wiki/spell_checker#Noun");
-
-            URL_Add("web browser spell checking", "https://en.wikipedia.org/wiki/Wikipedia:Typo_Team#Browser_spell_checking");
-
-            URL_Add("Memcheck", "https://en.wikipedia.org/wiki/Valgrind#Memcheck");
-
-            URL_Add("Rust borrow checker", "https://en.wikipedia.org/wiki/Rust_(programming_language)#Memory_safety");
-
-            URL_Add("ShellCheck", "https://www.shellcheck.net/");
-
-            URL_Add("Cppcheck", "https://en.wikipedia.org/wiki/Cppcheck");
-
-            URL_Add("Checkstyle", "https://en.wikipedia.org/wiki/Checkstyle");
-
-            URL_Add("System File Checker", "https://en.wikipedia.org/wiki/System_File_Checker");
-
-            URL_Add("npm-check-updates", "https://github.com/raineorshine/npm-check-updates");
-
             URL_Add("-c", "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html#index-c");
 
             URL_Add("-combine", "https://gcc.gnu.org/onlinedocs/gcc-4.5.4/gcc/Overall-Options.html#index-combine-82");
@@ -137157,8 +136955,6 @@ namespace OverflowHelper.core
             URL_Add("-Wdisabled-optimization", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdisabled-optimization");
 
             URL_Add("-Weffc++", "https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html#index-Weffc_002b_002b");
-
-            URL_Add("-Wempty-body", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wempty-body");
 
             URL_Add("-Werror", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Werror");
 
@@ -137381,6 +137177,8 @@ namespace OverflowHelper.core
             URL_Add("-fsanitize=undefined", "https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html#index-fsanitize_003dundefined");
 
             URL_Add("-Wundef", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wundef");
+
+            URL_Add("-Wempty-body", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wempty-body");
 
             URL_Add("collect2: error: ld returned 1 exit status", "https://stackoverflow.com/questions/16437383/linker-error-gcc");
 
@@ -138287,8 +138085,6 @@ namespace OverflowHelper.core
             URL_Add("product differentiation", "https://en.wikipedia.org/wiki/Product_differentiation");
 
             URL_Add("Wikitia", "https://www.quora.com/What-is-Wikitia-and-how-is-it-different-from-Wikipedia/answer/Simran-Chaudhary-163");
-
-            URL_Add("Spotless", "https://github.com/diffplug/spotless/tree/main/plugin-gradle");
 
             URL_Add("Stack Overflow Lobby", "https://meta.stackoverflow.com/questions/434708/what-is-the-stack-overflow-lobby-is-it-different-from-other-rooms-in-chat");
 
@@ -153603,6 +153399,236 @@ namespace OverflowHelper.core
             URL_Add("RFLAGS register (64 bit)", "https://en.wikipedia.org/wiki/X86#64-bit");
 
             URL_Add("RIP register (64 bit)", "https://en.wikipedia.org/wiki/X86#64-bit");
+
+            URL_Add("emptying", "https://en.wiktionary.org/wiki/empty#Verb");
+
+            URL_Add("emptyhanded", "https://en.wiktionary.org/wiki/emptyhanded#Adjective");
+
+            URL_Add("nonempty", "https://en.wiktionary.org/wiki/nonempty#Adjective");
+
+            URL_Add("spot", "https://en.wiktionary.org/wiki/spot#Noun");
+
+            URL_Add("spotted", "https://en.wiktionary.org/wiki/spot#Verb");
+
+            URL_Add("sweet spot", "https://en.wiktionary.org/wiki/sweet_spot#Noun");
+
+            URL_Add("blind spot", "https://en.wiktionary.org/wiki/blind_spot#Noun");
+
+            URL_Add("spotlight", "https://en.wiktionary.org/wiki/spotlight#Noun");
+
+            URL_Add("spot check", "https://en.wiktionary.org/wiki/spot_check#Noun");
+
+            URL_Add("hotspot", "https://en.wikipedia.org/wiki/Hotspot_%28Wi-Fi%29");
+
+            URL_Add("HotSpot", "https://en.wikipedia.org/wiki/HotSpot_(virtual_machine)");
+
+            URL_Add("Spotify", "https://en.wikipedia.org/wiki/Spotify");
+
+            URL_Add("Spotipy", "https://spotipy.readthedocs.io/");
+
+            URL_Add("Spotless", "https://github.com/diffplug/spotless/tree/main/plugin-gradle");
+
+            URL_Add("HubSpot", "https://en.wikipedia.org/wiki/HubSpot");
+
+            URL_Add("BlogSpot", "https://en.wikipedia.org/wiki/Blogger_%28service%29");
+
+            URL_Add("Blogger", "https://en.wikipedia.org/wiki/Blogger_%28service%29");
+
+            URL_Add("CHAOS", "https://pvm-professionalengineering.blogspot.com/2011/08/chaos-team.html");
+
+            URL_Add("pig", "https://chessskill.blogspot.com/2016/12/pigs.html");
+
+            URL_Add("sweatshop", "https://en.wiktionary.org/wiki/sweatshop#Noun");
+
+            URL_Add("hotplug", "https://en.wiktionary.org/wiki/hotplug#Verb");
+
+            URL_Add("hotkeys", "https://en.wiktionary.org/wiki/hotkey#Noun");
+
+            URL_Add("hot take", "https://en.wiktionary.org/wiki/hot_take#Noun");
+
+            URL_Add("Hotmail", "https://en.wikipedia.org/wiki/Hotmail");
+
+            URL_Add("Hot Corners", "https://citymacsite.wordpress.com/2018/07/07/hot-corners-in-macos-what-they-are-and-how-to-use-them/");
+
+            URL_Add("light", "https://en.wiktionary.org/wiki/light#Adjective");
+
+            URL_Add("lightly", "https://en.wiktionary.org/wiki/lightly#Adverb");
+
+            URL_Add("lights", "https://en.wiktionary.org/wiki/light#Noun");
+
+            URL_Add("lighting", "https://en.wiktionary.org/wiki/lighting#Noun");
+
+            URL_Add("light pipes", "https://en.wiktionary.org/wiki/light_pipe#Noun");
+
+            URL_Add("in light of", "https://en.wiktionary.org/wiki/in_light_of#Preposition");
+
+            URL_Add("bulb", "https://en.wiktionary.org/wiki/bulb#Noun");
+
+            URL_Add("light bulb", "https://en.wiktionary.org/wiki/light_bulb#Noun");
+
+            URL_Add("incandescent light bulb", "https://en.wikipedia.org/wiki/Incandescent_light_bulb");
+
+            URL_Add("streetlight", "https://en.wiktionary.org/wiki/streetlight#Noun");
+
+            URL_Add("light-concentrating structure", "https://www.keychron.com/products/gateron-g-pro-2-0-switch");
+
+            URL_Add("gaslight", "https://en.wiktionary.org/wiki/gaslight#Verb");
+
+            URL_Add("gaslighting", "https://en.wiktionary.org/wiki/gaslight#Verb");
+
+            URL_Add("gaslighted", "https://en.wiktionary.org/wiki/gaslight#Verb");
+
+            URL_Add("daylight", "https://en.wiktionary.org/wiki/daylight#Noun");
+
+            URL_Add("northern lights", "https://en.wikipedia.org/wiki/Aurora");
+
+            URL_Add("starlight", "https://en.wiktionary.org/wiki/starlight#Noun");
+
+            URL_Add("backlight", "https://en.wiktionary.org/wiki/backlight#Noun");
+
+            URL_Add("backlighting", "https://en.wiktionary.org/wiki/backlighting#Noun");
+
+            URL_Add("flashlight", "https://en.wiktionary.org/wiki/flashlight#Noun");
+
+            URL_Add("lightweight", "https://en.wiktionary.org/wiki/lightweight#Adjective");
+
+            URL_Add("lighttpd", "https://en.wikipedia.org/wiki/Lighttpd");
+
+            URL_Add("Lighthouse", "https://en.wikipedia.org/wiki/Google_Lighthouse");
+
+            URL_Add("Lightbox", "https://en.wikipedia.org/wiki/Lightbox_(JavaScript)");
+
+            URL_Add("Light Table", "https://en.wikipedia.org/wiki/Light_Table_(software)");
+
+            URL_Add("LED strip light", "https://en.wikipedia.org/wiki/LED_strip_light");
+
+            URL_Add("LED", "https://en.wikipedia.org/wiki/Light-emitting_diode");
+
+            URL_Add("RGB LED", "https://en.wikipedia.org/wiki/Light-emitting_diode#Application-specific");
+
+            URL_Add("per-key RGB light in QMK", "https://pmortensen.eu/world2/2023/10/02/setting-rgb-colour-for-individual-keys-in-qmk/");
+
+            URL_Add("Silverlight", "https://en.wikipedia.org/wiki/Microsoft_Silverlight"); // Associated with chemical element 47
+
+            URL_Add("slight", "https://en.wiktionary.org/wiki/slight#Adjective");
+
+            URL_Add("slightly", "https://en.wiktionary.org/wiki/slightly#Adverb");
+
+            URL_Add("slightest", "https://en.wiktionary.org/wiki/slightest#Adjective");
+
+            URL_Add("check", "https://en.wiktionary.org/wiki/check#Verb");
+
+            URL_Add("checks", "https://en.wiktionary.org/wiki/check#Verb");
+
+            URL_Add("checked", "https://en.wiktionary.org/wiki/check#Verb");
+
+            URL_Add("recheck", "https://en.wiktionary.org/wiki/recheck#Verb");
+
+            URL_Add("rechecking", "https://en.wiktionary.org/wiki/recheck#Verb");
+
+            URL_Add("rechecked", "https://en.wiktionary.org/wiki/recheck#Verb");
+
+            URL_Add("checker", "https://en.wiktionary.org/wiki/checker#Noun");
+
+            URL_Add("checklist", "https://en.wiktionary.org/wiki/checklist#Noun");
+
+            URL_Add("checklists", "https://en.wiktionary.org/wiki/checklist#Noun");
+
+            URL_Add("self-check", "https://en.wiktionary.org/wiki/self-exam#Noun");
+
+            URL_Add("checkpoint", "https://en.wiktionary.org/wiki/checkpoint#Noun");
+
+            URL_Add("checkmate", "https://en.wiktionary.org/wiki/checkmate#Noun");
+
+            URL_Add("checkmating", "https://en.wiktionary.org/wiki/checkmate#Verb");
+
+            URL_Add("checkbox", "https://en.wiktionary.org/wiki/checkbox#Noun");
+
+            URL_Add("checkboxes", "https://en.wiktionary.org/wiki/checkbox#Noun");
+
+            URL_Add("checksumming", "https://en.wiktionary.org/wiki/checksum#Verb");
+
+            URL_Add("checksum", "https://en.wiktionary.org/wiki/checksum#Noun");
+
+            URL_Add("check mark", "https://en.wiktionary.org/wiki/check_mark#Noun");
+
+            URL_Add("checks and balances", "https://en.wiktionary.org/wiki/checks_and_balances#Noun");
+
+            URL_Add("check in", "https://en.wiktionary.org/wiki/check_in#Verb");
+
+            URL_Add("check up", "https://en.wiktionary.org/wiki/check_up#Verb");
+
+            URL_Add("check out", "https://en.wiktionary.org/wiki/check_out#Verb");
+
+            URL_Add("spell-checking", "https://en.wiktionary.org/wiki/spell-check#Verb");
+
+            URL_Add("triple check", "https://en.wiktionary.org/wiki/triple_check#Verb");
+
+            URL_Add("triple checked", "https://en.wiktionary.org/wiki/triple_check#Verb");
+
+            URL_Add("type-check", "https://en.wiktionary.org/wiki/type-check#Verb");
+
+            URL_Add("type-checks", "https://en.wiktionary.org/wiki/type-check#Verb");
+
+            URL_Add("uncheck", "https://en.wiktionary.org/wiki/uncheck#Verb");
+
+            URL_Add("unchecking", "https://en.wiktionary.org/wiki/uncheck#Verb");
+
+            URL_Add("unchecked", "https://en.wiktionary.org/wiki/uncheck#Verb");
+
+            URL_Add("health check", "https://dictionary.cambridge.org/dictionary/english/health-check");
+
+            URL_Add("countercheck", "https://en.wiktionary.org/wiki/countercheck#Verb");
+
+            URL_Add("counterchecked", "https://en.wiktionary.org/wiki/countercheck#Verb");
+
+            URL_Add("cross-checked", "https://en.wiktionary.org/wiki/cross-check#Verb");
+
+            URL_Add("cross-check", "https://en.wiktionary.org/wiki/cross-check#Verb"); // Old: https://en.wiktionary.org/wiki/cross-check
+
+            URL_Add("cross checked", "https://en.wiktionary.org/wiki/cross_check#Verb");
+
+            URL_Add("double check", "https://en.wiktionary.org/wiki/double_check#Verb"); // Old: https://en.wiktionary.org/wiki/double_check
+
+            URL_Add("double checking", "https://en.wiktionary.org/wiki/double_check#Verb");
+
+            URL_Add("double checked", "https://en.wiktionary.org/wiki/double_check#Verb");
+
+            URL_Add("fact-check", "https://en.wiktionary.org/wiki/fact_check#Verb");
+
+            URL_Add("fact checked", "https://en.wiktionary.org/wiki/fact_check#Verb");
+
+            URL_Add("fact checking", "https://en.wiktionary.org/wiki/fact_check#Verb");
+
+            URL_Add("checkride", "https://en.wikipedia.org/wiki/FAA_Practical_Test");
+
+            URL_Add("paycheck", "https://en.wiktionary.org/wiki/paycheck#Noun");
+
+            URL_Add("held in check", "https://en.wiktionary.org/wiki/in_check#Usage_notes");
+
+            URL_Add("typechecking", "https://en.wiktionary.org/wiki/typechecking#Noun");
+
+            URL_Add("typechecker", "https://en.wiktionary.org/wiki/typechecker#Noun");
+
+            URL_Add("spellcheck", "https://en.wiktionary.org/wiki/spellcheck#Noun"); // Old: https://en.wiktionary.org/wiki/spellcheck#English
+
+            URL_Add("spell checker", "https://en.wiktionary.org/wiki/spell_checker#Noun");
+
+            URL_Add("web browser spell checking", "https://en.wikipedia.org/wiki/Wikipedia:Typo_Team#Browser_spell_checking");
+
+            URL_Add("Memcheck", "https://en.wikipedia.org/wiki/Valgrind#Memcheck");
+
+            URL_Add("Rust borrow checker", "https://en.wikipedia.org/wiki/Rust_(programming_language)#Memory_safety");
+
+            URL_Add("ShellCheck", "https://www.shellcheck.net/");
+
+            URL_Add("Cppcheck", "https://en.wikipedia.org/wiki/Cppcheck");
+
+            URL_Add("Checkstyle", "https://en.wikipedia.org/wiki/Checkstyle");
+
+            URL_Add("System File Checker", "https://en.wikipedia.org/wiki/System_File_Checker");
+
+            URL_Add("npm-check-updates", "https://github.com/raineorshine/npm-check-updates");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -171176,8 +171202,6 @@ namespace OverflowHelper.core
 
             URL_Add("plausible deniability_", "https://en.wiktionary.org/wiki/plausible_deniability#Noun");
 
-            URL_Add("empty_", "https://en.wiktionary.org/wiki/empty#Adjective");
-
             URL_Add("upvotes_", "https://en.wiktionary.org/wiki/upvote#Noun");
 
             URL_Add("indeed_", "https://en.wiktionary.org/wiki/indeed#Adverb");
@@ -171691,8 +171715,6 @@ namespace OverflowHelper.core
             URL_Add("roguelike games_", "https://en.wikipedia.org/wiki/Roguelike");
 
             URL_Add("coding_", "https://en.wiktionary.org/wiki/coding#Verb");
-
-            URL_Add("Spotlight_", "https://en.wikipedia.org/wiki/Spotlight_(Apple)");
 
             URL_Add("Free Download Manager_", "https://en.wikipedia.org/wiki/Free_Download_Manager");
 
@@ -175206,6 +175228,10 @@ namespace OverflowHelper.core
 
             URL_Add("Parrot_", "https://en.wikipedia.org/wiki/Parrot_virtual_machine");
 
+            URL_Add("empty_", "https://en.wiktionary.org/wiki/empty#Adjective");
+
+            URL_Add("Spotlight_", "https://en.wikipedia.org/wiki/Spotlight_(Apple)");
+
         } //addLookupData_alternativeWordSet()
 
 
@@ -176390,6 +176416,8 @@ namespace OverflowHelper.core
             correctionAdd("hot-swap socket__", "hot-swap sockets__"); // Not strictly necessary (as there is the cross-reference), but it is for a direct lookup.
             correctionAdd("hot-swappable__", "hot-swap sockets__"); // For the cross-reference
             correctionAdd("switch plate__", "hot-swap sockets__");
+            correctionAdd("sockets__", "hot-swap sockets__");
+            correctionAdd("socket__", "hot-swap sockets__");
 
             // Mechanical keyboards
             // "Dash" language (not really; all keycap legends
@@ -182046,8 +182074,6 @@ namespace OverflowHelper.core
 
             URL_Add("Web development tools__", "https://en.wikipedia.org/wiki/Web_development_tools");
 
-            URL_Add("the Church of Agile Development__", "https://steve-yegge.blogspot.com/2006/10/egomania-itself.html#1944915870679379245");
-
             URL_Add("Devicetree Source__", "https://en.wikipedia.org/wiki/Devicetree#Example");
 
             URL_Add("SKS__", "https://www.reddit.com/r/Keychron/comments/1t39xsd/comment/ojv2en8/");
@@ -182071,6 +182097,8 @@ namespace OverflowHelper.core
             URL_Add("Code::Blocks__", "https://en.wikipedia.org/wiki/Code::Blocks");
 
             URL_Add("passed pawns__", "https://en.wiktionary.org/wiki/passed_pawn#Noun");
+
+            URL_Add("the Church of Agile Development__", "https://steve-yegge.blogspot.com/2006/10/egomania-itself.html#1944915870679379245");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -188603,6 +188631,7 @@ namespace OverflowHelper.core
             correctionAdd("id_____", "is_____"); // A true typo
             correctionAdd("us_____", "is_____"); // A true typo
             correctionAdd("if_____", "is_____"); // Probably a true typo (though it is not an adjacent key)
+            correctionAdd("iw_____", "is_____"); // A true typo
             correctionAdd("=_____", "is_____");
 
             // Mostly for the alternative URL
@@ -190333,6 +190362,7 @@ namespace OverflowHelper.core
 
             correctionAdd("non breaking space_______", "non-breaking space_______");
             correctionAdd("Non-breaking space_______", "non-breaking space_______");
+            correctionAdd("nonBreakingSpace_______", "non-breaking space_______");
             correctionAdd("non-break space_______", "non-breaking space_______");
             correctionAdd("no break space_______", "non-breaking space_______");
             correctionAdd("non-brk space_______", "non-breaking space_______");
