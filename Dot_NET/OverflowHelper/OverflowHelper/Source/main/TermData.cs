@@ -16272,14 +16272,15 @@ namespace OverflowHelper.core
             correctionAdd("I'ive", "I’ve");
             correctionAdd("I 've", "I’ve");
             correctionAdd("i 've", "I’ve");
-            correctionAdd("Iv'e", "I’ve");
-            correctionAdd("I've", "I’ve");
             correctionAdd("I´ve", "I’ve");
-            correctionAdd("iver", "I’ve");
+            correctionAdd("i’ve", "I’ve");
             correctionAdd("i've", "I’ve");
             correctionAdd("I`ve", "I’ve");
+            correctionAdd("Iv'e", "I’ve");
+            correctionAdd("I've", "I’ve");
             correctionAdd("I ve", "I’ve");
             correctionAdd("i ve", "I’ve");
+            correctionAdd("iver", "I’ve");
             correctionAdd("I:ve", "I’ve");
             correctionAdd("ive", "I’ve");
             correctionAdd("Ive", "I’ve");
@@ -17076,6 +17077,10 @@ namespace OverflowHelper.core
 
             correctionAdd("stripe", "Stripe");
             correctionAdd("sripe", "Stripe");
+
+            correctionAdd("3D Secure", "3-D Secure");
+            correctionAdd("3DSecure", "3-D Secure");
+            correctionAdd("3DS", "3-D Secure");
 
             correctionAdd("lock down", "lockdown");
             correctionAdd("lock-down", "lockdown");
@@ -68139,6 +68144,7 @@ namespace OverflowHelper.core
             correctionAdd("resetting to factory defaults for Keychron keyboards", "resetting the keyboard to factory defaults for Keychron keyboards");
             correctionAdd("resetting the keyboard to factory defaults", "resetting the keyboard to factory defaults for Keychron keyboards");
             correctionAdd("reset the keyboard to factory defaults", "resetting the keyboard to factory defaults for Keychron keyboards");
+            correctionAdd("Reset the keyboard to factory defaults", "resetting the keyboard to factory defaults for Keychron keyboards");
             correctionAdd("resetting to factory defaults", "resetting the keyboard to factory defaults for Keychron keyboards");
             correctionAdd("reset to factory defaults", "resetting the keyboard to factory defaults for Keychron keyboards");
             correctionAdd("reset factory to defaults", "resetting the keyboard to factory defaults for Keychron keyboards");
@@ -78592,7 +78598,8 @@ namespace OverflowHelper.core
             correctionAdd("Pydroïd", "Pydroid");
 
             // An Android smartphone
-            correctionAdd("Galaxy XCover", "Galaxy Xcover");
+            correctionAdd("Galaxy XCover", "Samsung Galaxy Xcover");
+            correctionAdd("Galaxy Xcover", "Samsung Galaxy Xcover");
 
             // Android smartphones
             correctionAdd("galaxy", "Samsung Galaxy S series");
@@ -78613,10 +78620,16 @@ namespace OverflowHelper.core
             correctionAdd("s8", "Samsung Galaxy S8");
 
             // An Android smartphone
-            correctionAdd("Galaxy s10", "Galaxy S10");
+            correctionAdd("Galaxy s10", "Samsung Galaxy S10");
+            correctionAdd("Galaxy S10", "Samsung Galaxy S10");
 
             // An Android smartphone
-            correctionAdd("S21 ultra", "Galaxy S21 Ultra");
+            correctionAdd("Galaxy S21 Ultra", "Samsung Galaxy S21 Ultra");
+            correctionAdd("S21 ultra", "Samsung Galaxy S21 Ultra");
+
+            // An Android smartphone
+            correctionAdd("S23 Ultra", "Samsung Galaxy S23");
+            correctionAdd("S23", "Samsung Galaxy S23");
 
             // An Android smartphone
             correctionAdd("samsung galaxy 24", "Samsung Galaxy S24");
@@ -134766,6 +134779,8 @@ namespace OverflowHelper.core
 
             URL_Add("Stripe", "https://en.wikipedia.org/wiki/Stripe_(company)");
 
+            URL_Add("3-D Secure", "https://en.wikipedia.org/wiki/3-D_Secure");
+
             URL_Add("enlighten", "https://en.wiktionary.org/wiki/enlighten#Verb");
 
             URL_Add("enlightening", "https://en.wiktionary.org/wiki/enlighten#Verb");
@@ -141283,11 +141298,13 @@ namespace OverflowHelper.core
 
             URL_Add("originality", "https://en.wiktionary.org/wiki/originality#Noun");
 
-            URL_Add("Galaxy Xcover", "https://en.wikipedia.org/wiki/Samsung_Galaxy_Xcover");
+            URL_Add("Samsung Galaxy Xcover", "https://en.wikipedia.org/wiki/Samsung_Galaxy_Xcover");
 
-            URL_Add("Galaxy S10", "https://en.wikipedia.org/wiki/Samsung_Galaxy_S10");
+            URL_Add("Samsung Galaxy S10", "https://en.wikipedia.org/wiki/Samsung_Galaxy_S10");
 
-            URL_Add("Galaxy S21 Ultra", "https://en.wikipedia.org/wiki/Samsung_Galaxy_S21");
+            URL_Add("Samsung Galaxy S21 Ultra", "https://en.wikipedia.org/wiki/Samsung_Galaxy_S21");
+
+            URL_Add("Samsung Galaxy S23", "https://en.wikipedia.org/wiki/Samsung_Galaxy_S23");
 
             URL_Add("Android Runtime", "https://en.wikipedia.org/wiki/Android_Runtime");
 
@@ -163457,6 +163474,7 @@ namespace OverflowHelper.core
             correctionAdd("saught_", "sought_");
             correctionAdd("seeked_", "sought_");
 
+            correctionAdd("long-sought after_", "sought-after_"); // Not 100% correct
             correctionAdd("sought after_", "sought-after_");
             correctionAdd("sort after_", "sought-after_");
 
@@ -164365,6 +164383,7 @@ namespace OverflowHelper.core
             correctionAdd("Sow_", "show_");
             correctionAdd("how_", "show_");
 
+            correctionAdd("showws_", "shows_");
             correctionAdd("show's_", "shows_");
             correctionAdd("hows_", "shows_");
 
@@ -182992,25 +183011,26 @@ namespace OverflowHelper.core
             correctionAdd("in___", "I___");
             correctionAdd("i___", "I___");
 
-            correctionAdd("througth___", "through___");
             correctionAdd("throough___", "through___");
-            correctionAdd("Throught___", "through___");
-            correctionAdd("throught___", "through___");
             correctionAdd("trhought___", "through___");
             correctionAdd("throuogh___", "through___");
             correctionAdd("thorught___", "through___");
-            correctionAdd("througt___", "through___");
-            correctionAdd("thorugh___", "through___"); // A true typo
-            correctionAdd("throuth___", "through___");
-            correctionAdd("througg___", "through___");
-            correctionAdd("throguh___", "through___");
+            correctionAdd("througth___", "through___");
+            correctionAdd("Throught___", "through___");
+            correctionAdd("throught___", "through___");
+            correctionAdd("rhought___", "through___");
             correctionAdd("thourgh___", "through___");
             correctionAdd("thought___", "through___");
-            correctionAdd("rhought___", "through___");
+            correctionAdd("theough___", "through___"); // A true typo
+            correctionAdd("trhough___", "through___");
             correctionAdd("Troough___", "through___");
             correctionAdd("troough___", "through___");
             correctionAdd("trought___", "through___");
-            correctionAdd("trhough___", "through___");
+            correctionAdd("thorugh___", "through___"); // A true typo
+            correctionAdd("throguh___", "through___");
+            correctionAdd("throuth___", "through___");
+            correctionAdd("througt___", "through___");
+            correctionAdd("througg___", "through___");
             correctionAdd("throgh___", "through___");
             correctionAdd("throuh___", "through___");
             correctionAdd("throug___", "through___");
