@@ -138,8 +138,15 @@
             #            Proceeding using windows-1252.")"
             #
             $extraIndent = "            ";  # For insertion deeper down in
-                                            # the HTML document.
+                                            # the HTML document, avoiding
+                                            # any 1024 bytes/character limit
+
             $allIndent   = "$extraIndent     ";
+
+            # Note: This is inserted ***after*** the
+            #       "<meta>" tag, avoiding any
+            #       1024 bytes/character limit
+            #
             the_EditOverflowHeadline(
                 "Look up of \"$lookUpTerm\"",
                 "EditOverflow.php",
@@ -157,8 +164,22 @@
 
                   # Too much if in the beginning of the HTML
                   # document (HTML validation failure)...
-                  $allIndent . "     other fields, like the checkin messages, are updated." .
-                  ""
+                  $allIndent . "     other fields, like the checkin messages, are updated.\n" .
+
+                  # Before the next section
+                  "\n\n" . $extraIndent .
+
+                "4. Control of non-breaking space in the output:\n\n" .
+
+                  $allIndent . "Non-breaking space in the main lookup field: Parameter 'nonBreakingSpaceInMainLookup' (default value \"0\"). Examples:\n\n" .
+                  $allIndent . "    <https://pmortensen.eu/world/EditOverflow.php?LookUpTerm=Pass%20by%20Reference&nonBreakingSpaceInMainLookup=1>\n\n" .
+                  $allIndent . "    <http://localhost/world/EditOverflow.php?OverflowStyle=Native&LookUpTerm=Pass%20by%20Reference&nonBreakingSpaceInMainLookup=1>\n\n" .
+
+                  $allIndent . "Non-breaking space in link texts: Parameter 'nonBreakingSpaceInLinkText' (default value \"1\"). Example:\n\n" .
+                  $allIndent . "    <https://pmortensen.eu/world/EditOverflow.php?LookUpTerm=Pass%20by%20Reference&nonBreakingSpaceInLinkText=0>\n\n" .
+                  $allIndent . "    <http://localhost/world/EditOverflow.php?OverflowStyle=Native&LookUpTerm=Pass%20by%20Reference&nonBreakingSpaceInLinkText=0>\n\n" .
+
+                  "\n" # Some extra spacing at the end
                 );
 
             #echo

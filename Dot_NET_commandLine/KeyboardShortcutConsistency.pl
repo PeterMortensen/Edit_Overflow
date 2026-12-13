@@ -391,6 +391,9 @@ if ($proceedWithMainProcessing)
                     # In PHP test code
                     (/test_transformFor_YouTubeComments/) ||
 
+                    # In the PHP-generated HTML content
+                    (/localhost/) ||
+
                     # Also test_transformFor_YouTubeComments(),
                     # but on a separate line.
                     (/Neomi/) ||
@@ -430,6 +433,7 @@ if ($proceedWithMainProcessing)
                     ($URL eq 'http://z80.info/zip/z80cpu_um.pdf')                                                                                             ||  # 11
                     ($URL eq 'http://www.laputan.org/pub/papers/Cathedral-Paper.pdf')                                                                         ||  # 12
                     ($URL eq 'http://www.catb.org/~esr/faqs/smart-questions.html')                                                                            ||  # 13. An alternative is <https://github.com/selfteaching/How-To-Ask-Questions-The-Smart-Way/blob/master/How-To-Ask-Questions-The-Smart-Way.md#introduction>.
+
                     0
                   )
                )
