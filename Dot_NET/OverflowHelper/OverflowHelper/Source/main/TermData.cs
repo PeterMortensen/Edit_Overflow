@@ -878,6 +878,7 @@ namespace OverflowHelper.core
             correctionAdd("manu", "manufacturer");
             correctionAdd("Mfgr", "manufacturer");
             correctionAdd("mfgr", "manufacturer");
+            correctionAdd("manf", "manufacturer");
             correctionAdd("mfg", "manufacturer");
             correctionAdd("mfr", "manufacturer");
 
@@ -1343,6 +1344,41 @@ namespace OverflowHelper.core
             correctionAdd("neigbours", "neighbours");
             correctionAdd("neighbors", "neighbours");
             correctionAdd("neibors", "neighbours");
+
+            // The verb
+            correctionAdd("extent", "extend");
+
+            correctionAdd("exteneng", "extends");
+            correctionAdd("extnend", "extends");
+
+            correctionAdd("extendad", "extended");
+            correctionAdd("extented", "extended");
+            correctionAdd("extendet", "extended");
+            correctionAdd("extende", "extended");
+
+            correctionAdd("extendible", "extendable");
+            correctionAdd("extensible", "extendable");
+            correctionAdd("extenable", "extendable");
+
+            correctionAdd("exentension", "extension");
+            correctionAdd("extensinon", "extension");
+            correctionAdd("Extenstion", "extension");
+            correctionAdd("extenstion", "extension");
+            correctionAdd("extention", "extension");
+            correctionAdd("Extention", "extension");
+            correctionAdd("extensión", "extension");
+            correctionAdd("extesion", "extension");
+            correctionAdd("exension", "extension");
+            correctionAdd("extation", "extension");
+
+            correctionAdd("Extenstions", "extensions");
+            correctionAdd("extentions", "extensions");
+            correctionAdd("Extentions", "extensions");
+
+            correctionAdd("be extension", "by extension");
+
+            correctionAdd("Extension Method", "extension method");
+            correctionAdd("extention method", "extension method");
 
             // Related to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
@@ -6628,6 +6664,7 @@ namespace OverflowHelper.core
 
             correctionAdd("solutiuons", "solutions");
             correctionAdd("Solutions", "solutions");
+            correctionAdd("solutoins", "solutions"); // A true typo
             correctionAdd("soltions", "solutions");
             correctionAdd("soluions", "solutions");
             correctionAdd("soulions", "solutions");
@@ -8479,6 +8516,7 @@ namespace OverflowHelper.core
 
             correctionAdd("rivaling", "rival");
 
+            correctionAdd("ocer", "over"); // A true typo
             correctionAdd("ove", "over");
 
             correctionAdd("ild", "old");
@@ -35217,8 +35255,8 @@ namespace OverflowHelper.core
             correctionAdd("System C", "SystemC");
 
             // Linux
-            correctionAdd("shitstainD", "systemd");
             correctionAdd("ShitstainD", "systemd");
+            correctionAdd("shitstainD", "systemd");
             correctionAdd("System D", "systemd");
             correctionAdd("systemD", "systemd");
             correctionAdd("SystemD", "systemd");
@@ -49745,6 +49783,7 @@ namespace OverflowHelper.core
             correctionAdd("momment", "moment");
             correctionAdd("momemnt", "moment");
             correctionAdd("moemnt", "moment");
+            correctionAdd("Moment", "moment");
 
             correctionAdd("momments", "moments");
             correctionAdd("koments", "moments"); // A true typo
@@ -62914,6 +62953,7 @@ namespace OverflowHelper.core
 
             correctionAdd("bunkers", "bonkers");
 
+            correctionAdd("fcrazy", "crazy"); // A true typo
             correctionAdd("crasy", "crazy");
             correctionAdd("cracy", "crazy");
 
@@ -74245,6 +74285,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("qwertykeys", "Qwertykeys");
             correctionAdd("qwertykesy", "Qwertykeys"); // Partly a true typo
+            correctionAdd("QwertyKeys", "Qwertykeys");
             correctionAdd("Qwertykey", "Qwertykeys");
             correctionAdd("qwertykey", "Qwertykeys");
             correctionAdd("QK", "Qwertykeys");
@@ -82665,40 +82706,6 @@ namespace OverflowHelper.core
 
             correctionAdd("derth", "dearth");
 
-            // The verb
-            correctionAdd("extent", "extend");
-
-            correctionAdd("exteneng", "extends");
-            correctionAdd("extnend", "extends");
-
-            correctionAdd("extendad", "extended");
-            correctionAdd("extented", "extended");
-            correctionAdd("extendet", "extended");
-            correctionAdd("extende", "extended");
-
-            correctionAdd("extendible", "extendable");
-            correctionAdd("extensible", "extendable");
-            correctionAdd("extenable", "extendable");
-
-            correctionAdd("exentension", "extension");
-            correctionAdd("extensinon", "extension");
-            correctionAdd("Extenstion", "extension");
-            correctionAdd("extenstion", "extension");
-            correctionAdd("extention", "extension");
-            correctionAdd("Extention", "extension");
-            correctionAdd("extensión", "extension");
-            correctionAdd("extesion", "extension");
-            correctionAdd("exension", "extension");
-            correctionAdd("extation", "extension");
-
-            correctionAdd("extentions", "extensions");
-            correctionAdd("Extentions", "extensions");
-
-            correctionAdd("be extension", "by extension");
-
-            correctionAdd("Extension Method", "extension method");
-            correctionAdd("extention method", "extension method");
-
             correctionAdd("targeet", "target");
             correctionAdd("Traget", "target");
             correctionAdd("traget", "target");
@@ -88876,6 +88883,7 @@ namespace OverflowHelper.core
             //     Includes:
             //       Hold Fn1 + J + Z down for three seconds to reset the keyboard.
             //
+            correctionAdd("Keychrone k7", "Keychron K7 (65%)");
             correctionAdd("Keychron K7", "Keychron K7 (65%)");
             correctionAdd("keychron k7", "Keychron K7 (65%)");
             correctionAdd("K7", "Keychron K7 (65%)");
@@ -93769,6 +93777,7 @@ namespace OverflowHelper.core
             correctionAdd("Keychron V5 ISO (95%)", "Keychron V5, a reasonably priced fully macro-capable QMK-based mechanical keyboard");
             correctionAdd("Keychron V5 ISO", "Keychron V5, a reasonably priced fully macro-capable QMK-based mechanical keyboard");
             correctionAdd("Keychron V5", "Keychron V5, a reasonably priced fully macro-capable QMK-based mechanical keyboard");
+            correctionAdd("a V5", "Keychron V5, a reasonably priced fully macro-capable QMK-based mechanical keyboard");
             correctionAdd("v5", "Keychron V5, a reasonably priced fully macro-capable QMK-based mechanical keyboard");
             correctionAdd("V5", "Keychron V5, a reasonably priced fully macro-capable QMK-based mechanical keyboard");
 
@@ -105510,6 +105519,8 @@ namespace OverflowHelper.core
             correctionAdd("Castling", "castling");
 
             // Chess
+            correctionAdd("Flea in kettle", "fianchetto"); // A reference to rock band Red Hot Chili Peppers' Michael Peter Balzary, artist name "Flea"
+            correctionAdd("flea in kettle", "fianchetto");
             correctionAdd("finnechetto", "fianchetto");
             correctionAdd("finneketto", "fianchetto");
             correctionAdd("Fianchetto", "fianchetto");
@@ -105524,6 +105535,10 @@ namespace OverflowHelper.core
             correctionAdd("Fianchettling", "fianchettoing");
 
             // Chess
+            correctionAdd("Double Flea in Kettle", "double fianchetto"); // A reference to rock band Red Hot Chili Peppers' Michael Peter Balzary, artist name "Flea"
+            correctionAdd("Double Flea in kettle", "double fianchetto"); // A reference to rock band Red Hot Chili Peppers' Michael Peter Balzary, artist name "Flea"
+            correctionAdd("Double flea in Kettle", "double fianchetto");
+            correctionAdd("Double flea in kettle", "double fianchetto");
             correctionAdd("double Fianchetto", "double fianchetto");
 
             // Chess
@@ -107524,12 +107539,6 @@ namespace OverflowHelper.core
             correctionAdd("celebrety", "celebrity");
             correctionAdd("Celebrity", "celebrity");
             correctionAdd("celeb", "celebrity");
-
-            correctionAdd("clubbutic", "clbuttic");
-            correctionAdd("clibbotic", "clbuttic");
-            correctionAdd("clibatic", "clbuttic");
-            correctionAdd("Clbuttic", "clbuttic");
-            correctionAdd("clebatic", "clbuttic");
 
             correctionAdd("discriminaty", "discriminatory");
 
@@ -110013,14 +110022,20 @@ namespace OverflowHelper.core
             correctionAdd("enSH*Tification", "enshittification");
             correctionAdd("ensh*tification", "enshittification");
 
-            correctionAdd("SOL", "shit out of luck");
-            correctionAdd("SoL", "shit out of luck");
-
             // Note: "shit" is in an alternative word set
             correctionAdd("p.o.s", "piece of shit");
             correctionAdd("POS", "piece of shit");
 
-            correctionAdd("shit-post", "shitpost");
+            correctionAdd("SOL", "shit out of luck");
+            correctionAdd("SoL", "shit out of luck");
+
+            correctionAdd("don't give a shit", "give a shit"); // Not 100% correct
+            correctionAdd("don't give a ****", "give a shit"); // Not 100% correct
+            correctionAdd("give a ****", "give a shit");
+
+            correctionAdd("shit hit the fan", "the shit hit the fan");
+            correctionAdd("SHTF", "the shit hit the fan");
+            correctionAdd("fan", "the shit hit the fan"); // For the cross-reference
 
             // Note: "shit" is in an alternative word set
             correctionAdd("shaatty", "shitty");
@@ -110029,6 +110044,9 @@ namespace OverflowHelper.core
             correctionAdd("$itty", "shitty");
 
             correctionAdd("shitiest", "shittiest");
+
+            correctionAdd("SH!TLESS", "shitless");
+            correctionAdd("sh!tless", "shitless");
 
             // Note: "shit" is in an alternative word set
             correctionAdd("shite show", "shit show");
@@ -110041,26 +110059,21 @@ namespace OverflowHelper.core
             correctionAdd("sh*tshow", "shit show");
             correctionAdd("shitshow", "shit show");
 
-            correctionAdd("bollocs", "bollocks");
-            correctionAdd("bollox", "bollocks");
-
-            correctionAdd("bullsh*tting", "bullshitting");
-
-            correctionAdd("SH!TLESS", "shitless");
-            correctionAdd("sh!tless", "shitless");
-
             correctionAdd("sXXtstorm", "shitstorm");
+
+            correctionAdd("shit-post", "shitpost");
 
             correctionAdd("shitppsting", "shitposting");
             correctionAdd("SH!TPOSTING", "shitposting");
             correctionAdd("sh!tposting", "shitposting");
 
-            correctionAdd("shit hit the fan", "the shit hit the fan");
-            correctionAdd("SHTF", "the shit hit the fan");
-            correctionAdd("fan", "the shit hit the fan"); // For the cross-reference
-
             // Idiomatic
             correctionAdd("holy sh*t", "holy shit");
+
+            correctionAdd("bullsh*tting", "bullshitting");
+
+            correctionAdd("bollocs", "bollocks");
+            correctionAdd("bollox", "bollocks");
 
             // The verb
             correctionAdd("necro posting", "necroposting");
@@ -110078,11 +110091,17 @@ namespace OverflowHelper.core
 
             correctionAdd("butt hurt", "butthurt");
 
-            correctionAdd("smart-ass", "smartass");
+            correctionAdd("clubbutic", "clbuttic");
+            correctionAdd("clibbotic", "clbuttic");
+            correctionAdd("clibatic", "clbuttic");
+            correctionAdd("Clbuttic", "clbuttic");
+            correctionAdd("clebatic", "clbuttic");
 
             correctionAdd("*ss", "ass");
             correctionAdd("A$$", "ass");
             correctionAdd("a$$", "ass");
+
+            correctionAdd("smart-ass", "smartass");
 
             correctionAdd("ass hole", "asshole");
             correctionAdd("arsehole", "asshole");
@@ -124112,8 +124131,6 @@ namespace OverflowHelper.core
 
             URL_Add("middlewomen", "https://en.wiktionary.org/wiki/middlewoman#Noun");
 
-            URL_Add("bollocks", "https://en.wiktionary.org/wiki/bollocks#Noun");
-
             URL_Add("retry", "https://en.wiktionary.org/wiki/retry#Verb");
 
             URL_Add("abysmally", "https://en.wiktionary.org/wiki/abysmally#Adverb");
@@ -133470,8 +133487,6 @@ namespace OverflowHelper.core
 
             URL_Add("tactical downvoting on Stack Overflow", "https://meta.stackexchange.com/questions/22771/the-answer-to-tactical-downvoting-problem");
 
-            URL_Add("clbuttic", "https://en.wikipedia.org/wiki/Scunthorpe_problem");
-
             URL_Add("PWD", "https://unix.stackexchange.com/questions/174990/what-is-pwd-vs-current-working-directory");
 
             URL_Add("vectorizing", "https://en.wiktionary.org/wiki/vectorize#Verb");
@@ -133621,10 +133636,6 @@ namespace OverflowHelper.core
             URL_Add("pandas.read_csv()", "https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html");
 
             URL_Add("GeoPandas", "https://geopandas.org/en/stable/about.html");
-
-            URL_Add("pissing", "https://en.wiktionary.org/wiki/pissing#Noun");
-
-            URL_Add("pissed", "https://en.wiktionary.org/wiki/pissing#Noun");
 
             URL_Add("Cline", "https://github.com/cline/cline/wiki");
 
@@ -137561,8 +137572,6 @@ namespace OverflowHelper.core
 
             URL_Add("nonexecutable", "https://en.wiktionary.org/wiki/nonexecutable#Adjective");
 
-            URL_Add("smartass", "https://en.wiktionary.org/wiki/smartass#Noun");
-
             URL_Add("CLMUL", "https://en.wikipedia.org/wiki/CLMUL_instruction_set");
 
             URL_Add("SPI", "https://en.wikipedia.org/wiki/Serial_Peripheral_Interface"); // Old: https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus
@@ -137916,10 +137925,6 @@ namespace OverflowHelper.core
             URL_Add("urgent", "https://en.wiktionary.org/wiki/urgent#Adjective");
 
             URL_Add("urgency", "https://en.wiktionary.org/wiki/urgency#Noun");
-
-            URL_Add("hamburger button", "https://en.wikipedia.org/wiki/Hamburger_button");
-
-            URL_Add("I Can Has Cheezburger?", "https://en.wikipedia.org/wiki/I_Can_Has_Cheezburger%3F");
 
             URL_Add("pushd", "https://en.wikipedia.org/wiki/Pushd_and_popd");
 
@@ -148695,8 +148700,6 @@ namespace OverflowHelper.core
 
             URL_Add("lower-than-expected", "https://dictionary.cambridge.org/dictionary/english/lower-than-expected");
 
-            URL_Add("the shit hit the fan", "https://dictionary.cambridge.org/dictionary/english/shit-hits-the-fan");
-
             URL_Add("it’s safe to say that", "https://dictionary.cambridge.org/dictionary/english/it-s-safe-to-say-that");
 
             URL_Add("on an as-needed basis", "https://dictionary.cambridge.org/us/example/english/as-needed-basis");
@@ -149637,11 +149640,25 @@ namespace OverflowHelper.core
 
             URL_Add("subtrees", "https://en.wiktionary.org/wiki/subtree#Noun");
 
+            URL_Add("Btrfs", "https://en.wikipedia.org/wiki/Btrfs");
+
+            URL_Add("Butterworth filter", "https://en.wikipedia.org/wiki/Butterworth_filter");
+
+            URL_Add("butterfly effect", "https://en.wikipedia.org/wiki/Butterfly_effect");
+
+            URL_Add("button", "https://en.wiktionary.org/wiki/button#Noun");
+
+            URL_Add("push button", "https://en.wikipedia.org/wiki/Button_(computing)");
+
+            URL_Add("radio button", "https://en.wikipedia.org/wiki/Radio_button");
+
+            URL_Add("hamburger button", "https://en.wikipedia.org/wiki/Hamburger_button");
+
+            URL_Add("I Can Has Cheezburger?", "https://en.wikipedia.org/wiki/I_Can_Has_Cheezburger%3F");
+
             URL_Add("push", "https://en.wiktionary.org/wiki/push#Verb");
 
             URL_Add("pushback", "https://en.wiktionary.org/wiki/pushback#Noun");
-
-            URL_Add("push button", "https://en.wikipedia.org/wiki/Button_(computing)");
 
             URL_Add("bottom-most", "https://en.wiktionary.org/wiki/bottom-most#Adjective");
 
@@ -149652,14 +149669,6 @@ namespace OverflowHelper.core
             URL_Add("bottoming out", "https://keyboardsexpert.com/bottoming-out-keyboard-switches/");
 
             URL_Add("bottomed out", "https://en.wiktionary.org/wiki/bottom_out#Verb");
-
-            URL_Add("Btrfs", "https://en.wikipedia.org/wiki/Btrfs");
-
-            URL_Add("Butterworth filter", "https://en.wikipedia.org/wiki/Butterworth_filter");
-
-            URL_Add("butterfly effect", "https://en.wikipedia.org/wiki/Butterfly_effect");
-
-            URL_Add("button", "https://en.wiktionary.org/wiki/button#Noun");
 
             URL_Add("Google News", "https://en.wikipedia.org/wiki/Google_News");
 
@@ -149921,17 +149930,19 @@ namespace OverflowHelper.core
 
             URL_Add("swearing", "https://en.wiktionary.org/wiki/swear#Verb");
 
-            URL_Add("shit out of luck", "https://en.wiktionary.org/wiki/shit_out_of_luck#Adjective");
-
-            URL_Add("piece of shit", "https://en.wiktionary.org/wiki/POS#Noun");
-
             URL_Add("enshittify", "https://en.wiktionary.org/wiki/enshittify#Verb");
 
             URL_Add("enshittified", "https://en.wiktionary.org/wiki/enshittify#Verb");
 
             URL_Add("enshittification", "https://en.wiktionary.org/wiki/enshittification#Noun");
 
-            URL_Add("bullshitting", "https://en.wiktionary.org/wiki/bullshit#Verb");
+            URL_Add("piece of shit", "https://en.wiktionary.org/wiki/POS#Noun");
+
+            URL_Add("shit out of luck", "https://en.wiktionary.org/wiki/shit_out_of_luck#Adjective");
+
+            URL_Add("give a shit", "https://en.wiktionary.org/wiki/give_a_shit#Verb");
+
+            URL_Add("the shit hit the fan", "https://dictionary.cambridge.org/dictionary/english/shit-hits-the-fan");
 
             URL_Add("shitty", "https://en.wiktionary.org/wiki/shitty#Adjective");
 
@@ -149949,21 +149960,33 @@ namespace OverflowHelper.core
 
             URL_Add("holy shit", "https://en.wiktionary.org/wiki/holy_shit#Interjection");
 
+            URL_Add("bullshitting", "https://en.wiktionary.org/wiki/bullshit#Verb");
+
+            URL_Add("bollocks", "https://en.wiktionary.org/wiki/bollocks#Noun");
+
             URL_Add("Landau and Lifshitz (text book)", "https://en.wikipedia.org/wiki/Course_of_Theoretical_Physics");
 
-            URL_Add("suck", "https://en.wiktionary.org/wiki/suck#Verb");
+            URL_Add("pissing", "https://en.wiktionary.org/wiki/pissing#Noun");
 
-            URL_Add("sucks", "https://en.wiktionary.org/wiki/suck#Verb");
-
-            URL_Add("asshole", "https://en.wiktionary.org/wiki/asshole#Noun");
-
-            URL_Add("ass", "https://en.wiktionary.org/wiki/ass#Noun_2");
+            URL_Add("pissed", "https://en.wiktionary.org/wiki/pissing#Noun");
 
             URL_Add("butt", "https://en.wiktionary.org/wiki/butt#Noun");
 
             URL_Add("butthurt", "https://en.wiktionary.org/wiki/butthurt#Adjective");
 
+            URL_Add("clbuttic", "https://en.wikipedia.org/wiki/Scunthorpe_problem");
+
+            URL_Add("ass", "https://en.wiktionary.org/wiki/ass#Noun_2");
+
+            URL_Add("smartass", "https://en.wiktionary.org/wiki/smartass#Noun");
+
+            URL_Add("asshole", "https://en.wiktionary.org/wiki/asshole#Noun");
+
             URL_Add("cunt", "https://en.wiktionary.org/wiki/cunt#Noun");
+
+            URL_Add("suck", "https://en.wiktionary.org/wiki/suck#Verb");
+
+            URL_Add("sucks", "https://en.wiktionary.org/wiki/suck#Verb");
 
             URL_Add("fuck you money", "https://lifehacker.com/how-much-is-enough-a-formula-for-fu-money-5925077");
 
@@ -151661,8 +151684,6 @@ namespace OverflowHelper.core
             URL_Add("software-defined radio", "https://en.wikipedia.org/wiki/Software-defined_radio");
 
             URL_Add("Multi-Use Radio Service", "https://en.wikipedia.org/wiki/Multi-Use_Radio_Service");
-
-            URL_Add("radio button", "https://en.wikipedia.org/wiki/Radio_button");
 
             URL_Add("radioisotope thermoelectric generator", "https://en.wikipedia.org/wiki/Radioisotope_thermoelectric_generator");
 
@@ -163755,6 +163776,8 @@ namespace OverflowHelper.core
             correctionAdd("Magnus Carlson_", "Magnus Carlsen_");
             correctionAdd("Cagnus Marlson_", "Magnus Carlsen_");
             correctionAdd("wizard of Oslo_", "Magnus Carlsen_");
+            correctionAdd("Wizard Of Oslo_", "Magnus Carlsen_");
+            correctionAdd("Wizard of Oslo_", "Magnus Carlsen_");
             correctionAdd("the chess GOAT_", "Magnus Carlsen_");
             correctionAdd("the chess goat_", "Magnus Carlsen_");
             correctionAdd("mighty Magnus_", "Magnus Carlsen_");
@@ -165383,6 +165406,7 @@ namespace OverflowHelper.core
             correctionAdd("s**t_", "shit_");
             correctionAdd("S***_", "shit_");
             correctionAdd("s***_", "shit_");
+            correctionAdd("****_", "shit_");
             correctionAdd("$H!T_", "shit_");
             correctionAdd("$h!t_", "shit_");
             correctionAdd("$&!T_", "shit_");
