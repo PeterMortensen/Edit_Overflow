@@ -12636,7 +12636,7 @@ namespace OverflowHelper.core
             correctionAdd("Arch", "Arch Linux");
 
             // Arch Linux
-            correctionAdd("AUR", "Arch User Repository");
+            correctionAdd("AUR", "Arch User Repository"); // The official abbr.
             correctionAdd("aur", "Arch User Repository");
 
             // Arch Linux
@@ -15213,6 +15213,8 @@ namespace OverflowHelper.core
             correctionAdd("knowledge-base", "knowledge base");
             correctionAdd("knowledgebase", "knowledge base");
             correctionAdd("knowledgbase", "knowledge base");
+
+            correctionAdd("Connoisseur", "connoisseur");
 
             // Note: "to my knowledge" is in an alternative word set
             correctionAdd("knowe", "know");
@@ -30593,6 +30595,7 @@ namespace OverflowHelper.core
             correctionAdd("nsa", "National Security Agency");
 
             correctionAdd("fbi", "FBI");
+            correctionAdd("Fbi", "FBI");
 
             correctionAdd("chairforce", "United States Air Force");
             correctionAdd("Air Force", "United States Air Force");
@@ -32200,6 +32203,9 @@ namespace OverflowHelper.core
 
             correctionAdd("spin orbital coupling", "spin–orbit coupling");
             correctionAdd("Spin orbital coupling", "spin–orbit coupling");
+
+            correctionAdd("hydride", "hybrid");
+            correctionAdd("Hybrid", "hybrid");
 
             correctionAdd("orbiatal", "orbital");
 
@@ -36587,7 +36593,9 @@ namespace OverflowHelper.core
             correctionAdd("configs", "configurations");
             correctionAdd("Configs", "configurations");
 
-            correctionAdd("configurater", "configurator");
+            // Note: "configurator" is in an alternative word set
+            correctionAdd("configuraters", "configurators");
+            correctionAdd("Configurators", "configurators");
 
             correctionAdd("mis-configuring", "misconfiguring");
 
@@ -67122,9 +67130,6 @@ namespace OverflowHelper.core
             correctionAdd("Best practices", "best practices");
             correctionAdd("Best Practices", "best practices");
 
-            correctionAdd("hydride", "hybrid");
-            correctionAdd("Hybrid", "hybrid");
-
             correctionAdd("templete", "template");
 
             correctionAdd("templateied", "templated");
@@ -68250,6 +68255,17 @@ namespace OverflowHelper.core
             //     to factory defaults on QMK keyboards
             //
             //     Old: <https://github.com/qmk/qmk_firmware/blob/master/docs/feature_bootmagic.md>
+            //
+            // See also entries here in this word list:
+            //
+            //   "QMK community modules__"
+            //
+            //   "QMK Configurator"
+            //
+            //   "QMK keycode_"
+            //     The list of all of them
+            //
+            //   "QMK keyboard modifier keys___"
             //
             correctionAdd("qmk", "QMK");
             correctionAdd("QKM", "QMK");
@@ -69537,6 +69553,13 @@ namespace OverflowHelper.core
             // application))
             //
             // Third-party Vial precompiled firmware:
+            //
+            //   <https://github.com/tymon3310/keychron-vial>
+            //     Keychron Vial
+            //
+            //     For example, claimed to work for K9 Max:
+            //
+            //       <https://www.reddit.com/r/Keychron/comments/1ylj9ep/low_profile_60_shootout_air65_vs_k9_max_from_a/>
             //
             //   <https://github.com/SRGBmods/QMK-Binaries/tree/main/QMK%2BVIA%2BVial-Firmware/10_12_25>
             //   Old: <https://github.com/SRGBmods/QMK-Binaries/tree/main/QMK%2BVIA%2BVial-Firmware/04_15_2024>
@@ -74752,6 +74775,9 @@ namespace OverflowHelper.core
             correctionAdd("Keychron product design blunder", "Keychron poor product design");
             correctionAdd("poor product design", "Keychron poor product design");
 
+            correctionAdd("Keychron Discord", "Keychron Discord channel");
+            correctionAdd("Keychron", "Keychron Discord channel");
+
             // A gamery feature to launch applications on Windows and Mac
             //
             // Alternative URLs:
@@ -77490,6 +77516,8 @@ namespace OverflowHelper.core
 
             correctionAdd("symoblic", "symbolic"); // A true typo
             correctionAdd("sybolic", "symbolic");
+
+            correctionAdd("Symbolically", "symbolically");
 
             correctionAdd("linkaege", "linkage");
             correctionAdd("linakege", "linkage");
@@ -83813,8 +83841,8 @@ namespace OverflowHelper.core
             correctionAdd("Hamburger menu", "hamburger button");
             correctionAdd("burger menu", "hamburger button");
 
-            correctionAdd("radiobutton", "radio button");
             correctionAdd("radion button", "radio button");
+            correctionAdd("radiobutton", "radio button");
             correctionAdd("radio box", "radio button");
 
             correctionAdd("saleor", "Saleor");
@@ -128440,8 +128468,6 @@ namespace OverflowHelper.core
 
             URL_Add("Ansible playbook", "https://en.wikipedia.org/wiki/Ansible_(software)#Playbooks");
 
-            URL_Add("hybrid", "https://en.wiktionary.org/wiki/hybrid#Adjective");
-
             URL_Add("turnaround time", "https://en.wiktionary.org/wiki/turnaround_time#Noun");
 
             URL_Add("Haystack", "https://en.wikipedia.org/wiki/Deepset");
@@ -134907,6 +134933,8 @@ namespace OverflowHelper.core
             URL_Add("symbols", "https://en.wiktionary.org/wiki/symbol#Noun");
 
             URL_Add("symbolic", "https://en.wiktionary.org/wiki/symbolic#Adjective");
+
+            URL_Add("symbolically", "https://en.wiktionary.org/wiki/symbolically#Adverb");
 
             URL_Add("symbolic link", "https://en.wikipedia.org/wiki/Symbolic_link");
 
@@ -142377,6 +142405,8 @@ namespace OverflowHelper.core
 
             URL_Add("Keychron poor product design", "https://www.reddit.com/r/Keychron/comments/1gk35qy/comment/lvi59ob/");
 
+            URL_Add("Keychron Discord channel", "https://discord.com/invite/HAYbRrTsjN");
+
             URL_Add("Keychron Assist", "https://www.keychron.com/blogs/news/how-to-download-and-install-keychron-assist");
 
             URL_Add("Keychron Engine", "https://www.keychron.com/pages/learn-more-how-to-use-keychron-mouse-software");
@@ -145819,8 +145849,6 @@ namespace OverflowHelper.core
 
             URL_Add("configuration", "https://en.wiktionary.org/wiki/configuration#Noun"); // Old: https://en.wiktionary.org/wiki/configuration
 
-            URL_Add("configurator", "https://en.wiktionary.org/wiki/configurator#Noun");
-
             URL_Add("preconfigured", "https://en.wiktionary.org/wiki/preconfigure#Verb");
 
             URL_Add("misconfigured", "https://en.wiktionary.org/wiki/misconfigure#Verb");
@@ -145828,6 +145856,8 @@ namespace OverflowHelper.core
             URL_Add("misconfiguring", "https://en.wiktionary.org/wiki/misconfigure#Verb");
 
             URL_Add("configurations", "https://en.wiktionary.org/wiki/configuration#Noun");
+
+            URL_Add("configurators", "https://en.wiktionary.org/wiki/configurator#Noun");
 
             URL_Add("configuration management", "https://en.wikipedia.org/wiki/Configuration_management");
 
@@ -149225,6 +149255,8 @@ namespace OverflowHelper.core
 
             URL_Add("spin–orbit coupling", "https://en.wikipedia.org/wiki/Spin%E2%80%93orbit_interaction");
 
+            URL_Add("hybrid", "https://en.wiktionary.org/wiki/hybrid#Adjective");
+
             URL_Add("orbital", "https://en.wiktionary.org/wiki/orbital#Adjective");
 
             URL_Add("sp2", "https://en.wikipedia.org/wiki/Orbital_hybridisation#sp2");
@@ -151101,6 +151133,8 @@ namespace OverflowHelper.core
             URL_Add("knowledge transfer", "https://en.wikipedia.org/wiki/Knowledge_transfer");
 
             URL_Add("knowledge base", "https://en.wiktionary.org/wiki/knowledge_base#Noun");
+
+            URL_Add("connoisseur", "https://en.wiktionary.org/wiki/connoisseur#Noun");
 
             URL_Add("zero-knowledge proof", "https://en.wikipedia.org/wiki/Zero-knowledge_proof");
 
@@ -156154,6 +156188,9 @@ namespace OverflowHelper.core
             correctionAdd("MODS_", "modifications_");
 
             correctionAdd("miniature snap-action switch_", "micro switch_");
+
+            correctionAdd("configurater_", "configurator_");
+            correctionAdd("Configurator_", "configurator_");
 
             // QMK / Via: Keychron's clone of Via (with some extra
             // features, like updating of the firmware, apparently
@@ -174929,6 +174966,8 @@ namespace OverflowHelper.core
 
             URL_Add("slightly reduced selection of keycaps_", "https://switchandclick.com/mechanical-keyboard-switch-guide/");
 
+            URL_Add("configurator_", "https://en.wiktionary.org/wiki/configurator#Noun");
+
             URL_Add("Keychron Launcher_", "https://www.launcher.keychron.com/#/keymap");
 
             URL_Add("MasterPlus+_", "https://www.reddit.com/r/coolermaster/comments/193b652/coolermaster_masterplus_v194_released_december_27/");
@@ -187564,6 +187603,9 @@ namespace OverflowHelper.core
             //
             // Alternative URLs (some of these belong in the "QMK" entry):
             //
+            //   <https://discord.com/invite/HAYbRrTsjN>
+            //     Keychron Discord channel
+            //
             //   <https://github.com/Keychron/Keychron-Keyboards-Hardware-Designs>
             //   <https://github.com/Keychron/Keychron-Keyboards-Hardware-Design/issues>
             //     Keychron hardware design
@@ -187651,9 +187693,6 @@ namespace OverflowHelper.core
             //
             //     The "T" in the logo "TK" comes from
             //     the original company name, "Keytron".
-            //
-            //   <https://discord.com/invite/HAYbRrTsjN>
-            //     Keychron Discord channel
             //
             //   <https://keychronsupport.zendesk.com>
             //     Well-hidden Keychron support site...
