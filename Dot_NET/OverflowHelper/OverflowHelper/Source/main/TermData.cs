@@ -7816,6 +7816,9 @@ namespace OverflowHelper.core
             correctionAdd("medium-size", "medium-sized");
             correctionAdd("medium size", "medium-sized");
 
+            correctionAdd("full size", "full-size");
+            correctionAdd("fill-size", "full-size");
+
             correctionAdd("synthetize", "synthetise");
             correctionAdd("sinthetize", "synthetise");
 
@@ -18426,8 +18429,9 @@ namespace OverflowHelper.core
 
             correctionAdd("MacBook pro m2", "MacBook Pro (M2)");
             correctionAdd("Macbook Pro M2", "MacBook Pro (M2)");
-            correctionAdd("M2 Macbook Pro", "MacBook Pro (M2)");
+            correctionAdd("MacBook Pro m2", "MacBook Pro (M2)");
             correctionAdd("MacBook Pro M2", "MacBook Pro (M2)");
+            correctionAdd("M2 Macbook Pro", "MacBook Pro (M2)");
             correctionAdd("M2 MBP", "MacBook Pro (M2)");
             correctionAdd("mbp m2", "MacBook Pro (M2)");
             correctionAdd("Mac M2", "MacBook Pro (M2)");
@@ -18939,6 +18943,7 @@ namespace OverflowHelper.core
             correctionAdd("macOS version 26", "macOS v26 (Tahoe) (2026 vintage)");
             correctionAdd("MacOS Tahoe 26", "macOS v26 (Tahoe) (2026 vintage)");
             correctionAdd("macos tahoe 26", "macOS v26 (Tahoe) (2026 vintage)");
+            correctionAdd("macOS 26 Tahoe", "macOS v26 (Tahoe) (2026 vintage)");
             correctionAdd("Mac OS Tahoe", "macOS v26 (Tahoe) (2026 vintage)");
             correctionAdd("MacOS Tahoe", "macOS v26 (Tahoe) (2026 vintage)");
             correctionAdd("macos tahoe", "macOS v26 (Tahoe) (2026 vintage)");
@@ -23821,6 +23826,8 @@ namespace OverflowHelper.core
             correctionAdd("artificial idiot", "simulated intelligence");
             correctionAdd("pseudo-AI", "simulated intelligence");
             correctionAdd("pseudo AI", "simulated intelligence");
+            correctionAdd("AI/SI", "simulated intelligence");
+            correctionAdd("SI/AI", "simulated intelligence");
             correctionAdd("A.I", "simulated intelligence");
             correctionAdd("ai", "simulated intelligence");
             correctionAdd("IA", "simulated intelligence");
@@ -28230,6 +28237,12 @@ namespace OverflowHelper.core
             correctionAdd("serice", "service");
 
             correctionAdd("dis-service", "disservice");
+
+            correctionAdd("transcation", "transaction");
+            correctionAdd("transation", "transaction");
+
+            correctionAdd("trasactional", "transactional");
+            correctionAdd("transactual", "transactional");
 
             correctionAdd("Transverse", "transverse");
 
@@ -69553,7 +69566,7 @@ namespace OverflowHelper.core
             // stand-alone client application (or client web
             // application))
             //
-            // Third-party Vial precompiled firmware:
+            // Third-party Vial firmware, incl. precompiled:
             //
             //   <https://github.com/tymon3310/keychron-vial>
             //     Keychron Vial
@@ -79729,13 +79742,11 @@ namespace OverflowHelper.core
 
             correctionAdd("transcieve", "transceive");
 
-            correctionAdd("transcation", "transaction");
-            correctionAdd("transation", "transaction");
-
             correctionAdd("transifex", "Transifex");
 
             correctionAdd("transparancy", "transparency");
             correctionAdd("transperancy", "transparency");
+            correctionAdd("trasparency", "transparency");
             correctionAdd("transpancy", "transparency");
 
             correctionAdd("Transpile", "transpile");
@@ -79764,8 +79775,6 @@ namespace OverflowHelper.core
             correctionAdd("translit", "transliteration");
 
             correctionAdd("Translucency", "translucency");
-
-            correctionAdd("trasactional", "transactional");
 
             correctionAdd("Agent Ransak", "Agent Ransack");
             correctionAdd("AgentRansak", "Agent Ransack");
@@ -81786,6 +81795,7 @@ namespace OverflowHelper.core
             correctionAdd("Libre Office", "LibreOffice");
             correctionAdd("libre office", "LibreOffice");
             correctionAdd("Libra office", "LibreOffice");
+            correctionAdd("Libra Office", "LibreOffice");
             correctionAdd("Libreoffice", "LibreOffice");
             correctionAdd("libreoffice", "LibreOffice");
             correctionAdd("libreOffice", "LibreOffice");
@@ -85723,13 +85733,17 @@ namespace OverflowHelper.core
             correctionAdd("inadeqate", "inadequate");
             correctionAdd("induqaute", "inadequate");
 
-            correctionAdd("chunck", "chunk");
-            correctionAdd("chucnk", "chunk");
-
             correctionAdd("chuncking", "chunking");
             correctionAdd("Chuncking", "chunking");
             correctionAdd("Chucking", "chunking");
             correctionAdd("chucking", "chunking");
+
+            // The noun
+            correctionAdd("chunck", "chunk");
+            correctionAdd("chucnk", "chunk");
+
+            // The noun
+            correctionAdd("chuncks", "chunks");
 
             correctionAdd("chunk-wise", "chunkwise");
 
@@ -88894,7 +88908,7 @@ namespace OverflowHelper.core
             correctionAdd("K6 pro", "Keychron K6 Pro (65%)"); // Has a strange space... Unicode code point U+00A0, "NO-BREAK SPACE". UTF-8 sequence 0xC2 0xA0. <https://www.utf8-chartable.de/unicode-utf8-table.pl?utf8=0x>. Search for it by the regular expression "\x{00A0}" ("\u00A0" in Visual Studio Code and some others).
             correctionAdd("K6 Pro", "Keychron K6 Pro (65%)");
             correctionAdd("K6 pro", "Keychron K6 Pro (65%)");
-            correctionAdd("M6 PRO", "Keychron K6 Pro (65%)");
+            correctionAdd("M6 PRO", "Keychron K6 Pro (65%)"); // A true typo
             correctionAdd("k6 pro", "Keychron K6 Pro (65%)");
             correctionAdd("K6pro", "Keychron K6 Pro (65%)");
 
@@ -94137,6 +94151,34 @@ namespace OverflowHelper.core
             correctionAdd("B2 Pro", "Keychron B2 Pro (95%)");
             correctionAdd("b2 pro", "Keychron B2 Pro (95%)");
 
+            // A 100-key (95%. Not true TKL) crippled wired and
+            // wireless (both Bluetooth and '2.4 GHz')
+            // QMK/Via-capable mechanical keyboard
+            // without a knob from Keychron.
+            //
+            // Notes:
+            //
+            //   * Has south-facing blinding light
+            //
+            //   * Like the P6 Ultra 8K, the knob is where
+            //     it belongs, in the upper-right corner
+            //
+            //   * Registered December 2026, the first in the J Ultra 8K series.
+            //
+            //   * Switch: Keychron Obsidian
+            //
+            //   * Keycaps: Shine-through Cherry profile
+            //
+            //   * There aren't any variants, at least not at this time
+            //
+            //   * The right Windows key is missing (so repurposing it for
+            //     the context menu key is not possible). A workaround is
+            //     use a hold-tab, e.g., for the Fn key.
+            //
+            correctionAdd("Keychron J17 Ultra 8K", "Keychron J17 Ultra 8K (95%)");
+            correctionAdd("J17 Ultra 8K", "Keychron J17 Ultra 8K (95%)");
+            correctionAdd("J17 Ultra", "Keychron J17 Ultra 8K (95%)");
+
             // A 100-key (95%. Not true TKL) wired and wireless
             // (both Bluetooth and '2.4 GHz')
             // mechanical keyboard from NuPhy.
@@ -94509,6 +94551,21 @@ namespace OverflowHelper.core
             correctionAdd("k4he", "Keychron K4 HE (95%)");
             correctionAdd("k4HE", "Keychron K4 HE (95%)");
             correctionAdd("K4HE", "Keychron K4 HE (95%)");
+
+            // A 101-key (95%. Not true TKL) crippled wired and wireless
+            // (both Bluetooth and '2.4 GHz') ZMK/Via-capable
+            // mechanical keyboard from Keychron
+            // without a knob.
+            //
+            // Notes:
+            //
+            //   * Based on ZMK, not QMK
+            //
+            //     But how is it flashed????
+            //    
+            correctionAdd("Keychron K4 Ultra 8K", "Keychron K4 Ultra 8K (95%)");
+            correctionAdd("K4 Ultra 8K", "Keychron K4 Ultra 8K (95%)");
+            correctionAdd("K4 ultra 8k", "Keychron K4 Ultra 8K (95%)");
 
             // A 101-key (95%. Not true TKL) crippled (wrt. missing
             // PgUp and PgDn, etc.) wired-only mechanical keyboard
@@ -100185,6 +100242,8 @@ namespace OverflowHelper.core
 
             // A wired and wireless (both Bluetooth and '2.4 GHz')
             // mouse from Keychron.
+            //
+            // There is also a newer M6 8K
             //
             // Keychron M6 configuration software:
             //
@@ -110205,6 +110264,7 @@ namespace OverflowHelper.core
 
             // Idiomatic
             correctionAdd("holy sh*t", "holy shit");
+            correctionAdd("Holy sh*t", "holy shit");
 
             correctionAdd("bullsh*tting", "bullshitting");
 
@@ -110279,6 +110339,7 @@ namespace OverflowHelper.core
 
             correctionAdd("effs up", "fucks up");
 
+            correctionAdd("f*cked up", "fucked up");
             correctionAdd("f-ed up", "fucked up");
 
             // The noun
@@ -122918,8 +122979,6 @@ namespace OverflowHelper.core
 
             URL_Add("typography", "https://en.wiktionary.org/wiki/typography#Noun");
 
-            URL_Add("chunk", "https://en.wiktionary.org/wiki/chunk#Noun");
-
             URL_Add("amoeba", "https://en.wikipedia.org/wiki/Amoeba");
 
             URL_Add("initial ramdisk", "https://en.wikipedia.org/wiki/Initial_ramdisk");
@@ -123699,8 +123758,6 @@ namespace OverflowHelper.core
             URL_Add("paywall", "https://en.wiktionary.org/wiki/paywall#Noun");
 
             URL_Add("Climate Data Operators", "https://en.wikipedia.org/wiki/Climate_Data_Operators");
-
-            URL_Add("unspent transaction output", "https://en.wikipedia.org/wiki/Unspent_transaction_output");
 
             URL_Add("sloppiness", "https://en.wiktionary.org/wiki/sloppiness#Noun");
 
@@ -126278,8 +126335,6 @@ namespace OverflowHelper.core
 
             URL_Add("live demonstration", "https://www.collinsdictionary.com/us/dictionary/english/live-demonstration");
 
-            URL_Add("chunkwise", "https://en.wiktionary.org/wiki/chunkwise#Adjective");
-
             URL_Add("Exasol", "https://en.wikipedia.org/wiki/Exasol");
 
             URL_Add("adaptive", "https://en.wiktionary.org/wiki/adaptive#Adjective");
@@ -128592,8 +128647,6 @@ namespace OverflowHelper.core
 
             URL_Add("array_filter()", "https://www.php.net/manual/en/function.array-filter.php");
 
-            URL_Add("array_chunk()", "https://www.php.net/manual/en/function.array-chunk.php");
-
             URL_Add("call_user_func_array()", "https://www.php.net/manual/en/function.call-user-func-array.php");
 
             URL_Add("date_create()", "https://www.php.net/manual/en/function.date-create.php");
@@ -128731,6 +128784,8 @@ namespace OverflowHelper.core
             URL_Add("PDOStatement::fetch()", "https://www.php.net/manual/en/pdostatement.fetch.php");
 
             URL_Add("empty()", "https://www.php.net/manual/en/function.empty.php");
+
+            URL_Add("array_chunk()", "https://www.php.net/manual/en/function.array-chunk.php");
 
             URL_Add("in for a penny, in for a pound", "https://en.wiktionary.org/wiki/in_for_a_penny,_in_for_a_pound#Proverb");
 
@@ -142483,6 +142538,8 @@ namespace OverflowHelper.core
 
             URL_Add("Keychron J8 HE 8K (80%) (proprietary keyboard firmware, not open source)", "https://www.keychron.com/products/keychron-j8-he-8k-magnetic-switch-keyboard");
 
+            URL_Add("Keychron J17 Ultra 8K (95%)", "https://www.keychron.com/products/keychron-j17-ultra-8k-wireless-custom-mechanical-keyboard");
+
             URL_Add("Keychron S1 (80%)", "https://www.keychron.com/products/keychron-s1-qmk-custom-mechanical-keyboard");
 
             URL_Add("Keychron C1 (85%)", "https://www.keychron.com/products/keychron-c1-wired-mechanical-keyboard");
@@ -142584,6 +142641,8 @@ namespace OverflowHelper.core
             URL_Add("Keychron K2 Ultra 8K (80%)", "https://www.keychron.com/products/keychron-k2-ultra-8k-wireless-custom-mechanical-keyboard");
 
             URL_Add("Keychron K3 Ultra 8K (80%)", "https://www.keychron.com/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard"); // Old: <https://www.keychron.com/pages/k3he-k3-ultra-prelaunch-organic>
+
+            URL_Add("Keychron K4 Ultra 8K (95%)", "https://www.keychron.com/products/keychron-k4-ultra-8k-wireless-custom-mechanical-keyboard");
 
             URL_Add("Keychron K5 Ultra 8K (105%)", "https://www.keychron.com/products/keychron-k5-ultra-8k-wireless-custom-mechanical-keyboard");
 
@@ -143052,64 +143111,6 @@ namespace OverflowHelper.core
             URL_Add("stepfather", "https://en.wiktionary.org/wiki/stepfather#Noun");
 
             URL_Add("step on a rake", "https://en.wiktionary.org/wiki/step_on_a_rake#Verb");
-
-            URL_Add("transliteration", "https://en.wiktionary.org/wiki/transliteration#Noun");
-
-            URL_Add("translucency", "https://en.wiktionary.org/wiki/translucency#Noun");
-
-            URL_Add("transport", "https://en.wiktionary.org/wiki/transport#Noun");
-
-            URL_Add("transport express régional", "https://en.wikipedia.org/wiki/Transport_express_r%C3%A9gional");
-
-            URL_Add("transparency", "https://en.wiktionary.org/wiki/transparency#Noun");
-
-            URL_Add("transaction", "https://en.wiktionary.org/wiki/transaction#Noun");
-
-            URL_Add("transactional", "https://en.wiktionary.org/wiki/transactional#Adjective");
-
-            URL_Add("transition", "https://en.wiktionary.org/wiki/transition#Noun");
-
-            URL_Add("transit", "https://en.wiktionary.org/wiki/transit#Noun");
-
-            URL_Add("transform", "https://en.wiktionary.org/wiki/transform#Noun");
-
-            URL_Add("transforms", "https://en.wiktionary.org/wiki/transform#Verb");
-
-            URL_Add("transforming", "https://en.wiktionary.org/wiki/transform#Verb");
-
-            URL_Add("transformable", "https://en.wiktionary.org/wiki/transformable#Adjective");
-
-            URL_Add("transformation", "https://en.wiktionary.org/wiki/transformation#Noun");
-
-            URL_Add("transformations", "https://en.wiktionary.org/wiki/transformation#Noun");
-
-            URL_Add("transformer", "https://en.wikipedia.org/wiki/Transformer");
-
-            URL_Add("transfer", "https://en.wiktionary.org/wiki/transfer#Noun");
-
-            URL_Add("transferring", "https://en.wiktionary.org/wiki/transferring#Verb");
-
-            URL_Add("transferred", "https://en.wiktionary.org/wiki/transfer#Verb");
-
-            URL_Add("transmit", "https://en.wiktionary.org/wiki/transmit#Verb");
-
-            URL_Add("transmits", "https://en.wiktionary.org/wiki/transmit#Verb");
-
-            URL_Add("transmitter", "https://en.wiktionary.org/wiki/transmitter#Noun");
-
-            URL_Add("transmitted", "https://en.wiktionary.org/wiki/transmit#Verb");
-
-            URL_Add("transmissibility", "https://en.wiktionary.org/wiki/transmissibility#Noun");
-
-            URL_Add("transmission", "https://en.wiktionary.org/wiki/transmission#Noun");
-
-            URL_Add("transceive", "https://en.wiktionary.org/wiki/transceive#Verb");
-
-            URL_Add("transceiver", "https://en.wikipedia.org/wiki/Transceiver");
-
-            URL_Add("transcribed", "https://en.wiktionary.org/wiki/transcribe#Verb");
-
-            URL_Add("transcript", "https://en.wiktionary.org/wiki/transcript#Noun");
 
             URL_Add("the November 2017 Stack Overflow mass layoff", "https://chat.meta.stackexchange.com/transcript/message/7926678#7926678");
 
@@ -146027,6 +146028,8 @@ namespace OverflowHelper.core
 
             URL_Add("medium-sized", "https://en.wiktionary.org/wiki/medium-sized#Adjective");
 
+            URL_Add("full-size", "https://en.wiktionary.org/wiki/full-size#Adjective");
+
             URL_Add("one-size-fits-all", "https://en.wiktionary.org/wiki/one-size-fits-all#Adjective");
 
             URL_Add("file size", "https://en.wiktionary.org/wiki/file_size#Noun");
@@ -147182,6 +147185,12 @@ namespace OverflowHelper.core
             URL_Add("cherry-picking", "https://en.wiktionary.org/wiki/cherry-pick#Verb");
 
             URL_Add("chunking", "https://en.wiktionary.org/wiki/chunk#Verb");
+
+            URL_Add("chunk", "https://en.wiktionary.org/wiki/chunk#Noun");
+
+            URL_Add("chunks", "https://en.wiktionary.org/wiki/chunk#Noun");
+
+            URL_Add("chunkwise", "https://en.wiktionary.org/wiki/chunkwise#Adjective");
 
             URL_Add("click", "https://en.wiktionary.org/wiki/click#Verb");
 
@@ -153800,6 +153809,66 @@ namespace OverflowHelper.core
             URL_Add("state design pattern", "https://en.wikipedia.org/wiki/State_pattern");
 
             URL_Add("Damn Vulnerable Web Application", "https://en.wikipedia.org/wiki/Damn_Vulnerable_Web_Application");
+
+            URL_Add("transaction", "https://en.wiktionary.org/wiki/transaction#Noun");
+
+            URL_Add("transactional", "https://en.wiktionary.org/wiki/transactional#Adjective");
+
+            URL_Add("unspent transaction output", "https://en.wikipedia.org/wiki/Unspent_transaction_output");
+
+            URL_Add("transliteration", "https://en.wiktionary.org/wiki/transliteration#Noun");
+
+            URL_Add("translucency", "https://en.wiktionary.org/wiki/translucency#Noun");
+
+            URL_Add("transport", "https://en.wiktionary.org/wiki/transport#Noun");
+
+            URL_Add("transport express régional", "https://en.wikipedia.org/wiki/Transport_express_r%C3%A9gional");
+
+            URL_Add("transparency", "https://en.wiktionary.org/wiki/transparency#Noun");
+
+            URL_Add("transition", "https://en.wiktionary.org/wiki/transition#Noun");
+
+            URL_Add("transit", "https://en.wiktionary.org/wiki/transit#Noun");
+
+            URL_Add("transform", "https://en.wiktionary.org/wiki/transform#Noun");
+
+            URL_Add("transforms", "https://en.wiktionary.org/wiki/transform#Verb");
+
+            URL_Add("transforming", "https://en.wiktionary.org/wiki/transform#Verb");
+
+            URL_Add("transformable", "https://en.wiktionary.org/wiki/transformable#Adjective");
+
+            URL_Add("transformation", "https://en.wiktionary.org/wiki/transformation#Noun");
+
+            URL_Add("transformations", "https://en.wiktionary.org/wiki/transformation#Noun");
+
+            URL_Add("transformer", "https://en.wikipedia.org/wiki/Transformer");
+
+            URL_Add("transfer", "https://en.wiktionary.org/wiki/transfer#Noun");
+
+            URL_Add("transferring", "https://en.wiktionary.org/wiki/transferring#Verb");
+
+            URL_Add("transferred", "https://en.wiktionary.org/wiki/transfer#Verb");
+
+            URL_Add("transmit", "https://en.wiktionary.org/wiki/transmit#Verb");
+
+            URL_Add("transmits", "https://en.wiktionary.org/wiki/transmit#Verb");
+
+            URL_Add("transmitter", "https://en.wiktionary.org/wiki/transmitter#Noun");
+
+            URL_Add("transmitted", "https://en.wiktionary.org/wiki/transmit#Verb");
+
+            URL_Add("transmissibility", "https://en.wiktionary.org/wiki/transmissibility#Noun");
+
+            URL_Add("transmission", "https://en.wiktionary.org/wiki/transmission#Noun");
+
+            URL_Add("transceive", "https://en.wiktionary.org/wiki/transceive#Verb");
+
+            URL_Add("transceiver", "https://en.wikipedia.org/wiki/Transceiver");
+
+            URL_Add("transcribed", "https://en.wiktionary.org/wiki/transcribe#Verb");
+
+            URL_Add("transcript", "https://en.wiktionary.org/wiki/transcript#Noun");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -181431,10 +181500,6 @@ namespace OverflowHelper.core
 
             URL_Add("integer__", "https://en.wiktionary.org/wiki/integer#Noun");
 
-            URL_Add("Azure SQL Managed Instance__", "https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview");
-
-            URL_Add("LIKE__", "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/like-transact-sql?view=sql-server-ver16");
-
             URL_Add("NVM__", "https://github.com/nvm-sh/nvm");
 
             URL_Add("Laravel Echo__", "https://github.com/laravel/echo");
@@ -182352,6 +182417,10 @@ namespace OverflowHelper.core
             URL_Add("raping__", "https://en.wiktionary.org/wiki/rape#Verb");
 
             URL_Add("raped__", "https://en.wiktionary.org/wiki/rape#Verb");
+
+            URL_Add("Azure SQL Managed Instance__", "https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview");
+
+            URL_Add("LIKE__", "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/like-transact-sql?view=sql-server-ver16");
 
         } //addLookupData_alternativeWordSet2()
 
