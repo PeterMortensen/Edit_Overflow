@@ -42891,6 +42891,7 @@ namespace OverflowHelper.core
             correctionAdd("functinality", "functionality");
             correctionAdd("funcionality", "functionality");
             correctionAdd("Funcionality", "functionality");
+            correctionAdd("functionaliy", "functionality");
 
             correctionAdd("Functionally", "functionally");
             correctionAdd("functionaly", "functionally");
@@ -81273,6 +81274,7 @@ namespace OverflowHelper.core
             correctionAdd("EF core", "Entity Framework Core");
             correctionAdd("ef core", "Entity Framework Core");
             correctionAdd("EFCore", "Entity Framework Core");
+            correctionAdd("EFcore", "Entity Framework Core");
             correctionAdd("EFC", "Entity Framework Core");
 
             correctionAdd("ASP Dot NET", "ASP.NET");
@@ -94619,6 +94621,12 @@ namespace OverflowHelper.core
             //     Near "Q5 Pro knob ISO keymap"
             //     Parent: <https://www.keychron.com/pages/firmware>
             //       ***Second*** section, near "firmware and JSON files".
+            //
+            // Q5 Pro firmware:
+            //
+            //   <https://www.keychron.com/pages/firmware-and-json-files-of-the-keychron-qmk-keyboards>
+            //
+            //     Near "Q5 Pro knob ISO firmware"
             //
             // Q5 Pro default keymap (ISO RGB):
             //
