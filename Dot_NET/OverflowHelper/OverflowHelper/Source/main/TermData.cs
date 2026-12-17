@@ -794,6 +794,24 @@ namespace OverflowHelper.core
 
             correctionAdd("dockingstation", "docking station");
 
+            correctionAdd("capable", "able"); // The verbose version of "able". See, e.g., Hacker Public Radio (HPR) podcast episode 4601
+            correctionAdd("abble", "able");
+            correctionAdd("eable", "able");
+            correctionAdd("ables", "able");
+            correctionAdd("ablr", "able");
+            correctionAdd("ablt", "able");
+            correctionAdd("a be", "able");
+            correctionAdd("ale", "able");
+            correctionAdd("abl", "able");
+
+            correctionAdd("incapable", "unable"); // The verbose version of "ability". See, e.g., Hacker Public Radio (HPR) podcast episode 4601
+            correctionAdd("uncapaple", "unable"); // The verbose version of "ability". See, e.g., Hacker Public Radio (HPR) podcast episode 4601
+            correctionAdd("unfable", "unable");
+            correctionAdd("uinable", "unable");
+            correctionAdd("undable", "unable");
+            correctionAdd("unbale", "unable");
+            correctionAdd("nable", "unable");
+
             correctionAdd("producting", "producing");
 
             correctionAdd("poduced", "produced");
@@ -7801,7 +7819,23 @@ namespace OverflowHelper.core
 
             correctionAdd("Boss", "boss");
 
+            correctionAdd("empoys", "employs");
+
+            correctionAdd("Employer", "employer");
+            correctionAdd("emplyer", "employer");
+
             correctionAdd("employement", "employment");
+
+            correctionAdd("Employees", "employees");
+
+            correctionAdd("empploee", "employee");
+            correctionAdd("Employee", "employee");
+            correctionAdd("employe", "employee");
+            correctionAdd("emploee", "employee");
+
+            correctionAdd("non-employee", "nonemployee");
+            correctionAdd("non employee", "nonemployee");
+            correctionAdd("no employee", "nonemployee");
 
             correctionAdd("at will employment", "at-will employment");
 
@@ -7819,8 +7853,6 @@ namespace OverflowHelper.core
             correctionAdd("comutter", "commuter");
 
             correctionAdd("unemployement", "unemployment");
-
-            correctionAdd("Employees", "employees");
 
             correctionAdd("collegeaue", "colleague");
             correctionAdd("collegeage", "colleague");
@@ -8154,6 +8186,8 @@ namespace OverflowHelper.core
 
             correctionAdd("re order", "reorder");
             correctionAdd("re-order", "reorder");
+
+            correctionAdd("reording", "reordering");
 
             correctionAdd("re-ordered", "reordered");
 
@@ -21213,23 +21247,6 @@ namespace OverflowHelper.core
             correctionAdd("errorcode", "error code");
 
             correctionAdd("slideing", "sliding");
-
-            correctionAdd("capable", "able"); // The verbose version of "able". See, e.g., Hacker Public Radio (HPR) podcast episode 4601
-            correctionAdd("abble", "able");
-            correctionAdd("eable", "able");
-            correctionAdd("ables", "able");
-            correctionAdd("ablr", "able");
-            correctionAdd("a be", "able");
-            correctionAdd("ale", "able");
-            correctionAdd("abl", "able");
-
-            correctionAdd("incapable", "unable"); // The verbose version of "ability". See, e.g., Hacker Public Radio (HPR) podcast episode 4601
-            correctionAdd("uncapaple", "unable"); // The verbose version of "ability". See, e.g., Hacker Public Radio (HPR) podcast episode 4601
-            correctionAdd("unfable", "unable");
-            correctionAdd("uinable", "unable");
-            correctionAdd("undable", "unable");
-            correctionAdd("unbale", "unable");
-            correctionAdd("nable", "unable");
 
             // Note: "capability" and "capabilities"
             //       are in an alternative word set
@@ -37638,6 +37655,7 @@ namespace OverflowHelper.core
             correctionAdd("thign", "thing");
             correctionAdd("think", "thing");
             correctionAdd("thjng", "thing");
+            correctionAdd("rhing", "thing"); // A true typo
             correctionAdd("thig", "thing");
             correctionAdd("ging", "thing");
             correctionAdd("ting", "thing");
@@ -51759,6 +51777,7 @@ namespace OverflowHelper.core
             correctionAdd("uninsall", "uninstall");
             correctionAdd("Uninsall", "uninstall");
             correctionAdd("uninstal", "uninstall");
+            correctionAdd("unistall", "uninstall");
 
             correctionAdd("un-installing", "uninstalling");
             correctionAdd("Uninstalling", "uninstalling");
@@ -67913,6 +67932,8 @@ namespace OverflowHelper.core
             // Raspberry Pi like system, like Raspberry Pi Pico W).
             // Related to POG.
             //
+            // Allegedly, no longer maintained.
+            //
             // List of keyboard firmware: QMK, ZMK, FAK, KMK, TMK, and RMK.
             //
             // Alternative URLs:
@@ -68079,7 +68100,7 @@ namespace OverflowHelper.core
             //
             //   TMK
             //
-            //   KMK
+            //   KMK   Allegedly, no longer maintained.
             //
             //   RMK
             //
@@ -105329,15 +105350,6 @@ namespace OverflowHelper.core
 
             correctionAdd("nonchallant", "nonchalant");
 
-            correctionAdd("empploee", "employee");
-            correctionAdd("Employee", "employee");
-            correctionAdd("employe", "employee");
-            correctionAdd("emploee", "employee");
-
-            correctionAdd("non-employee", "nonemployee");
-            correctionAdd("non employee", "nonemployee");
-            correctionAdd("no employee", "nonemployee");
-
             correctionAdd("laung", "lounge");
 
             correctionAdd("snipper", "snippet");
@@ -108573,9 +108585,6 @@ namespace OverflowHelper.core
             correctionAdd("p**n", "pornography");
 
             correctionAdd("PornHub", "Pornhub");
-
-            correctionAdd("Employer", "employer");
-            correctionAdd("emplyer", "employer");
 
             correctionAdd("infectios", "infectious");
 
@@ -113283,8 +113292,6 @@ namespace OverflowHelper.core
             URL_Add("elegant", "https://en.wiktionary.org/wiki/elegant#Adjective");
 
             URL_Add("emphasise", "https://en.wiktionary.org/wiki/emphasise#Verb");
-
-            URL_Add("employee", "https://en.wiktionary.org/wiki/employee#Noun");
 
             URL_Add("extremities", "https://en.wiktionary.org/wiki/extremity#Noun");
 
@@ -118911,8 +118918,6 @@ namespace OverflowHelper.core
             URL_Add("Pornhub", "https://en.wikipedia.org/wiki/Pornhub");
 
             URL_Add("backstory", "https://en.wiktionary.org/wiki/backstory#Noun");
-
-            URL_Add("employer", "https://en.wiktionary.org/wiki/employer#Noun");
 
             URL_Add("infectious", "https://en.wiktionary.org/wiki/infectious#Adjective");
 
@@ -124597,8 +124602,6 @@ namespace OverflowHelper.core
             URL_Add("simulate", "https://en.wiktionary.org/wiki/simulate#Verb");
 
             URL_Add("Cytoscape", "https://en.wikipedia.org/wiki/Cytoscape");
-
-            URL_Add("employment", "https://en.wiktionary.org/wiki/employment#Noun");
 
             URL_Add("psychics", "https://en.wiktionary.org/wiki/psychic#Noun");
 
@@ -146553,6 +146556,8 @@ namespace OverflowHelper.core
 
             URL_Add("reorder", "https://en.wiktionary.org/wiki/reorder#Verb");
 
+            URL_Add("reordering", "https://en.wiktionary.org/wiki/reorder#Verb");
+
             URL_Add("reordered", "https://en.wiktionary.org/wiki/reorder#Verb");
 
             URL_Add("reorient", "https://en.wiktionary.org/wiki/reorient#Verb");
@@ -153909,7 +153914,17 @@ namespace OverflowHelper.core
 
             URL_Add("team player", "https://en.wiktionary.org/wiki/team_player#Noun");
 
+            URL_Add("employs", "https://en.wiktionary.org/wiki/employ#Verb");
+
+            URL_Add("employer", "https://en.wiktionary.org/wiki/employer#Noun");
+
+            URL_Add("employee", "https://en.wiktionary.org/wiki/employee#Noun");
+
             URL_Add("employees", "https://en.wiktionary.org/wiki/employee#Noun");
+
+            URL_Add("employment", "https://en.wiktionary.org/wiki/employment#Noun");
+
+            URL_Add("unemployment", "https://en.wiktionary.org/wiki/unemployment#Noun");
 
             URL_Add("colleague", "https://en.wiktionary.org/wiki/colleague#Noun");
 
@@ -153918,8 +153933,6 @@ namespace OverflowHelper.core
             URL_Add("work–life balance", "https://en.wikipedia.org/wiki/Work%E2%80%93life_interface");
 
             URL_Add("key opinion leaders", "https://en.wikipedia.org/wiki/Opinion_leadership#External_links");
-
-            URL_Add("unemployment", "https://en.wiktionary.org/wiki/unemployment#Noun");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
