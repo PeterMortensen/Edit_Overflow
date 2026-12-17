@@ -57,6 +57,9 @@
                     }
                     else
                     {
+                        #We could also use our replacer (class
+                        #StringReplacerWithRegex())
+                        #
                         # Treat non-breaking space (HTML/Markdown
                         # encoded) as normal space
                         $effectiveLookupTerm = preg_replace('/&nbsp;/', ' ',
@@ -938,6 +941,110 @@
                 #
                 $effectiveTerm = $lookUpTerm;
             }
+
+            # Annotation for the output
+            $labelForLookupField = "";
+            {
+                #What about empty input??
+
+                # See below for an explanation (near
+                # "Fill in the corrected field")
+                if ($correctTerm)
+                {
+                    #Note: Missing indent in HTML source
+                    #      (should be fi)
+
+                    #Used to be static HTML.
+                    $labelForLookupField .= "<u>C</u>orrected term";
+
+                    # Don't consider the word set:
+                    # The rtrim() is for identical words from
+                    # different word sets to test equal.
+                    $lookUpTerm_base    = rtrim($lookUpTerm,    "_");
+                    $effectiveTerm_base = rtrim($effectiveTerm, "_");
+
+                    # Indicate if an incorrect or
+                    # correct word was looked up.
+                    if ($lookUpTerm_base ===
+                        $effectiveTerm_base)
+                    {
+                        $labelForLookupField .= " (the same)";
+                    }
+                    else
+                    {
+                        # Do input and lookup only differ by case?
+
+                        $lookUpTerm_lower    = strtolower($lookUpTerm_base);
+                        $effectiveTerm_lower = strtolower($effectiveTerm_base);
+
+                        if ($lookUpTerm_lower ===
+                            $effectiveTerm_lower)
+                        {
+                            $labelForLookupField .= " (only differs by case)";
+                        }
+                        else
+                        {
+                            # Do input and lookup only differ by
+                            # 's' vs. 'z'?
+                            #
+                            # Note:
+                            #
+                            #   We don't consider case (by using
+                            #   the lowercased versions)
+
+                            $lookUpTerm_sz_same_same =
+                                preg_replace('/z/', 's', $lookUpTerm_lower);
+                            $effectiveTerm_sz_same_same =
+                                preg_replace('/z/', 's', $effectiveTerm_lower);
+
+                            #$labelForLookupField .= "lookUpTerm_sz_same_same: >>>$lookUpTerm_sz_same_same<<<. ";
+                            #$labelForLookupField .= "effectiveTerm_sz_same_same: >>>$effectiveTerm_sz_same_same<<<. ";
+
+                            if ($lookUpTerm_sz_same_same ===
+                                $effectiveTerm_sz_same_same)
+                            {
+                                $labelForLookupField .= " (only differs by 's' vs. 'z')";
+                            }
+
+                            # Do input and lookup only differ by
+                            # 'c' vs. 's'?
+                            #
+                            # Note:
+                            #
+                            #   We don't consider case (by using
+                            #   the lowercased versions)
+
+                            $lookUpTerm_cs_same_same =
+                                preg_replace('/c/', 's', $lookUpTerm_lower);
+                            $effectiveTerm_cs_same_same =
+                                preg_replace('/c/', 's', $effectiveTerm_lower);
+
+                            if ($lookUpTerm_cs_same_same ===
+                                $effectiveTerm_cs_same_same)
+                            {
+                                $labelForLookupField .= " (only differs by 'c' vs. 's')";
+                            }
+
+
+                        }
+                    }
+                }
+                else
+                {
+                    # We really need to make it very apparent that
+                    # the lookup failed. But we should find
+                    # something more appropriate - perhaps
+                    # change the background colour of
+                    # the form field.
+
+                    #echo "Incorrect term (repeated)";
+                    $labelForLookupField .= "<hr/><hr/><hr/>";
+                    $labelForLookupField .=
+                      "<em><strong>Look up term (repeated)</strong></em>\n";
+                }
+
+            } # Block: Annotation for the output
+
         ?>
 
         <script src="EditOverflowList.js"></script>
@@ -1184,38 +1291,39 @@
                     <?php
                         #What about empty input??
 
-                        # See below for an explanation (near
-                        # "Fill in the corrected field")
-                        if ($correctTerm)
-                        {
-                            #Note: Missing indent in HTML source
-                            #      (should be fi)
+                        ## See below for an explanation (near
+                        ## "Fill in the corrected field")
+                        #if ($correctTerm)
+                        #{
+                        #    #Note: Missing indent in HTML source
+                        #    #      (should be fi)
+                        #
+                        #    echo "<u>C</u>orrected term"; #Used to be static HTML.
+                        #
+                        #    # Indicate if an incorrect or correct word was
+                        #    # looked up. The rtrim is for identical words
+                        #    # from different word sets to test equal.
+                        #    if (rtrim($lookUpTerm,    "_") ===
+                        #        rtrim($effectiveTerm, "_")
+                        #        )
+                        #    {
+                        #        echo " (the same)";
+                        #    }
+                        #}
+                        #else
+                        #{
+                        #    # We really need to make it very apparent that
+                        #    # the lookup failed. But we should find
+                        #    # something more appropriate - perhaps
+                        #    # change the background colour of
+                        #    # the form field.
+                        #
+                        #    #echo "Incorrect term (repeated)";
+                        #    echo "<hr/><hr/><hr/>";
+                        #    echo "<em><strong>Look up term (repeated)</strong></em>\n";
+                        #}
 
-                            echo "<u>C</u>orrected term"; #Used to be static HTML.
-
-                            # Indicate if an incorrect or correct word was
-                            # looked up. The rtrim is for identical words
-                            # from different word sets to test equal.
-                            if (rtrim($lookUpTerm,    "_") ===
-                                rtrim($effectiveTerm, "_")
-                                )
-                            {
-                                echo " (the same)";
-                            }
-                        }
-                        else
-                        {
-                            # We really need to make it very apparent that
-                            # the lookup failed. But we should find
-                            # something more appropriate - perhaps
-                            # change the background colour of
-                            # the form field.
-
-                            #echo "Incorrect term (repeated)";
-                            echo "<hr/><hr/><hr/>";
-                            echo "<em><strong>Look up term (repeated)</strong></em>\n";
-                        }
-                        echo "\n";
+                        echo "$labelForLookupField\n";
                     ?>
                 </label>
 

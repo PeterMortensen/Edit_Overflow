@@ -1697,6 +1697,12 @@ function wordListExport()
 # Presumes the top of the source folder (e.g.,
 # the build folder) is the current directory.
 #
+# Gotcha:
+#
+#   Will also fire if we use "//" instead of "#" 
+#   for comments. It isn't at all clear from the 
+#   error message. We need to improve it!
+#
 # Parameter:
 #
 #    $1   Build step number

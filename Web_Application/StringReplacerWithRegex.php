@@ -1,8 +1,14 @@
 <?php
 
     # Purpose: 1) Simplifies the client side of transforming a
-    #             string using regular expressions, including
-    #             successively applying several regular expressions.
+    #             string using regular expressions, including:
+    #
+    #              * Relieving the client of using the two 
+    #                enclosing "//" for every replace 
+    #                operation.
+    #
+    #              * Successively applying several regular 
+    #                expressions.
     #
     #          2) Method compatiple with the corresponding C# in the
     #             .NET part of Edit Overflow (thus easier to keep in
