@@ -17314,6 +17314,7 @@ namespace OverflowHelper.core
             correctionAdd("thew", "threw");
 
             correctionAdd("throwh", "thrown");
+            correctionAdd("trown", "thrown");
 
             correctionAdd("re-throw", "rethrow");
 
@@ -19251,6 +19252,8 @@ namespace OverflowHelper.core
             correctionAdd("transformeable", "transformable");
 
             // The noun
+            correctionAdd("Transfromation", "transformation");
+            correctionAdd("transfromation", "transformation"); // A true typo
             correctionAdd("tranformation", "transformation");
 
             correctionAdd("transfomations", "transformations");
@@ -19960,6 +19963,7 @@ namespace OverflowHelper.core
             correctionAdd("plees", "please");
             correctionAdd("Pease", "please");
             correctionAdd("pease", "please");
+            correctionAdd("plsss", "please");
             correctionAdd("plss", "please");
             correctionAdd("plzz", "please");
             correctionAdd("pls", "please");
@@ -46526,6 +46530,7 @@ namespace OverflowHelper.core
             correctionAdd("presenttation", "presentation");
 
             // A noun
+            correctionAdd("presemt", "present"); // A true typo
             correctionAdd("pesent", "present");
 
             correctionAdd("Present Perfect", "present perfect");
@@ -50964,7 +50969,9 @@ namespace OverflowHelper.core
             correctionAdd("unoptimal", "nonoptimal");
 
             // First misspelling observed in the wild 2026-02!
+            // Though another one is in <https://stackoverflow.com/questions/78613511>
             correctionAdd("modell", "model");
+            correctionAdd("modle", "model"); // A true typo
 
             correctionAdd("modles", "models"); // A true typo
             correctionAdd("midrls", "models"); // A true typo (multiple)
@@ -59445,6 +59452,7 @@ namespace OverflowHelper.core
             correctionAdd("successfuly", "successfully");
             correctionAdd("successufly", "successfully");
             correctionAdd("succesffuly", "successfully");
+            correctionAdd("succeffully", "successfully");
             correctionAdd("succesfuly", "successfully");
             correctionAdd("succefully", "successfully");
             correctionAdd("sucessfuly", "successfully");
@@ -80607,6 +80615,7 @@ namespace OverflowHelper.core
 
             correctionAdd("commmented", "commented");
             correctionAdd("commeted", "commented");
+            correctionAdd("comented", "commented");
 
             correctionAdd("Comments", "comments");
             correctionAdd("cpmments", "comments");
@@ -80634,6 +80643,7 @@ namespace OverflowHelper.core
 
             correctionAdd("commented-out", "commented out");
             correctionAdd("outcommented", "commented out");
+            correctionAdd("comented out", "commented out");
 
             correctionAdd("comendable", "commendable");
 
@@ -92313,6 +92323,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("Keychron K1 Ultra 8K", "Keychron K1 Ultra 8K (85%)");
             correctionAdd("K1 Ultra 8K", "Keychron K1 Ultra 8K (85%)");
+            correctionAdd("K1 Ultra 8k", "Keychron K1 Ultra 8K (85%)");
             correctionAdd("K1 Ultra", "Keychron K1 Ultra 8K (85%)");
 
             // A 88-key (85%. True TKL) crippled wired and wireless
@@ -95092,6 +95103,8 @@ namespace OverflowHelper.core
             // Buckling-spring key design.
             correctionAdd("IBM Model F", "Model F (95%)");
             correctionAdd("Model F", "Model F (95%)");
+            correctionAdd("F122", "Model F (95%)");
+            correctionAdd("f122", "Model F (95%)");
             correctionAdd("122", "Model F (95%)");
 
             // A 103-key (100%. Not true TKL) crippled wired and
@@ -96065,6 +96078,9 @@ namespace OverflowHelper.core
             //
             //       <https://www.youtube.com/watch?v=huCdi0bljgk>
             //         Published 2017-11-04
+            //
+            //         Includes notes about the declining
+            //         qualityof Apple keyboards.
             //
             //   <https://www.cultofmac.com/reviews/every-mac-keyboard-reviewed>
             //     Ranked #1: "everyone who madly raves about this keyboard
@@ -99268,6 +99284,7 @@ namespace OverflowHelper.core
             correctionAdd("tgose", "those");
             correctionAdd("thoes", "those");
             correctionAdd("thoe", "those");
+            correctionAdd("thos", "those");
 
             correctionAdd("asides from that", "besides that");
             correctionAdd("Asides from that", "besides that");
@@ -100619,9 +100636,17 @@ namespace OverflowHelper.core
 
             correctionAdd("word 2019", "Word 2019");
 
-            correctionAdd("office 365", "Office 365");
-            correctionAdd("Office365", "Office 365");
-            correctionAdd("O365", "Office 365");
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Microsoft_Online_Services>
+            //
+            correctionAdd("Microsoft Online 365", "Microsoft 365");
+            correctionAdd("microsoft online 365", "Microsoft 365");
+            correctionAdd("microsoft 365", "Microsoft 365");
+            correctionAdd("office 365", "Microsoft 365");
+            correctionAdd("Office 365", "Microsoft 365"); // The old name
+            correctionAdd("Office365", "Microsoft 365");
+            correctionAdd("O365", "Microsoft 365");
 
             correctionAdd("josm", "JOSM");
 
@@ -101160,6 +101185,7 @@ namespace OverflowHelper.core
             correctionAdd("jakarta-ee", "Java EE");
             correctionAdd("JakartaEE", "Java EE");
             correctionAdd("Jakarta", "Java EE");
+            correctionAdd("jakarta", "Java EE");
             correctionAdd("java ee", "Java EE");
             correctionAdd("Jave EE", "Java EE");
             correctionAdd("java EE", "Java EE");
@@ -105190,6 +105216,7 @@ namespace OverflowHelper.core
             correctionAdd("on premise", "on-premises");
             correctionAdd("on prem", "on-premises");
             correctionAdd("on-prem", "on-premises");
+            correctionAdd("On-Prem", "on-premises");
 
             correctionAdd("stuggle", "struggle");
             correctionAdd("strugle", "struggle");
@@ -131887,7 +131914,7 @@ namespace OverflowHelper.core
 
             URL_Add("SSL 2.0", "https://en.wikipedia.org/wiki/Transport_Layer_Security#SSL_1.0,_2.0,_and_3.0");
 
-            URL_Add("Office 365", "https://en.wikipedia.org/wiki/Office_365");
+            URL_Add("Microsoft 365", "https://en.wikipedia.org/wiki/Microsoft_365"); // Old URL: <https://en.wikipedia.org/wiki/Office_365>
 
             URL_Add("modern", "https://en.wiktionary.org/wiki/modern#Adjective");
 
@@ -152722,6 +152749,8 @@ namespace OverflowHelper.core
 
             URL_Add("commenting out", "https://english.stackexchange.com/questions/33483/when-i-say-comment-out-does-it-mean-to-uncomment-something-or-comment-it/33502#33502");
 
+            URL_Add("commented out", "https://en.wiktionary.org/wiki/comment_out#Verb");
+
             URL_Add("commented", "https://en.wiktionary.org/wiki/comment#Verb");
 
             URL_Add("commenter", "https://en.wiktionary.org/wiki/commenter#Noun");
@@ -152731,8 +152760,6 @@ namespace OverflowHelper.core
             URL_Add("commenting", "https://en.wiktionary.org/wiki/comment#Verb");
 
             URL_Add("commendable", "https://en.wiktionary.org/wiki/commendable#Adjective");
-
-            URL_Add("commented out", "https://en.wiktionary.org/wiki/comment_out#Verb");
 
             URL_Add("Compiler Explorer", "https://github.com/mattgodbolt/compiler-explorer");
 
@@ -179278,6 +179305,7 @@ namespace OverflowHelper.core
 
             correctionAdd("philippine peso__", "Philippine peso__");
             correctionAdd("PHP__", "Philippine peso__");
+            correctionAdd("php__", "Philippine peso__");
 
             // ASCII: Space
             correctionAdd("space__", "<space> (ASCII. 32 (decimal). 20 (hexadecimal). 40 (octal))__");
