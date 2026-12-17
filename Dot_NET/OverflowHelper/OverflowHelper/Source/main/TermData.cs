@@ -1416,6 +1416,25 @@ namespace OverflowHelper.core
             correctionAdd("Extension Method", "extension method");
             correctionAdd("extention method", "extension method");
 
+            correctionAdd("defisient", "deficient");
+
+            correctionAdd("deficienty", "deficiency");
+            correctionAdd("deficuency", "deficiency");
+
+            correctionAdd("deficiences", "deficiencies");
+
+            // Note: "device" is in an alternative word set
+            //
+            correctionAdd("d e vices", "devices");
+            correctionAdd("devecies", "devices");
+            correctionAdd("devicies", "devices");
+            correctionAdd("devoces", "devices");
+            correctionAdd("Devoces", "devices");
+            correctionAdd("Devices", "devices");
+            correctionAdd("deveces", "devices");
+            correctionAdd("deviced", "devices"); // A true typo
+            correctionAdd("derives", "devices");
+
             // Related to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
             correctionAdd("Machine Learning", "machine learning");
@@ -1784,6 +1803,7 @@ namespace OverflowHelper.core
             correctionAdd("claude", "Claude");
             correctionAdd("Claud", "Claude");
             correctionAdd("claud", "Claude");
+            correctionAdd("Clude", "Claude");
 
             // Simulated intelligence
             //
@@ -65632,6 +65652,7 @@ namespace OverflowHelper.core
 
             correctionAdd("behinde", "behind"); // A true typo
             correctionAdd("behide", "behind");
+            correctionAdd("bwhind", "behind"); // A true typo
 
             correctionAdd("lags between", "lags behind");
 
@@ -66553,24 +66574,6 @@ namespace OverflowHelper.core
             correctionAdd("trimed", "trimmed");
 
             correctionAdd("trimable", "trimmable");
-
-            correctionAdd("defisient", "deficient");
-
-            correctionAdd("deficienty", "deficiency");
-            correctionAdd("deficuency", "deficiency");
-
-            correctionAdd("deficiences", "deficiencies");
-
-            // Note: "device" is in an alternative word set
-            //
-            correctionAdd("devecies", "devices");
-            correctionAdd("devicies", "devices");
-            correctionAdd("devoces", "devices");
-            correctionAdd("Devoces", "devices");
-            correctionAdd("Devices", "devices");
-            correctionAdd("deveces", "devices");
-            correctionAdd("deviced", "devices"); // A true typo
-            correctionAdd("derives", "devices");
 
             correctionAdd("comform", "conform");
 
@@ -111798,24 +111801,6 @@ namespace OverflowHelper.core
 
             URL_Add("Rockbox", "https://en.wikipedia.org/wiki/Rockbox");
 
-            URL_Add("Ethernet", "https://en.wikipedia.org/wiki/Ethernet");
-
-            URL_Add("Point-to-Point Protocol over Ethernet", "https://en.wikipedia.org/wiki/Point-to-Point_Protocol_over_Ethernet");
-
-            URL_Add("virtual Ethernet device", "https://www.man7.org/linux/man-pages/man4/veth.4.html");
-
-            URL_Add("PHY", "https://en.wikipedia.org/wiki/Physical_layer");
-
-            URL_Add("Gigabit Ethernet", "https://en.wikipedia.org/wiki/Gigabit_Ethernet");
-
-            URL_Add("100BASE-TX", "https://en.wikipedia.org/wiki/Fast_Ethernet");
-
-            URL_Add("10BASE-T", "https://en.wikipedia.org/wiki/Ethernet_over_twisted_pair#History");
-
-            URL_Add("10 Gigabit Ethernet", "https://en.wikipedia.org/wiki/10_Gigabit_Ethernet");
-
-            URL_Add("400 Gbit/s", "https://en.wikipedia.org/wiki/Terabit_Ethernet");
-
             URL_Add("RSS", "https://en.wikipedia.org/wiki/RSS");
 
             URL_Add("IPv6", "https://en.wikipedia.org/wiki/IPv6");
@@ -135194,10 +135179,6 @@ namespace OverflowHelper.core
 
             URL_Add("Get-DiskImage", "https://docs.microsoft.com/en-us/powershell/module/storage/get-diskimage");
 
-            URL_Add("Get-PnpDevice", "https://learn.microsoft.com/en-us/powershell/module/pnpdevice/get-pnpdevice");
-
-            URL_Add("Get-PnpDeviceProperty", "https://learn.microsoft.com/en-us/powershell/module/pnpdevice/get-pnpdeviceproperty");
-
             URL_Add("Get-Package", "https://learn.microsoft.com/en-us/nuget/reference/ps-reference/ps-ref-get-package");
 
             URL_Add("Invoke-RestMethod", "https://msdn.microsoft.com/powershell/reference/5.1/microsoft.powershell.utility/Invoke-RestMethod");
@@ -135279,6 +135260,10 @@ namespace OverflowHelper.core
             URL_Add("Stop-Job", "https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/stop-job");
 
             URL_Add("Wait-Job", "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/wait-job");
+
+            URL_Add("Get-PnpDeviceProperty", "https://learn.microsoft.com/en-us/powershell/module/pnpdevice/get-pnpdeviceproperty");
+
+            URL_Add("Get-PnpDevice", "https://learn.microsoft.com/en-us/powershell/module/pnpdevice/get-pnpdevice");
 
             URL_Add("cmdlet", "https://en.wikipedia.org/wiki/PowerShell#Cmdlets"); // https://en.wikipedia.org/wiki/Windows_PowerShell#Cmdlets
 
@@ -135664,40 +135649,6 @@ namespace OverflowHelper.core
 
             URL_Add("untyped", "https://en.wiktionary.org/wiki/untyped#Adjective");
 
-            URL_Add("divide", "https://en.wiktionary.org/wiki/divide#Verb");
-
-            URL_Add("divides", "https://en.wiktionary.org/wiki/divide#Verb");
-
-            URL_Add("divided", "https://en.wiktionary.org/wiki/divide#Verb");
-
-            URL_Add("divide-and-conquer algorithm", "https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm");
-
-            URL_Add("divisible", "https://en.wiktionary.org/wiki/divisible#Adjective");
-
-            URL_Add("division", "https://en.wiktionary.org/wiki/division#Noun");
-
-            URL_Add("divisibility", "https://en.wiktionary.org/wiki/divisibility#Noun");
-
-            URL_Add("subdivide", "https://en.wiktionary.org/wiki/subdivide#Verb");
-
-            URL_Add("divisor", "https://en.wiktionary.org/wiki/divisor#Noun");
-
-            URL_Add("divider", "https://en.wiktionary.org/wiki/divider#Noun");
-
-            URL_Add("divine", "https://en.wiktionary.org/wiki/divine#Adjective");
-
-            URL_Add("Divi", "https://www.wpcrafter.com/review/divi/");
-
-            URL_Add("Microsoft USB Test Tool", "https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/microsoft-usb-test-tool--mutt--devices");
-
-            URL_Add("/dev/null", "https://en.wikipedia.org/wiki/Null_device#Usage");
-
-            URL_Add("zipl", "https://www.ibm.com/docs/en/linux-on-systems?topic=u-boot-device");
-
-            URL_Add("devfs", "https://en.wikipedia.org/wiki/Device_file#devfs");
-
-            URL_Add("input capture", "https://ww1.microchip.com/downloads/en/DeviceDoc/60001122G.pdf");
-
             URL_Add("iPhone 3GS", "https://en.wikipedia.org/wiki/IPhone_3GS");
 
             URL_Add("C", "https://en.wikipedia.org/wiki/C_%28programming_language%29");
@@ -135783,12 +135734,6 @@ namespace OverflowHelper.core
             URL_Add("I am not a lawyer", "https://en.wiktionary.org/wiki/IANAL#Phrase");
 
             URL_Add("ANOVA", "https://en.wikipedia.org/wiki/Analysis_of_variance");
-
-            URL_Add("J1939", "https://en.wikipedia.org/wiki/SAE_J1939");
-
-            URL_Add("MCP2515", "https://www.microchip.com/en-us/product/MCP2515"); // Old: <https://www.microchip.com/wwwproducts/en/en010406>. Older: <http://www.microchip.com/wwwproducts/en/en010406>
-
-            URL_Add("MCP2551", "https://ww1.microchip.com/downloads/en/DeviceDoc/20001667G.pdf");
 
             URL_Add("HTC", "https://en.wikipedia.org/wiki/HTC#Android");
 
@@ -137773,8 +137718,6 @@ namespace OverflowHelper.core
 
             URL_Add("APIs", "https://en.wiktionary.org/wiki/API#Noun");
 
-            URL_Add("USB HID", "https://en.wikipedia.org/wiki/Human_interface_device");
-
             URL_Add("JNI", "https://en.wikipedia.org/wiki/Java_Native_Interface");
 
             URL_Add("MPI", "https://en.wikipedia.org/wiki/Message_Passing_Interface");
@@ -137783,8 +137726,6 @@ namespace OverflowHelper.core
 
             URL_Add("WSGI", "https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface");
 
-            URL_Add("xHCI", "https://en.wikipedia.org/wiki/Extensible_Host_Controller_Interface");
-
             URL_Add("IPMI", "https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface");
 
             URL_Add("ULPI", "https://www.st.com/en/interfaces-and-transceivers/stulpi01a.html");
@@ -137792,12 +137733,6 @@ namespace OverflowHelper.core
             URL_Add("EFI", "https://en.wikipedia.org/wiki/UEFI"); // Old: https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface
 
             URL_Add("UEFI", "https://en.wikipedia.org/wiki/UEFI"); // Old: https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface
-
-            URL_Add("EHCI", "https://en.wikipedia.org/wiki/Host_controller_interface_(USB,_Firewire)#Enhanced_Host_Controller_Interface");
-
-            URL_Add("OHCI", "https://en.wikipedia.org/wiki/Host_controller_interface_(USB,_Firewire)#Open_Host_Controller_Interface");
-
-            URL_Add("UHCI", "https://en.wikipedia.org/wiki/Host_controller_interface_(USB,_Firewire)#Universal_Host_Controller_Interface");
 
             URL_Add("ASGI", "https://en.wikipedia.org/wiki/Asynchronous_Server_Gateway_Interface");
 
@@ -137810,8 +137745,6 @@ namespace OverflowHelper.core
             URL_Add("JNDI", "https://en.wikipedia.org/wiki/Java_Naming_and_Directory_Interface");
 
             URL_Add("PS1", "https://en.wikipedia.org/wiki/Command-line_interface#Command_prompt");
-
-            URL_Add("HDC", "https://en.wikipedia.org/wiki/Graphics_Device_Interface#Technical_details");
 
             URL_Add("NIC", "https://en.wikipedia.org/wiki/Network_interface_controller");
 
@@ -140112,74 +140045,6 @@ namespace OverflowHelper.core
             URL_Add("noncurrent", "https://en.wiktionary.org/wiki/noncurrent#Adjective");
 
             URL_Add("most current", "https://en.wiktionary.org/wiki/current#Adjective");
-
-            URL_Add("high voltage", "https://en.wiktionary.org/wiki/high_voltage#Noun");
-
-            URL_Add("ultra-low-voltage", "https://en.wikipedia.org/wiki/Ultra-low-voltage_processor");
-
-            URL_Add("voltage", "https://en.wikipedia.org/wiki/Voltage");
-
-            URL_Add("voltage divider", "https://en.wikipedia.org/wiki/Voltage_divider");
-
-            URL_Add("voltage standing wave ratio", "https://en.wikipedia.org/wiki/Standing_wave_ratio");
-
-            URL_Add("voltage regulator", "https://en.wikipedia.org/wiki/Voltage_regulator");
-
-            URL_Add("photovoltaics", "https://en.wikipedia.org/wiki/Photovoltaics");
-
-            URL_Add("transistor", "https://en.wikipedia.org/wiki/Transistor");
-
-            URL_Add("bipolar junction transistor", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor");
-
-            URL_Add("Early effect", "https://en.wikipedia.org/wiki/Early_effect");
-
-            URL_Add("Ebers–Moll model", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Ebers%E2%80%93Moll_model");
-
-            URL_Add("collector", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Structure");
-
-            URL_Add("quiescent point", "https://en.wikipedia.org/wiki/Bipolar_transistor_biasing");
-
-            URL_Add("DC current gain", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Common-emitter_current_gain"); // Old: https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Active-mode_transistors_in_circuits
-
-            URL_Add("NPN", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Regions_of_operation");
-
-            URL_Add("Darlington transistor", "https://en.wikipedia.org/wiki/Darlington_transistor");
-
-            URL_Add("phototransistor", "https://en.wikipedia.org/wiki/Photodiode#Related_devices");
-
-            URL_Add("IGBT", "https://en.wikipedia.org/wiki/Insulated-gate_bipolar_transistor");
-
-            URL_Add("FET", "https://en.wikipedia.org/wiki/Field-effect_transistor");
-
-            URL_Add("MOSFET", "https://en.wikipedia.org/wiki/MOSFET");
-
-            URL_Add("n-channel MOSFET", "https://en.wikipedia.org/wiki/Field-effect_transistor#n-channel_FET");
-
-            URL_Add("p-channel MOSFET", "https://en.wikipedia.org/wiki/MOSFET#PMOS_and_NMOS_logic");
-
-            URL_Add("2N7000 (MOSFET)", "https://en.wikipedia.org/wiki/2N7000");
-
-            URL_Add("transimpedance amplifier", "https://en.wikipedia.org/wiki/Transimpedance_amplifier");
-
-            URL_Add("TTL", "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic");
-
-            URL_Add("NMOS", "https://en.wikipedia.org/wiki/NMOS_logic");
-
-            URL_Add("68HC11", "https://en.wikipedia.org/wiki/Motorola_68HC11");
-
-            URL_Add("electricity", "https://en.wiktionary.org/wiki/electricity#Noun");
-
-            URL_Add("biconditional", "https://en.wikipedia.org/wiki/Logical_biconditional");
-
-            URL_Add("programmable logic device", "https://en.wikipedia.org/wiki/Programmable_logic_device");
-
-            URL_Add("CPLD", "https://en.wikipedia.org/wiki/Complex_programmable_logic_device");
-
-            URL_Add("PLC", "https://en.wikipedia.org/wiki/Programmable_logic_controller");
-
-            URL_Add("IC", "https://en.wikipedia.org/wiki/Integrated_circuit");
-
-            URL_Add("fabless", "https://en.wikipedia.org/wiki/Fabless_manufacturing");
 
             URL_Add("simplified", "https://en.wiktionary.org/wiki/simplified#Adjective");
 
@@ -144435,44 +144300,6 @@ namespace OverflowHelper.core
 
             URL_Add("XLR", "https://en.wikipedia.org/wiki/Phone_connector_(audio)");
 
-            URL_Add("Micro-USB", "https://en.wikipedia.org/wiki/USB_hardware#Micro_connectors");
-
-            URL_Add("Mini-USB", "https://en.wikipedia.org/wiki/USB_hardware#Mini_connectors");
-
-            URL_Add("USB hub", "https://en.wikipedia.org/wiki/USB_hub");
-
-            URL_Add("USB polling rate", "https://switchandclick.com/whats-the-best-mouse-polling-rate/");
-
-            URL_Add("USB Request Block", "https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/communicating-with-a-usb-device");
-
-            URL_Add("USB cable", "https://en.wikipedia.org/wiki/USB_hardware#Connectors");
-
-            URL_Add("USB type-A plug", "https://en.wikipedia.org/wiki/USB_hardware#Standard_connectors");
-
-            URL_Add("USB type-B plug", "https://en.wikipedia.org/wiki/USB_hardware#Standard_connectors");
-
-            URL_Add("USB type-C plug", "https://en.wikipedia.org/wiki/USB-C");
-
-            URL_Add("USB 3.0", "https://en.wikipedia.org/wiki/USB_3.0");
-
-            URL_Add("USB vendor ID", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers"); // Old: <https://www.oshwa.org/2013/11/19/new-faq-on-usb-vendor-id-and-product-id/>
-
-            URL_Add("USB product ID", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers"); // Old: <https://www.oshwa.org/2013/11/19/new-faq-on-usb-vendor-id-and-product-id/>
-
-            URL_Add("can be found somewhere in the operating system", "https://www.reddit.com/r/Keychron/comments/1qsx84d/comment/o2zfi5z/");
-
-            URL_Add("USB flash drive", "https://en.wikipedia.org/wiki/USB_flash_drive");
-
-            URL_Add("USB On-The-Go", "https://en.wikipedia.org/wiki/USB_On-The-Go");
-
-            URL_Add("USB communications device class", "https://en.wikipedia.org/wiki/USB_communications_device_class");
-
-            URL_Add("USBTMC", "https://en.wikipedia.org/wiki/USB#Device_classes");
-
-            URL_Add("USBlyzer", "https://www.usblyzer.com/");
-
-            URL_Add("USBasp", "https://reprap.org/wiki/USBasp");
-
             URL_Add("GUID", "https://en.wikipedia.org/wiki/Universally_unique_identifier"); // Old: <https://en.wikipedia.org/wiki/Globally_unique_identifier>
 
             URL_Add("UUID", "https://en.wikipedia.org/wiki/Universally_unique_identifier");
@@ -146143,8 +145970,6 @@ namespace OverflowHelper.core
 
             URL_Add("overvoltage", "https://en.wikipedia.org/wiki/Overvoltage");
 
-            URL_Add("overvoltage protection", "https://en.wikipedia.org/wiki/Overvoltage#Overvoltage_protection_devices");
-
             URL_Add("overcharge", "https://en.wiktionary.org/wiki/overcharge#Verb");
 
             URL_Add("overcharging", "https://en.wiktionary.org/wiki/overcharging#Noun");
@@ -147064,8 +146889,6 @@ namespace OverflowHelper.core
             URL_Add("resizable", "https://en.wiktionary.org/wiki/resizable#Adjective");
 
             URL_Add("resignation", "https://en.wiktionary.org/wiki/resignation#Noun");
-
-            URL_Add("residual-current device", "https://en.wikipedia.org/wiki/Residual-current_device");
 
             URL_Add("resilience", "https://en.wiktionary.org/wiki/resilience#Noun");
 
@@ -150191,40 +150014,6 @@ namespace OverflowHelper.core
 
             URL_Add("upgrades", "https://en.wiktionary.org/wiki/upgrade#Noun");
 
-            URL_Add("hypothesis test", "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing");
-
-            URL_Add("Chi-squared test", "https://en.wikipedia.org/wiki/Chi-squared_test");
-
-            URL_Add("Bell test", "https://en.wikipedia.org/wiki/Bell_test");
-
-            URL_Add("beta test", "https://en.wiktionary.org/wiki/beta_test#Verb");
-
-            URL_Add("beta testers", "https://en.wiktionary.org/wiki/beta_tester#Noun");
-
-            URL_Add("bootstrap test", "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)");
-
-            URL_Add("device under test", "https://en.wikipedia.org/wiki/Device_under_test");
-
-            URL_Add("system under test", "https://en.wikipedia.org/wiki/System_under_test");
-
-            URL_Add("unit test", "https://en.wikipedia.org/wiki/Unit_testing");
-
-            URL_Add("integration test", "https://en.wikipedia.org/wiki/Integration_testing#Approach");
-
-            URL_Add("load test", "https://en.wikipedia.org/wiki/Software_load_testing");
-
-            URL_Add("penetration test", "https://en.wikipedia.org/wiki/Penetration_test");
-
-            URL_Add("dotnet test", "https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-test");
-
-            URL_Add("Turing test", "https://en.wikipedia.org/wiki/Turing_test");
-
-            URL_Add("Silk Test", "https://en.wikipedia.org/wiki/Silk_Test");
-
-            URL_Add("Law School Admission Test", "https://en.wikipedia.org/wiki/Law_School_Admission_Test");
-
-            URL_Add("Google Test", "https://en.wikipedia.org/wiki/Google_Test");
-
             URL_Add("cyclomatic complexity", "https://en.wikipedia.org/wiki/Cyclomatic_complexity");
 
             URL_Add("complex", "https://en.wiktionary.org/wiki/complex#Adjective");
@@ -150310,44 +150099,6 @@ namespace OverflowHelper.core
             URL_Add("Slurm Workload Manager", "https://en.wikipedia.org/wiki/Slurm_Workload_Manager");
 
             URL_Add("LoadRunner", "https://en.wikipedia.org/wiki/HP_LoadRunner");
-
-            URL_Add("devices", "https://en.wiktionary.org/wiki/device#Noun");
-
-            URL_Add("bring your own device", "https://en.wikipedia.org/wiki/Bring_your_own_device");
-
-            URL_Add("network block device", "https://en.wikipedia.org/wiki/Network_block_device");
-
-            URL_Add("device tree overlay", "https://wiki.analog.com/software/learn/linux/devicetree-overlays");
-
-            URL_Add("Device Manager", "https://en.wikipedia.org/wiki/Device_Manager");
-
-            URL_Add("Android Virtual Device", "https://developer.android.com/studio/run/managing-avds"); // Old (broken): http://developer.android.com/guide/developing/devices/index.html
-
-            URL_Add("Small Device C Compiler", "https://en.wikipedia.org/wiki/Small_Device_C_Compiler");
-
-            URL_Add("DeviceNet", "https://en.wikipedia.org/wiki/DeviceNet");
-
-            URL_Add("Distributed Replicated Block Device", "https://en.wikipedia.org/wiki/Distributed_Replicated_Block_Device");
-
-            URL_Add("Analog Devices", "https://en.wikipedia.org/wiki/Analog_Devices");
-
-            URL_Add("Windows Portable Devices", "https://docs.microsoft.com/en-us/windows/win32/windows-portable-devices");
-
-            URL_Add("iDevice", "https://en.wiktionary.org/wiki/iDevice#Noun");
-
-            URL_Add("CCD", "https://en.wikipedia.org/wiki/Charge-coupled_device");
-
-            URL_Add("VDI", "https://en.wikipedia.org/wiki/VirtualBox#Device_virtualization");
-
-            URL_Add("MDM", "https://en.wikipedia.org/wiki/Mobile_device_management");
-
-            URL_Add("NSS", "https://www.st.com/resource/en/application_note/dm00725181-enhanced-methods-to-handle-spi-communication-on-stm32-devices-stmicroelectronics.pdf");
-
-            URL_Add("DFU", "https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade_mechanism"); // Old: <https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade>
-
-            URL_Add("DTB", "https://en.wikipedia.org/wiki/Devicetree#Linux");
-
-            URL_Add("AMD", "https://en.wikipedia.org/wiki/Advanced_Micro_Devices");
 
             URL_Add("noisy", "https://en.wiktionary.org/wiki/noisy#Adjective");
 
@@ -151991,8 +151742,6 @@ namespace OverflowHelper.core
             URL_Add("preallocation", "https://en.wiktionary.org/wiki/preallocation#Noun"); // Old: https://en.wiktionary.org/wiki/preallocation
 
             URL_Add("unallocated", "https://en.wiktionary.org/wiki/unallocated#Adjective");
-
-            URL_Add("MTD", "https://en.wikipedia.org/wiki/Memory_Technology_Device");
 
             URL_Add("stack-allocated", "https://en.wikipedia.org/wiki/Stack-based_memory_allocation");
 
@@ -153912,6 +153661,260 @@ namespace OverflowHelper.core
             URL_Add("transcript", "https://en.wiktionary.org/wiki/transcript#Noun");
 
             URL_Add("Orca", "https://learn.microsoft.com/en-us/windows/win32/msi/orca-exe"); // Old: <http://msdn.microsoft.com/en-us/library/aa370557(v=vs.85).aspx>
+
+            URL_Add("devices", "https://en.wiktionary.org/wiki/device#Noun");
+
+            URL_Add("overvoltage protection", "https://en.wikipedia.org/wiki/Overvoltage#Overvoltage_protection_devices");
+
+            URL_Add("bring your own device", "https://en.wikipedia.org/wiki/Bring_your_own_device");
+
+            URL_Add("network block device", "https://en.wikipedia.org/wiki/Network_block_device");
+
+            URL_Add("device tree overlay", "https://wiki.analog.com/software/learn/linux/devicetree-overlays");
+
+            URL_Add("Device Manager", "https://en.wikipedia.org/wiki/Device_Manager");
+
+            URL_Add("Android Virtual Device", "https://developer.android.com/studio/run/managing-avds"); // Old (broken): http://developer.android.com/guide/developing/devices/index.html
+
+            URL_Add("Small Device C Compiler", "https://en.wikipedia.org/wiki/Small_Device_C_Compiler");
+
+            URL_Add("DeviceNet", "https://en.wikipedia.org/wiki/DeviceNet");
+
+            URL_Add("Distributed Replicated Block Device", "https://en.wikipedia.org/wiki/Distributed_Replicated_Block_Device");
+
+            URL_Add("Analog Devices", "https://en.wikipedia.org/wiki/Analog_Devices");
+
+            URL_Add("Windows Portable Devices", "https://docs.microsoft.com/en-us/windows/win32/windows-portable-devices");
+
+            URL_Add("iDevice", "https://en.wiktionary.org/wiki/iDevice#Noun");
+
+            URL_Add("device under test", "https://en.wikipedia.org/wiki/Device_under_test");
+
+            URL_Add("virtual Ethernet device", "https://www.man7.org/linux/man-pages/man4/veth.4.html");
+
+            URL_Add("Ethernet", "https://en.wikipedia.org/wiki/Ethernet");
+
+            URL_Add("Point-to-Point Protocol over Ethernet", "https://en.wikipedia.org/wiki/Point-to-Point_Protocol_over_Ethernet");
+
+            URL_Add("PHY", "https://en.wikipedia.org/wiki/Physical_layer");
+
+            URL_Add("Gigabit Ethernet", "https://en.wikipedia.org/wiki/Gigabit_Ethernet");
+
+            URL_Add("100BASE-TX", "https://en.wikipedia.org/wiki/Fast_Ethernet");
+
+            URL_Add("10BASE-T", "https://en.wikipedia.org/wiki/Ethernet_over_twisted_pair#History");
+
+            URL_Add("10 Gigabit Ethernet", "https://en.wikipedia.org/wiki/10_Gigabit_Ethernet");
+
+            URL_Add("400 Gbit/s", "https://en.wikipedia.org/wiki/Terabit_Ethernet");
+
+            URL_Add("programmable logic device", "https://en.wikipedia.org/wiki/Programmable_logic_device");
+
+            URL_Add("USB communications device class", "https://en.wikipedia.org/wiki/USB_communications_device_class");
+
+            URL_Add("USB flash drive", "https://en.wikipedia.org/wiki/USB_flash_drive");
+
+            URL_Add("USB On-The-Go", "https://en.wikipedia.org/wiki/USB_On-The-Go");
+
+            URL_Add("USBTMC", "https://en.wikipedia.org/wiki/USB#Device_classes");
+
+            URL_Add("USBlyzer", "https://www.usblyzer.com/");
+
+            URL_Add("USBasp", "https://reprap.org/wiki/USBasp");
+
+            URL_Add("USB HID", "https://en.wikipedia.org/wiki/Human_interface_device");
+
+            URL_Add("xHCI", "https://en.wikipedia.org/wiki/Extensible_Host_Controller_Interface");
+
+            URL_Add("EHCI", "https://en.wikipedia.org/wiki/Host_controller_interface_(USB,_Firewire)#Enhanced_Host_Controller_Interface");
+
+            URL_Add("OHCI", "https://en.wikipedia.org/wiki/Host_controller_interface_(USB,_Firewire)#Open_Host_Controller_Interface");
+
+            URL_Add("UHCI", "https://en.wikipedia.org/wiki/Host_controller_interface_(USB,_Firewire)#Universal_Host_Controller_Interface");
+
+            URL_Add("MTD", "https://en.wikipedia.org/wiki/Memory_Technology_Device");
+
+            URL_Add("CCD", "https://en.wikipedia.org/wiki/Charge-coupled_device");
+
+            URL_Add("VDI", "https://en.wikipedia.org/wiki/VirtualBox#Device_virtualization");
+
+            URL_Add("MDM", "https://en.wikipedia.org/wiki/Mobile_device_management");
+
+            URL_Add("NSS", "https://www.st.com/resource/en/application_note/dm00725181-enhanced-methods-to-handle-spi-communication-on-stm32-devices-stmicroelectronics.pdf");
+
+            URL_Add("DFU", "https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade_mechanism"); // Old: <https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade>
+
+            URL_Add("DTB", "https://en.wikipedia.org/wiki/Devicetree#Linux");
+
+            URL_Add("AMD", "https://en.wikipedia.org/wiki/Advanced_Micro_Devices");
+
+            URL_Add("Microsoft USB Test Tool", "https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/microsoft-usb-test-tool--mutt--devices");
+
+            URL_Add("divide", "https://en.wiktionary.org/wiki/divide#Verb");
+
+            URL_Add("divides", "https://en.wiktionary.org/wiki/divide#Verb");
+
+            URL_Add("divided", "https://en.wiktionary.org/wiki/divide#Verb");
+
+            URL_Add("divide-and-conquer algorithm", "https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm");
+
+            URL_Add("divisible", "https://en.wiktionary.org/wiki/divisible#Adjective");
+
+            URL_Add("division", "https://en.wiktionary.org/wiki/division#Noun");
+
+            URL_Add("divisibility", "https://en.wiktionary.org/wiki/divisibility#Noun");
+
+            URL_Add("subdivide", "https://en.wiktionary.org/wiki/subdivide#Verb");
+
+            URL_Add("divisor", "https://en.wiktionary.org/wiki/divisor#Noun");
+
+            URL_Add("divider", "https://en.wiktionary.org/wiki/divider#Noun");
+
+            URL_Add("divine", "https://en.wiktionary.org/wiki/divine#Adjective");
+
+            URL_Add("Divi", "https://www.wpcrafter.com/review/divi/");
+
+            URL_Add("/dev/null", "https://en.wikipedia.org/wiki/Null_device#Usage");
+
+            URL_Add("zipl", "https://www.ibm.com/docs/en/linux-on-systems?topic=u-boot-device");
+
+            URL_Add("devfs", "https://en.wikipedia.org/wiki/Device_file#devfs");
+
+            URL_Add("input capture", "https://ww1.microchip.com/downloads/en/DeviceDoc/60001122G.pdf");
+
+            URL_Add("J1939", "https://en.wikipedia.org/wiki/SAE_J1939");
+
+            URL_Add("MCP2515", "https://www.microchip.com/en-us/product/MCP2515"); // Old: <https://www.microchip.com/wwwproducts/en/en010406>. Older: <http://www.microchip.com/wwwproducts/en/en010406>
+
+            URL_Add("MCP2551", "https://ww1.microchip.com/downloads/en/DeviceDoc/20001667G.pdf");
+
+            URL_Add("Micro-USB", "https://en.wikipedia.org/wiki/USB_hardware#Micro_connectors");
+
+            URL_Add("Mini-USB", "https://en.wikipedia.org/wiki/USB_hardware#Mini_connectors");
+
+            URL_Add("USB hub", "https://en.wikipedia.org/wiki/USB_hub");
+
+            URL_Add("USB polling rate", "https://switchandclick.com/whats-the-best-mouse-polling-rate/");
+
+            URL_Add("USB Request Block", "https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/communicating-with-a-usb-device");
+
+            URL_Add("USB cable", "https://en.wikipedia.org/wiki/USB_hardware#Connectors");
+
+            URL_Add("USB type-A plug", "https://en.wikipedia.org/wiki/USB_hardware#Standard_connectors");
+
+            URL_Add("USB type-B plug", "https://en.wikipedia.org/wiki/USB_hardware#Standard_connectors");
+
+            URL_Add("USB type-C plug", "https://en.wikipedia.org/wiki/USB-C");
+
+            URL_Add("USB 3.0", "https://en.wikipedia.org/wiki/USB_3.0");
+
+            URL_Add("USB vendor ID", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers"); // Old: <https://www.oshwa.org/2013/11/19/new-faq-on-usb-vendor-id-and-product-id/>
+
+            URL_Add("USB product ID", "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers"); // Old: <https://www.oshwa.org/2013/11/19/new-faq-on-usb-vendor-id-and-product-id/>
+
+            URL_Add("can be found somewhere in the operating system", "https://www.reddit.com/r/Keychron/comments/1qsx84d/comment/o2zfi5z/");
+
+            URL_Add("high voltage", "https://en.wiktionary.org/wiki/high_voltage#Noun");
+
+            URL_Add("ultra-low-voltage", "https://en.wikipedia.org/wiki/Ultra-low-voltage_processor");
+
+            URL_Add("voltage", "https://en.wikipedia.org/wiki/Voltage");
+
+            URL_Add("voltage divider", "https://en.wikipedia.org/wiki/Voltage_divider");
+
+            URL_Add("voltage standing wave ratio", "https://en.wikipedia.org/wiki/Standing_wave_ratio");
+
+            URL_Add("voltage regulator", "https://en.wikipedia.org/wiki/Voltage_regulator");
+
+            URL_Add("photovoltaics", "https://en.wikipedia.org/wiki/Photovoltaics");
+
+            URL_Add("transistor", "https://en.wikipedia.org/wiki/Transistor");
+
+            URL_Add("bipolar junction transistor", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor");
+
+            URL_Add("Early effect", "https://en.wikipedia.org/wiki/Early_effect");
+
+            URL_Add("Ebers–Moll model", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Ebers%E2%80%93Moll_model");
+
+            URL_Add("collector", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Structure");
+
+            URL_Add("quiescent point", "https://en.wikipedia.org/wiki/Bipolar_transistor_biasing");
+
+            URL_Add("DC current gain", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Common-emitter_current_gain"); // Old: https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Active-mode_transistors_in_circuits
+
+            URL_Add("NPN", "https://en.wikipedia.org/wiki/Bipolar_junction_transistor#Regions_of_operation");
+
+            URL_Add("Darlington transistor", "https://en.wikipedia.org/wiki/Darlington_transistor");
+
+            URL_Add("HDC", "https://en.wikipedia.org/wiki/Graphics_Device_Interface#Technical_details");
+
+            URL_Add("phototransistor", "https://en.wikipedia.org/wiki/Photodiode#Related_devices");
+
+            URL_Add("IGBT", "https://en.wikipedia.org/wiki/Insulated-gate_bipolar_transistor");
+
+            URL_Add("FET", "https://en.wikipedia.org/wiki/Field-effect_transistor");
+
+            URL_Add("MOSFET", "https://en.wikipedia.org/wiki/MOSFET");
+
+            URL_Add("n-channel MOSFET", "https://en.wikipedia.org/wiki/Field-effect_transistor#n-channel_FET");
+
+            URL_Add("p-channel MOSFET", "https://en.wikipedia.org/wiki/MOSFET#PMOS_and_NMOS_logic");
+
+            URL_Add("2N7000 (MOSFET)", "https://en.wikipedia.org/wiki/2N7000");
+
+            URL_Add("transimpedance amplifier", "https://en.wikipedia.org/wiki/Transimpedance_amplifier");
+
+            URL_Add("TTL", "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic");
+
+            URL_Add("NMOS", "https://en.wikipedia.org/wiki/NMOS_logic");
+
+            URL_Add("68HC11", "https://en.wikipedia.org/wiki/Motorola_68HC11");
+
+            URL_Add("electricity", "https://en.wiktionary.org/wiki/electricity#Noun");
+
+            URL_Add("biconditional", "https://en.wikipedia.org/wiki/Logical_biconditional");
+
+            URL_Add("CPLD", "https://en.wikipedia.org/wiki/Complex_programmable_logic_device");
+
+            URL_Add("PLC", "https://en.wikipedia.org/wiki/Programmable_logic_controller");
+
+            URL_Add("IC", "https://en.wikipedia.org/wiki/Integrated_circuit");
+
+            URL_Add("fabless", "https://en.wikipedia.org/wiki/Fabless_manufacturing");
+
+            URL_Add("hypothesis test", "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing");
+
+            URL_Add("Chi-squared test", "https://en.wikipedia.org/wiki/Chi-squared_test");
+
+            URL_Add("Bell test", "https://en.wikipedia.org/wiki/Bell_test");
+
+            URL_Add("beta test", "https://en.wiktionary.org/wiki/beta_test#Verb");
+
+            URL_Add("beta testers", "https://en.wiktionary.org/wiki/beta_tester#Noun");
+
+            URL_Add("bootstrap test", "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)");
+
+            URL_Add("residual-current device", "https://en.wikipedia.org/wiki/Residual-current_device");
+
+            URL_Add("system under test", "https://en.wikipedia.org/wiki/System_under_test");
+
+            URL_Add("unit test", "https://en.wikipedia.org/wiki/Unit_testing");
+
+            URL_Add("integration test", "https://en.wikipedia.org/wiki/Integration_testing#Approach");
+
+            URL_Add("load test", "https://en.wikipedia.org/wiki/Software_load_testing");
+
+            URL_Add("penetration test", "https://en.wikipedia.org/wiki/Penetration_test");
+
+            URL_Add("dotnet test", "https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-test");
+
+            URL_Add("Turing test", "https://en.wikipedia.org/wiki/Turing_test");
+
+            URL_Add("Silk Test", "https://en.wikipedia.org/wiki/Silk_Test");
+
+            URL_Add("Law School Admission Test", "https://en.wikipedia.org/wiki/Law_School_Admission_Test");
+
+            URL_Add("Google Test", "https://en.wikipedia.org/wiki/Google_Test");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
