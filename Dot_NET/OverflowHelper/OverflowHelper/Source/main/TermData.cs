@@ -1484,6 +1484,7 @@ namespace OverflowHelper.core
             correctionAdd("Kmeans", "k-means clustering");
             correctionAdd("kmeans", "k-means clustering");
             correctionAdd("KMeans", "k-means clustering");
+            correctionAdd("Kmean", "k-means clustering");
 
             // Machine learning?
             //
@@ -9517,6 +9518,7 @@ namespace OverflowHelper.core
             correctionAdd("wouldn´t", "wouldn’t");
             correctionAdd("woudln't", "wouldn’t");
             correctionAdd("eouldn't", "wouldn’t");
+            correctionAdd("wouldn`t", "wouldn’t");
             correctionAdd("wouldnt", "wouldn’t");
             correctionAdd("woudn't", "wouldn’t");
             correctionAdd("would't", "wouldn’t");
@@ -16888,6 +16890,7 @@ namespace OverflowHelper.core
             correctionAdd("pseudo random number generation", "pseudorandom number generator");
             correctionAdd("Pseudo Random Number Generator", "pseudorandom number generator");
             correctionAdd("pseudo random number generator", "pseudorandom number generator");
+            correctionAdd("pseudo-random number generator", "pseudorandom number generator");
             correctionAdd("pseudorandom number", "pseudorandom number generator");
             correctionAdd("PRNG", "pseudorandom number generator");
             correctionAdd("RNG", "pseudorandom number generator");
@@ -40967,7 +40970,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("steam", "Steam");
 
-            // Gaming. Linux.
+            // Gaming (a gaming computer). Linux.
             //
             // Note: Not to be confused with "Elgato Stream Deck"
             //       (which includes an "r"), a macro pad.
@@ -44381,6 +44384,115 @@ namespace OverflowHelper.core
 
             correctionAdd("heavlingy", "heavily");
             correctionAdd("heavyly", "heavily");
+
+            correctionAdd("dimm", "dim");
+
+            correctionAdd("dimest", "dimmest");
+
+            correctionAdd("dimimish", "diminish");
+
+            correctionAdd("dimishing returns", "diminishing returns");
+
+            correctionAdd("holo", "hologram");
+
+            // The noun
+            correctionAdd("dimenstion", "dimension");
+            correctionAdd("Dimension", "dimension");
+            correctionAdd("dimention", "dimension");
+            correctionAdd("dimenson", "dimension");
+            correctionAdd("dimenion", "dimension");
+            correctionAdd("dimesion", "dimension");
+
+            correctionAdd("dimentions", "dimensions");
+            correctionAdd("dims", "dimensions");
+
+            correctionAdd("demensional", "dimensional");
+            correctionAdd("dimentional", "dimensional");
+            correctionAdd("dimensinal", "dimensional");
+
+            correctionAdd("dimentionality", "dimensionality");
+            correctionAdd("demensionality", "dimensionality");
+            correctionAdd("dimensinality", "dimensionality");
+
+            correctionAdd("0D", "zero-dimensional");
+
+            correctionAdd("single dimension", "one-dimensional");
+            correctionAdd("one dimensional", "one-dimensional");
+            correctionAdd("one-demensional", "one-dimensional");
+            correctionAdd("1 dimensional", "one-dimensional");
+            correctionAdd("1-D", "one-dimensional");
+            correctionAdd("1-d", "one-dimensional");
+            correctionAdd("1D", "one-dimensional");
+            correctionAdd("1d", "one-dimensional");
+
+            correctionAdd("two dimensional", "two-dimensional");
+            correctionAdd("Two dimensional", "two-dimensional");
+            correctionAdd("Two Dimensional", "two-dimensional");
+            correctionAdd("two dimentional", "two-dimensional");
+            correctionAdd("2-dimensional", "two-dimensional");
+            correctionAdd("2 dimensional", "two-dimensional");
+            correctionAdd("Bidimensional", "two-dimensional");
+            correctionAdd("bidimensional", "two-dimensional");
+            correctionAdd("two dimension", "two-dimensional");
+            correctionAdd("2 dimentional", "two-dimensional");
+            correctionAdd("bidimentional", "two-dimensional");
+            correctionAdd("2 dimension", "two-dimensional");
+            correctionAdd("2 dim", "two-dimensional");
+            correctionAdd("2 DIM", "two-dimensional");
+            correctionAdd("2dim", "two-dimensional");
+            correctionAdd("2-d", "two-dimensional");
+            correctionAdd("2-D", "two-dimensional");
+            correctionAdd("2 D", "two-dimensional");
+            correctionAdd("2d", "two-dimensional");
+            correctionAdd("2D", "two-dimensional");
+
+            correctionAdd("three dimensional", "three-dimensional");
+            correctionAdd("3d dimensional", "three-dimensional");
+            correctionAdd("3 dimensional", "three-dimensional");
+            correctionAdd("3-dimensional", "three-dimensional");
+            correctionAdd("3 dimension", "three-dimensional");
+            correctionAdd("3-d", "three-dimensional");
+            correctionAdd("3-D", "three-dimensional");
+            correctionAdd("3V", "three-dimensional"); // A true typo
+            correctionAdd("3v", "three-dimensional"); // A true typo
+            correctionAdd("3d", "three-dimensional");
+            correctionAdd("3D", "three-dimensional");
+
+            correctionAdd("4-dimensional", "four-dimensional");
+            correctionAdd("4D", "four-dimensional");
+            correctionAdd("4d", "four-dimensional");
+
+            correctionAdd("6-dimensional", "six-dimensional");
+            correctionAdd("6-dimensinal", "six-dimensional");
+            correctionAdd("6D", "six-dimensional");
+
+            correctionAdd("N-dimensional", "n-dimensional");
+            correctionAdd("n-dim", "n-dimensional");
+            correctionAdd("ndim", "n-dimensional");
+            correctionAdd("ND", "n-dimensional");
+
+            correctionAdd("multi-dimensional", "multidimensional");
+            correctionAdd("multi dimensoinal", "multidimensional");
+            correctionAdd("multi dimensional", "multidimensional");
+            correctionAdd("multi-demensional", "multidimensional");
+            correctionAdd("multidimensaional", "multidimensional");
+            correctionAdd("multidimensoinal", "multidimensional");
+            correctionAdd("multidemensional", "multidimensional");
+            correctionAdd("multidiminsional", "multidimensional");
+            correctionAdd("multidimentional", "multidimensional");
+            correctionAdd("mutidimensoinal", "multidimensional");
+            correctionAdd("multi-dimm", "multidimensional");
+
+            // Note: "higher-dimensional" is in an alternative word set
+            //
+            // We need a better reference...
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.thefreedictionary.com/High-dimensional>
+            //
+            correctionAdd("high dimensional", "high-dimensional");
+            correctionAdd("High dimensional", "high-dimensional");
 
             // A programming language
             //
@@ -59819,6 +59931,10 @@ namespace OverflowHelper.core
 
             correctionAdd("above-mentioned", "abovementioned");
 
+            correctionAdd("forceibly", "forcibly");
+            correctionAdd("forcably", "forcibly");
+            correctionAdd("forcely", "forcibly");
+
             correctionAdd("enfore", "enforce");
             correctionAdd("Enfore", "enforce");
             correctionAdd("Enforcce", "enforce");
@@ -69575,6 +69691,19 @@ namespace OverflowHelper.core
             //
             //       <https://www.reddit.com/r/Keychron/comments/1ylj9ep/low_profile_60_shootout_air65_vs_k9_max_from_a/>
             //
+            //     Indirectly announced in (in passing):
+            //
+            //       <https://www.reddit.com/r/Keychron/comments/1ylj9ep/comment/19u67cfssly90/>
+            //
+            //     And over the '2.4 GHz' connection. And for Linux.
+            //
+            //     Similar:
+            //
+            //      <https://www.reddit.com/r/ErgoMechKeyboards/comments/1ylrohs/vialink_edit_your_rmk_vial_keyboard_over/>
+            //        vialink: edit your RMK / Vial keyboard over
+            //        Bluetooth with the Vial app (open source,
+            //        Linux / macOS / Windows)
+            //
             //   <https://github.com/SRGBmods/QMK-Binaries/tree/main/QMK%2BVIA%2BVial-Firmware/10_12_25>
             //   Old: <https://github.com/SRGBmods/QMK-Binaries/tree/main/QMK%2BVIA%2BVial-Firmware/04_15_2024>
             //
@@ -71646,6 +71775,7 @@ namespace OverflowHelper.core
             correctionAdd("orthooinear", "ortholinear mechanical keyboard");
             correctionAdd("ortho board", "ortholinear mechanical keyboard");
             correctionAdd("ortholienar", "ortholinear mechanical keyboard");
+            correctionAdd("Ortholinier", "ortholinear mechanical keyboard");
             correctionAdd("orholinear", "ortholinear mechanical keyboard");
             correctionAdd("Otholinear", "ortholinear mechanical keyboard");
             correctionAdd("otholinear", "ortholinear mechanical keyboard");
@@ -76344,28 +76474,38 @@ namespace OverflowHelper.core
 
             // A plagiarism-infested Q&A site
             //
+            // From about 2020, the Quora moderation bots of unspecified
+            // IQ have effectively destroyed all copy editing on Quora.
+            // Which is against the original "Yahoo Answers with
+            // slightly better grammar." slogan. Now it is just
+            // the next Yahoo Answers (already shut down).
+            // When will they ever learn?
+            //
             // Alternative URLs:
             //
             //   <https://slate.com/technology/2024/02/quora-what-happened-ai-decline.html>
             //     How Quora died. 2024-02-24.
+            //
+            //     "“Suggested Edits” that readers could propose for
+            //      answers that had mistakes or typos—were also cut."
             //
             //     "Now home to a never-ending avalanche of meaningless,
             //      repetitive sludge, filled with bizarre, nonsensical,
             //      straight-up hateful, and A.I.–generated entries
             //      along with a slurry of all-caps non-questions"
             //
-            //     "First, the site started shortening the length of questions"
+            //     "First, the site started shortening
+            //      the length of questions"
             //
-            //     "You could report people over and over, and nothing happened"
+            //     "You could report people over and
+            //      over, and nothing happened"
             //
             //     "shrinking the moderation teams"
             //
-            //     "“Suggested Edits” that readers could propose for
-            //      answers that had mistakes or typos—were also cut."
-            //
             //     "automated the moderation process"
             //
-            //     "a good example of A.I. not being ready for prime time"
+            //     "a good example of A.I. not
+            //      being ready for prime time"
             //
             correctionAdd("quoraa", "Quora");
             correctionAdd("quora", "Quora");
@@ -85926,6 +86066,8 @@ namespace OverflowHelper.core
             correctionAdd("El Gato Stream Deck", "Elgato Stream Deck");
             correctionAdd("Stream Deck", "Elgato Stream Deck");
             correctionAdd("stream deck", "Elgato Stream Deck");
+            correctionAdd("Stream deck", "Elgato Stream Deck");
+            correctionAdd("Stream drck", "Elgato Stream Deck"); // A true typo of the misspelling 'Stream deck'
 
             // A 15-key macro pad, similar to Stream Deck
             // (not to be confused with Steam Deck)
@@ -87407,6 +87549,7 @@ namespace OverflowHelper.core
             correctionAdd("Glo60", "MoErgo Go60 (55%)"); // A true typo
             correctionAdd("Go60", "MoErgo Go60 (55%)");
             correctionAdd("go60", "MoErgo Go60 (55%)");
+            correctionAdd("GO60", "MoErgo Go60 (55%)");
 
             // A 61-key (60%) severely crippled mechanical keyboard.
             //
@@ -94562,7 +94705,7 @@ namespace OverflowHelper.core
             //   * Based on ZMK, not QMK
             //
             //     But how is it flashed????
-            //    
+            //
             correctionAdd("Keychron K4 Ultra 8K", "Keychron K4 Ultra 8K (95%)");
             correctionAdd("K4 Ultra 8K", "Keychron K4 Ultra 8K (95%)");
             correctionAdd("K4 ultra 8k", "Keychron K4 Ultra 8K (95%)");
@@ -98743,104 +98886,6 @@ namespace OverflowHelper.core
             correctionAdd("farer", "further");
 
             correctionAdd("bodering", "bothering");
-
-            correctionAdd("dimm", "dim");
-
-            correctionAdd("dimest", "dimmest");
-
-            correctionAdd("dimimish", "diminish");
-
-            correctionAdd("dimishing returns", "diminishing returns");
-
-            correctionAdd("holo", "hologram");
-
-            // The noun
-            correctionAdd("dimenstion", "dimension");
-            correctionAdd("Dimension", "dimension");
-            correctionAdd("dimention", "dimension");
-            correctionAdd("dimenson", "dimension");
-            correctionAdd("dimenion", "dimension");
-            correctionAdd("dimesion", "dimension");
-
-            correctionAdd("dimentions", "dimensions");
-            correctionAdd("dims", "dimensions");
-
-            correctionAdd("demensional", "dimensional");
-            correctionAdd("dimentional", "dimensional");
-            correctionAdd("dimensinal", "dimensional");
-
-            correctionAdd("dimentionality", "dimensionality");
-            correctionAdd("demensionality", "dimensionality");
-            correctionAdd("dimensinality", "dimensionality");
-
-            correctionAdd("0D", "zero-dimensional");
-
-            correctionAdd("single dimension", "one-dimensional");
-            correctionAdd("one dimensional", "one-dimensional");
-            correctionAdd("one-demensional", "one-dimensional");
-            correctionAdd("1 dimensional", "one-dimensional");
-            correctionAdd("1-D", "one-dimensional");
-            correctionAdd("1-d", "one-dimensional");
-            correctionAdd("1D", "one-dimensional");
-            correctionAdd("1d", "one-dimensional");
-
-            correctionAdd("two dimensional", "two-dimensional");
-            correctionAdd("Two dimensional", "two-dimensional");
-            correctionAdd("Two Dimensional", "two-dimensional");
-            correctionAdd("two dimentional", "two-dimensional");
-            correctionAdd("2-dimensional", "two-dimensional");
-            correctionAdd("2 dimensional", "two-dimensional");
-            correctionAdd("Bidimensional", "two-dimensional");
-            correctionAdd("bidimensional", "two-dimensional");
-            correctionAdd("two dimension", "two-dimensional");
-            correctionAdd("2 dimentional", "two-dimensional");
-            correctionAdd("bidimentional", "two-dimensional");
-            correctionAdd("2 dimension", "two-dimensional");
-            correctionAdd("2 dim", "two-dimensional");
-            correctionAdd("2 DIM", "two-dimensional");
-            correctionAdd("2dim", "two-dimensional");
-            correctionAdd("2-d", "two-dimensional");
-            correctionAdd("2-D", "two-dimensional");
-            correctionAdd("2 D", "two-dimensional");
-            correctionAdd("2d", "two-dimensional");
-            correctionAdd("2D", "two-dimensional");
-
-            correctionAdd("three dimensional", "three-dimensional");
-            correctionAdd("3d dimensional", "three-dimensional");
-            correctionAdd("3 dimensional", "three-dimensional");
-            correctionAdd("3-dimensional", "three-dimensional");
-            correctionAdd("3 dimension", "three-dimensional");
-            correctionAdd("3-d", "three-dimensional");
-            correctionAdd("3-D", "three-dimensional");
-            correctionAdd("3V", "three-dimensional"); // A true typo
-            correctionAdd("3v", "three-dimensional"); // A true typo
-            correctionAdd("3d", "three-dimensional");
-            correctionAdd("3D", "three-dimensional");
-
-            correctionAdd("4-dimensional", "four-dimensional");
-            correctionAdd("4D", "four-dimensional");
-            correctionAdd("4d", "four-dimensional");
-
-            correctionAdd("6-dimensional", "six-dimensional");
-            correctionAdd("6-dimensinal", "six-dimensional");
-            correctionAdd("6D", "six-dimensional");
-
-            correctionAdd("N-dimensional", "n-dimensional");
-            correctionAdd("n-dim", "n-dimensional");
-            correctionAdd("ndim", "n-dimensional");
-            correctionAdd("ND", "n-dimensional");
-
-            correctionAdd("multi-dimensional", "multidimensional");
-            correctionAdd("multi dimensoinal", "multidimensional");
-            correctionAdd("multi dimensional", "multidimensional");
-            correctionAdd("multi-demensional", "multidimensional");
-            correctionAdd("multidimensaional", "multidimensional");
-            correctionAdd("multidimensoinal", "multidimensional");
-            correctionAdd("multidemensional", "multidimensional");
-            correctionAdd("multidiminsional", "multidimensional");
-            correctionAdd("multidimentional", "multidimensional");
-            correctionAdd("mutidimensoinal", "multidimensional");
-            correctionAdd("multi-dimm", "multidimensional");
 
             correctionAdd("OneUI", "One UI");
 
@@ -108790,10 +108835,6 @@ namespace OverflowHelper.core
 
             correctionAdd("donut", "doughnut");
 
-            correctionAdd("forceibly", "forcibly");
-            correctionAdd("forcably", "forcibly");
-            correctionAdd("forcely", "forcibly");
-
             correctionAdd("re-program", "reprogram");
 
             correctionAdd("SOCK", "SOCKS");
@@ -112144,8 +112185,6 @@ namespace OverflowHelper.core
             URL_Add("ActivePerl", "https://en.wikipedia.org/wiki/ActivePerl");
 
             URL_Add("permissions", "https://en.wikipedia.org/wiki/File_system_permissions");
-
-            URL_Add("Orca", "https://learn.microsoft.com/en-us/windows/win32/msi/orca-exe"); // Old: <http://msdn.microsoft.com/en-us/library/aa370557(v=vs.85).aspx>
 
             URL_Add("pseudocode", "https://en.wikipedia.org/wiki/Pseudocode");
 
@@ -148486,6 +148525,8 @@ namespace OverflowHelper.core
 
             URL_Add("multidimensional", "https://en.wiktionary.org/wiki/multidimensional#Adjective");
 
+            URL_Add("high-dimensional", "https://en.wikipedia.org/wiki/High-dimensional_statistics");
+
             URL_Add("multiple", "https://en.wiktionary.org/wiki/multiple#Adjective");
 
             URL_Add("multiple-choice", "https://en.wiktionary.org/wiki/multiple-choice#Adjective");
@@ -153869,6 +153910,8 @@ namespace OverflowHelper.core
             URL_Add("transcribed", "https://en.wiktionary.org/wiki/transcribe#Verb");
 
             URL_Add("transcript", "https://en.wiktionary.org/wiki/transcript#Noun");
+
+            URL_Add("Orca", "https://learn.microsoft.com/en-us/windows/win32/msi/orca-exe"); // Old: <http://msdn.microsoft.com/en-us/library/aa370557(v=vs.85).aspx>
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -174445,8 +174488,6 @@ namespace OverflowHelper.core
 
             URL_Add("keyboard matrix_", "https://en.wikipedia.org/wiki/Keyboard_matrix_circuit");
 
-            URL_Add("split ortholinear mechanical keyboard_", "https://en.wikipedia.org/wiki/Ergonomic_keyboard#Vertical_column_layout");
-
             URL_Add("rubber dome_", "https://en.wikipedia.org/wiki/Keyboard_technology#Dome-switch_keyboard");
 
             URL_Add("splay_", "https://kinesis-ergo.com/split-keyboards/");
@@ -175335,8 +175376,6 @@ namespace OverflowHelper.core
 
             URL_Add("thorough_", "https://en.wiktionary.org/wiki/thorough#Adjective");
 
-            URL_Add("higher-dimensional_", "https://en.wikipedia.org/wiki/Higher-dimensional_algebra");
-
             URL_Add("belief_", "https://en.wiktionary.org/wiki/belief#Noun");
 
             URL_Add("beliefs_", "https://en.wiktionary.org/wiki/belief#Noun");
@@ -175492,6 +175531,10 @@ namespace OverflowHelper.core
             URL_Add("MacBook Pro M1_", "https://en.wikipedia.org/wiki/MacBook_Pro#14-inch_and_16-inch_(2021%E2%80%93present)"); // Old: https://en.wikipedia.org/wiki/MacBook_Pro#Sixth_generation_(M1)
 
             URL_Add("radio interference_", "https://www.reddit.com/r/Keychron/comments/1kvqhf3/comment/mublo7e/");
+
+            URL_Add("higher-dimensional_", "https://en.wikipedia.org/wiki/Higher-dimensional_algebra");
+
+            URL_Add("split ortholinear mechanical keyboard_", "https://en.wikipedia.org/wiki/Ergonomic_keyboard#Vertical_column_layout");
 
         } //addLookupData_alternativeWordSet()
 
@@ -183986,11 +184029,14 @@ namespace OverflowHelper.core
             correctionAdd("Orca Echo___", "Keychron Orca Echo (50%)___");
             correctionAdd("Orca echo___", "Keychron Orca Echo (50%)___");
             correctionAdd("ORCA echo___", "Keychron Orca Echo (50%)___");
+            correctionAdd("The orca___", "Keychron Orca Echo (50%)___");
+            correctionAdd("the orca___", "Keychron Orca Echo (50%)___");
             correctionAdd("Orcha___", "Keychron Orca Echo (50%)___");
             correctionAdd("Echo___", "Keychron Orca Echo (50%)___");
             correctionAdd("Orca___", "Keychron Orca Echo (50%)___");
             correctionAdd("echo___", "Keychron Orca Echo (50%)___");
             correctionAdd("ORCA___", "Keychron Orca Echo (50%)___");
+            correctionAdd("orca___", "Keychron Orca Echo (50%)___");
 
             // For a direct text, "K series"
             correctionAdd("Keychron K10 (100%) (proprietary keyboard firmware, not open source)___", "Keychron K series___");
@@ -188322,8 +188368,6 @@ namespace OverflowHelper.core
 
             URL_Add("PC____", "https://en.wikipedia.org/wiki/Polycarbonate");
 
-            URL_Add("split ergonomic ortholinear mechanical keyboard____", "https://en.wikipedia.org/wiki/Ergonomic_keyboard");
-
             URL_Add("Photoshop____", "https://en.wikipedia.org/wiki/Adobe_Photoshop");
 
             URL_Add("Photoshop PSD format____", "https://en.wikipedia.org/wiki/Adobe_Photoshop#File_format");
@@ -188441,6 +188485,8 @@ namespace OverflowHelper.core
             URL_Add("fine____", "https://en.wiktionary.org/wiki/fine#Adverb");
 
             URL_Add("subscription____", "https://en.wiktionary.org/wiki/subscription#Noun");
+
+            URL_Add("split ergonomic ortholinear mechanical keyboard____", "https://en.wikipedia.org/wiki/Ergonomic_keyboard");
 
         } //addLookupData_alternativeWordSet4()
 
