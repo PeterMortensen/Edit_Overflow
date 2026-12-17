@@ -1435,6 +1435,187 @@ namespace OverflowHelper.core
             correctionAdd("deviced", "devices"); // A true typo
             correctionAdd("derives", "devices");
 
+            correctionAdd("weried", "weird");
+            correctionAdd("weired", "weird");
+            correctionAdd("waired", "weird");
+            correctionAdd("wierd", "weird");
+            correctionAdd("werid", "weird");
+            correctionAdd("weard", "weird");
+            correctionAdd("Veird", "weird");
+            correctionAdd("veird", "weird");
+
+            correctionAdd("weird-ness", "weirdness");
+
+            correctionAdd("wear out", "wearout");
+            correctionAdd("ware out", "wearout");
+
+            correctionAdd("wereing", "wearing");
+
+            correctionAdd("wear levelling", "wear leveling");
+            correctionAdd("wear-leveling", "wear leveling");
+            correctionAdd("Wear Leveling", "wear leveling");
+            correctionAdd("Wear Levling", "wear leveling");
+            correctionAdd("wear levling", "wear leveling");
+            correctionAdd("wear leaving", "wear leveling");
+
+            correctionAdd("wear-and-tear", "wear and tear");
+            correctionAdd("ware and tear", "wear and tear");
+
+            correctionAdd("tair", "tear");
+
+            // The noun
+            correctionAdd("tear-down", "teardown");
+            correctionAdd("tear down", "teardown");
+
+            correctionAdd("to a tee", "to a T");
+            correctionAdd("to a tea", "to a T");
+
+            correctionAdd("cup-of-tea", "cup of tea");
+
+            correctionAdd("tea-time", "teatime");
+            correctionAdd("tee-time", "teatime");
+
+            correctionAdd("Iced Tea", "IcedTea");
+            correctionAdd("Ice Tea", "IcedTea");
+            correctionAdd("IceTea", "IcedTea");
+
+            correctionAdd("timre", "time");
+            correctionAdd("thime", "time");
+            correctionAdd("tike", "time");
+            correctionAdd("Time", "time");
+            correctionAdd("lime", "time");
+
+            correctionAdd("time-wise", "timewise");
+
+            correctionAdd("time-window", "time window");
+
+            correctionAdd("timibg", "timing");
+
+            correctionAdd("running time", "run time");
+            correctionAdd("run-time", "run time");
+            correctionAdd("Run time", "run time");
+            correctionAdd("RUn TIme", "run time");
+            correctionAdd("runtime", "run time");
+            correctionAdd("rutime", "run time");
+
+            correctionAdd("runtimes", "run times");
+
+            // The noun
+            correctionAdd("compile-time", "compile time");
+            correctionAdd("compiletime", "compile time");
+
+            correctionAdd("prtime", "PRTime");
+
+            correctionAdd("zoneddatetime", "ZonedDateTime");
+
+            correctionAdd("Daylight Savings Time", "daylight saving time");
+            correctionAdd("daylight savings time", "daylight saving time");
+            correctionAdd("Daylight savings time", "daylight saving time");
+            correctionAdd("daylight saving", "daylight saving time");
+            correctionAdd("DST", "daylight saving time");
+
+            correctionAdd("CEST", "Central European Summer Time");
+            correctionAdd("cest", "Central European Summer Time");
+
+            // A United States time zone
+            correctionAdd("Eastern Daylight Time", "EDT");
+            correctionAdd("US Eastern DST", "EDT");
+            correctionAdd("Eastern DST", "EDT");
+            correctionAdd("edt", "EDT");
+
+            // A United States time zone
+            correctionAdd("Eastern Time Zone", "EST");
+            correctionAdd("est", "EST");
+
+            // A United States time zone
+            correctionAdd("CST", "Central Standard Time");
+
+            // A United States time zone
+            correctionAdd("Pacific Time Zone", "Pacific Standard Time");
+            correctionAdd("PST", "Pacific Standard Time");
+            correctionAdd("PT", "Pacific Standard Time");
+
+            // An Indian time zone
+            correctionAdd("IST", "Indian Standard Time");
+
+            correctionAdd("CET", "Central European Time");
+            correctionAdd("cet", "Central European Time");
+
+            // The noun
+            correctionAdd("prime-time", "prime time");
+            correctionAdd("primetime", "prime time");
+
+            correctionAdd("real time", "real-time");
+            correctionAdd("reel time", "real-time");
+            correctionAdd("realtime", "real-time");
+            correctionAdd("Realtime", "real-time");
+            correctionAdd("RT", "real-time");
+
+            correctionAdd("long-time", "longtime");
+            correctionAdd("long time", "longtime");
+
+            correctionAdd("in the same time", "at the same time");
+            correctionAdd("In the same time", "at the same time");
+
+            correctionAdd("spear time", "spare time");
+            correctionAdd("sparetime", "spare time");
+
+            // Alternative URLs:
+            //
+            //   <https://stackoverflow.com/questions/72982976/what-does-the-phrase-created-at-runtime-mean>
+            //
+            correctionAdd("in the runtime", "at runtime");
+            correctionAdd("at run time", "at runtime");
+            correctionAdd("on run time", "at runtime");
+            correctionAdd("in runtime", "at runtime");
+            correctionAdd("on runtime", "at runtime");
+
+            correctionAdd("Once upon a time", "once upon a time");
+            correctionAdd("One upon a time", "once upon a time"); // Probably a true typo (missing input)
+            correctionAdd("one upon a time", "once upon a time");
+
+            correctionAdd("part time", "part-time");
+            correctionAdd("parttime", "part-time");
+
+            // A YouTube channel/YouTube. Primarily reaction videos
+            // for tech stuff, mostly software development.
+            //
+            // Has admitted to trolling on Stack Overflow (it is
+            // ***very*** disappointing that he was so immature
+            // in his early 20s):
+            //
+            //   <https://www.youtube.com/watch?v=Gy0fp4Pab0g&t=3m6s>
+            //     At 03 min 06 secs
+            //
+            //     <https://stackoverflow.com/questions/17659303/>
+            //       What is more Pythonic for 'not'?
+            //
+            //       <https://stackoverflow.com/users/499419/theprimeagen>
+            //       <twitch.tv/theprimeagen>
+            //
+            //     2026-01-09.
+            //
+            // AKA ThePrimeagen (from the URL)
+            //
+            // Alternative URLs:
+            //
+            //   <https://youtube.fandom.com/wiki/ThePrimeagen>
+            //
+            //   <https://www.youtube.com/@ThePrimeagen/videos>
+            //     The other channel (without "Time",
+            //     instead of "ThePrimeTimeagen"). For stream snippets?
+            //
+            correctionAdd("Michael B. Paulson", "ThePrimeTime");
+            correctionAdd("The Prime Time", "ThePrimeTime");
+            correctionAdd("theprimeagen", "ThePrimeTime");
+            correctionAdd("ThePrimeagen", "ThePrimeTime");
+            correctionAdd("Prime Time", "ThePrimeTime");
+            correctionAdd("primeagen", "ThePrimeTime");
+            correctionAdd("Primeagen", "ThePrimeTime");
+            correctionAdd("primagen", "ThePrimeTime");
+            correctionAdd("Primagen", "ThePrimeTime");
+            correctionAdd("Prime", "ThePrimeTime");
+
             // Related to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
             correctionAdd("Machine Learning", "machine learning");
@@ -6972,8 +7153,8 @@ namespace OverflowHelper.core
             correctionAdd("realle", "really");
             correctionAdd("reallt", "really"); // A true typo
             correctionAdd("REALLT", "really");
-            correctionAdd("teally", "really");
             correctionAdd("leally", "really");
+            correctionAdd("teally", "really");
             correctionAdd("realy", "really");
             correctionAdd("relly", "really");
             correctionAdd("rally", "really");
@@ -7674,9 +7855,57 @@ namespace OverflowHelper.core
 
             correctionAdd("teamplayer", "team player");
 
+            correctionAdd("Team City", "TeamCity");
+            correctionAdd("team-city", "TeamCity");
+            correctionAdd("Teamcity", "TeamCity");
+            correctionAdd("teamcity", "TeamCity");
+            correctionAdd("temacity", "TeamCity");
+
+            correctionAdd("team viewer", "TeamViewer");
+            correctionAdd("Team Viewer", "TeamViewer");
+            correctionAdd("Teamviewer", "TeamViewer");
+            correctionAdd("teamviewer", "TeamViewer");
+            correctionAdd("TEAMVIEWER", "TeamViewer");
+
+            correctionAdd("TFVC", "Team Foundation Version Control");
+
+            // Collaboration software, for shared / two keyboards
+            //
+            // By DicoLab (now out of business)
+            //
+            //  Alternative URLs:
+            //
+            //    <https://whatsoftware.com/install-multiple-mouse-and-keyboard-on-one-computer/>
+            //    <https://alternativeto.net/software/teamplayer/>
+            //    <https://www.ventureradar.com/organisation/DicoLab/6dabce7f-dc0c-4fa0-9b4b-c8758c0d57fc>
+            //    <https://download.cnet.com/teamplayer4-lite/3000-2654_4-76476280.html>
+            //    <https://superuser.com/questions/78350/>
+            //      How can I use two keyboards simultaneously on
+            //      a single computer with Windows? (2009)
+            //
+            correctionAdd("Teamplayer", "TeamPlayer");
+
+            correctionAdd("Teamtreehouse.com", "Treehouse");
+            correctionAdd("teamtreehouse", "Treehouse");
+            correctionAdd("Teamtreehouse", "Treehouse");
+
             correctionAdd("MS Teams", "Microsoft Teams");
             correctionAdd("teams", "Microsoft Teams");
             correctionAdd("Teams", "Microsoft Teams");
+
+            correctionAdd("Google Lighthouse", "Lighthouse");
+            correctionAdd("Google lighthouse", "Lighthouse");
+            correctionAdd("google lighthouse", "Lighthouse");
+            correctionAdd("lighthouse", "Lighthouse");
+
+            correctionAdd("in-house", "in house");
+            correctionAdd("inhouse", "in house");
+
+            correctionAdd("clubhouse", "Clubhouse");
+
+            correctionAdd("braintree", "Braintree");
+
+            correctionAdd("PSTREE", "pstree");
 
             correctionAdd("go amis", "go amiss");
 
@@ -8834,8 +9063,8 @@ namespace OverflowHelper.core
             correctionAdd("extreme cleverness", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
             correctionAdd("long-sought-after", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
             correctionAdd("out of thin air", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
-            correctionAdd("really hot tea", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
             correctionAdd("out of the air", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
+            correctionAdd("really hot tea", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
             correctionAdd("sought-after", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
             correctionAdd("to the right", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
             correctionAdd("to the left", "making all the molecules of hostesses' undergarments leap simultaneously one foot to the left");
@@ -14499,11 +14728,11 @@ namespace OverflowHelper.core
 
             correctionAdd("executeable", "executable");
             correctionAdd("exucutable", "executable");
-            correctionAdd("excuteable", "executable");
             correctionAdd("executible", "executable");
             correctionAdd("Executable", "executable");
             correctionAdd("execuatble", "executable"); // A true typo
             correctionAdd("exectuable", "executable");
+            correctionAdd("excuteable", "executable");
             correctionAdd("exetuable", "executable");
             correctionAdd("exeutable", "executable");
             correctionAdd("execuable", "executable");
@@ -17469,180 +17698,6 @@ namespace OverflowHelper.core
             correctionAdd("trating", "treating");
 
             correctionAdd("teated", "treated");
-
-            correctionAdd("weried", "weird");
-            correctionAdd("weired", "weird");
-            correctionAdd("waired", "weird");
-            correctionAdd("wierd", "weird");
-            correctionAdd("werid", "weird");
-            correctionAdd("weard", "weird");
-            correctionAdd("Veird", "weird");
-            correctionAdd("veird", "weird");
-
-            correctionAdd("weird-ness", "weirdness");
-
-            correctionAdd("wear out", "wearout");
-            correctionAdd("ware out", "wearout");
-
-            correctionAdd("wereing", "wearing");
-
-            correctionAdd("wear levelling", "wear leveling");
-            correctionAdd("wear-leveling", "wear leveling");
-            correctionAdd("Wear Leveling", "wear leveling");
-            correctionAdd("Wear Levling", "wear leveling");
-            correctionAdd("wear levling", "wear leveling");
-            correctionAdd("wear leaving", "wear leveling");
-
-            correctionAdd("wear-and-tear", "wear and tear");
-            correctionAdd("ware and tear", "wear and tear");
-
-            correctionAdd("tair", "tear");
-
-            // The noun
-            correctionAdd("tear-down", "teardown");
-            correctionAdd("tear down", "teardown");
-
-            correctionAdd("cup-of-tea", "cup of tea");
-
-            correctionAdd("tea-time", "teatime");
-            correctionAdd("tee-time", "teatime");
-
-            correctionAdd("timre", "time");
-            correctionAdd("thime", "time");
-            correctionAdd("tike", "time");
-            correctionAdd("Time", "time");
-            correctionAdd("lime", "time");
-
-            correctionAdd("time-wise", "timewise");
-
-            correctionAdd("time-window", "time window");
-
-            correctionAdd("timibg", "timing");
-
-            correctionAdd("running time", "run time");
-            correctionAdd("run-time", "run time");
-            correctionAdd("Run time", "run time");
-            correctionAdd("RUn TIme", "run time");
-            correctionAdd("runtime", "run time");
-            correctionAdd("rutime", "run time");
-
-            correctionAdd("runtimes", "run times");
-
-            // The noun
-            correctionAdd("compile-time", "compile time");
-            correctionAdd("compiletime", "compile time");
-
-            correctionAdd("prtime", "PRTime");
-
-            correctionAdd("zoneddatetime", "ZonedDateTime");
-
-            correctionAdd("Daylight Savings Time", "daylight saving time");
-            correctionAdd("daylight savings time", "daylight saving time");
-            correctionAdd("Daylight savings time", "daylight saving time");
-            correctionAdd("daylight saving", "daylight saving time");
-            correctionAdd("DST", "daylight saving time");
-
-            correctionAdd("CEST", "Central European Summer Time");
-            correctionAdd("cest", "Central European Summer Time");
-
-            // A United States time zone
-            correctionAdd("Eastern Daylight Time", "EDT");
-            correctionAdd("US Eastern DST", "EDT");
-            correctionAdd("Eastern DST", "EDT");
-            correctionAdd("edt", "EDT");
-
-            // A United States time zone
-            correctionAdd("Eastern Time Zone", "EST");
-            correctionAdd("est", "EST");
-
-            // A United States time zone
-            correctionAdd("CST", "Central Standard Time");
-
-            // A United States time zone
-            correctionAdd("Pacific Time Zone", "Pacific Standard Time");
-            correctionAdd("PST", "Pacific Standard Time");
-            correctionAdd("PT", "Pacific Standard Time");
-
-            // An Indian time zone
-            correctionAdd("IST", "Indian Standard Time");
-
-            correctionAdd("CET", "Central European Time");
-            correctionAdd("cet", "Central European Time");
-
-            // The noun
-            correctionAdd("prime-time", "prime time");
-            correctionAdd("primetime", "prime time");
-
-            correctionAdd("real time", "real-time");
-            correctionAdd("reel time", "real-time");
-            correctionAdd("realtime", "real-time");
-            correctionAdd("Realtime", "real-time");
-            correctionAdd("RT", "real-time");
-
-            correctionAdd("long-time", "longtime");
-            correctionAdd("long time", "longtime");
-
-            correctionAdd("in the same time", "at the same time");
-            correctionAdd("In the same time", "at the same time");
-
-            correctionAdd("spear time", "spare time");
-            correctionAdd("sparetime", "spare time");
-
-            // Alternative URLs:
-            //
-            //   <https://stackoverflow.com/questions/72982976/what-does-the-phrase-created-at-runtime-mean>
-            //
-            correctionAdd("in the runtime", "at runtime");
-            correctionAdd("at run time", "at runtime");
-            correctionAdd("on run time", "at runtime");
-            correctionAdd("in runtime", "at runtime");
-            correctionAdd("on runtime", "at runtime");
-
-            correctionAdd("Once upon a time", "once upon a time");
-            correctionAdd("One upon a time", "once upon a time"); // Probably a true typo (missing input)
-            correctionAdd("one upon a time", "once upon a time");
-
-            correctionAdd("part time", "part-time");
-            correctionAdd("parttime", "part-time");
-
-            // A YouTube channel/YouTube. Primarily reaction videos
-            // for tech stuff, mostly software development.
-            //
-            // Has admitted to trolling on Stack Overflow (it is
-            // ***very*** disappointing that he was so immature
-            // in his early 20s):
-            //
-            //   <https://www.youtube.com/watch?v=Gy0fp4Pab0g&t=3m6s>
-            //     At 03 min 06 secs
-            //
-            //     <https://stackoverflow.com/questions/17659303/>
-            //       What is more Pythonic for 'not'?
-            //
-            //       <https://stackoverflow.com/users/499419/theprimeagen>
-            //       <twitch.tv/theprimeagen>
-            //
-            //     2026-01-09.
-            //
-            // AKA ThePrimeagen (from the URL)
-            //
-            // Alternative URLs:
-            //
-            //   <https://youtube.fandom.com/wiki/ThePrimeagen>
-            //
-            //   <https://www.youtube.com/@ThePrimeagen/videos>
-            //     The other channel (without "Time",
-            //     instead of "ThePrimeTimeagen"). For stream snippets?
-            //
-            correctionAdd("Michael B. Paulson", "ThePrimeTime");
-            correctionAdd("The Prime Time", "ThePrimeTime");
-            correctionAdd("theprimeagen", "ThePrimeTime");
-            correctionAdd("ThePrimeagen", "ThePrimeTime");
-            correctionAdd("Prime Time", "ThePrimeTime");
-            correctionAdd("primeagen", "ThePrimeTime");
-            correctionAdd("Primeagen", "ThePrimeTime");
-            correctionAdd("primagen", "ThePrimeTime");
-            correctionAdd("Primagen", "ThePrimeTime");
-            correctionAdd("Prime", "ThePrimeTime");
 
             correctionAdd("vest", "vast");
             correctionAdd("wast", "vast");
@@ -22925,7 +22980,7 @@ namespace OverflowHelper.core
             // A unit (of time)
             correctionAdd("yearts", "&nbsp;years");
             correctionAdd("years", "&nbsp;years"); // Sort of identity mapping
-            correctionAdd("tears", "&nbsp;years"); // A true typo
+            correctionAdd("tears", "&nbsp;years"); // !!!!! A true typo
             correctionAdd("yrs", "&nbsp;years");
 
             // A unit (of time)
@@ -23678,30 +23733,6 @@ namespace OverflowHelper.core
             correctionAdd("LightTable", "Light Table");
 
             correctionAdd("lightbox", "Lightbox");
-
-            correctionAdd("Google Lighthouse", "Lighthouse");
-            correctionAdd("Google lighthouse", "Lighthouse");
-            correctionAdd("google lighthouse", "Lighthouse");
-            correctionAdd("lighthouse", "Lighthouse");
-
-            correctionAdd("in-house", "in house");
-            correctionAdd("inhouse", "in house");
-
-            correctionAdd("clubhouse", "Clubhouse");
-
-            correctionAdd("Teamtreehouse.com", "Treehouse");
-            correctionAdd("teamtreehouse", "Treehouse");
-            correctionAdd("Teamtreehouse", "Treehouse");
-
-            correctionAdd("braintree", "Braintree");
-
-            correctionAdd("PSTREE", "pstree");
-
-            correctionAdd("Team City", "TeamCity");
-            correctionAdd("team-city", "TeamCity");
-            correctionAdd("Teamcity", "TeamCity");
-            correctionAdd("teamcity", "TeamCity");
-            correctionAdd("temacity", "TeamCity");
 
             correctionAdd("fromer", "former");
             correctionAdd("formet", "former");
@@ -47583,12 +47614,6 @@ namespace OverflowHelper.core
             correctionAdd("get-host", "Get-Host");
 
             // Of PowerShell...
-            correctionAdd("tee-object", "Tee-Object");
-            correctionAdd("Tee-object", "Tee-Object");
-            correctionAdd("tee", "Tee-Object");
-            correctionAdd("Tea", "Tee-Object");
-
-            // Of PowerShell...
             correctionAdd("set-executionPolicy", "Set-ExecutionPolicy");
             correctionAdd("set-executionpolicy", "Set-ExecutionPolicy");
             correctionAdd("set-ExecutionPolicy", "Set-ExecutionPolicy");
@@ -47840,6 +47865,12 @@ namespace OverflowHelper.core
 
             // Of PowerShell...
             correctionAdd("stop-transcript", "Stop-Transcript");
+
+            // Of PowerShell...
+            correctionAdd("tee-object", "Tee-Object");
+            correctionAdd("Tee-object", "Tee-Object");
+            correctionAdd("tee", "Tee-Object");
+            correctionAdd("Tea", "Tee-Object");
 
             // Windows
             correctionAdd("RegEdit.exe", "RegEdit");
@@ -48807,8 +48838,6 @@ namespace OverflowHelper.core
             correctionAdd("revison", "revision");
 
             correctionAdd("mainlinen", "mainlined");
-
-            correctionAdd("TFVC", "Team Foundation Version Control");
 
             // A Subversion client
             correctionAdd("versions", "Versions");
@@ -50155,29 +50184,7 @@ namespace OverflowHelper.core
             correctionAdd("rdp", "RDP");
             correctionAdd("RPD", "RDP");
 
-            correctionAdd("team viewer", "TeamViewer");
-            correctionAdd("Team Viewer", "TeamViewer");
-            correctionAdd("Teamviewer", "TeamViewer");
-            correctionAdd("teamviewer", "TeamViewer");
-            correctionAdd("TEAMVIEWER", "TeamViewer");
-
             correctionAdd("rendevous server", "rendezvous server");
-
-            // Collaboration software, for shared / two keyboards
-            //
-            // By DicoLab (now out of business)
-            //
-            //  Alternative URLs:
-            //
-            //    <https://whatsoftware.com/install-multiple-mouse-and-keyboard-on-one-computer/>
-            //    <https://alternativeto.net/software/teamplayer/>
-            //    <https://www.ventureradar.com/organisation/DicoLab/6dabce7f-dc0c-4fa0-9b4b-c8758c0d57fc>
-            //    <https://download.cnet.com/teamplayer4-lite/3000-2654_4-76476280.html>
-            //    <https://superuser.com/questions/78350/>
-            //      How can I use two keyboards simultaneously on
-            //      a single computer with Windows? (2009)
-            //
-            correctionAdd("Teamplayer", "TeamPlayer");
 
             correctionAdd("RescueAssist", "GoTo Resolve");
             correctionAdd("gotoresolve", "GoTo Resolve");
@@ -50408,11 +50415,11 @@ namespace OverflowHelper.core
             // Note: "fell" is in an alternative word set
             //
             correctionAdd("feell", "feel");
-            correctionAdd("teal", "feel"); // A true typo + dyslexia
             correctionAdd("teel", "feel");
             correctionAdd("Fell", "feel");
             correctionAdd("fell", "feel");
             correctionAdd("feal", "feel");
+            correctionAdd("teal", "feel"); // A true typo + dyslexia
             correctionAdd("fee", "feel");
 
             correctionAdd("feells", "feels");
@@ -104431,8 +104438,8 @@ namespace OverflowHelper.core
 
             correctionAdd("guarantuees", "guarantees");
 
-            correctionAdd("guaranteaing", "guaranteeing");
             correctionAdd("Guaranteeing", "guaranteeing");
+            correctionAdd("guaranteaing", "guaranteeing");
 
             correctionAdd("cat 3", "Cat 3");
             correctionAdd("cat3", "Cat 3");
@@ -109072,10 +109079,6 @@ namespace OverflowHelper.core
             correctionAdd("ionian", "Ionian mode");
             correctionAdd("Ionian", "Ionian mode");
 
-            correctionAdd("IceTea", "IcedTea");
-            correctionAdd("Iced Tea", "IcedTea");
-            correctionAdd("Ice Tea", "IcedTea");
-
             correctionAdd("expo", "Expo");
             correctionAdd("EXPO", "Expo");
 
@@ -111829,8 +111832,6 @@ namespace OverflowHelper.core
 
             URL_Add("Notepad++", "https://en.wikipedia.org/wiki/Notepad%2B%2B");
 
-            URL_Add("TeamViewer", "https://en.wikipedia.org/wiki/TeamViewer");
-
             URL_Add("Craigslist", "https://en.wikipedia.org/wiki/Craigslist");
 
             URL_Add("MPlayer", "https://en.wikipedia.org/wiki/MPlayer");
@@ -112656,8 +112657,6 @@ namespace OverflowHelper.core
             URL_Add("perform", "https://en.wiktionary.org/wiki/perform#Verb");
 
             URL_Add("printf", "https://en.wikipedia.org/wiki/Printf_format_string");
-
-            URL_Add("TeamCity", "https://en.wikipedia.org/wiki/TeamCity");
 
             URL_Add("discovered", "https://en.wiktionary.org/wiki/discovered#Verb");
 
@@ -117929,8 +117928,6 @@ namespace OverflowHelper.core
 
             URL_Add("OnePlus", "https://en.wikipedia.org/wiki/OnePlus");
 
-            URL_Add("cup of tea", "https://en.wiktionary.org/wiki/cup_of_tea#Noun");
-
             URL_Add("GDAL", "https://en.wikipedia.org/wiki/GDAL");
 
             URL_Add("Trident", "https://en.wikipedia.org/wiki/Trident_(software)");
@@ -121980,8 +121977,6 @@ namespace OverflowHelper.core
             URL_Add("location", "https://en.wiktionary.org/wiki/location#Noun");
 
             URL_Add("n-key rollover", "https://en.wikipedia.org/wiki/Key_rollover");
-
-            URL_Add("Team Fortress 2", "https://en.wikipedia.org/wiki/Team_Fortress_2");
 
             URL_Add("all of a sudden", "https://en.wiktionary.org/wiki/all_of_a_sudden#Adverb");
 
@@ -127533,8 +127528,6 @@ namespace OverflowHelper.core
 
             URL_Add("Ruby Version Manager", "https://en.wikipedia.org/wiki/Ruby_Version_Manager");
 
-            URL_Add("Team Foundation Version Control", "https://en.wikipedia.org/wiki/Azure_DevOps_Server#Team_Foundation_Version_Control");
-
             URL_Add("Great Version Number Reset of 2024", "https://www.reddit.com/r/Keychron/comments/1gnx05r/comment/lwn1l6n/");
 
             URL_Add("dependency injection", "https://en.wikipedia.org/wiki/Dependency_injection");
@@ -129255,32 +129248,6 @@ namespace OverflowHelper.core
 
             URL_Add("cheerleading", "https://en.wiktionary.org/wiki/cheerleading#Noun");
 
-            URL_Add("unemployment", "https://en.wiktionary.org/wiki/unemployment#Noun");
-
-            URL_Add("employees", "https://en.wiktionary.org/wiki/employee#Noun");
-
-            URL_Add("colleague", "https://en.wiktionary.org/wiki/colleague#Noun");
-
-            URL_Add("busy work", "https://en.wiktionary.org/wiki/busy_work#Noun");
-
-            URL_Add("work–life balance", "https://en.wikipedia.org/wiki/Work%E2%80%93life_interface");
-
-            URL_Add("team", "https://en.wiktionary.org/wiki/team#Noun");
-
-            URL_Add("team lead", "https://en.wikipedia.org/wiki/Team_leader");
-
-            URL_Add("key opinion leaders", "https://en.wikipedia.org/wiki/Opinion_leadership#External_links");
-
-            URL_Add("teammate", "https://en.wiktionary.org/wiki/teammate#Noun");
-
-            URL_Add("teammates", "https://en.wiktionary.org/wiki/teammate#Noun");
-
-            URL_Add("team member", "https://www.collinsdictionary.com/dictionary/english/team-member");
-
-            URL_Add("team player", "https://en.wiktionary.org/wiki/team_player#Noun");
-
-            URL_Add("Microsoft Teams", "https://en.wikipedia.org/wiki/Microsoft_Teams");
-
             URL_Add("Selenium", "https://en.wikipedia.org/wiki/Selenium_%28software%29");
 
             URL_Add("Selenium WebDriver", "https://en.wikipedia.org/wiki/Selenium_(software)#Selenium_WebDriver");
@@ -130460,8 +130427,6 @@ namespace OverflowHelper.core
             URL_Add("delineates", "https://en.wiktionary.org/wiki/delineate#Verb");
 
             URL_Add("delineated", "https://en.wiktionary.org/wiki/delineate#Verb");
-
-            URL_Add("teatime", "https://en.wiktionary.org/wiki/teatime#Noun");
 
             URL_Add("beat", "https://en.wiktionary.org/wiki/beat#Verb");
 
@@ -141289,8 +141254,6 @@ namespace OverflowHelper.core
             URL_Add("DLQ", "https://en.wikipedia.org/wiki/Dead_letter_queue");
 
             URL_Add("dead reckoning", "https://en.wiktionary.org/wiki/dead_reckoning#Noun");
-
-            URL_Add("TeamPlayer", "https://www.makeuseof.com/tag/teamplayer-use-multiple-keyboard-and-mice-on-one-system/");
 
             URL_Add("dashes", "https://en.wiktionary.org/wiki/dash#Noun");
 
@@ -153915,6 +153878,48 @@ namespace OverflowHelper.core
             URL_Add("Law School Admission Test", "https://en.wikipedia.org/wiki/Law_School_Admission_Test");
 
             URL_Add("Google Test", "https://en.wikipedia.org/wiki/Google_Test");
+
+            URL_Add("to a T", "https://en.wiktionary.org/wiki/to_a_T#Prepositional_phrase");
+
+            URL_Add("teatime", "https://en.wiktionary.org/wiki/teatime#Noun");
+
+            URL_Add("cup of tea", "https://en.wiktionary.org/wiki/cup_of_tea#Noun");
+
+            URL_Add("TeamCity", "https://en.wikipedia.org/wiki/TeamCity");
+
+            URL_Add("TeamViewer", "https://en.wikipedia.org/wiki/TeamViewer");
+
+            URL_Add("TeamPlayer", "https://www.makeuseof.com/tag/teamplayer-use-multiple-keyboard-and-mice-on-one-system/");
+
+            URL_Add("Team Foundation Version Control", "https://en.wikipedia.org/wiki/Azure_DevOps_Server#Team_Foundation_Version_Control");
+
+            URL_Add("Team Fortress 2", "https://en.wikipedia.org/wiki/Team_Fortress_2");
+
+            URL_Add("Microsoft Teams", "https://en.wikipedia.org/wiki/Microsoft_Teams");
+
+            URL_Add("team", "https://en.wiktionary.org/wiki/team#Noun");
+
+            URL_Add("team lead", "https://en.wikipedia.org/wiki/Team_leader");
+
+            URL_Add("teammate", "https://en.wiktionary.org/wiki/teammate#Noun");
+
+            URL_Add("teammates", "https://en.wiktionary.org/wiki/teammate#Noun");
+
+            URL_Add("team member", "https://www.collinsdictionary.com/dictionary/english/team-member");
+
+            URL_Add("team player", "https://en.wiktionary.org/wiki/team_player#Noun");
+
+            URL_Add("employees", "https://en.wiktionary.org/wiki/employee#Noun");
+
+            URL_Add("colleague", "https://en.wiktionary.org/wiki/colleague#Noun");
+
+            URL_Add("busy work", "https://en.wiktionary.org/wiki/busy_work#Noun");
+
+            URL_Add("work–life balance", "https://en.wikipedia.org/wiki/Work%E2%80%93life_interface");
+
+            URL_Add("key opinion leaders", "https://en.wikipedia.org/wiki/Opinion_leadership#External_links");
+
+            URL_Add("unemployment", "https://en.wiktionary.org/wiki/unemployment#Noun");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -181838,10 +181843,6 @@ namespace OverflowHelper.core
 
             URL_Add("heard__", "https://en.wiktionary.org/wiki/hear#Verb");
 
-            URL_Add("stack overflow__", "https://en.wikipedia.org/wiki/Stack_overflow");
-
-            URL_Add("Stack Overflow for Teams__", "https://stackoverflow.design/brand/copywriting/naming/#specific-plans"); // Old: https://meta.stackoverflow.com/tags/stack-overflow-for-teams/info
-
             URL_Add("pkg__", "https://en.wikipedia.org/wiki/Image_Packaging_System");
 
             URL_Add("Package Manager Console__", "https://stackoverflow.com/questions/6876732/how-do-i-get-nuget-to-install-update-all-the-packages-in-the-packages-config/8403190#8403190");
@@ -182404,8 +182405,6 @@ namespace OverflowHelper.core
 
             URL_Add("serves__", "https://en.wiktionary.org/wiki/serve#Verb");
 
-            URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
-
             URL_Add("Elasticsearch__", "https://en.wikipedia.org/wiki/Elasticsearch");
 
             URL_Add("well__", "https://en.wiktionary.org/wiki/well#Adjective");
@@ -182467,6 +182466,12 @@ namespace OverflowHelper.core
             URL_Add("Azure SQL Managed Instance__", "https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview");
 
             URL_Add("LIKE__", "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/like-transact-sql?view=sql-server-ver16");
+
+            URL_Add("stack overflow__", "https://en.wikipedia.org/wiki/Stack_overflow");
+
+            URL_Add("Stack Overflow for Teams__", "https://stackoverflow.design/brand/copywriting/naming/#specific-plans"); // Old: https://meta.stackoverflow.com/tags/stack-overflow-for-teams/info
+
+            URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
 
         } //addLookupData_alternativeWordSet2()
 
