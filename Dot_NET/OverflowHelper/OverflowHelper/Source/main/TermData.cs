@@ -164210,6 +164210,7 @@ namespace OverflowHelper.core
             correctionAdd("Whent_", "went_");
             correctionAdd("wents_", "went_");
             correctionAdd("Went_", "went_");
+            correctionAdd("goed_", "went_");
 
             // Alternative URL:
             //
