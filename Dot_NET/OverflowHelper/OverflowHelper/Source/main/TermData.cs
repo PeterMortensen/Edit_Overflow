@@ -1453,6 +1453,90 @@ namespace OverflowHelper.core
             correctionAdd("deviced", "devices"); // A true typo
             correctionAdd("derives", "devices");
 
+            // Alternative URL: <https://wiki.archlinux.org/title/Vim/YouCompleteMe>
+            correctionAdd("you complete me", "YouCompleteMe");
+            correctionAdd("youcompleteme", "YouCompleteMe");
+            correctionAdd("ycm", "YouCompleteMe");
+            correctionAdd("YCM", "YouCompleteMe");
+
+            correctionAdd("screwtube", "YouTube"); // Other interpretations are possible...
+            correctionAdd("you-tube", "YouTube"); // Expansion
+            correctionAdd("You Tube", "YouTube");
+            correctionAdd("YOU TUBE", "YouTube");
+            correctionAdd("you tube", "YouTube");
+            correctionAdd("You tube", "YouTube");
+            correctionAdd("youbooks", "YouTube");
+            correctionAdd("youtuber", "YouTube");
+            correctionAdd("youtubes", "YouTube");
+            correctionAdd("Youtube", "YouTube");
+            correctionAdd("youtube", "YouTube");
+            correctionAdd("youTube", "YouTube");
+            correctionAdd("YouTuBe", "YouTube");
+            correctionAdd("YOUTUBE", "YouTube");
+            correctionAdd("jewtube", "YouTube");
+            correctionAdd("youbook", "YouTube");
+            correctionAdd("Joutube", "YouTube");
+            correctionAdd("Youtub", "YouTube");
+            correctionAdd("u tube", "YouTube");
+            correctionAdd("U-tube", "YouTube");
+            correctionAdd("u-tube", "YouTube");
+            correctionAdd("youtub", "YouTube");
+            correctionAdd("yourbe", "YouTube");
+            correctionAdd("utube", "YouTube");
+            correctionAdd("Utube", "YouTube");
+            correctionAdd("uTube", "YouTube");
+            correctionAdd("yt", "YouTube");
+            correctionAdd("YT", "YouTube"); // Expansion
+
+            // Related to YouTube.
+            correctionAdd("shocked faces", "shocked faces (YouTube algorithm)");
+            correctionAdd("shocked face", "shocked faces (YouTube algorithm)");
+
+            // Related to YouTube, etc.
+            correctionAdd("weird cap", "weird capitalisation");
+
+            // A program to download files from YouTube
+            correctionAdd("youtube dl", "youtube-dl");
+
+            correctionAdd("utubers", "YouTubers");
+            correctionAdd("Tubers", "YouTubers");
+
+            // QMK. Macros
+            correctionAdd("YouTube ad buster", "YouTube advertisements buster");
+            correctionAdd("youtube buster", "YouTube advertisements buster");
+            correctionAdd("YouTube buster", "YouTube advertisements buster");
+            correctionAdd("yt ad buster", "YouTube advertisements buster");
+            correctionAdd("the buster", "YouTube advertisements buster");
+            correctionAdd("YouTube ad", "YouTube advertisements buster");
+            correctionAdd("ad buster", "YouTube advertisements buster");
+
+            correctionAdd("X Macro", "X macro");
+
+            // Note: "Odysee" is in an alternative word set
+            //
+            // The older name for Odysee (a YouTube alternative)
+            correctionAdd("lbry.tv", "LBRY");
+            correctionAdd("LBRL", "LBRY");
+            correctionAdd("lbry", "LBRY");
+
+            // Like YouTube
+            correctionAdd("vimeo", "Vimeo");
+
+            // Like YouTube
+            correctionAdd("DailyMotion", "Dailymotion");
+
+            correctionAdd("netflix", "Netflix");
+            correctionAdd("Netfix", "Netflix");
+
+            // A video service (paid)
+            correctionAdd("only fans", "OnlyFans");
+            correctionAdd("onlyfans", "OnlyFans");
+            correctionAdd("Ofans", "OnlyFans");
+
+            correctionAdd("toptube", "top tube");
+
+            correctionAdd("peertube", "PeerTube");
+
             correctionAdd("weried", "weird");
             correctionAdd("weired", "weird");
             correctionAdd("waired", "weird");
@@ -1633,6 +1717,146 @@ namespace OverflowHelper.core
             correctionAdd("primagen", "ThePrimeTime");
             correctionAdd("Primagen", "ThePrimeTime");
             correctionAdd("Prime", "ThePrimeTime");
+
+            correctionAdd("any thing", "anything");
+            correctionAdd("Any thing", "anything");
+            correctionAdd("antyhing", "anything");
+            correctionAdd("anithing", "anything");
+            correctionAdd("enything", "anything");
+            correctionAdd("anythint", "anything");
+            correctionAdd("anhthing", "anything");
+            correctionAdd("anthhing", "anything");
+            correctionAdd("anthting", "anything");
+            correctionAdd("anyhhing", "anything");
+            correctionAdd("anythign", "anything"); // A true typo
+            correctionAdd("Anthing", "anything");
+            correctionAdd("anthing", "anything");
+            correctionAdd("anythig", "anything");
+            correctionAdd("anyting", "anything");
+            correctionAdd("anythin", "anything");
+
+            correctionAdd("northing", "Northing");
+
+            correctionAdd("every things", "everything");
+            correctionAdd("every thing", "everything");
+            correctionAdd("Every thing", "everything");
+            correctionAdd("everyything", "everything");
+            correctionAdd("everythings", "everything");
+            correctionAdd("evry things", "everything");
+            correctionAdd("everyrthing", "everything");
+            correctionAdd("every think", "everything");
+            correctionAdd("evderything", "everything");
+            correctionAdd("everithing", "everything");
+            correctionAdd("everyhting", "everything");
+            correctionAdd("everythink", "everything");
+            correctionAdd("evreything", "everything");
+            correctionAdd("evertyhing", "everything");
+            correctionAdd("eveyrthing", "everything");
+            correctionAdd("everthings", "everything");
+            correctionAdd("EVerything", "everything");
+            correctionAdd("Everything", "everything");
+            correctionAdd("EveryThing", "everything");
+            correctionAdd("Everyrhing", "everything");
+            correctionAdd("everyrhing", "everything");
+            correctionAdd("ewerything", "everything");
+            correctionAdd("averything", "everything");
+            correctionAdd("Everythign", "everything");
+            correctionAdd("everythign", "everything");
+            correctionAdd("Everythink", "everything");
+            correctionAdd("yverything", "everything"); // Original with some other "y" (indistinguishable. It is 'y' as in "Stack Overflow на русском (Stack Exchange site)"): у
+            correctionAdd("evetyrhing", "everything");
+            correctionAdd("evetryhing", "everything");
+            correctionAdd("everyting", "everything");
+            correctionAdd("everthing", "everything");
+            correctionAdd("Everyting", "everything");
+            correctionAdd("everyhing", "everything");
+            correctionAdd("Everthing", "everything");
+            correctionAdd("everythin", "everything");
+            correctionAdd("verything", "everything");
+            correctionAdd("eerything", "everything");
+            correctionAdd("everythig", "everything");
+            correctionAdd("everythg", "everything");
+            correctionAdd("everthin", "everything");
+            correctionAdd("Evrythg", "everything");
+            correctionAdd("evrythg", "everything");
+
+            correctionAdd("no thing", "nothing");
+            correctionAdd("notheing", "nothing");
+            correctionAdd("nothings", "nothing");
+            correctionAdd("Notthing", "nothing");
+            correctionAdd("notthing", "nothing");
+            correctionAdd("nothiing", "nothing");
+            correctionAdd("Nothimg", "nothing");
+            correctionAdd("Nothing", "nothing");
+            correctionAdd("nothimg", "nothing");
+            correctionAdd("nothign", "nothing");
+            correctionAdd("nuthing", "nothing");
+            correctionAdd("nothind", "nothing");
+            correctionAdd("notting", "nothing");
+            correctionAdd("noting", "nothing");
+            correctionAdd("nothin", "nothing");
+            correctionAdd("nuthin", "nothing");
+            correctionAdd("nottin", "nothing");
+            correctionAdd("nth", "nothing");
+
+            correctionAdd("thx for nothing", "thanks for nothing");
+
+            correctionAdd("aren't any", "aren’t any");
+            correctionAdd("are no", "aren’t any");
+
+            correctionAdd("doesn't have any", "doesn’t have any");
+            correctionAdd("has no", "doesn’t have any");
+
+            correctionAdd("don't have any", "don’t have any");
+            correctionAdd("have no", "don’t have any");
+
+            correctionAdd("have been no", "haven’t been any");
+
+            correctionAdd("had no", "didn’t have any");
+
+            correctionAdd("got no", "didn’t get any");
+
+            correctionAdd("isn't any", "isn’t any");
+            correctionAdd("is no", "isn’t any");
+
+            correctionAdd("wasn't any", "wasn’t any");
+            correctionAdd("was no", "wasn’t any");
+
+            correctionAdd("weren't any", "weren’t any");
+            correctionAdd("were no", "weren’t any");
+
+            correctionAdd("makes no", "doesn’t make any");
+
+            correctionAdd("has nothing", "doesn’t have anything");
+
+            correctionAdd("was nothing", "wasn’t anything");
+
+            correctionAdd("AMA", "ask me anything");
+
+            correctionAdd("askikng", "asking");
+            correctionAdd("askking", "asking");
+            correctionAdd("aksing", "asking");
+            correctionAdd("Asling", "asking");
+            correctionAdd("asling", "asking");
+            correctionAdd("askign", "asking"); // A true typo
+
+            correctionAdd("askes", "asked");
+            correctionAdd("Asked", "asked");
+
+            correctionAdd("re-ask", "reask");
+            correctionAdd("re ask", "reask");
+
+            correctionAdd("re-asking", "reasking");
+
+            correctionAdd("re-asked", "reasked");
+
+            correctionAdd("un-asked", "unasked");
+            correctionAdd("un-askes", "unasked");
+            correctionAdd("unaskes", "unasked");
+
+            correctionAdd("Ask Jeeves", "Ask.com");
+
+            correctionAdd("EAFP", "it is easier to ask forgiveness than it is to get permission");
 
             // Related to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
@@ -3775,6 +3999,7 @@ namespace OverflowHelper.core
             correctionAdd("circurtry", "circuitry");
             correctionAdd("circitry", "circuitry");
             correctionAdd("circutry", "circuitry");
+            correctionAdd("ciruitry", "circuitry");
 
             // Electronics
             correctionAdd("circuitdiagram", "circuit diagram");
@@ -8593,6 +8818,7 @@ namespace OverflowHelper.core
             correctionAdd("distinguasable", "distinguishable");
             correctionAdd("distinguable", "distinguishable");
 
+            correctionAdd("indisinguishable", "indistinguishable");
             correctionAdd("indistinguable", "indistinguishable");
 
             correctionAdd("dinstinction", "distinction");
@@ -8856,6 +9082,8 @@ namespace OverflowHelper.core
 
             correctionAdd("ild", "old");
             correctionAdd("unc", "old");
+
+            correctionAdd("bulled", "bullied");
 
             correctionAdd("canine", "dog");
             correctionAdd("K9", "dog"); // Not 100% correct
@@ -16452,6 +16680,7 @@ namespace OverflowHelper.core
             correctionAdd("Witout", "without");
             correctionAdd("withot", "without");
             correctionAdd("withut", "without");
+            correctionAdd("withou", "without");
             correctionAdd("w/out", "without");
             correctionAdd("w/o", "without");
             correctionAdd("W/O", "without");
@@ -24979,6 +25208,7 @@ namespace OverflowHelper.core
 
             // Note: "becoming" is in an alternative word set
             correctionAdd("be come", "become");
+            correctionAdd("becom", "become");
 
             correctionAdd("becames", "became");
             correctionAdd("bacame", "became");
@@ -28318,6 +28548,25 @@ namespace OverflowHelper.core
 
             correctionAdd("trasactional", "transactional");
             correctionAdd("transactual", "transactional");
+
+            correctionAdd("disinclude", "exclude");
+            correctionAdd("disclude", "exclude");
+            correctionAdd("Exclude", "exclude");
+            correctionAdd("exlcude", "exclude");
+            correctionAdd("Exlude", "exclude");
+            correctionAdd("exlude", "exclude");
+
+            correctionAdd("excl", "excluding");
+
+            correctionAdd("exlcusive", "exclusive");
+            correctionAdd("exlusive", "exclusive");
+            correctionAdd("exclusiv", "exclusive");
+
+            correctionAdd("exclusivly", "exclusively");
+
+            correctionAdd("gethering", "gathering");
+
+            correctionAdd("datagathering", "data gathering");
 
             correctionAdd("Transverse", "transverse");
 
@@ -37686,88 +37935,6 @@ namespace OverflowHelper.core
             correctionAdd("whatchamacallem", "whatchamacallits");
             correctionAdd("whatchamacallit", "whatchamacallits");
 
-            correctionAdd("northing", "Northing");
-
-            correctionAdd("every things", "everything");
-            correctionAdd("every thing", "everything");
-            correctionAdd("Every thing", "everything");
-            correctionAdd("everyything", "everything");
-            correctionAdd("everythings", "everything");
-            correctionAdd("evry things", "everything");
-            correctionAdd("everyrthing", "everything");
-            correctionAdd("every think", "everything");
-            correctionAdd("evderything", "everything");
-            correctionAdd("everithing", "everything");
-            correctionAdd("everyhting", "everything");
-            correctionAdd("everythink", "everything");
-            correctionAdd("evreything", "everything");
-            correctionAdd("evertyhing", "everything");
-            correctionAdd("eveyrthing", "everything");
-            correctionAdd("everthings", "everything");
-            correctionAdd("EVerything", "everything");
-            correctionAdd("Everything", "everything");
-            correctionAdd("EveryThing", "everything");
-            correctionAdd("Everyrhing", "everything");
-            correctionAdd("everyrhing", "everything");
-            correctionAdd("ewerything", "everything");
-            correctionAdd("averything", "everything");
-            correctionAdd("Everythign", "everything");
-            correctionAdd("everythign", "everything");
-            correctionAdd("Everythink", "everything");
-            correctionAdd("yverything", "everything"); // Original with some other "y" (indistinguishable. It is 'y' as in "Stack Overflow на русском (Stack Exchange site)"): у
-            correctionAdd("evetyrhing", "everything");
-            correctionAdd("evetryhing", "everything");
-            correctionAdd("everyting", "everything");
-            correctionAdd("everthing", "everything");
-            correctionAdd("Everyting", "everything");
-            correctionAdd("everyhing", "everything");
-            correctionAdd("Everthing", "everything");
-            correctionAdd("everythin", "everything");
-            correctionAdd("verything", "everything");
-            correctionAdd("eerything", "everything");
-            correctionAdd("everythig", "everything");
-            correctionAdd("everythg", "everything");
-            correctionAdd("everthin", "everything");
-            correctionAdd("Evrythg", "everything");
-            correctionAdd("evrythg", "everything");
-
-            correctionAdd("any thing", "anything");
-            correctionAdd("Any thing", "anything");
-            correctionAdd("antyhing", "anything");
-            correctionAdd("anithing", "anything");
-            correctionAdd("enything", "anything");
-            correctionAdd("anythint", "anything");
-            correctionAdd("anhthing", "anything");
-            correctionAdd("anthhing", "anything");
-            correctionAdd("anthting", "anything");
-            correctionAdd("anyhhing", "anything");
-            correctionAdd("Anthing", "anything");
-            correctionAdd("anthing", "anything");
-            correctionAdd("anythig", "anything");
-            correctionAdd("anyting", "anything");
-            correctionAdd("anythin", "anything");
-
-            correctionAdd("no thing", "nothing");
-            correctionAdd("notheing", "nothing");
-            correctionAdd("nothings", "nothing");
-            correctionAdd("Notthing", "nothing");
-            correctionAdd("notthing", "nothing");
-            correctionAdd("nothiing", "nothing");
-            correctionAdd("Nothimg", "nothing");
-            correctionAdd("Nothing", "nothing");
-            correctionAdd("nothimg", "nothing");
-            correctionAdd("nothign", "nothing");
-            correctionAdd("nuthing", "nothing");
-            correctionAdd("nothind", "nothing");
-            correctionAdd("notting", "nothing");
-            correctionAdd("noting", "nothing");
-            correctionAdd("nothin", "nothing");
-            correctionAdd("nuthin", "nothing");
-            correctionAdd("nottin", "nothing");
-            correctionAdd("nth", "nothing");
-
-            correctionAdd("thx for nothing", "thanks for nothing");
-
             correctionAdd("Depriving", "depriving");
 
             correctionAdd("Deprival", "deprival");
@@ -39222,62 +39389,6 @@ namespace OverflowHelper.core
             correctionAdd("here're", "here’re");
             correctionAdd("Here're", "here’re");
 
-            correctionAdd("aren't any", "aren’t any");
-            correctionAdd("are no", "aren’t any");
-
-            correctionAdd("doesn't have any", "doesn’t have any");
-            correctionAdd("has no", "doesn’t have any");
-
-            correctionAdd("don't have any", "don’t have any");
-            correctionAdd("have no", "don’t have any");
-
-            correctionAdd("have been no", "haven’t been any");
-
-            correctionAdd("had no", "didn’t have any");
-
-            correctionAdd("got no", "didn’t get any");
-
-            correctionAdd("isn't any", "isn’t any");
-            correctionAdd("is no", "isn’t any");
-
-            correctionAdd("wasn't any", "wasn’t any");
-            correctionAdd("was no", "wasn’t any");
-
-            correctionAdd("weren't any", "weren’t any");
-            correctionAdd("were no", "weren’t any");
-
-            correctionAdd("makes no", "doesn’t make any");
-
-            correctionAdd("has nothing", "doesn’t have anything");
-
-            correctionAdd("was nothing", "wasn’t anything");
-
-            correctionAdd("AMA", "ask me anything");
-
-            correctionAdd("askikng", "asking");
-            correctionAdd("askking", "asking");
-            correctionAdd("aksing", "asking");
-            correctionAdd("Asling", "asking");
-            correctionAdd("asling", "asking");
-
-            correctionAdd("askes", "asked");
-            correctionAdd("Asked", "asked");
-
-            correctionAdd("re-ask", "reask");
-            correctionAdd("re ask", "reask");
-
-            correctionAdd("re-asking", "reasking");
-
-            correctionAdd("re-asked", "reasked");
-
-            correctionAdd("un-asked", "unasked");
-            correctionAdd("un-askes", "unasked");
-            correctionAdd("unaskes", "unasked");
-
-            correctionAdd("Ask Jeeves", "Ask.com");
-
-            correctionAdd("EAFP", "it is easier to ask forgiveness than it is to get permission");
-
             // Note: "see" is in an another alternative word set
             correctionAdd("see's", "sees");
 
@@ -39774,6 +39885,7 @@ namespace OverflowHelper.core
             correctionAdd("jesturday", "yesterday");
             correctionAdd("jesterday", "yesterday");
             correctionAdd("Yestarday", "yesterday");
+            correctionAdd("yestarday", "yesterday");
             correctionAdd("yestoday", "yesterday");
             correctionAdd("Yestoday", "yesterday");
 
@@ -50062,6 +50174,7 @@ namespace OverflowHelper.core
             correctionAdd("accompasing", "accompassing");
 
             correctionAdd("accompyning", "accompanying");
+            correctionAdd("companying", "accompanying");
 
             correctionAdd("brad", "broad");
 
@@ -55736,6 +55849,8 @@ namespace OverflowHelper.core
             correctionAdd("respons", "respond");
             correctionAdd("responl", "respond");
             correctionAdd("repond", "respond");
+
+            correctionAdd("responsing", "responding"); // Possibly a true typo
 
             correctionAdd("ressponded", "responded");
 
@@ -62540,6 +62655,13 @@ namespace OverflowHelper.core
             correctionAdd("FOMO", "fear of missing out");
 
             correctionAdd("fud", "FUD");
+
+            correctionAdd("engadging", "engaging");
+
+            correctionAdd("engaugement", "engagement");
+            correctionAdd("egagement", "engagement");
+            correctionAdd("Engagment", "engagement");
+            correctionAdd("engagment", "engagement");
 
             // Stack Overflow / Stack Exchange
             correctionAdd("the meta effect", "meta effect");
@@ -70624,6 +70746,10 @@ namespace OverflowHelper.core
 
             correctionAdd("teflon", "Teflon");
 
+            // Plastic, superficially resembling paper, but
+            // let water vapour through
+            correctionAdd("tyvek", "Tyvek");
+
             // Mechanical keyboards. Keycap material. A kind of plastic.
             //
             // Alternative URLs:
@@ -76902,87 +77028,6 @@ namespace OverflowHelper.core
 
             correctionAdd("Advanced System Care", "Advanced SystemCare");
 
-            // Alternative URL: <https://wiki.archlinux.org/title/Vim/YouCompleteMe>
-            correctionAdd("you complete me", "YouCompleteMe");
-            correctionAdd("youcompleteme", "YouCompleteMe");
-            correctionAdd("ycm", "YouCompleteMe");
-            correctionAdd("YCM", "YouCompleteMe");
-
-            correctionAdd("screwtube", "YouTube"); // Other interpretations are possible...
-            correctionAdd("you-tube", "YouTube"); // Expansion
-            correctionAdd("You Tube", "YouTube");
-            correctionAdd("YOU TUBE", "YouTube");
-            correctionAdd("you tube", "YouTube");
-            correctionAdd("You tube", "YouTube");
-            correctionAdd("youbooks", "YouTube");
-            correctionAdd("youtuber", "YouTube");
-            correctionAdd("youtubes", "YouTube");
-            correctionAdd("Youtube", "YouTube");
-            correctionAdd("youtube", "YouTube");
-            correctionAdd("youTube", "YouTube");
-            correctionAdd("YouTuBe", "YouTube");
-            correctionAdd("YOUTUBE", "YouTube");
-            correctionAdd("jewtube", "YouTube");
-            correctionAdd("youbook", "YouTube");
-            correctionAdd("Joutube", "YouTube");
-            correctionAdd("Youtub", "YouTube");
-            correctionAdd("u tube", "YouTube");
-            correctionAdd("U-tube", "YouTube");
-            correctionAdd("u-tube", "YouTube");
-            correctionAdd("youtub", "YouTube");
-            correctionAdd("yourbe", "YouTube");
-            correctionAdd("utube", "YouTube");
-            correctionAdd("Utube", "YouTube");
-            correctionAdd("uTube", "YouTube");
-            correctionAdd("yt", "YouTube");
-            correctionAdd("YT", "YouTube"); // Expansion
-
-            // Related to YouTube.
-            correctionAdd("shocked faces", "shocked faces (YouTube algorithm)");
-            correctionAdd("shocked face", "shocked faces (YouTube algorithm)");
-
-            // Related to YouTube, etc.
-            correctionAdd("weird cap", "weird capitalisation");
-
-            // A program to download files from YouTube
-            correctionAdd("youtube dl", "youtube-dl");
-
-            correctionAdd("utubers", "YouTubers");
-            correctionAdd("Tubers", "YouTubers");
-
-            // QMK. Macros
-            correctionAdd("YouTube ad buster", "YouTube advertisements buster");
-            correctionAdd("youtube buster", "YouTube advertisements buster");
-            correctionAdd("YouTube buster", "YouTube advertisements buster");
-            correctionAdd("yt ad buster", "YouTube advertisements buster");
-            correctionAdd("the buster", "YouTube advertisements buster");
-            correctionAdd("YouTube ad", "YouTube advertisements buster");
-            correctionAdd("ad buster", "YouTube advertisements buster");
-
-            correctionAdd("X Macro", "X macro");
-
-            // Note: "Odysee" is in an alternative word set
-            //
-            // The older name for Odysee (a YouTube alternative)
-            correctionAdd("lbry.tv", "LBRY");
-            correctionAdd("LBRL", "LBRY");
-            correctionAdd("lbry", "LBRY");
-
-            // Like YouTube
-            correctionAdd("vimeo", "Vimeo");
-
-            correctionAdd("netflix", "Netflix");
-            correctionAdd("Netfix", "Netflix");
-
-            // A video service (paid)
-            correctionAdd("only fans", "OnlyFans");
-            correctionAdd("onlyfans", "OnlyFans");
-            correctionAdd("Ofans", "OnlyFans");
-
-            correctionAdd("toptube", "top tube");
-
-            correctionAdd("peertube", "PeerTube");
-
             correctionAdd("buc", "buck");
 
             correctionAdd("bux", "bucks");
@@ -77943,8 +77988,6 @@ namespace OverflowHelper.core
             correctionAdd("sarcasstic", "sarcastic");
             correctionAdd("sarcasic", "sarcastic");
             correctionAdd("/s", "sarcastic");
-
-            correctionAdd("gethering", "gathering");
 
             correctionAdd("mutaited", "mutated");
 
@@ -95102,7 +95145,11 @@ namespace OverflowHelper.core
             // A 102-key (95%) full-size mechanical keyboard from IBM.
             // Buckling-spring key design.
             correctionAdd("IBM Model F", "Model F (95%)");
+            correctionAdd("Model F 122", "Model F (95%)");
+            correctionAdd("Model F122", "Model F (95%)");
             correctionAdd("Model F", "Model F (95%)");
+            correctionAdd("F 122", "Model F (95%)");
+            correctionAdd("f 122", "Model F (95%)");
             correctionAdd("F122", "Model F (95%)");
             correctionAdd("f122", "Model F (95%)");
             correctionAdd("122", "Model F (95%)");
@@ -102442,14 +102489,6 @@ namespace OverflowHelper.core
             correctionAdd("CR.SE", "Code Review (Stack Exchange site)");
             correctionAdd("CRSE", "Code Review (Stack Exchange site)");
 
-            correctionAdd("apple.stackexchange.com", "Ask Different (Stack Exchange site)");
-            correctionAdd("Ask Different", "Ask Different (Stack Exchange site)");
-            correctionAdd("ASk Different", "Ask Different (Stack Exchange site)");
-            correctionAdd("ask different", "Ask Different (Stack Exchange site)");
-            correctionAdd("AskDifferent", "Ask Different (Stack Exchange site)");
-            correctionAdd("askdifferent", "Ask Different (Stack Exchange site)");
-            correctionAdd("Apple SE", "Ask Different (Stack Exchange site)");
-
             correctionAdd("retro computing", "Retrocomputing (Stack Exchange site)");
             correctionAdd("Retro computing", "Retrocomputing (Stack Exchange site)");
             correctionAdd("Retro Computing", "Retrocomputing (Stack Exchange site)");
@@ -102590,9 +102629,6 @@ namespace OverflowHelper.core
 
             correctionAdd("Board & Card Games", "Board & Card Games (Stack Exchange site)");
 
-            correctionAdd("Ask Patents", "Ask Patents (Stack Exchange site)");
-            correctionAdd("Patents", "Ask Patents (Stack Exchange site)");
-
             correctionAdd("Arts & Crafts", "Arts & Crafts (Stack Exchange site)"); // Sort of identity mapping
 
             correctionAdd("Constructed Languages", "Constructed Languages (Stack Exchange site)");
@@ -102663,6 +102699,17 @@ namespace OverflowHelper.core
             correctionAdd("Computer Science Educators", "Computer Science Educators (Stack Exchange site)");
 
             correctionAdd("Theoretical Computer Science", "Theoretical Computer Science (Stack Exchange site)");
+
+            correctionAdd("apple.stackexchange.com", "Ask Different (Stack Exchange site)");
+            correctionAdd("Ask Different", "Ask Different (Stack Exchange site)");
+            correctionAdd("ASk Different", "Ask Different (Stack Exchange site)");
+            correctionAdd("ask different", "Ask Different (Stack Exchange site)");
+            correctionAdd("AskDifferent", "Ask Different (Stack Exchange site)");
+            correctionAdd("askdifferent", "Ask Different (Stack Exchange site)");
+            correctionAdd("Apple SE", "Ask Different (Stack Exchange site)");
+
+            correctionAdd("Ask Patents", "Ask Patents (Stack Exchange site)");
+            correctionAdd("Patents", "Ask Patents (Stack Exchange site)");
 
             // A chatroom on the Stack Exchange site "Code Golf"
             // (<https://codegolf.stackexchange.com>)
@@ -105082,9 +105129,6 @@ namespace OverflowHelper.core
 
             correctionAdd("asap", "ASAP");
 
-            correctionAdd("exlcusive", "exclusive");
-            correctionAdd("exlusive", "exclusive");
-
             correctionAdd("middlest", "middle");
             correctionAdd("meaddle", "middle");
 
@@ -105748,11 +105792,6 @@ namespace OverflowHelper.core
             correctionAdd("pinta", "Pinta");
             correctionAdd("Pinto", "Pinta");
 
-            correctionAdd("engaugement", "engagement");
-            correctionAdd("egagement", "engagement");
-            correctionAdd("Engagment", "engagement");
-            correctionAdd("engagment", "engagement");
-
             correctionAdd("spectaculary", "spectacularly");
 
             correctionAdd("YC", "Y Combinator");
@@ -105989,10 +106028,13 @@ namespace OverflowHelper.core
 
             // Chess
             //
-            // No, it is isn't possessive. It is after William Davies Evans.
+            // No, it is isn't possessive. It is
+            // after William Davies Evans.
             //
+            correctionAdd("the Evan's gambit", "Evans Gambit");
             correctionAdd("The Evans Gambit", "Evans Gambit");
             correctionAdd("the Evans Gambit", "Evans Gambit");
+            correctionAdd("the Evans gambit", "Evans Gambit");
             correctionAdd("evan's gambit", "Evans Gambit");
             correctionAdd("Evan's gambit", "Evans Gambit");
             correctionAdd("Evin's Gambit", "Evans Gambit");
@@ -106285,6 +106327,7 @@ namespace OverflowHelper.core
 
             // Chess
             correctionAdd("steinitz", "Wilhelm Steinitz");
+            correctionAdd("Steinitz", "Wilhelm Steinitz");
 
             // Chess
             correctionAdd("Lasker", "Emanuel Lasker");
@@ -107580,15 +107623,6 @@ namespace OverflowHelper.core
             correctionAdd("non-private", "nonprivate");
 
             correctionAdd("pun-y", "punny");
-
-            correctionAdd("disinclude", "exclude");
-            correctionAdd("disclude", "exclude");
-            correctionAdd("Exclude", "exclude");
-            correctionAdd("exlcude", "exclude");
-            correctionAdd("Exlude", "exclude");
-            correctionAdd("exlude", "exclude");
-
-            correctionAdd("excl", "excluding");
 
             correctionAdd("racket", "Racket");
 
@@ -112782,7 +112816,31 @@ namespace OverflowHelper.core
 
             URL_Add("column", "https://en.wiktionary.org/wiki/column#Noun");
 
+            URL_Add("exclude", "https://en.wiktionary.org/wiki/exclude#Verb");
+
+            URL_Add("excluding", "https://en.wiktionary.org/wiki/exclude#Verb");
+
             URL_Add("exclusive", "https://en.wiktionary.org/wiki/exclusive#Adjective");
+
+            URL_Add("exclusively", "https://en.wiktionary.org/wiki/exclusively#Adverb");
+
+            URL_Add("Pauli exclusion principle", "https://en.wikipedia.org/wiki/Pauli_exclusion_principle");
+
+            URL_Add("XOR", "https://en.wikipedia.org/wiki/Exclusive_or");
+
+            URL_Add("robots exclusion standard", "https://en.wikipedia.org/wiki/Robots.txt"); // Old: https://en.wikipedia.org/wiki/Robots_exclusion_standard
+
+            URL_Add("robot", "https://en.wiktionary.org/wiki/robot#Noun_2");
+
+            URL_Add("robotic", "https://en.wiktionary.org/wiki/robotic#Adjective");
+
+            URL_Add("robotic process automation", "https://en.wikipedia.org/wiki/Robotic_process_automation");
+
+            URL_Add("Robocopy", "https://en.wikipedia.org/wiki/Robocopy");
+
+            URL_Add("Robot Framework", "https://en.wikipedia.org/wiki/Robot_Framework");
+
+            URL_Add("Robomongo", "https://robomongo.org/");
 
             URL_Add("middle", "https://en.wiktionary.org/wiki/middle#Noun");
 
@@ -112987,8 +113045,6 @@ namespace OverflowHelper.core
             URL_Add("Pomodoro", "https://en.wikipedia.org/wiki/Pomodoro_Technique");
 
             URL_Add("RPC", "https://en.wikipedia.org/wiki/Remote_procedure_call");
-
-            URL_Add("XOR", "https://en.wikipedia.org/wiki/Exclusive_or");
 
             URL_Add("absorption", "https://en.wiktionary.org/wiki/absorption#Noun");
 
@@ -113584,8 +113640,6 @@ namespace OverflowHelper.core
 
             URL_Add("autogenerated", "https://en.wiktionary.org/wiki/autogenerate#Verb");
 
-            URL_Add("bullet point", "https://en.wiktionary.org/wiki/bullet_point#Noun");
-
             URL_Add("intimately", "https://en.wiktionary.org/wiki/intimately#Adverb");
 
             URL_Add("m/PATTERN/msixpodualngc", "https://perldoc.perl.org/perlop.html#m%2f_PATTERN_%2fmsixpodualngc");
@@ -114038,8 +114092,6 @@ namespace OverflowHelper.core
 
             URL_Add("Gutenberg", "https://en.wikipedia.org/wiki/WordPress#WordPress_5.0_%22Bebo%22");
 
-            URL_Add("LBRY", "https://lbry.com/");
-
             URL_Add("Ruy Lopez", "https://en.wikipedia.org/wiki/Ruy_Lopez");
 
             URL_Add("SQRL", "https://en.wikipedia.org/wiki/SQRL");
@@ -114091,6 +114143,8 @@ namespace OverflowHelper.core
             URL_Add("Pinta", "https://en.wikipedia.org/wiki/Pinta_%28software%29");
 
             URL_Add("ditto", "https://en.wiktionary.org/wiki/ditto#Adverb");
+
+            URL_Add("engaging", "https://en.wiktionary.org/wiki/engage#Verb");
 
             URL_Add("engagement", "https://en.wiktionary.org/wiki/engagement#Noun");
 
@@ -116242,8 +116296,6 @@ namespace OverflowHelper.core
 
             URL_Add("topicality", "https://en.wiktionary.org/wiki/topicality#Noun");
 
-            URL_Add("Pauli exclusion principle", "https://en.wikipedia.org/wiki/Pauli_exclusion_principle");
-
             URL_Add("critique", "https://en.wiktionary.org/wiki/critique#Noun");
 
             URL_Add("farewell", "https://en.wiktionary.org/wiki/farewell#Noun");
@@ -116251,8 +116303,6 @@ namespace OverflowHelper.core
             URL_Add("cloud computing", "https://en.wikipedia.org/wiki/Cloud_computing");
 
             URL_Add("dinosaur", "https://en.wiktionary.org/wiki/dinosaur#Noun");
-
-            URL_Add("exclude", "https://en.wiktionary.org/wiki/exclude#Verb");
 
             URL_Add("555 timer IC", "https://en.wikipedia.org/wiki/555_timer_IC");
 
@@ -116375,8 +116425,6 @@ namespace OverflowHelper.core
             URL_Add("GNU linker", "https://en.wikipedia.org/wiki/Linker_%28computing%29#GNU_linker");
 
             URL_Add("cast", "https://en.wiktionary.org/wiki/cast#Verb");
-
-            URL_Add("gathering", "https://en.wiktionary.org/wiki/gathering#Noun");
 
             URL_Add("probabilities", "https://en.wiktionary.org/wiki/probability#Noun");
 
@@ -116595,8 +116643,6 @@ namespace OverflowHelper.core
             URL_Add("ahead-of-time compilation", "https://en.wikipedia.org/wiki/Ahead-of-time_compilation");
 
             URL_Add("causes", "https://en.wiktionary.org/wiki/cause#Verb");
-
-            URL_Add("unasked", "https://en.wiktionary.org/wiki/unasked#Adjective");
 
             URL_Add("Savielly Tartakower", "https://en.wikipedia.org/wiki/Savielly_Tartakowergg");
 
@@ -119296,8 +119342,6 @@ namespace OverflowHelper.core
 
             URL_Add("Poetry", "https://python-poetry.org/");
 
-            URL_Add("bulletproof", "https://en.wiktionary.org/wiki/bulletproof#Adjective");
-
             URL_Add("evaporation", "https://en.wiktionary.org/wiki/evaporation#Noun");
 
             URL_Add("lowballer", "https://en.wiktionary.org/wiki/lowballer#Noun");
@@ -121062,8 +121106,6 @@ namespace OverflowHelper.core
 
             URL_Add("dammit", "https://en.wiktionary.org/wiki/dammit#Interjection");
 
-            URL_Add("excluding", "https://en.wiktionary.org/wiki/exclude#Verb");
-
             URL_Add("incorporate", "https://en.wiktionary.org/wiki/incorporate#Verb");
 
             URL_Add("soul", "https://en.wiktionary.org/wiki/soul#Noun");
@@ -121169,8 +121211,6 @@ namespace OverflowHelper.core
             URL_Add("tool chest", "https://en.wiktionary.org/wiki/tool_chest#Noun");
 
             URL_Add("Bazel", "https://en.wikipedia.org/wiki/Bazel_(software)");
-
-            URL_Add("Bullingdon Club", "https://en.wikipedia.org/wiki/Bullingdon_Club");
 
             URL_Add("metal", "https://en.wiktionary.org/wiki/metal#Noun");
 
@@ -123203,6 +123243,10 @@ namespace OverflowHelper.core
             URL_Add("mispasted", "https://en.wiktionary.org/wiki/mispaste#Verb");
 
             URL_Add("plasticky", "https://en.wiktionary.org/wiki/plasticky#Adjective");
+
+            URL_Add("Teflon", "https://en.wikipedia.org/wiki/Polytetrafluoroethylene");
+
+            URL_Add("Tyvek", "https://en.wikipedia.org/wiki/Tyvek");
 
             URL_Add("synonym", "https://en.wiktionary.org/wiki/synonym#Noun");
 
@@ -126048,8 +126092,6 @@ namespace OverflowHelper.core
 
             URL_Add("Yom Kippur", "https://en.wiktionary.org/wiki/Yom_Kippur#Proper_noun");
 
-            URL_Add("it is easier to ask forgiveness than it is to get permission", "https://en.wikipedia.org/wiki/EAFP");
-
             URL_Add("progressively", "https://en.wiktionary.org/wiki/progressively#Adverb");
 
             URL_Add("plagued", "https://en.wiktionary.org/wiki/plague#Verb");
@@ -127431,8 +127473,6 @@ namespace OverflowHelper.core
             URL_Add("Milkomeda", "https://en.wikipedia.org/wiki/Andromeda%E2%80%93Milky_Way_collision#Merger_remnant");
 
             URL_Add("Milky Way", "https://en.wikipedia.org/wiki/Milky_Way");
-
-            URL_Add("Bullet Cluster", "https://en.wikipedia.org/wiki/Bullet_Cluster");
 
             URL_Add("M57", "https://en.wikipedia.org/wiki/Ring_Nebula");
 
@@ -137757,8 +137797,6 @@ namespace OverflowHelper.core
 
             URL_Add("Ethernet II", "https://en.wikipedia.org/wiki/Ethernet_frame#Ethernet_II");
 
-            URL_Add("gVim", "https://en.wikipedia.org/wiki/Vim_%28text_editor%29#Interface");
-
             URL_Add("publish", "https://en.wiktionary.org/wiki/publish#Verb");
 
             URL_Add("publishing", "https://en.wiktionary.org/wiki/publish#Verb");
@@ -137823,6 +137861,8 @@ namespace OverflowHelper.core
 
             URL_Add("visual mode", "https://en.wikipedia.org/wiki/Vim_(text_editor)#Modes");
 
+            URL_Add("gVim", "https://en.wikipedia.org/wiki/Vim_%28text_editor%29#Interface");
+
             URL_Add("Neovim", "https://en.wikipedia.org/wiki/Vim_(text_editor)#Neovim");
 
             URL_Add("LazyVim", "https://github.com/LazyVim/LazyVim/blob/main/README.md");
@@ -137834,8 +137874,6 @@ namespace OverflowHelper.core
             URL_Add("Vimium", "https://github.com/philc/vimium");
 
             URL_Add("VimGolf", "https://www.vimgolf.com/"); // Old: <http://www.vimgolf.com/>
-
-            URL_Add("Vimeo", "https://en.wikipedia.org/wiki/Vimeo");
 
             URL_Add("iText", "https://en.wikipedia.org/wiki/IText");
 
@@ -138250,10 +138288,6 @@ namespace OverflowHelper.core
             URL_Add("out of the box", "https://en.wiktionary.org/wiki/OOB#Adjective");
 
             URL_Add("Javatpoint", "https://www.javatpoint.com/");
-
-            URL_Add("bulldoze", "https://en.wiktionary.org/wiki/bulldoze#Verb");
-
-            URL_Add("bulldozing", "https://en.wiktionary.org/wiki/bulldoze#Verb");
 
             URL_Add("Radeon super resolution", "https://en.wikipedia.org/wiki/AMD_Software#Functionality");
 
@@ -139246,6 +139280,12 @@ namespace OverflowHelper.core
             URL_Add("you betcha", "https://en.wiktionary.org/wiki/betcha#Contraction");
 
             URL_Add("your wish is my command", "https://en.wiktionary.org/wiki/your_wish_is_my_command#Phrase");
+
+            URL_Add("LBRY", "https://lbry.com/");
+
+            URL_Add("Vimeo", "https://en.wikipedia.org/wiki/Vimeo");
+
+            URL_Add("Dailymotion", "https://en.wikipedia.org/wiki/Dailymotion");
 
             URL_Add("YouTube", "https://en.wikipedia.org/wiki/YouTube");
 
@@ -141021,24 +141061,6 @@ namespace OverflowHelper.core
 
             URL_Add("dogmatism", "https://en.wiktionary.org/wiki/dogmatism#Noun");
 
-            URL_Add("dog", "https://en.wiktionary.org/wiki/dog#Noun");
-
-            URL_Add("dog breed", "https://en.wikipedia.org/wiki/Dog_breed");
-
-            URL_Add("Bulldog", "https://en.wikipedia.org/wiki/Bulldog");
-
-            URL_Add("Dalmatian", "https://en.wikipedia.org/wiki/Dalmatian_dog");
-
-            URL_Add("Labrador Retriever", "https://en.wikipedia.org/wiki/Labrador_Retriever");
-
-            URL_Add("dogpile", "https://en.wiktionary.org/wiki/dogpile#Verb");
-
-            URL_Add("sick as a dog", "https://en.wiktionary.org/wiki/sick_as_a_dog#Adjective");
-
-            URL_Add("let sleeping dogs lie", "https://en.wiktionary.org/wiki/let_sleeping_dogs_lie#Verb");
-
-            URL_Add("dogfooding", "https://en.wiktionary.org/wiki/dogfood#Verb");
-
             URL_Add("watchdog timer", "https://en.wikipedia.org/wiki/Watchdog_timer");
 
             URL_Add("IWDG", "https://stm32world.com/wiki/STM32_Watchdogs#Independent_Watchdog_.28IWDG.29");
@@ -141196,20 +141218,6 @@ namespace OverflowHelper.core
             URL_Add("thing", "https://en.wiktionary.org/wiki/thing#Noun");
 
             URL_Add("ask me anything", "https://en.wiktionary.org/wiki/AMA#Phrase");
-
-            URL_Add("robot", "https://en.wiktionary.org/wiki/robot#Noun_2");
-
-            URL_Add("robotic", "https://en.wiktionary.org/wiki/robotic#Adjective");
-
-            URL_Add("robotic process automation", "https://en.wikipedia.org/wiki/Robotic_process_automation");
-
-            URL_Add("robots exclusion standard", "https://en.wikipedia.org/wiki/Robots.txt"); // Old: https://en.wikipedia.org/wiki/Robots_exclusion_standard
-
-            URL_Add("Robocopy", "https://en.wikipedia.org/wiki/Robocopy");
-
-            URL_Add("Robot Framework", "https://en.wikipedia.org/wiki/Robot_Framework");
-
-            URL_Add("Robomongo", "https://robomongo.org/");
 
             URL_Add("preprocess", "https://en.wiktionary.org/wiki/preprocess#Verb");
 
@@ -144213,8 +144221,6 @@ namespace OverflowHelper.core
 
             URL_Add("vacuum fluorescent display", "https://en.wikipedia.org/wiki/Vacuum_fluorescent_display");
 
-            URL_Add("Teflon", "https://en.wikipedia.org/wiki/Polytetrafluoroethylene");
-
             URL_Add("relevant", "https://en.wiktionary.org/wiki/relevant#Adjective");
 
             URL_Add("relevance", "https://en.wiktionary.org/wiki/relevance#Noun");
@@ -144718,8 +144724,6 @@ namespace OverflowHelper.core
             URL_Add("DeepSeek", "https://en.wikipedia.org/wiki/DeepSeek");
 
             URL_Add("microbenchmarks", "https://en.wiktionary.org/wiki/microbenchmark#Noun");
-
-            URL_Add("Ask.com", "https://en.wikipedia.org/wiki/Ask.com");
 
             URL_Add("inquired", "https://en.wiktionary.org/wiki/inquire#Verb");
 
@@ -146895,8 +146899,6 @@ namespace OverflowHelper.core
 
             URL_Add("respective", "https://en.wiktionary.org/wiki/respective#Adjective");
 
-            URL_Add("respond", "https://en.wiktionary.org/wiki/respond#Verb");
-
             URL_Add("responsive", "https://en.wiktionary.org/wiki/responsive#Adjective");
 
             URL_Add("responsiveness", "https://en.wiktionary.org/wiki/responsiveness#Noun");
@@ -146904,6 +146906,10 @@ namespace OverflowHelper.core
             URL_Add("responsive web design", "https://en.wikipedia.org/wiki/Responsive_web_design");
 
             URL_Add("responsive web application", "https://en.wikipedia.org/wiki/Responsive_web_design");
+
+            URL_Add("respond", "https://en.wiktionary.org/wiki/respond#Verb");
+
+            URL_Add("responding", "https://en.wiktionary.org/wiki/respond#Verb");
 
             URL_Add("responded", "https://en.wiktionary.org/wiki/respond#Verb");
 
@@ -147015,10 +147021,6 @@ namespace OverflowHelper.core
 
             URL_Add("RegEx match open tags except XHTML self-contained tags", "https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454");
 
-            URL_Add("asking", "https://en.wiktionary.org/wiki/asking#Verb");
-
-            URL_Add("asked", "https://en.wiktionary.org/wiki/ask#Verb");
-
             URL_Add("attacked", "https://en.wiktionary.org/wiki/attack#Verb");
 
             URL_Add("backtrack", "https://en.wiktionary.org/wiki/backtrack#Verb");
@@ -147108,12 +147110,6 @@ namespace OverflowHelper.core
             URL_Add("picked", "https://en.wiktionary.org/wiki/pick#Verb");
 
             URL_Add("piggybacks", "https://en.wiktionary.org/wiki/piggyback#Verb");
-
-            URL_Add("reask", "https://en.wiktionary.org/wiki/reask#Verb");
-
-            URL_Add("reasking", "https://en.wiktionary.org/wiki/reask#Verb");
-
-            URL_Add("reasked", "https://en.wiktionary.org/wiki/reask#Verb");
 
             URL_Add("relink", "https://en.wiktionary.org/wiki/relink#Verb");
 
@@ -153960,6 +153956,58 @@ namespace OverflowHelper.core
             URL_Add("work–life balance", "https://en.wikipedia.org/wiki/Work%E2%80%93life_interface");
 
             URL_Add("key opinion leaders", "https://en.wikipedia.org/wiki/Opinion_leadership#External_links");
+
+            URL_Add("asking", "https://en.wiktionary.org/wiki/asking#Verb");
+
+            URL_Add("asked", "https://en.wiktionary.org/wiki/ask#Verb");
+
+            URL_Add("reask", "https://en.wiktionary.org/wiki/reask#Verb");
+
+            URL_Add("reasking", "https://en.wiktionary.org/wiki/reask#Verb");
+
+            URL_Add("reasked", "https://en.wiktionary.org/wiki/reask#Verb");
+
+            URL_Add("unasked", "https://en.wiktionary.org/wiki/unasked#Adjective");
+
+            URL_Add("Ask.com", "https://en.wikipedia.org/wiki/Ask.com");
+
+            URL_Add("it is easier to ask forgiveness than it is to get permission", "https://en.wikipedia.org/wiki/EAFP");
+
+            URL_Add("gathering", "https://en.wiktionary.org/wiki/gathering#Noun");
+
+            URL_Add("data gathering", "https://en.wiktionary.org/wiki/data_gathering#Noun");
+
+            URL_Add("bullied", "https://en.wiktionary.org/wiki/bully#Verb");
+
+            URL_Add("bullet point", "https://en.wiktionary.org/wiki/bullet_point#Noun");
+
+            URL_Add("bulletproof", "https://en.wiktionary.org/wiki/bulletproof#Adjective");
+
+            URL_Add("Bullingdon Club", "https://en.wikipedia.org/wiki/Bullingdon_Club");
+
+            URL_Add("Bullet Cluster", "https://en.wikipedia.org/wiki/Bullet_Cluster");
+
+            URL_Add("dog", "https://en.wiktionary.org/wiki/dog#Noun");
+
+            URL_Add("dog breed", "https://en.wikipedia.org/wiki/Dog_breed");
+
+            URL_Add("bulldoze", "https://en.wiktionary.org/wiki/bulldoze#Verb");
+
+            URL_Add("bulldozing", "https://en.wiktionary.org/wiki/bulldoze#Verb");
+
+            URL_Add("Bulldog", "https://en.wikipedia.org/wiki/Bulldog");
+
+            URL_Add("Dalmatian", "https://en.wikipedia.org/wiki/Dalmatian_dog");
+
+            URL_Add("Labrador Retriever", "https://en.wikipedia.org/wiki/Labrador_Retriever");
+
+            URL_Add("dogpile", "https://en.wiktionary.org/wiki/dogpile#Verb");
+
+            URL_Add("sick as a dog", "https://en.wiktionary.org/wiki/sick_as_a_dog#Adjective");
+
+            URL_Add("let sleeping dogs lie", "https://en.wiktionary.org/wiki/let_sleeping_dogs_lie#Verb");
+
+            URL_Add("dogfooding", "https://en.wiktionary.org/wiki/dogfood#Verb");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -167471,6 +167519,7 @@ namespace OverflowHelper.core
             correctionAdd("advisement_", "advice_");
             correctionAdd("advices_", "advice_");
             correctionAdd("advince_", "advice_");
+            correctionAdd("advicse_", "advice_");
             correctionAdd("advise_", "advice_"); // Not incorrect as a verb
             correctionAdd("asvice_", "advice_");
             correctionAdd("Advice_", "advice_");
@@ -175377,8 +175426,6 @@ namespace OverflowHelper.core
 
             URL_Add("Windows Explorer_", "https://en.wikipedia.org/wiki/File_Explorer"); // Old: https://en.wikipedia.org/wiki/Windows_Explorer
 
-            URL_Add("asks_", "https://en.wiktionary.org/wiki/ask#Verb");
-
             URL_Add("Raspberry Pi_", "https://en.wikipedia.org/wiki/Raspberry_Pi");
 
             URL_Add("hardware attached on top_", "https://raspberrytips.com/glossary/hat/");
@@ -175584,6 +175631,8 @@ namespace OverflowHelper.core
             URL_Add("higher-dimensional_", "https://en.wikipedia.org/wiki/Higher-dimensional_algebra");
 
             URL_Add("split ortholinear mechanical keyboard_", "https://en.wikipedia.org/wiki/Ergonomic_keyboard#Vertical_column_layout");
+
+            URL_Add("asks_", "https://en.wiktionary.org/wiki/ask#Verb");
 
         } //addLookupData_alternativeWordSet()
 
@@ -178667,6 +178716,8 @@ namespace OverflowHelper.core
             correctionAdd("expl__", "\"Explanation is vital for a good answer.\"__"); // For a shorthand
             correctionAdd("gist__", "\"Explanation is vital for a good answer.\"__"); // For the cross-reference
 
+            correctionAdd("Arduino__", "Arduino (Stack Exchange site)__");
+
             correctionAdd("ubuntu answers__", "Ask Ubuntu (Stack Exchange site)__");
             correctionAdd("askubuntu.com__", "Ask Ubuntu (Stack Exchange site)__");
             correctionAdd("AskUbuntuSE__", "Ask Ubuntu (Stack Exchange site)__");
@@ -178681,8 +178732,6 @@ namespace OverflowHelper.core
             correctionAdd("AskUbunut__", "Ask Ubuntu (Stack Exchange site)__");
             correctionAdd("AU.SE__", "Ask Ubuntu (Stack Exchange site)__");
             correctionAdd("AU__", "Ask Ubuntu (Stack Exchange site)__");
-
-            correctionAdd("Arduino__", "Arduino (Stack Exchange site)__");
 
             // Verbose version of "uses" (as a noun)
             //
@@ -187125,12 +187174,19 @@ namespace OverflowHelper.core
             //
             //         E.g.,
             //
+            //           "If your keyboard takes too long to connect to
+            //            your computer over Bluetooth (for example,
+            //            when you press a key and wakes it up), you
+            //            can enable the Bluetooth fast connect. "
+            //
+            //         E.g.,
+            //
             //           "Older Keychron keyboards (those not based on QMK)
             //            use the hid_apple driver on Linux, even in the
             //            Windows/Android mode, both in Bluetooth and
             //            wired modes."
             //
-            //         Tags: Even on Linux. Windows. Original K series. Pose. hid_apple. K series.
+            //         Tags: Even on Linux. Windows. Original K series. Pose. hid_apple. K series. Apple HID. apple_hid.
             //
             //       <https://wiki.archlinux.org/title/Apple_Keyboard#hid_apple_module_options>
             //         Some information about the mysterious
@@ -188454,8 +188510,6 @@ namespace OverflowHelper.core
 
             URL_Add("backlash____", "https://en.wiktionary.org/wiki/backlash#Noun");
 
-            URL_Add("ask____", "https://en.wiktionary.org/wiki/ask#Verb");
-
             URL_Add("white____", "https://en.wiktionary.org/wiki/white#Adjective");
 
             URL_Add("HSV_RED (0x00FFFF)____", "https://github.com/qmk/qmk_firmware/blob/master/quantum/color.h#L67");
@@ -188537,6 +188591,8 @@ namespace OverflowHelper.core
             URL_Add("subscription____", "https://en.wiktionary.org/wiki/subscription#Noun");
 
             URL_Add("split ergonomic ortholinear mechanical keyboard____", "https://en.wikipedia.org/wiki/Ergonomic_keyboard");
+
+            URL_Add("ask____", "https://en.wiktionary.org/wiki/ask#Verb");
 
         } //addLookupData_alternativeWordSet4()
 
@@ -188970,6 +189026,7 @@ namespace OverflowHelper.core
             correctionAdd("My K10 V2_____", "K10 V2 with overlubricated switches_____");
             correctionAdd("my K10 V2_____", "K10 V2 with overlubricated switches_____");
             correctionAdd("a K10 V2_____", "K10 V2 with overlubricated switches_____");
+            correctionAdd("A K10 V2_____", "K10 V2 with overlubricated switches_____");
             correctionAdd("K10 V2_____", "K10 V2 with overlubricated switches_____");
 
             correctionAdd("Mine_____", "my_____");
