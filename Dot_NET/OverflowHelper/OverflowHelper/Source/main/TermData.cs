@@ -8960,6 +8960,7 @@ namespace OverflowHelper.core
             correctionAdd("are as under", "as follows");
             correctionAdd("as followed", "as follows");
             correctionAdd("as follow", "as follows");
+            correctionAdd("as fallow", "as follows");
             correctionAdd("follows", "as follows");
 
             correctionAdd("swollow", "swallow");
@@ -28568,6 +28569,170 @@ namespace OverflowHelper.core
 
             correctionAdd("datagathering", "data gathering");
 
+            correctionAdd("environnement", "environment");
+            correctionAdd("environemtent", "environment");
+            correctionAdd("environement", "environment");
+            correctionAdd("enviorenment", "environment");
+            correctionAdd("enviromnment", "environment");
+            correctionAdd("environmanet", "environment");
+            correctionAdd("environament", "environment");
+            correctionAdd("einvironment", "environment");
+            correctionAdd("envirounment", "environment");
+            correctionAdd("environmetal", "environment");
+            correctionAdd("envrionment", "environment");
+            correctionAdd("environmnet", "environment");
+            correctionAdd("environemnt", "environment");
+            correctionAdd("Enviornment", "environment");
+            correctionAdd("enviornment", "environment");
+            correctionAdd("enivronment", "environment");
+            correctionAdd("envirorment", "environment");
+            correctionAdd("envyronment", "environment");
+            correctionAdd("environmetn", "environment");
+            correctionAdd("environemtn", "environment");
+            correctionAdd("envirnoment", "environment");
+            correctionAdd("enviroument", "environment");
+            correctionAdd("evironment", "environment");
+            correctionAdd("enviroment", "environment");
+            correctionAdd("enviorment", "environment");
+            correctionAdd("environemt", "environment");
+            correctionAdd("Enviroment", "environment");
+            correctionAdd("Enviorment", "environment");
+            correctionAdd("envornment", "environment"); // Multiple typos...
+            correctionAdd("environent", "environment");
+            correctionAdd("envirnment", "environment");
+            correctionAdd("enironment", "environment");
+            correctionAdd("envorment", "environment");
+            correctionAdd("enronment", "environment");
+            correctionAdd("environ", "environment");
+            correctionAdd("inviron", "environment");
+            correctionAdd("enviro", "environment");
+            correctionAdd("evn", "environment");
+            correctionAdd("ENV", "environment");
+            correctionAdd("Env", "environment");
+            correctionAdd("env", "environment");
+
+            correctionAdd("envrionments", "environments");
+            correctionAdd("enviroments", "environments");
+
+            correctionAdd("varialble", "variable");
+            correctionAdd("Variabile", "variable");
+            correctionAdd("variabile", "variable");
+            correctionAdd("valiarble", "variable");
+            correctionAdd("varibale", "variable");
+            correctionAdd("varaible", "variable");
+            correctionAdd("variabel", "variable");
+            correctionAdd("vraiable", "variable");
+            correctionAdd("Variable", "variable");
+            correctionAdd("variablr", "variable");
+            correctionAdd("varrible", "variable");
+            correctionAdd("vatiable", "variable");
+            correctionAdd("vauiable", "variable");
+            correctionAdd("vairable", "variable");
+            correctionAdd("Vairable", "variable");
+            correctionAdd("Varialbe", "variable");
+            correctionAdd("varialbe", "variable"); // A true typo
+            correctionAdd("variabe", "variable");
+            correctionAdd("varible", "variable");
+            correctionAdd("varable", "variable");
+            correctionAdd("VARABLE", "variable");
+            correctionAdd("variale", "variable");
+            correctionAdd("vaiable", "variable");
+            correctionAdd("vailble", "variable");
+            correctionAdd("vaible", "variable");
+            correctionAdd("Var", "variable");
+            correctionAdd("var", "variable");
+
+            correctionAdd("variablies", "variables");
+            correctionAdd("vairiables", "variables");
+            correctionAdd("varaibles", "variables");
+            correctionAdd("Variables", "variables");
+            correctionAdd("varialbes", "variables");
+            correctionAdd("variales", "variables");
+            correctionAdd("variabes", "variables");
+            correctionAdd("vaibles", "variables");
+            correctionAdd("vars", "variables");
+
+            correctionAdd("globale variable", "global variable");
+            correctionAdd("global var", "global variable");
+
+            correctionAdd("globals", "global variables");
+            correctionAdd("gloabls", "global variables");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Environment_variable#DOS,_OS/2_and_Windows>
+            //
+            correctionAdd("Environmental variable", "environment variable");
+            correctionAdd("environmental variable", "environment variable");
+            correctionAdd("envionmental variable", "environment variable");
+            correctionAdd("environement variable", "environment variable");
+            correctionAdd("envirounment variable", "environment variable");
+            correctionAdd("environmetal variable", "environment variable");
+            correctionAdd("Environment Variable", "environment variable");
+            correctionAdd("Environment variable", "environment variable");
+            correctionAdd("Enviornment variable", "environment variable");
+            correctionAdd("enviornment variable", "environment variable");
+            correctionAdd("environment varrible", "environment variable");
+            correctionAdd("environmetn variable", "environment variable");
+            correctionAdd("envrionment variable", "environment variable");
+            correctionAdd("environment Variable", "environment variable");
+            correctionAdd("environment-variable", "environment variable");
+            correctionAdd("enviroument variable", "environment variable");
+            correctionAdd("environemt variable", "environment variable");
+            correctionAdd("enviroment variable", "environment variable");
+            correctionAdd("Evironment Variable", "environment variable");
+            correctionAdd("evironment variable", "environment variable");
+            correctionAdd("environment var", "environment variable");
+            correctionAdd("Environment var", "environment variable");
+            correctionAdd("env. variable", "environment variable");
+            correctionAdd("env variable", "environment variable");
+            correctionAdd("ENV variable", "environment variable");
+            correctionAdd("ENV VARIABLE", "environment variable");
+            correctionAdd("Env variable", "environment variable");
+            correctionAdd("ENV-Variable", "environment variable");
+            correctionAdd("env. var", "environment variable");
+            correctionAdd("ENV var", "environment variable");
+            correctionAdd("env var", "environment variable");
+            correctionAdd("Env Var", "environment variable");
+            correctionAdd("Env var", "environment variable");
+            correctionAdd("ENV-var", "environment variable");
+            correctionAdd("envvar", "environment variable");
+            correctionAdd("envar", "environment variable");
+
+            correctionAdd("environmental variables", "environment variables");
+            correctionAdd("environmetal variables", "environment variables");
+            correctionAdd("Environment variables", "environment variables");
+            correctionAdd("environment Variables", "environment variables");
+            correctionAdd("enviroment variables", "environment variables");
+            correctionAdd("Evironment Variables", "environment variables");
+            correctionAdd("evironment variables", "environment variables");
+            correctionAdd("environments vars", "environment variables");
+            correctionAdd("environment vars", "environment variables");
+            correctionAdd("environments var", "environment variables");
+            correctionAdd("env's variable", "environment variables");
+            correctionAdd("Env. variables", "environment variables");
+            correctionAdd("env. variables", "environment variables");
+            correctionAdd("ENV variables", "environment variables");
+            correctionAdd("env variables", "environment variables");
+            correctionAdd("ENV Variables", "environment variables");
+            correctionAdd("env. vars", "environment variables");
+            correctionAdd("env-vars", "environment variables");
+            correctionAdd("env vars", "environment variables");
+            correctionAdd("ENV vars", "environment variables");
+            correctionAdd("ENV-vars", "environment variables");
+
+            correctionAdd("DISPLAY", "DISPLAY environment variable");
+
+            correctionAdd("state-variable", "state variable");
+
+            correctionAdd("Categorical Variables", "categorical variable");
+            correctionAdd("categorical variables", "categorical variable");
+            correctionAdd("Categorical Variable", "categorical variable");
+
+            correctionAdd("Instance variable", "instance variable");
+
+            correctionAdd("Random Variable", "random variable");
+
             correctionAdd("Transverse", "transverse");
 
             correctionAdd("TEM", "transverse electromagnetic");
@@ -34794,169 +34959,6 @@ namespace OverflowHelper.core
             correctionAdd("Devolced", "devolved");
 
             correctionAdd("invogue", "in vogue");
-
-            correctionAdd("environnement", "environment");
-            correctionAdd("environemtent", "environment");
-            correctionAdd("environement", "environment");
-            correctionAdd("enviorenment", "environment");
-            correctionAdd("enviromnment", "environment");
-            correctionAdd("environmanet", "environment");
-            correctionAdd("environament", "environment");
-            correctionAdd("einvironment", "environment");
-            correctionAdd("envirounment", "environment");
-            correctionAdd("environmetal", "environment");
-            correctionAdd("envrionment", "environment");
-            correctionAdd("environmnet", "environment");
-            correctionAdd("environemnt", "environment");
-            correctionAdd("Enviornment", "environment");
-            correctionAdd("enviornment", "environment");
-            correctionAdd("enivronment", "environment");
-            correctionAdd("envirorment", "environment");
-            correctionAdd("envyronment", "environment");
-            correctionAdd("environmetn", "environment");
-            correctionAdd("environemtn", "environment");
-            correctionAdd("envirnoment", "environment");
-            correctionAdd("enviroument", "environment");
-            correctionAdd("evironment", "environment");
-            correctionAdd("enviroment", "environment");
-            correctionAdd("enviorment", "environment");
-            correctionAdd("environemt", "environment");
-            correctionAdd("Enviroment", "environment");
-            correctionAdd("Enviorment", "environment");
-            correctionAdd("envornment", "environment"); // Multiple typos...
-            correctionAdd("environent", "environment");
-            correctionAdd("envirnment", "environment");
-            correctionAdd("enironment", "environment");
-            correctionAdd("envorment", "environment");
-            correctionAdd("enronment", "environment");
-            correctionAdd("environ", "environment");
-            correctionAdd("inviron", "environment");
-            correctionAdd("enviro", "environment");
-            correctionAdd("evn", "environment");
-            correctionAdd("ENV", "environment");
-            correctionAdd("Env", "environment");
-            correctionAdd("env", "environment");
-
-            correctionAdd("envrionments", "environments");
-            correctionAdd("enviroments", "environments");
-
-            correctionAdd("varialble", "variable");
-            correctionAdd("Variabile", "variable");
-            correctionAdd("variabile", "variable");
-            correctionAdd("valiarble", "variable");
-            correctionAdd("varialbe", "variable");
-            correctionAdd("varibale", "variable");
-            correctionAdd("varaible", "variable");
-            correctionAdd("variabel", "variable");
-            correctionAdd("Varialbe", "variable");
-            correctionAdd("vraiable", "variable");
-            correctionAdd("Variable", "variable");
-            correctionAdd("variablr", "variable");
-            correctionAdd("varrible", "variable");
-            correctionAdd("vatiable", "variable");
-            correctionAdd("vauiable", "variable");
-            correctionAdd("vairable", "variable");
-            correctionAdd("Vairable", "variable");
-            correctionAdd("variabe", "variable");
-            correctionAdd("varible", "variable");
-            correctionAdd("varable", "variable");
-            correctionAdd("VARABLE", "variable");
-            correctionAdd("variale", "variable");
-            correctionAdd("vaiable", "variable");
-            correctionAdd("vailble", "variable");
-            correctionAdd("vaible", "variable");
-            correctionAdd("Var", "variable");
-            correctionAdd("var", "variable");
-
-            correctionAdd("variablies", "variables");
-            correctionAdd("vairiables", "variables");
-            correctionAdd("varaibles", "variables");
-            correctionAdd("Variables", "variables");
-            correctionAdd("variales", "variables");
-            correctionAdd("variabes", "variables");
-            correctionAdd("vaibles", "variables");
-            correctionAdd("vars", "variables");
-
-            correctionAdd("globale variable", "global variable");
-            correctionAdd("global var", "global variable");
-
-            correctionAdd("globals", "global variables");
-            correctionAdd("gloabls", "global variables");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Environment_variable#DOS,_OS/2_and_Windows>
-            //
-            correctionAdd("Environmental variable", "environment variable");
-            correctionAdd("environmental variable", "environment variable");
-            correctionAdd("envionmental variable", "environment variable");
-            correctionAdd("environement variable", "environment variable");
-            correctionAdd("envirounment variable", "environment variable");
-            correctionAdd("environmetal variable", "environment variable");
-            correctionAdd("Environment Variable", "environment variable");
-            correctionAdd("Environment variable", "environment variable");
-            correctionAdd("Enviornment variable", "environment variable");
-            correctionAdd("enviornment variable", "environment variable");
-            correctionAdd("environment varrible", "environment variable");
-            correctionAdd("environmetn variable", "environment variable");
-            correctionAdd("envrionment variable", "environment variable");
-            correctionAdd("environment Variable", "environment variable");
-            correctionAdd("environment-variable", "environment variable");
-            correctionAdd("enviroument variable", "environment variable");
-            correctionAdd("environemt variable", "environment variable");
-            correctionAdd("enviroment variable", "environment variable");
-            correctionAdd("Evironment Variable", "environment variable");
-            correctionAdd("evironment variable", "environment variable");
-            correctionAdd("environment var", "environment variable");
-            correctionAdd("Environment var", "environment variable");
-            correctionAdd("env. variable", "environment variable");
-            correctionAdd("env variable", "environment variable");
-            correctionAdd("ENV variable", "environment variable");
-            correctionAdd("ENV VARIABLE", "environment variable");
-            correctionAdd("Env variable", "environment variable");
-            correctionAdd("ENV-Variable", "environment variable");
-            correctionAdd("env. var", "environment variable");
-            correctionAdd("ENV var", "environment variable");
-            correctionAdd("env var", "environment variable");
-            correctionAdd("Env Var", "environment variable");
-            correctionAdd("Env var", "environment variable");
-            correctionAdd("ENV-var", "environment variable");
-            correctionAdd("envvar", "environment variable");
-            correctionAdd("envar", "environment variable");
-
-            correctionAdd("environmental variables", "environment variables");
-            correctionAdd("environmetal variables", "environment variables");
-            correctionAdd("Environment variables", "environment variables");
-            correctionAdd("environment Variables", "environment variables");
-            correctionAdd("enviroment variables", "environment variables");
-            correctionAdd("Evironment Variables", "environment variables");
-            correctionAdd("evironment variables", "environment variables");
-            correctionAdd("environments vars", "environment variables");
-            correctionAdd("environment vars", "environment variables");
-            correctionAdd("environments var", "environment variables");
-            correctionAdd("env's variable", "environment variables");
-            correctionAdd("Env. variables", "environment variables");
-            correctionAdd("env. variables", "environment variables");
-            correctionAdd("ENV variables", "environment variables");
-            correctionAdd("env variables", "environment variables");
-            correctionAdd("ENV Variables", "environment variables");
-            correctionAdd("env. vars", "environment variables");
-            correctionAdd("env-vars", "environment variables");
-            correctionAdd("env vars", "environment variables");
-            correctionAdd("ENV vars", "environment variables");
-            correctionAdd("ENV-vars", "environment variables");
-
-            correctionAdd("DISPLAY", "DISPLAY environment variable");
-
-            correctionAdd("state-variable", "state variable");
-
-            correctionAdd("Categorical Variables", "categorical variable");
-            correctionAdd("categorical variables", "categorical variable");
-            correctionAdd("Categorical Variable", "categorical variable");
-
-            correctionAdd("Instance variable", "instance variable");
-
-            correctionAdd("Random Variable", "random variable");
 
             correctionAdd("Move", "move");
 
@@ -84055,6 +84057,7 @@ namespace OverflowHelper.core
             correctionAdd("toolsbars", "toolbars");
 
             correctionAdd("buttong", "button");
+            correctionAdd("buttton", "button");
             correctionAdd("botten", "button");
             correctionAdd("bottun", "button");
             correctionAdd("botton", "button");
@@ -107187,6 +107190,7 @@ namespace OverflowHelper.core
 
             correctionAdd("meritocrasi", "meritocracy");
 
+            correctionAdd("berivity", "brevity");
             correctionAdd("bervity", "brevity");
 
             correctionAdd("solliciting", "soliciting");
@@ -108679,6 +108683,7 @@ namespace OverflowHelper.core
             correctionAdd("Chart JS", "Chart.js");
             correctionAdd("Chart Js", "Chart.js");
             correctionAdd("Chart.JS", "Chart.js");
+            correctionAdd("chart js", "Chart.js");
             correctionAdd("ChartJS", "Chart.js");
             correctionAdd("chartjs", "Chart.js");
             correctionAdd("chartJS", "Chart.js");
@@ -165767,6 +165772,8 @@ namespace OverflowHelper.core
             correctionAdd("nbd_", "no big deal_");
 
             correctionAdd("fuxks_", "fucks_");
+            correctionAdd("F***S_", "fucks_");
+            correctionAdd("f***s_", "fucks_");
             correctionAdd("effs_", "fucks_");
             correctionAdd("fcks_", "fucks_");
 
@@ -169041,6 +169048,7 @@ namespace OverflowHelper.core
             correctionAdd("responswe_", "response_");
             correctionAdd("ressponse_", "response_");
             correctionAdd("responmse_", "response_"); // A true typo
+            correctionAdd("responnse_", "response_");
             correctionAdd("Responce_", "response_");
             correctionAdd("responce_", "response_");
             correctionAdd("resposne_", "response_");
@@ -169962,6 +169970,7 @@ namespace OverflowHelper.core
             correctionAdd("reuslt_", "result_");
             correctionAdd("risult_", "result_");
             correctionAdd("Result_", "result_");
+            correctionAdd("resutl_", "result_"); // A true typo
             correctionAdd("resul_", "result_");
             correctionAdd("resut_", "result_");
             correctionAdd("res_", "result_");
