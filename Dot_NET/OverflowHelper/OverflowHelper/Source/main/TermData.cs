@@ -1839,6 +1839,7 @@ namespace OverflowHelper.core
             correctionAdd("Asling", "asking");
             correctionAdd("asling", "asking");
             correctionAdd("askign", "asking"); // A true typo
+            correctionAdd("sking", "asking");
 
             correctionAdd("askes", "asked");
             correctionAdd("Asked", "asked");
@@ -5293,6 +5294,7 @@ namespace OverflowHelper.core
             // The noun
             correctionAdd("filtes", "filters");
 
+            correctionAdd("filtereing", "filtering");
             correctionAdd("filering", "filtering");
 
             correctionAdd("non filtered", "nonfiltered");
@@ -7143,6 +7145,7 @@ namespace OverflowHelper.core
             correctionAdd("solusion", "solution");
             correctionAdd("soluiton", "solution");
             correctionAdd("solutuon", "solution"); // A true typo
+            correctionAdd("sol8tion", "solution"); // A true typo
             correctionAdd("solutin", "solution");
             correctionAdd("soluton", "solution");
             correctionAdd("soution", "solution");
@@ -9560,6 +9563,8 @@ namespace OverflowHelper.core
             correctionAdd("humam", "human");
 
             correctionAdd("hoomans", "humans");
+
+            correctionAdd("hubby", "husband");
 
             correctionAdd("he's", "his");
 
@@ -16616,6 +16621,8 @@ namespace OverflowHelper.core
             //
             correctionAdd("bilions", "billions");
 
+            correctionAdd("Billionaire", "billionaire");
+
             correctionAdd("billion laughs xml attack", "billion laughs attack");
             correctionAdd("billion laughs XML attack", "billion laughs attack");
             correctionAdd("billion", "billion laughs attack"); // For the cross-reference
@@ -16915,6 +16922,8 @@ namespace OverflowHelper.core
             correctionAdd("dind't", "didn’t"); // A true typo
             correctionAdd("dindnt", "didn’t");
             correctionAdd("dodn't", "didn’t"); // A true typo
+            correctionAdd("Dindt", "didn’t");
+            correctionAdd("dindt", "didn’t");
             correctionAdd("dudnt", "didn’t"); // Misspelling and partly a true typo
             correctionAdd("didnt", "didn’t");
             correctionAdd("DIDNT", "didn’t");
@@ -19464,6 +19473,7 @@ namespace OverflowHelper.core
             correctionAdd("Transcritpt", "transcript");
 
             // The noun
+            correctionAdd("transformate", "transform");
             correctionAdd("Transfrom", "transform");
             correctionAdd("transfrom", "transform");
             correctionAdd("transforn", "transform");
@@ -29103,6 +29113,8 @@ namespace OverflowHelper.core
             correctionAdd("greenland", "Greenland");
             correctionAdd("Greeland", "Greenland");
 
+            correctionAdd("Inuet", "Inuit");
+
             correctionAdd("Narsasuac", "Narsarsuaq");
 
             correctionAdd("Faroe islands", "Faroe Islands");
@@ -31934,6 +31946,7 @@ namespace OverflowHelper.core
 
             correctionAdd("Vera Rubin Observatory", "Vera C. Rubin Observatory");
             correctionAdd("Vera Rubin Telescope", "Vera C. Rubin Observatory");
+            correctionAdd("Vera-Rubin", "Vera C. Rubin Observatory");
             correctionAdd("rubin", "Vera C. Rubin Observatory");
             correctionAdd("Rubin", "Vera C. Rubin Observatory");
             correctionAdd("Vera", "Vera C. Rubin Observatory");
@@ -33022,6 +33035,7 @@ namespace OverflowHelper.core
             correctionAdd("VITIMIN D", "vitamin D");
             correctionAdd("VITAMIN D", "vitamin D");
             correctionAdd("vitamind", "vitamin D");
+            correctionAdd("VitaminD", "vitamin D");
             correctionAdd("Vitty D", "vitamin D");
             correctionAdd("vitty D", "vitamin D");
             correctionAdd("Vit D", "vitamin D");
@@ -34188,6 +34202,8 @@ namespace OverflowHelper.core
             correctionAdd("JW", "James Webb Space Telescope");
 
             correctionAdd("Roman Space Telescope", "Nancy Grace Roman Space Telescope");
+            correctionAdd("Grace-Roman", "Nancy Grace Roman Space Telescope");
+            correctionAdd("Nancy", "Nancy Grace Roman Space Telescope");
 
             // Spacecraft / rocket
             correctionAdd("lift off", "liftoff");
@@ -36928,6 +36944,7 @@ namespace OverflowHelper.core
             correctionAdd("conf", "configuration");
             correctionAdd("cfg", "configuration");
 
+            correctionAdd("configruations", "configurations"); // A true typo
             correctionAdd("configures", "configurations"); // The noun
             correctionAdd("configs", "configurations");
             correctionAdd("Configs", "configurations");
@@ -37508,6 +37525,7 @@ namespace OverflowHelper.core
             correctionAdd("conclicts", "conflicts"); // A true typo
 
             correctionAdd("confliciting", "conflicting");
+            correctionAdd("coinflicting", "conflicting");
 
             // Alternative URLs:
             //
@@ -38141,6 +38159,7 @@ namespace OverflowHelper.core
             correctionAdd("ii", "I");
             correctionAdd("IO", "I");
             correctionAdd("yI", "I");
+            correctionAdd("ı", "I"); // It is U+0131 (LATIN SMALL LETTER DOTLESS I) used in Turkey (Turkish), etc. (<https://en.wikipedia.org/wiki/Dotless_I>) UTF-8: 304 261 (octal). 0xC4 0xB1 (hexadecimal). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=300>. It can be searched for using the regular expression \x{0131} ("\u0131" in Visual Studio Code and some others).
             correctionAdd("i", "I");
             correctionAdd("1", "I"); // The number...
             correctionAdd("o", "I");
@@ -41800,6 +41819,10 @@ namespace OverflowHelper.core
             correctionAdd("Condemned 2", "Condemned 2: Bloodshot");
             correctionAdd("Condemned", "Condemned 2: Bloodshot");
 
+            // A computer game
+            //
+            correctionAdd("space invaders", "Space Invaders");
+
             // A tabletop and digital collectible card game
             correctionAdd("M:tG cards", "Magic: The Gathering");
             correctionAdd("M:tG", "Magic: The Gathering");
@@ -43156,6 +43179,80 @@ namespace OverflowHelper.core
             correctionAdd("Apps", "applications");
             correctionAdd("apps", "applications");
 
+            correctionAdd("ctiy", "city");
+
+            correctionAdd("ghosttown", "ghost town");
+
+            correctionAdd("out of down", "out of town");
+
+            correctionAdd("town hall", "town hall meeting");
+            correctionAdd("townhall", "town hall meeting");
+
+            correctionAdd("Host-System", "host system");
+
+            correctionAdd("re-host", "rehost");
+
+            correctionAdd("self hosted", "self-hosted");
+
+            // Alternative URL:
+            //   <https://en.wikipedia.org/wiki/Shared_web_hosting_service>
+            //
+            correctionAdd("shared hosting", "shared web hosting service");
+            correctionAdd("web hotel", "shared web hosting service");
+
+            // A web hosting company/servivce
+            correctionAdd("hostinger", "Hostinger");
+
+            // Related to Hostinger
+            correctionAdd("000 webhost", "000webhost");
+            correctionAdd("000webHost", "000webhost");
+
+            // A web hosting company/servivce
+            correctionAdd("Hostbill", "HostBill");
+
+            // Linux. Web hosting.
+            correctionAdd("linode", "Linode");
+
+            // Web hosting, incl. of Python
+            correctionAdd("Pebblehost", "PebbleHost");
+            correctionAdd("pebblehost", "PebbleHost");
+
+            // A web hosting company
+            correctionAdd("Hostgator", "HostGator");
+
+            // Related to Web hosting, for example, on Linux
+            correctionAdd("C-Panel", "cPanel");
+            correctionAdd("C panel", "cPanel");
+            correctionAdd("c panel", "cPanel");
+            correctionAdd("CPNAEL", "cPanel");
+            correctionAdd("cpanel", "cPanel");
+            correctionAdd("Cpanel", "cPanel");
+            correctionAdd("CPanel", "cPanel");
+
+            // Related to cPanel
+            // Alternative URLs:
+            //
+            //   <https://support.cpanel.net/hc/en-us/articles/14384156571671-How-to-install-CageFS>
+            //
+            correctionAdd("cagefs", "CageFS");
+
+            // Similar to cPanel
+            correctionAdd("hpanel", "hPanel"); // PHP
+
+            correctionAdd("Hoist", "hoist");
+
+            correctionAdd("Hoisting", "hoisting");
+            correctionAdd("hosting", "hoisting");
+
+            correctionAdd("ghostery", "Ghostery");
+            correctionAdd("Ghosty", "Ghostery");
+
+            correctionAdd("Ghost", "Ghost (blogging platform)");
+            correctionAdd("ghost", "Ghost (blogging platform)");
+
+            correctionAdd("ghostscript", "Ghostscript");
+            correctionAdd("GhostScript", "Ghostscript");
+
             correctionAdd("broserser", "browser");
             correctionAdd("browswer", "browser");
             correctionAdd("Browswer", "browser");
@@ -44466,9 +44563,6 @@ namespace OverflowHelper.core
             correctionAdd("daily standup", "daily stand-up meeting");
             correctionAdd("stand-up", "daily stand-up meeting");
             correctionAdd("standup", "daily stand-up meeting");
-
-            correctionAdd("town hall", "town hall meeting");
-            correctionAdd("townhall", "town hall meeting");
 
             correctionAdd("grown up", "grownup");
             correctionAdd("grown-up", "grownup");
@@ -50417,6 +50511,7 @@ namespace OverflowHelper.core
             correctionAdd("future readers can benefit from it", "DenverCoder9");
             correctionAdd("For the benefit of future readers", "DenverCoder9");
             correctionAdd("for the benefit of future readers", "DenverCoder9");
+            correctionAdd("future readers would like to know", "DenverCoder9");
             correctionAdd("the benefit of future readers", "DenverCoder9");
             correctionAdd("inquiring minds want to know", "DenverCoder9");
             correctionAdd("Future readers want to know", "DenverCoder9");
@@ -50431,12 +50526,13 @@ namespace OverflowHelper.core
             correctionAdd("Was there a resolution?", "DenverCoder9");
             correctionAdd("Did you find a solution", "DenverCoder9");
             correctionAdd("report the outcome here", "DenverCoder9");
-            correctionAdd("ego deletion on Reddit", "DenverCoder9");
             correctionAdd("know about the progress", "DenverCoder9");
+            correctionAdd("ego deletion on Reddit", "DenverCoder9");
             correctionAdd("has left the building", "DenverCoder9");
             correctionAdd("Thanks for the report", "DenverCoder9");
             correctionAdd("thanks for the report", "DenverCoder9");
             correctionAdd("please report it here", "DenverCoder9");
+            correctionAdd("What was the solution", "DenverCoder9");
             correctionAdd("the end of the story", "DenverCoder9");
             correctionAdd("never get a response", "DenverCoder9");
             correctionAdd("isn't any resolution", "DenverCoder9");
@@ -50464,6 +50560,7 @@ namespace OverflowHelper.core
             correctionAdd("report back here", "DenverCoder9");
             correctionAdd("the post deleted", "DenverCoder9");
             correctionAdd("share it with us", "DenverCoder9");
+            correctionAdd("was the solution", "DenverCoder9");
             correctionAdd("not coming back", "DenverCoder9");
             correctionAdd("will never know", "DenverCoder9");
             correctionAdd("find a solution", "DenverCoder9");
@@ -50553,6 +50650,7 @@ namespace OverflowHelper.core
             // Note: "fell" is in an alternative word set
             //
             correctionAdd("feell", "feel");
+            correctionAdd("feelk", "feel");
             correctionAdd("teel", "feel");
             correctionAdd("Fell", "feel");
             correctionAdd("fell", "feel");
@@ -51471,6 +51569,7 @@ namespace OverflowHelper.core
 
             correctionAdd("rendenring", "rendering");
             correctionAdd("Rendering", "rendering");
+            correctionAdd("renderig", "rendering");
             correctionAdd("rending", "rendering");
 
             correctionAdd("re-render", "rerender");
@@ -58704,6 +58803,7 @@ namespace OverflowHelper.core
             correctionAdd("avialable", "available");
             correctionAdd("availabel", "available");
             correctionAdd("avaliable", "available");
+            correctionAdd("availeble", "available");
             correctionAdd("availble", "available");
             correctionAdd("avaiable", "available");
             correctionAdd("availabe", "available");
@@ -59594,6 +59694,7 @@ namespace OverflowHelper.core
 
             correctionAdd("succedd", "succeed");
             correctionAdd("sucseed", "succeed");
+            correctionAdd("succede", "succeed");
             correctionAdd("suceed", "succeed");
             correctionAdd("succed", "succeed");
             correctionAdd("succd", "succeed");
@@ -60501,10 +60602,13 @@ namespace OverflowHelper.core
             // Computer vision / image processing
             correctionAdd("You Only Look Once", "YOLO");
             correctionAdd("yolov", "YOLO");
+            correctionAdd("YOLOV", "YOLO");
             correctionAdd("yolo", "YOLO");
             correctionAdd("Yolo", "YOLO");
 
             correctionAdd("yolov4", "YOLO 4");
+
+            correctionAdd("YOLOV8n", "YOLO 8n");
 
             // Computer vision / image processing
             correctionAdd("SURF", "speeded up robust features");
@@ -61113,73 +61217,6 @@ namespace OverflowHelper.core
             correctionAdd("dateinterval", "DateInterval"); // A PHP class
 
             correctionAdd("datetime", "DateTime"); // A PHP class
-
-            correctionAdd("ghosttown", "ghost town");
-
-            correctionAdd("Host-System", "host system");
-
-            correctionAdd("re-host", "rehost");
-
-            correctionAdd("self hosted", "self-hosted");
-
-            // Alternative URL:
-            //   <https://en.wikipedia.org/wiki/Shared_web_hosting_service>
-            //
-            correctionAdd("shared hosting", "shared web hosting service");
-            correctionAdd("web hotel", "shared web hosting service");
-
-            // A web hosting company/servivce
-            correctionAdd("hostinger", "Hostinger");
-
-            // Related to Hostinger
-            correctionAdd("000 webhost", "000webhost");
-            correctionAdd("000webHost", "000webhost");
-
-            // A web hosting company/servivce
-            correctionAdd("Hostbill", "HostBill");
-
-            // Linux. Web hosting.
-            correctionAdd("linode", "Linode");
-
-            // Web hosting, incl. of Python
-            correctionAdd("Pebblehost", "PebbleHost");
-            correctionAdd("pebblehost", "PebbleHost");
-
-            // A web hosting company
-            correctionAdd("Hostgator", "HostGator");
-
-            // Related to Web hosting, for example, on Linux
-            correctionAdd("C-Panel", "cPanel");
-            correctionAdd("C panel", "cPanel");
-            correctionAdd("c panel", "cPanel");
-            correctionAdd("CPNAEL", "cPanel");
-            correctionAdd("cpanel", "cPanel");
-            correctionAdd("Cpanel", "cPanel");
-            correctionAdd("CPanel", "cPanel");
-
-            // Related to cPanel
-            // Alternative URLs:
-            //
-            //   <https://support.cpanel.net/hc/en-us/articles/14384156571671-How-to-install-CageFS>
-            //
-            correctionAdd("cagefs", "CageFS");
-
-            // Similar to cPanel
-            correctionAdd("hpanel", "hPanel"); // PHP
-
-            correctionAdd("Hoist", "hoist");
-
-            correctionAdd("Hoisting", "hoisting");
-            correctionAdd("hosting", "hoisting");
-
-            correctionAdd("ghostery", "Ghostery");
-            correctionAdd("Ghosty", "Ghostery");
-
-            correctionAdd("Ghost", "Ghost (blogging platform)");
-            correctionAdd("ghost", "Ghost (blogging platform)");
-
-            correctionAdd("ghostscript", "Ghostscript");
-            correctionAdd("GhostScript", "Ghostscript");
 
             correctionAdd("bagde", "badge");
             correctionAdd("bade", "badge");
@@ -66380,8 +66417,6 @@ namespace OverflowHelper.core
             correctionAdd("RotateRight/Zoom", "RotateRight Zoom");
 
             correctionAdd("outta", "out of");
-
-            correctionAdd("out of down", "out of town");
 
             correctionAdd("out-of-date", "out of date");
             correctionAdd("Out of date", "out of date");
@@ -104161,6 +104196,7 @@ namespace OverflowHelper.core
             correctionAdd("etcetera", "etc.");
             correctionAdd("et Cetra", "etc.");
             correctionAdd("e.t.c", "etc.");
+            correctionAdd("etvc", "etc.");
             correctionAdd("Etc", "etc.");
             correctionAdd("ETC", "etc.");
             correctionAdd("ets", "etc.");
@@ -112945,6 +112981,50 @@ namespace OverflowHelper.core
 
             URL_Add("as far as I can tell", "https://en.wiktionary.org/wiki/AFAICT#Phrase");
 
+            URL_Add("parenthesis", "https://en.wiktionary.org/wiki/parenthesis#Noun");
+
+            URL_Add("parentheses", "https://en.wiktionary.org/wiki/parentheses#Noun");
+
+            URL_Add("parenthesised", "https://en.wiktionary.org/wiki/parenthesise#Verb");
+
+            URL_Add("parenthetical", "https://en.wiktionary.org/wiki/parenthetical#Adjective");
+
+            URL_Add("parent", "https://en.wiktionary.org/wiki/parent#Noun");
+
+            URL_Add("reparent", "https://en.wiktionary.org/wiki/reparent#Verb");
+
+            URL_Add("husband", "https://en.wiktionary.org/wiki/husband#Noun");
+
+            URL_Add("ex-wife", "https://en.wiktionary.org/wiki/ex-wife#Noun");
+
+            URL_Add("dad", "https://en.wiktionary.org/wiki/dad#Noun");
+
+            URL_Add("his", "https://en.wiktionary.org/wiki/his#Pronoun");
+
+            URL_Add("human", "https://en.wiktionary.org/wiki/human#Adjective");
+
+            URL_Add("humans", "https://en.wiktionary.org/wiki/human#Noun");
+
+            URL_Add("male", "https://en.wiktionary.org/wiki/male#Adjective");
+
+            URL_Add("guys", "https://en.wiktionary.org/wiki/guys#Noun");
+
+            URL_Add("she", "https://en.wiktionary.org/wiki/she#Pronoun");
+
+            URL_Add("feminine", "https://en.wiktionary.org/wiki/feminine#Adjective");
+
+            URL_Add("girls", "https://en.wiktionary.org/wiki/girl#Noun");
+
+            URL_Add("females", "https://en.wiktionary.org/wiki/female#Noun");
+
+            URL_Add("woman", "https://en.wiktionary.org/wiki/woman#Noun");
+
+            URL_Add("women", "https://en.wiktionary.org/wiki/woman#Noun");
+
+            URL_Add("teenager", "https://en.wiktionary.org/wiki/teenager#Noun");
+
+            URL_Add("child", "https://en.wiktionary.org/wiki/child#Noun");
+
             URL_Add("children", "https://en.wiktionary.org/wiki/children#Noun");
 
             URL_Add("daughter", "https://en.wiktionary.org/wiki/daughter#Noun");
@@ -113056,8 +113136,6 @@ namespace OverflowHelper.core
             URL_Add("arXiv", "https://en.wikipedia.org/wiki/ArXiv");
 
             URL_Add("Buddhist", "https://en.wiktionary.org/wiki/Buddhist#Noun");
-
-            URL_Add("child", "https://en.wiktionary.org/wiki/child#Noun");
 
             URL_Add("effort", "https://en.wiktionary.org/wiki/effort#Noun");
 
@@ -114669,18 +114747,6 @@ namespace OverflowHelper.core
 
             URL_Add("double", "https://en.wiktionary.org/wiki/double#Adjective");
 
-            URL_Add("she", "https://en.wiktionary.org/wiki/she#Pronoun");
-
-            URL_Add("feminine", "https://en.wiktionary.org/wiki/feminine#Adjective");
-
-            URL_Add("girls", "https://en.wiktionary.org/wiki/girl#Noun");
-
-            URL_Add("females", "https://en.wiktionary.org/wiki/female#Noun");
-
-            URL_Add("woman", "https://en.wiktionary.org/wiki/woman#Noun");
-
-            URL_Add("women", "https://en.wiktionary.org/wiki/woman#Noun");
-
             URL_Add("forensics", "https://en.wiktionary.org/wiki/forensics#Noun");
 
             URL_Add("opaque", "https://en.wiktionary.org/wiki/opaque#Adjective");
@@ -115110,8 +115176,6 @@ namespace OverflowHelper.core
             URL_Add("sorry", "https://en.wiktionary.org/wiki/sorry#Interjection");
 
             URL_Add("data structure", "https://en.wikipedia.org/wiki/Data_structure");
-
-            URL_Add("human", "https://en.wiktionary.org/wiki/human#Adjective");
 
             URL_Add("structure", "https://en.wiktionary.org/wiki/structure#Noun");
 
@@ -115951,8 +116015,6 @@ namespace OverflowHelper.core
 
             URL_Add("Steam", "https://en.wikipedia.org/wiki/Steam_(service)");
 
-            URL_Add("dad", "https://en.wiktionary.org/wiki/dad#Noun");
-
             URL_Add("pinball", "https://en.wiktionary.org/wiki/pinball#Noun");
 
             URL_Add("schizophrenia", "https://en.wikipedia.org/wiki/Schizophrenia");
@@ -116608,8 +116670,6 @@ namespace OverflowHelper.core
             URL_Add("female", "https://en.wiktionary.org/wiki/male#Adjective");
 
             URL_Add("major", "https://en.wiktionary.org/wiki/major#Adjective");
-
-            URL_Add("male", "https://en.wiktionary.org/wiki/male#Adjective");
 
             URL_Add("preformatted", "https://en.wiktionary.org/wiki/preformatted#Adjective");
 
@@ -118586,8 +118646,6 @@ namespace OverflowHelper.core
             URL_Add("instruction set architecture", "https://en.wikipedia.org/wiki/Instruction_set_architecture");
 
             URL_Add("mindbender", "https://en.wiktionary.org/wiki/mindbender#Noun");
-
-            URL_Add("guys", "https://en.wiktionary.org/wiki/guys#Noun");
 
             URL_Add("leet", "https://en.wikipedia.org/wiki/Leet");
 
@@ -123909,8 +123967,6 @@ namespace OverflowHelper.core
 
             URL_Add("inconsistencies", "https://en.wiktionary.org/wiki/inconsistency#Noun");
 
-            URL_Add("ex-wife", "https://en.wiktionary.org/wiki/ex-wife#Noun");
-
             URL_Add("sieve of Eratosthenes", "https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes");
 
             URL_Add("case study", "https://en.wiktionary.org/wiki/case_study#Noun");
@@ -124278,8 +124334,6 @@ namespace OverflowHelper.core
             URL_Add("geez", "https://en.wiktionary.org/wiki/geez#Interjection");
 
             URL_Add("2N3055", "https://en.wikipedia.org/wiki/2N3055");
-
-            URL_Add("humans", "https://en.wiktionary.org/wiki/human#Noun");
 
             URL_Add("for crying out loud", "https://en.wiktionary.org/wiki/for_crying_out_loud#Interjection");
 
@@ -125408,8 +125462,6 @@ namespace OverflowHelper.core
             URL_Add("bang for the buck", "https://en.wiktionary.org/wiki/bang_for_the_buck#Noun");
 
             URL_Add("buck", "https://en.wiktionary.org/wiki/buck#Noun");
-
-            URL_Add("teenager", "https://en.wiktionary.org/wiki/teenager#Noun");
 
             URL_Add("Athlon II", "https://en.wikipedia.org/wiki/Athlon_II");
 
@@ -126896,8 +126948,6 @@ namespace OverflowHelper.core
             URL_Add("nonisolated", "https://en.wiktionary.org/wiki/nonisolated#Adjective");
 
             URL_Add("touchproof", "https://en.wiktionary.org/wiki/touchproof#Adjective");
-
-            URL_Add("out of town", "https://en.wiktionary.org/wiki/out_of_town#Prepositional_phrase");
 
             URL_Add("desperate", "https://en.wiktionary.org/wiki/desperate#Adjective");
 
@@ -128428,20 +128478,6 @@ namespace OverflowHelper.core
             URL_Add("adhered", "https://en.wiktionary.org/wiki/adhere#Verb");
 
             URL_Add("standardised", "https://en.wiktionary.org/wiki/standardise#Verb");
-
-            URL_Add("ghosting", "https://en.wikipedia.org/wiki/Key_rollover#Key_jamming_and_ghosting");
-
-            URL_Add("anti-ghosting", "https://deskthority.net/wiki/Rollover,_blocking_and_ghosting#Ghosting");
-
-            URL_Add("ghost town", "https://en.wiktionary.org/wiki/ghost_town#Noun");
-
-            URL_Add("Ghostscript", "https://en.wikipedia.org/wiki/Ghostscript");
-
-            URL_Add("Ghostwire: Tokyo", "https://en.wikipedia.org/wiki/Ghostwire:_Tokyo");
-
-            URL_Add("Ghostery", "https://en.wikipedia.org/wiki/Ghostery");
-
-            URL_Add("Ghost (blogging platform)", "https://en.wikipedia.org/wiki/Ghost_(blogging_platform)");
 
             URL_Add("mattresses", "https://en.wiktionary.org/wiki/mattress#Noun");
 
@@ -131045,6 +131081,8 @@ namespace OverflowHelper.core
 
             URL_Add("billions", "https://en.wiktionary.org/wiki/billion#Noun");
 
+            URL_Add("billionaire", "https://en.wiktionary.org/wiki/billionaire#Noun");
+
             URL_Add("trillion", "https://en.wiktionary.org/wiki/trillion#Numeral");
 
             URL_Add("gazillion", "https://en.wiktionary.org/wiki/gazillion#Noun");
@@ -132600,16 +132638,6 @@ namespace OverflowHelper.core
             URL_Add("jQuery Isotope", "https://isotope.metafizzy.co/docs/introduction.html");
 
             URL_Add("SARS-CoV-2", "https://en.wikipedia.org/wiki/SARS-CoV2");
-
-            URL_Add("parenthesis", "https://en.wiktionary.org/wiki/parenthesis#Noun");
-
-            URL_Add("parentheses", "https://en.wiktionary.org/wiki/parentheses#Noun");
-
-            URL_Add("parenthesised", "https://en.wiktionary.org/wiki/parenthesise#Verb");
-
-            URL_Add("parenthetical", "https://en.wiktionary.org/wiki/parenthetical#Adjective");
-
-            URL_Add("parent", "https://en.wiktionary.org/wiki/parent#Noun");
 
             URL_Add("Chomsky normal form", "https://en.wikipedia.org/wiki/Chomsky_normal_form");
 
@@ -135645,10 +135673,6 @@ namespace OverflowHelper.core
 
             URL_Add("another", "https://en.wiktionary.org/wiki/another#Determiner");
 
-            URL_Add("his", "https://en.wiktionary.org/wiki/his#Pronoun");
-
-            URL_Add("town hall meeting", "https://en.wikipedia.org/wiki/Town_hall_meeting#Other_uses_of_the_term");
-
             URL_Add("ILDASM", "https://en.wikipedia.org/wiki/Common_Intermediate_Language#Generation");
 
             URL_Add("whatever", "https://en.wiktionary.org/wiki/whatever#Determiner");
@@ -136025,6 +136049,8 @@ namespace OverflowHelper.core
             URL_Add("YOLO", "https://en.wikipedia.org/wiki/Object_detection#Methods");
 
             URL_Add("YOLO 4", "https://en.wikipedia.org/wiki/Object_detection#Methods");
+
+            URL_Add("YOLO 8n", "https://en.wikipedia.org/wiki/Object_detection#Methods");
 
             URL_Add("speeded up robust features", "https://en.wikipedia.org/wiki/Speeded_up_robust_features");
 
@@ -138941,6 +138967,8 @@ namespace OverflowHelper.core
             URL_Add("F.E.A.R.", "https://en.wikipedia.org/wiki/F.E.A.R.");
 
             URL_Add("Condemned 2: Bloodshot", "https://en.wikipedia.org/wiki/Condemned_2:_Bloodshot");
+
+            URL_Add("Space Invaders", "https://en.wikipedia.org/wiki/Space_Invaders#Legacy");
 
             URL_Add("Pokémon Go", "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go");
 
@@ -146394,8 +146422,6 @@ namespace OverflowHelper.core
 
             URL_Add("repair", "https://en.wiktionary.org/wiki/repair#Verb");
 
-            URL_Add("reparent", "https://en.wiktionary.org/wiki/reparent#Verb");
-
             URL_Add("reparse", "https://en.wiktionary.org/wiki/reparse#Verb");
 
             URL_Add("repartition", "https://en.wiktionary.org/wiki/repartition#Verb");
@@ -147297,6 +147323,8 @@ namespace OverflowHelper.core
             URL_Add("Brownian motion", "https://en.wikipedia.org/wiki/Brownian_motion");
 
             URL_Add("Greenland", "https://en.wikipedia.org/wiki/Greenland");
+
+            URL_Add("Inuit", "https://en.wiktionary.org/wiki/Inuit#Noun");
 
             URL_Add("greenfield project", "https://en.wikipedia.org/wiki/Greenfield_project");
 
@@ -154013,6 +154041,26 @@ namespace OverflowHelper.core
             URL_Add("let sleeping dogs lie", "https://en.wiktionary.org/wiki/let_sleeping_dogs_lie#Verb");
 
             URL_Add("dogfooding", "https://en.wiktionary.org/wiki/dogfood#Verb");
+
+            URL_Add("city", "https://en.wiktionary.org/wiki/city#Noun");
+
+            URL_Add("out of town", "https://en.wiktionary.org/wiki/out_of_town#Prepositional_phrase");
+
+            URL_Add("town hall meeting", "https://en.wikipedia.org/wiki/Town_hall_meeting#Other_uses_of_the_term");
+
+            URL_Add("ghost town", "https://en.wiktionary.org/wiki/ghost_town#Noun");
+
+            URL_Add("ghosting", "https://en.wikipedia.org/wiki/Key_rollover#Key_jamming_and_ghosting");
+
+            URL_Add("anti-ghosting", "https://deskthority.net/wiki/Rollover,_blocking_and_ghosting#Ghosting");
+
+            URL_Add("Ghostscript", "https://en.wikipedia.org/wiki/Ghostscript");
+
+            URL_Add("Ghostwire: Tokyo", "https://en.wikipedia.org/wiki/Ghostwire:_Tokyo");
+
+            URL_Add("Ghostery", "https://en.wikipedia.org/wiki/Ghostery");
+
+            URL_Add("Ghost (blogging platform)", "https://en.wikipedia.org/wiki/Ghost_(blogging_platform)");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -169300,6 +169348,7 @@ namespace OverflowHelper.core
 
             // The noun
             correctionAdd("boiler plate_", "boilerplate_");
+            correctionAdd("boilterplate_", "boilerplate_");
 
             correctionAdd("Firefly_", "Adobe Firefly_");
 
@@ -169594,6 +169643,7 @@ namespace OverflowHelper.core
 
             // The verb
             correctionAdd("acceept_", "accept_");
+            correctionAdd("aceppt_", "accept_");
 
             correctionAdd("Okey dokey_", "okey-dokey_");
             correctionAdd("okey dokey_", "okey-dokey_");
@@ -184804,6 +184854,8 @@ namespace OverflowHelper.core
             correctionAdd("bullsh!t___", "bovine fecal matter___");
             correctionAdd("bulls&!t___", "bovine fecal matter___");
             correctionAdd("bullshit___", "bovine fecal matter___");
+            correctionAdd("Bullsh*t___", "bovine fecal matter___");
+            correctionAdd("bullsh*t___", "bovine fecal matter___");
             correctionAdd("BULLSH___", "bovine fecal matter___");
             correctionAdd("bullsh___", "bovine fecal matter___");
             correctionAdd("B.S___", "bovine fecal matter___");
