@@ -366,7 +366,6 @@ export SRCFOLDER_BASE="$HOME/UserProf/At_PC2016/Edit_Overflow"
 export WEB_SRCFOLDER_BASE="${SRCFOLDER_BASE}/Web_Application"
 
 
-
 # The exact string from PHP apparently depends on the PHP version...
 #
 # If it doesn't match exactly, we get a stop in build
@@ -1931,7 +1930,13 @@ timeStamp "Start time"
 #
 sudo ls > /dev/null
 
-# LMDE trial, 2025-05-08
+
+# Activate the Python virtual environment. This is 
+# necessary on later Linux versions, e.g., LMDE 7.
+#
+# For example, Pylint and Selenium are 
+# installed inside of it.
+#
 source ~/.Edit_Overflow_environment/bin/activate
 
 
@@ -2241,7 +2246,6 @@ checkCommand "pylint --version" "${prefix1} Pylint ${prefix2_Python}pip install 
 #checkCommand "pip3 -q show selenium" "${prefix1} Selenium ${prefix2}sudo pip3 install selenium ${postfix1}"  2
 checkCommand "pip3 -q show selenium" "${prefix1} Selenium ${prefix2_Python}pip install selenium ${postfix1_Python}"  2
 
-
 # LAMP. PHP is used directly by this build
 # script, both from the command-line and
 # a web server (Apache) context. Apache
@@ -2441,7 +2445,6 @@ checkCommand "jest --version" "${prefix1} Jest ${prefix2}\n# Note: Without 'sudo
 #
 checkCommand "npm list -g jest-environment-jsdom" "${prefix1} Jest JSDOM module ${prefix2}\n# Note: Without 'sudo'!!!\nnpm install -g jest-environment-jsdom ${postfix1}"  2
 
-
 #exit
 
 
@@ -2506,6 +2509,12 @@ cd ${SELENIUM_DRIVERSCRIPT_DIR}
 #
 #   R0914: For more than 15 local variables... Though it would be
 #          better to configure it for 16 15 local variables.
+#
+# Gotcha:
+#
+#   On later Linux versions, e.g., LMDE 7, it only 
+#   works inside a Python virtual environment
+#   (which we activate in this build script)
 #
 #pylint --disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125                                                  $SELENIUM_DRIVERSCRIPT_FILENAME ; evaluateBuildResult 1 $? "Python linting for the Selenium script"
 #pylint --disable=C0301 --disable=C0114 --disable=C0115 --disable=C0103 --disable=C0116 --disable=W0125 --disable=R0913 --disable=C0302                  $SELENIUM_DRIVERSCRIPT_FILENAME ; evaluateBuildResult 1 $? "Python linting for the Selenium script"
@@ -3549,6 +3558,7 @@ retrieveWebHostingErrorLog  "_before_"
 #python3 -m unittest discover $SELENIUM_DRIVERSCRIPT_DIR   # No tests are run "Ran 0 tests in 0.000s"
 #cd -
 
+
 # For now: directly from the source folder,
 #          not the work folder
 #
@@ -3559,6 +3569,27 @@ retrieveWebHostingErrorLog  "_before_"
 #       the 'web_regress.py' file.
 #
 #python3 $SELENIUM_DRIVERSCRIPT_FILENAME  -k "test_mainLookup_JavaScript"  ; evaluateBuildResult 11 $? "web interface regression tests"
+#
+# Gotcha:
+#
+#   On later Linux versions, e.g., LMDE 7, it only 
+#   works inside a Python virtual environment
+#   (which we activate in this build script).
+#
+#   Otherwise, we get this error message (as 
+#   Selenium is only installed inside the 
+#   Python virtual environment):
+#
+#       from selenium import webdriver
+#       ModuleNotFoundError: No module named 'selenium'
+#
+#   For example, this is important if only running 
+#   selected parts (e.g., only for the local web 
+#   server), from outside of this script, e.g.,
+#
+#       export SELENIUM_DRIVERSCRIPT_FILENAME="$HOME/UserProf/At_PC2016/Edit_Overflow/Web_Application/__regressTest__/web_regress.py"
+#       export PATH=$PATH:"$HOME/temp2/2026-12-09"
+#       python3 $SELENIUM_DRIVERSCRIPT_FILENAME  TestMainEditOverflowLookupWeb.test_local_mainLookup_form
 #
 # Note: The same build number
 python3 $SELENIUM_DRIVERSCRIPT_FILENAME  ; evaluateBuildResult 47 $? "web interface regression tests"

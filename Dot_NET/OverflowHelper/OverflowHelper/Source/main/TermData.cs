@@ -1859,6 +1859,412 @@ namespace OverflowHelper.core
 
             correctionAdd("EAFP", "it is easier to ask forgiveness than it is to get permission");
 
+            correctionAdd("deffinite", "definite");
+            correctionAdd("definate", "definite");
+            correctionAdd("definit", "definite");
+            correctionAdd("definet", "definite");
+
+            // Funny alternative URL: <https://d-e-f-i-n-i-t-e-l-y.com/>
+            correctionAdd("defineteley", "definitely");
+            correctionAdd("deffinetely", "definitely");
+            correctionAdd("definitetly", "definitely");
+            correctionAdd("definiately", "definitely");
+            correctionAdd("defininetly", "definitely");
+            correctionAdd("definitelly", "definitely");
+            correctionAdd("diffenately", "definitely");
+            correctionAdd("definiteley", "definitely");
+            correctionAdd("defintitely", "definitely");
+            correctionAdd("deffinately", "definitely");
+            correctionAdd("defanately", "definitely");
+            correctionAdd("defenitely", "definitely");
+            correctionAdd("deffinatly", "definitely");
+            correctionAdd("Deffinatly", "definitely");
+            correctionAdd("deffinetly", "definitely");
+            correctionAdd("deffinitly", "definitely");
+            correctionAdd("definantly", "definitely");
+            correctionAdd("definately", "definitely");
+            correctionAdd("definatily", "definitely");
+            correctionAdd("definatley", "definitely");
+            correctionAdd("definently", "definitely");
+            correctionAdd("definetely", "definitely");
+            correctionAdd("Definetely", "definitely");
+            correctionAdd("definetily", "definitely");
+            correctionAdd("definetley", "definitely");
+            correctionAdd("definietly", "definitely");
+            correctionAdd("definitelt", "definitely");
+            correctionAdd("Definitely", "definitely");
+            correctionAdd("DEfinitely", "definitely");
+            correctionAdd("definitley", "definitely");
+            correctionAdd("definively", "definitely");
+            correctionAdd("defintiely", "definitely");
+            correctionAdd("difanutely", "definitely");
+            correctionAdd("defiantly", "definitely");
+            correctionAdd("Definitly", "definitely");
+            correctionAdd("definitly", "definitely");
+            correctionAdd("definetly", "definitely");
+            correctionAdd("Definetly", "definitely");
+            correctionAdd("definatly", "definitely");
+            correctionAdd("Definatly", "definitely");
+            correctionAdd("defenetly", "definitely");
+            correctionAdd("defintely", "definitely");
+            correctionAdd("defenatly", "definitely");
+            correctionAdd("defenitly", "definitely");
+            correctionAdd("defiently", "definitely");
+            correctionAdd("denitely", "definitely");
+            correctionAdd("Defently", "definitely");
+            correctionAdd("defently", "definitely");
+            correctionAdd("defnitly", "definitely");
+            correctionAdd("Defitely", "definitely");
+            correctionAdd("defitely", "definitely");
+            correctionAdd("deffo", "definitely"); // Slang term
+            correctionAdd("Deffo", "definitely");
+            correctionAdd("defo", "definitely");
+            correctionAdd("Defo", "definitely");
+            correctionAdd("def", "definitely");
+            correctionAdd("Def", "definitely");
+
+            correctionAdd("indefinately", "indefinitely");
+            correctionAdd("indefinetely", "indefinitely");
+            correctionAdd("indedinitely", "indefinitely");
+            correctionAdd("indefintely", "indefinitely");
+            correctionAdd("indefinetly", "indefinitely");
+            correctionAdd("indefenetly", "indefinitely");
+
+            correctionAdd("definitiev", "definitive");
+            correctionAdd("definative", "definitive");
+            correctionAdd("definitve", "definitive");
+
+            correctionAdd("definitviely", "definitively");
+
+            // Note: "definition" is in an alternative word set
+            correctionAdd("definitionss", "definitions");
+            correctionAdd("definetions", "definitions");
+            correctionAdd("defintions", "definitions");
+            correctionAdd("definitons", "definitions");
+            correctionAdd("defs", "definitions");
+
+            correctionAdd("definined", "defined");
+            correctionAdd("definied", "defined");
+            correctionAdd("definded", "defined");
+            correctionAdd("definend", "defined");
+            correctionAdd("defines", "defined"); // A true typo
+            correctionAdd("difened", "defined");
+
+            correctionAdd("definining", "defining");
+            correctionAdd("definig", "defining");
+
+            correctionAdd("unidefined", "undefined");
+            correctionAdd("undefinded", "undefined");
+            correctionAdd("undefinied", "undefined");
+            correctionAdd("undefiend", "undefined");
+            correctionAdd("Undifined", "undefined");
+            correctionAdd("undifined", "undefined");
+            correctionAdd("undefied", "undefined");
+            correctionAdd("ndefined", "undefined");
+            correctionAdd("undfined", "undefined");
+            correctionAdd("undefin", "undefined");
+
+            correctionAdd("Undefined Behaviour", "undefined behaviour");
+            correctionAdd("Undefined Behavior", "undefined behaviour");
+            correctionAdd("undefined behavior", "undefined behaviour");
+            correctionAdd("Undefined behavior", "undefined behaviour");
+            correctionAdd("undefin behavior", "undefined behaviour");
+            correctionAdd("ub", "undefined behaviour");
+            correctionAdd("UB", "undefined behaviour");
+
+            correctionAdd("re-define", "redefine");
+            correctionAdd("redifine", "redefine");
+
+            correctionAdd("redifined", "redefined");
+
+            correctionAdd("pre-define", "predefine");
+
+            correctionAdd("pre-defines", "predefines");
+
+            correctionAdd("pre-defined", "predefined");
+            correctionAdd("Pre defined", "predefined");
+            correctionAdd("pre defined", "predefined");
+            correctionAdd("predefiend", "predefined");
+
+            correctionAdd("well defined", "well-defined");
+
+            correctionAdd("ill defined", "ill-defined");
+
+            correctionAdd("infinetsimal", "infinitesimal");
+            correctionAdd("infitisimal", "infinitesimal");
+
+            correctionAdd("Infinity", "infinity");
+            correctionAdd("infinty", "infinity");
+
+            correctionAdd("infinitive", "infinite"); // Depends on context. It may be correct.
+            correctionAdd("infifite", "infinite");
+            correctionAdd("infinte", "infinite");
+            correctionAdd("Infinit", "infinite");
+            correctionAdd("infinit", "infinite");
+            correctionAdd("infi te", "infinite"); // A true (double) typo (involving the space bar and a missing key (missing input)). An exotic and rare typo specimen! It also could be "*" that got interpreted as italics in Markdown.
+            correctionAdd("infinet", "infinite");
+            correctionAdd("inf", "infinite");
+
+            correctionAdd("infinitaly", "infinitely");
+            correctionAdd("infintely", "infinitely");
+            correctionAdd("infinitly", "infinitely");
+            correctionAdd("infinetly", "infinitely");
+            correctionAdd("infinelty", "infinitely");
+            correctionAdd("infint", "infinitely");
+
+            correctionAdd("adinfinitum", "ad infinitum");
+
+            correctionAdd("Axiom of Infinity", "axiom of infinity");
+
+            correctionAdd("pairs", "axiom of pairing");
+
+            correctionAdd("Finite element analysis", "finite element method");
+            correctionAdd("finite element analysis", "finite element method");
+            correctionAdd("fem", "finite element method");
+            correctionAdd("FEM", "finite element method");
+
+            correctionAdd("State Design Pattern", "state design pattern");
+            correctionAdd("state pattern", "state design pattern");
+            correctionAdd("StatePattern", "state design pattern");
+
+            correctionAdd("Finite State machine", "finite-state machine");
+            correctionAdd("finite state machine", "finite-state machine");
+            correctionAdd("Finite State Machine", "finite-state machine");
+            correctionAdd("state machine", "finite-state machine");
+            correctionAdd("State Machine", "finite-state machine");
+            correctionAdd("state-machine", "finite-state machine");
+            correctionAdd("statemachine", "finite-state machine");
+            correctionAdd("FSM", "finite-state machine");
+            correctionAdd("fsm", "finite-state machine");
+
+            correctionAdd("Finite State Machines", "finite-state machines");
+            correctionAdd("finite state machines", "finite-state machines");
+            correctionAdd("state machines", "finite-state machines");
+            correctionAdd("state-machines", "finite-state machines");
+            correctionAdd("FSMs", "finite-state machines");
+            correctionAdd("fsms", "finite-state machines");
+
+            correctionAdd("Finite-State-Automata", "finite-state automaton"); // Plural?
+            correctionAdd("finite state automata", "finite-state automaton");
+            correctionAdd("finite-state automata", "finite-state automaton");
+            correctionAdd("FSA", "finite-state automaton");
+
+            correctionAdd("nondeterministic finite-state machine", "nondeterministic finite automaton");
+            correctionAdd("Nondeterministic Finite Automaton", "nondeterministic finite automaton");
+            correctionAdd("NFA", "nondeterministic finite automaton");
+
+            correctionAdd("DFA", "deterministic finite automaton");
+
+            correctionAdd("Infinite Recursion", "infinite recursion");
+            correctionAdd("infinet recursion", "infinite recursion");
+
+            correctionAdd("recursivelly", "recursively");
+            correctionAdd("reccursively", "recursively");
+            correctionAdd("recusrively", "recursively");
+            correctionAdd("reculsively", "recursively");
+            correctionAdd("recursivly", "recursively");
+            correctionAdd("recusively", "recursively");
+
+            correctionAdd("recurrence", "recursion");
+            correctionAdd("resursion", "recursion");
+
+            correctionAdd("reccursive", "recursive");
+            correctionAdd("resursive", "recursive");
+            correctionAdd("Recurisve", "recursive");
+            correctionAdd("recurisve", "recursive");
+            correctionAdd("recrsive", "recursive");
+
+            correctionAdd("recursivility", "recursivity");
+
+            // A podcast
+            correctionAdd("corecursive", "CoRecursive");
+
+            correctionAdd("reccurring", "recurring");
+            correctionAdd("reccuring", "recurring");
+
+            correctionAdd("maschine", "machine");
+            correctionAdd("mahcine", "machine");
+            correctionAdd("Machine", "machine");
+            correctionAdd("machinr", "machine");
+            correctionAdd("mascine", "machine");
+            correctionAdd("mashine", "machine");
+            correctionAdd("machin", "machine");
+
+            correctionAdd("Mealy Machine", "Mealy machine");
+
+            correctionAdd("Moore Machine", "Moore machine");
+
+            correctionAdd("beheaviour", "behaviour");
+            correctionAdd("bahaviour", "behaviour");
+            correctionAdd("vehaviour", "behaviour");
+            correctionAdd("behaveour", "behaviour");
+            correctionAdd("behavoiur", "behaviour");
+            correctionAdd("behavoir", "behaviour");
+            correctionAdd("behavior", "behaviour");
+            correctionAdd("BEHAVOIR", "behaviour");
+            correctionAdd("behavour", "behaviour");
+            correctionAdd("behaviur", "behaviour");
+            correctionAdd("Behavior", "behaviour");
+            correctionAdd("behvior", "behaviour");
+            correctionAdd("behavor", "behaviour");
+
+            correctionAdd("misbehavior", "misbehaviour");
+
+            correctionAdd("undesiriable", "undesirable");
+            correctionAdd("undesireable", "undesirable");
+            correctionAdd("undesiarable", "undesirable");
+
+            correctionAdd("user definend", "user-defined");
+            correctionAdd("user defined", "user-defined");
+            correctionAdd("User Defined", "user-defined");
+            correctionAdd("User-Defined", "user-defined");
+            correctionAdd("User defined", "user-defined");
+
+            correctionAdd("user's", "users");
+            correctionAdd("useres", "users");
+            correctionAdd("Users", "users");
+
+            correctionAdd("power-users", "power users");
+            correctionAdd("powerusers", "power users");
+
+            correctionAdd("end-user", "end user");
+            correctionAdd("enduser", "end user");
+
+            correctionAdd("end-users", "end users");
+            correctionAdd("endusers", "end users");
+
+            correctionAdd("multi-user", "multiuser");
+            correctionAdd("multi user", "multiuser");
+
+            correctionAdd("user-base", "userbase");
+
+            correctionAdd("user friendly", "user-friendly");
+
+            correctionAdd("user-guide", "user guide");
+
+            correctionAdd("user name", "username");
+            correctionAdd("UserName", "username");
+
+            correctionAdd("user names", "usernames");
+
+            correctionAdd("User Story", "user story");
+
+            correctionAdd("User Acceptance Testing", "user acceptance testing");
+            correctionAdd("UAT", "user acceptance testing");
+
+            correctionAdd("user generated", "user-generated");
+
+            correctionAdd("user generated content", "user-generated content");
+            correctionAdd("UGC", "user-generated content");
+
+            correctionAdd("personal icon", "profile picture");
+            correctionAdd("userpic", "profile picture");
+            correctionAdd("picon", "profile picture");
+            correctionAdd("pfp", "profile picture");
+
+            // The noun
+            //
+            // It includes:
+            //
+            //   "19. (typography) A unit of measure equal to 1/12
+            //    of a pica, or approximately 1/72 of an inch
+            //    (exactly 1/72 of an inch in the digital era)."
+            //
+            correctionAdd("piont", "point");
+            correctionAdd("Point", "point");
+            correctionAdd("oint", "point");
+            correctionAdd("poit", "point");
+            correctionAdd("pt", "point");
+
+            // The noun
+            //
+            // It includes:
+            //
+            //   "19. (typography) A unit of measure equal to 1/12
+            //    of a pica, or approximately 1/72 of an inch
+            //    (exactly 1/72 of an inch in the digital era)."
+            //
+            correctionAdd("pts", "points");
+
+            correctionAdd("ATP", "at this point");
+
+            correctionAdd("poioting", "pointing");
+            correctionAdd("pooiting", "pointing");
+            correctionAdd("poiotng", "pointing");
+            correctionAdd("pointng", "pointing");
+            correctionAdd("poiting", "pointing");
+            correctionAdd("pooitng", "pointing");
+            correctionAdd("pooting", "pointing");
+
+            correctionAdd("poi Ted", "pointed"); // A true typo (involving the space bar)
+            correctionAdd("ponted", "pointed");
+
+            correctionAdd("re-point", "repoint");
+
+            correctionAdd("point wise", "pointwise");
+
+            correctionAdd("pin point", "pinpoint");
+
+            correctionAdd("veiw", "view");
+            correctionAdd("ciew", "view"); // A true typo
+
+            correctionAdd("vies", "views");
+
+            correctionAdd("veiwers", "viewers");
+
+            correctionAdd("birdseye view", "bird's-eye view");
+
+            correctionAdd("over view", "overview");
+
+            correctionAdd("view port", "viewport");
+            correctionAdd("veiwport", "viewport");
+
+            correctionAdd("view point", "viewpoint");
+
+            // The noun
+            correctionAdd("point view", "point of view");
+            correctionAdd("POV", "point of view");
+            correctionAdd("PoV", "point of view");
+            correctionAdd("pov", "point of view");
+
+            correctionAdd("rewiev", "review");
+            correctionAdd("reciew", "review");
+            correctionAdd("reveiw", "review");
+            correctionAdd("refiew", "review");
+
+            correctionAdd("reviewd", "reviewed");
+
+            correctionAdd("revkiewer", "reviewer"); // A true typo
+
+            correctionAdd("Peer Review", "peer review");
+            correctionAdd("peer-review", "peer review");
+
+            correctionAdd("peer-reviewed", "peer reviewed");
+
+            correctionAdd("prevoew", "preview");
+            correctionAdd("previes", "preview"); // A true typo
+            correctionAdd("previe", "preview");
+
+            correctionAdd("Pointer", "pointer");
+            correctionAdd("poister", "pointer");
+            correctionAdd("ptr", "pointer");
+
+            // C++
+            correctionAdd("reinterprete_cast", "reinterpret_cast");
+
+            correctionAdd("null-pointer", "null pointer");
+            correctionAdd("nullpointer", "null pointer");
+            correctionAdd("nullptr", "null pointer");
+
+            correctionAdd("NullPointer Exception", "null pointer exception");
+            correctionAdd("nullpointer exception", "null pointer exception");
+            correctionAdd("NullPointerEceptions", "null pointer exception");
+            correctionAdd("NullPointerException", "null pointer exception");
+            correctionAdd("NullPointerEception", "null pointer exception");
+            correctionAdd("NPEs", "null pointer exception");
+            correctionAdd("npe", "null pointer exception");
+            correctionAdd("NPE", "null pointer exception");
+
             // Related to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
             correctionAdd("Machine Learning", "machine learning");
@@ -2635,7 +3041,7 @@ namespace OverflowHelper.core
             correctionAdd("usuing", "using");
             correctionAdd("usigng", "using");
             correctionAdd("jusing", "using");
-            correctionAdd("uisng", "using");
+            correctionAdd("uisng", "using"); // A true typo
             correctionAdd("ising", "using");
             correctionAdd("suign", "using");
             correctionAdd("Using", "using");
@@ -4342,6 +4748,7 @@ namespace OverflowHelper.core
             correctionAdd("the deck", "GND");
             correctionAdd("Ground", "GND");
             correctionAdd("ground", "GND");
+            correctionAdd("groud", "GND");
             correctionAdd("GRND", "GND");
             correctionAdd("Gnd", "GND");
             correctionAdd("gnd", "GND");
@@ -5076,6 +5483,15 @@ namespace OverflowHelper.core
             correctionAdd("Pulse view", "PulseView");
             correctionAdd("pulseview", "PulseView");
             correctionAdd("Pulseview", "PulseView");
+
+            correctionAdd("LabView", "LabVIEW");
+            correctionAdd("Labview", "LabVIEW");
+            correctionAdd("labview", "LabVIEW");
+            correctionAdd("labVIEW", "LabVIEW");
+
+            correctionAdd("irfan view", "IrfanView");
+            correctionAdd("irfanview", "IrfanView");
+            correctionAdd("Irfanview", "IrfanView");
 
             // Sigrok. Just an example of a pull request on GitHub.
             correctionAdd("PR 181", "PR 181 (Sigrok)");
@@ -9820,6 +10236,7 @@ namespace OverflowHelper.core
 
             correctionAdd("outher", "other");
             correctionAdd("outter", "other");
+            correctionAdd("otheer", "other");
             correctionAdd("Other", "other");
             correctionAdd("otehr", "other"); // A true typo
             correctionAdd("toher", "other"); // A true typo
@@ -15113,75 +15530,6 @@ namespace OverflowHelper.core
             correctionAdd("mess ups", "mess-ups");
 
             // The noun
-            //
-            // It includes:
-            //
-            //   "19. (typography) A unit of measure equal to 1/12
-            //    of a pica, or approximately 1/72 of an inch
-            //    (exactly 1/72 of an inch in the digital era)."
-            //
-            correctionAdd("piont", "point");
-            correctionAdd("Point", "point");
-            correctionAdd("oint", "point");
-            correctionAdd("poit", "point");
-            correctionAdd("pt", "point");
-
-            // The noun
-            //
-            // It includes:
-            //
-            //   "19. (typography) A unit of measure equal to 1/12
-            //    of a pica, or approximately 1/72 of an inch
-            //    (exactly 1/72 of an inch in the digital era)."
-            //
-            correctionAdd("pts", "points");
-
-            correctionAdd("ATP", "at this point");
-
-            correctionAdd("poioting", "pointing");
-            correctionAdd("pooiting", "pointing");
-            correctionAdd("poiotng", "pointing");
-            correctionAdd("pointng", "pointing");
-            correctionAdd("poiting", "pointing");
-            correctionAdd("pooitng", "pointing");
-            correctionAdd("pooting", "pointing");
-
-            correctionAdd("poi Ted", "pointed"); // A true typo (involving the space bar)
-            correctionAdd("ponted", "pointed");
-
-            correctionAdd("re-point", "repoint");
-
-            correctionAdd("point wise", "pointwise");
-
-            correctionAdd("pin point", "pinpoint");
-
-            // The noun
-            correctionAdd("point view", "point of view");
-            correctionAdd("POV", "point of view");
-            correctionAdd("PoV", "point of view");
-            correctionAdd("pov", "point of view");
-
-            correctionAdd("Pointer", "pointer");
-            correctionAdd("poister", "pointer");
-            correctionAdd("ptr", "pointer");
-
-            // C++
-            correctionAdd("reinterprete_cast", "reinterpret_cast");
-
-            correctionAdd("null-pointer", "null pointer");
-            correctionAdd("nullpointer", "null pointer");
-            correctionAdd("nullptr", "null pointer");
-
-            correctionAdd("NullPointer Exception", "null pointer exception");
-            correctionAdd("nullpointer exception", "null pointer exception");
-            correctionAdd("NullPointerEceptions", "null pointer exception");
-            correctionAdd("NullPointerException", "null pointer exception");
-            correctionAdd("NullPointerEception", "null pointer exception");
-            correctionAdd("NPEs", "null pointer exception");
-            correctionAdd("npe", "null pointer exception");
-            correctionAdd("NPE", "null pointer exception");
-
-            // The noun
             correctionAdd("defaullt", "default");
             correctionAdd("deafault", "default");
             correctionAdd("defualt", "default");
@@ -15845,6 +16193,8 @@ namespace OverflowHelper.core
             correctionAdd("clouser", "closure");
 
             correctionAdd("Closures", "closures");
+
+            correctionAdd("disclusure", "disclosure");
 
             correctionAdd("nda", "non-disclosure agreement");
             correctionAdd("NDA", "non-disclosure agreement");
@@ -19639,204 +19989,6 @@ namespace OverflowHelper.core
 
             correctionAdd("necssity", "necessity");
 
-            correctionAdd("deffinite", "definite");
-            correctionAdd("definate", "definite");
-            correctionAdd("definit", "definite");
-
-            // Funny alternative URL: <https://d-e-f-i-n-i-t-e-l-y.com/>
-            correctionAdd("defineteley", "definitely");
-            correctionAdd("deffinetely", "definitely");
-            correctionAdd("definitetly", "definitely");
-            correctionAdd("definiately", "definitely");
-            correctionAdd("defininetly", "definitely");
-            correctionAdd("definitelly", "definitely");
-            correctionAdd("diffenately", "definitely");
-            correctionAdd("definiteley", "definitely");
-            correctionAdd("defintitely", "definitely");
-            correctionAdd("deffinately", "definitely");
-            correctionAdd("defanately", "definitely");
-            correctionAdd("defenitely", "definitely");
-            correctionAdd("deffinatly", "definitely");
-            correctionAdd("Deffinatly", "definitely");
-            correctionAdd("deffinetly", "definitely");
-            correctionAdd("deffinitly", "definitely");
-            correctionAdd("definantly", "definitely");
-            correctionAdd("definately", "definitely");
-            correctionAdd("definatily", "definitely");
-            correctionAdd("definatley", "definitely");
-            correctionAdd("definently", "definitely");
-            correctionAdd("definetely", "definitely");
-            correctionAdd("Definetely", "definitely");
-            correctionAdd("definetily", "definitely");
-            correctionAdd("definetley", "definitely");
-            correctionAdd("definietly", "definitely");
-            correctionAdd("definitelt", "definitely");
-            correctionAdd("Definitely", "definitely");
-            correctionAdd("DEfinitely", "definitely");
-            correctionAdd("definitley", "definitely");
-            correctionAdd("definively", "definitely");
-            correctionAdd("defintiely", "definitely");
-            correctionAdd("difanutely", "definitely");
-            correctionAdd("defiantly", "definitely");
-            correctionAdd("Definitly", "definitely");
-            correctionAdd("definitly", "definitely");
-            correctionAdd("definetly", "definitely");
-            correctionAdd("Definetly", "definitely");
-            correctionAdd("definatly", "definitely");
-            correctionAdd("Definatly", "definitely");
-            correctionAdd("defenetly", "definitely");
-            correctionAdd("defintely", "definitely");
-            correctionAdd("defenatly", "definitely");
-            correctionAdd("defenitly", "definitely");
-            correctionAdd("defiently", "definitely");
-            correctionAdd("denitely", "definitely");
-            correctionAdd("Defently", "definitely");
-            correctionAdd("defently", "definitely");
-            correctionAdd("defnitly", "definitely");
-            correctionAdd("Defitely", "definitely");
-            correctionAdd("defitely", "definitely");
-            correctionAdd("deffo", "definitely"); // Slang term
-            correctionAdd("Deffo", "definitely");
-            correctionAdd("defo", "definitely");
-            correctionAdd("Defo", "definitely");
-            correctionAdd("def", "definitely");
-            correctionAdd("Def", "definitely");
-
-            correctionAdd("indefinately", "indefinitely");
-            correctionAdd("indefinetely", "indefinitely");
-            correctionAdd("indedinitely", "indefinitely");
-            correctionAdd("indefintely", "indefinitely");
-            correctionAdd("indefinetly", "indefinitely");
-            correctionAdd("indefenetly", "indefinitely");
-
-            correctionAdd("definitiev", "definitive");
-            correctionAdd("definative", "definitive");
-            correctionAdd("definitve", "definitive");
-
-            correctionAdd("definitviely", "definitively");
-
-            // Note: "definition" is in an alternative word set
-            correctionAdd("definitionss", "definitions");
-            correctionAdd("definetions", "definitions");
-            correctionAdd("defintions", "definitions");
-            correctionAdd("definitons", "definitions");
-            correctionAdd("defs", "definitions");
-
-            correctionAdd("definined", "defined");
-            correctionAdd("definied", "defined");
-            correctionAdd("definded", "defined");
-            correctionAdd("definend", "defined");
-            correctionAdd("defines", "defined"); // A true typo
-            correctionAdd("difened", "defined");
-
-            correctionAdd("definining", "defining");
-            correctionAdd("definig", "defining");
-
-            correctionAdd("unidefined", "undefined");
-            correctionAdd("undefinded", "undefined");
-            correctionAdd("undefinied", "undefined");
-            correctionAdd("undefiend", "undefined");
-            correctionAdd("Undifined", "undefined");
-            correctionAdd("undifined", "undefined");
-            correctionAdd("undefied", "undefined");
-            correctionAdd("ndefined", "undefined");
-            correctionAdd("undfined", "undefined");
-            correctionAdd("undefin", "undefined");
-
-            correctionAdd("Undefined Behaviour", "undefined behaviour");
-            correctionAdd("Undefined Behavior", "undefined behaviour");
-            correctionAdd("undefined behavior", "undefined behaviour");
-            correctionAdd("Undefined behavior", "undefined behaviour");
-            correctionAdd("undefin behavior", "undefined behaviour");
-            correctionAdd("ub", "undefined behaviour");
-            correctionAdd("UB", "undefined behaviour");
-
-            correctionAdd("re-define", "redefine");
-            correctionAdd("redifine", "redefine");
-
-            correctionAdd("redifined", "redefined");
-
-            correctionAdd("pre-define", "predefine");
-
-            correctionAdd("pre-defines", "predefines");
-
-            correctionAdd("pre-defined", "predefined");
-            correctionAdd("Pre defined", "predefined");
-            correctionAdd("pre defined", "predefined");
-            correctionAdd("predefiend", "predefined");
-
-            correctionAdd("well defined", "well-defined");
-
-            correctionAdd("ill defined", "ill-defined");
-
-            correctionAdd("beheaviour", "behaviour");
-            correctionAdd("bahaviour", "behaviour");
-            correctionAdd("vehaviour", "behaviour");
-            correctionAdd("behaveour", "behaviour");
-            correctionAdd("behavoiur", "behaviour");
-            correctionAdd("behavoir", "behaviour");
-            correctionAdd("behavior", "behaviour");
-            correctionAdd("BEHAVOIR", "behaviour");
-            correctionAdd("behavour", "behaviour");
-            correctionAdd("behaviur", "behaviour");
-            correctionAdd("Behavior", "behaviour");
-            correctionAdd("behvior", "behaviour");
-            correctionAdd("behavor", "behaviour");
-
-            correctionAdd("misbehavior", "misbehaviour");
-
-            correctionAdd("undesiriable", "undesirable");
-            correctionAdd("undesireable", "undesirable");
-            correctionAdd("undesiarable", "undesirable");
-
-            correctionAdd("user definend", "user-defined");
-            correctionAdd("user defined", "user-defined");
-            correctionAdd("User Defined", "user-defined");
-            correctionAdd("User-Defined", "user-defined");
-            correctionAdd("User defined", "user-defined");
-
-            correctionAdd("user's", "users");
-            correctionAdd("useres", "users");
-            correctionAdd("Users", "users");
-
-            correctionAdd("power-users", "power users");
-            correctionAdd("powerusers", "power users");
-
-            correctionAdd("end-user", "end user");
-            correctionAdd("enduser", "end user");
-
-            correctionAdd("end-users", "end users");
-            correctionAdd("endusers", "end users");
-
-            correctionAdd("multi-user", "multiuser");
-            correctionAdd("multi user", "multiuser");
-
-            correctionAdd("user-base", "userbase");
-
-            correctionAdd("user friendly", "user-friendly");
-
-            correctionAdd("user-guide", "user guide");
-
-            correctionAdd("user name", "username");
-            correctionAdd("UserName", "username");
-
-            correctionAdd("user names", "usernames");
-
-            correctionAdd("User Story", "user story");
-
-            correctionAdd("User Acceptance Testing", "user acceptance testing");
-            correctionAdd("UAT", "user acceptance testing");
-
-            correctionAdd("user generated", "user-generated");
-
-            correctionAdd("user generated content", "user-generated content");
-            correctionAdd("UGC", "user-generated content");
-
-            correctionAdd("personal icon", "profile picture");
-            correctionAdd("userpic", "profile picture");
-            correctionAdd("picon", "profile picture");
-            correctionAdd("pfp", "profile picture");
-
             correctionAdd("anyhoo", "anyhow");
             correctionAdd("Anyhoo", "anyhow");
             correctionAdd("Anyhow", "anyhow");
@@ -21864,24 +22016,6 @@ namespace OverflowHelper.core
 
             correctionAdd("Fermi Paradox", "Fermi paradox");
             correctionAdd("firmi paradox", "Fermi paradox");
-
-            correctionAdd("rewiev", "review");
-            correctionAdd("reciew", "review");
-            correctionAdd("reveiw", "review");
-            correctionAdd("refiew", "review");
-
-            correctionAdd("reviewd", "reviewed");
-
-            correctionAdd("revkiewer", "reviewer"); // A true typo
-
-            correctionAdd("Peer Review", "peer review");
-            correctionAdd("peer-review", "peer review");
-
-            correctionAdd("peer-reviewed", "peer reviewed");
-
-            correctionAdd("prevoew", "preview");
-            correctionAdd("previes", "preview"); // A true typo
-            correctionAdd("previe", "preview");
 
             // E.g., battery
             //
@@ -26200,6 +26334,10 @@ namespace OverflowHelper.core
             correctionAdd("Open-Ended Content", "open-ended question");
             correctionAdd("open ended content", "open-ended question");
             correctionAdd("OEQ", "open-ended question");
+
+            // Famously used to describe the "Facebook-Stack Overflow partnership"
+            // Along with "boatloads"
+            correctionAdd("truck loads", "truckloads");
 
             // Famously used to describe the "Facebook-Stack Overflow partnership"
             // Along with "truck loads"
@@ -31862,6 +32000,8 @@ namespace OverflowHelper.core
             correctionAdd("two-way ANOVA", "two-way analysis of variance");
             correctionAdd("two way ANOVA", "two-way analysis of variance");
 
+            correctionAdd("ANCOVA", "analysis of covariance");
+
             correctionAdd("black body radiation", "black-body radiation");
             correctionAdd("blackbody radiation", "black-body radiation");
             correctionAdd("Blackbody radiation", "black-body radiation");
@@ -36433,6 +36573,8 @@ namespace OverflowHelper.core
 
             correctionAdd("uniform", "uniform initialization");
 
+            correctionAdd("initializor", "initialiser");
+
             correctionAdd("re-initiliaze", "reinitialise");
             correctionAdd("re-initialize", "reinitialise");
             correctionAdd("re-init", "reinitialise");
@@ -36484,56 +36626,6 @@ namespace OverflowHelper.core
             correctionAdd("inuitive", "intuitive");
             correctionAdd("intuiive", "intuitive");
             correctionAdd("intuive", "intuitive");
-
-            correctionAdd("infitisimal", "infinitesimal");
-
-            correctionAdd("Infinity", "infinity");
-            correctionAdd("infinty", "infinity");
-
-            correctionAdd("infinitive", "infinite"); // Depends on context. It may be correct.
-            correctionAdd("infifite", "infinite");
-            correctionAdd("infinte", "infinite");
-            correctionAdd("Infinit", "infinite");
-            correctionAdd("infinit", "infinite");
-            correctionAdd("infi te", "infinite"); // A true (double) typo (involving the space bar and a missing key (missing input)). An exotic and rare typo specimen! It also could be "*" that got interpreted as italics in Markdown.
-            correctionAdd("inf", "infinite");
-
-            correctionAdd("infinitaly", "infinitely");
-            correctionAdd("infintely", "infinitely");
-            correctionAdd("infinitly", "infinitely");
-            correctionAdd("infint", "infinitely");
-
-            correctionAdd("adinfinitum", "ad infinitum");
-
-            correctionAdd("Axiom of Infinity", "axiom of infinity");
-
-            correctionAdd("pairs", "axiom of pairing");
-
-            correctionAdd("recursivelly", "recursively");
-            correctionAdd("reccursively", "recursively");
-            correctionAdd("recusrively", "recursively");
-            correctionAdd("reculsively", "recursively");
-            correctionAdd("recursivly", "recursively");
-            correctionAdd("recusively", "recursively");
-
-            correctionAdd("recurrence", "recursion");
-            correctionAdd("resursion", "recursion");
-
-            correctionAdd("reccursive", "recursive");
-            correctionAdd("resursive", "recursive");
-            correctionAdd("Recurisve", "recursive");
-            correctionAdd("recurisve", "recursive");
-            correctionAdd("recrsive", "recursive");
-
-            correctionAdd("recursivility", "recursivity");
-
-            correctionAdd("Infinite Recursion", "infinite recursion");
-
-            // A podcast
-            correctionAdd("corecursive", "CoRecursive");
-
-            correctionAdd("reccurring", "recurring");
-            correctionAdd("reccuring", "recurring");
 
             correctionAdd("pre-pend", "prepend");
             correctionAdd("preppend", "prepend");
@@ -38951,6 +39043,20 @@ namespace OverflowHelper.core
 
             // Computer networking
             correctionAdd("MLS", "multilayer switch");
+
+            // No, it is not related to NAT (presumably
+            // some of kind middleware)
+            //
+            // Alternative URLs:
+            //
+            //   <https://nats.io/>
+            //
+            //   <https://github.com/nats-io>
+            //
+            //   <https://github.com/nats-io/nats-server>
+            //
+            correctionAdd("nats.io", "NATS Messaging");
+            correctionAdd("NATS", "NATS Messaging");
 
             correctionAdd("Network Address Translated", "NAT");
             correctionAdd("nat", "NAT");
@@ -44875,6 +44981,7 @@ namespace OverflowHelper.core
             correctionAdd("vanilla js", "vanilla JavaScript");
             correctionAdd("Vanilla JS", "vanilla JavaScript");
             correctionAdd("vanilla JS", "vanilla JavaScript");
+            correctionAdd("vanilla Js", "vanilla JavaScript");
             correctionAdd("VanillaJS", "vanilla JavaScript");
             correctionAdd("vainilla", "vanilla JavaScript");
             correctionAdd("vanilla", "vanilla JavaScript");
@@ -47719,9 +47826,6 @@ namespace OverflowHelper.core
             correctionAdd("export-clixml", "Export-Clixml");
 
             // Of PowerShell...
-            correctionAdd("out-gridview", "Out-GridView");
-
-            // Of PowerShell...
             correctionAdd("convertto-xml", "ConvertTo-Xml");
 
             // Of PowerShell...
@@ -48102,6 +48206,9 @@ namespace OverflowHelper.core
             correctionAdd("Tee-object", "Tee-Object");
             correctionAdd("tee", "Tee-Object");
             correctionAdd("Tea", "Tee-Object");
+
+            // Of PowerShell...
+            correctionAdd("out-gridview", "Out-GridView");
 
             // Windows
             correctionAdd("RegEdit.exe", "RegEdit");
@@ -49890,6 +49997,7 @@ namespace OverflowHelper.core
             correctionAdd("callin", "calling");
 
             correctionAdd("callled", "called");
+            correctionAdd("calles", "called"); // A true typo
             correctionAdd("caled", "called");
 
             correctionAdd("re-call", "recall");
@@ -50587,6 +50695,8 @@ namespace OverflowHelper.core
             correctionAdd("ego deletion", "DenverCoder9");
             correctionAdd("post it here", "DenverCoder9");
             correctionAdd("Did it work?", "DenverCoder9");
+            correctionAdd("Please share", "DenverCoder9");
+            correctionAdd("please share", "DenverCoder9");
             correctionAdd("Denvercoder", "DenverCoder9");
             correctionAdd("denvercoder", "DenverCoder9");
             correctionAdd("denver code", "DenverCoder9");
@@ -55907,6 +56017,10 @@ namespace OverflowHelper.core
             correctionAdd("debugg", "debugging");
             correctionAdd("debug", "debugging");
 
+            correctionAdd("debugability", "debuggability");
+
+            correctionAdd("debugable", "debuggable");
+
             correctionAdd("printf debuggning", "print debugging");
             correctionAdd("debug information", "print debugging");
             correctionAdd("putting in printf", "print debugging");
@@ -55920,20 +56034,59 @@ namespace OverflowHelper.core
             correctionAdd("rubber duck", "rubber duck debugging");
             correctionAdd("rubberduck", "rubber duck debugging");
 
-            correctionAdd("debugability", "debuggability");
+            // A debugger
+            correctionAdd("GNU DeBugger", "GDB");
+            correctionAdd("GNU Debugger", "GDB");
+            correctionAdd("gdb", "GDB");
+            correctionAdd("Gdb", "GDB");
+            correctionAdd("GBD", "GDB");
+            correctionAdd("DGB", "GDB");
 
-            correctionAdd("debugable", "debuggable");
+            // GDB. Not to be confused with the general term
+            // 'terminal user interface' or
+            // 'text-based user interface'
+            //
+            correctionAdd("Text User Interface", "TUI");
+            correctionAdd("text user interface", "TUI");
+            correctionAdd("tui", "TUI");
 
+            correctionAdd("visualgdb", "VisualGDB");
+            correctionAdd("visualGDB", "VisualGDB");
+
+            correctionAdd("kgdb", "KGDB");
+
+            correctionAdd("GDB debugging", "GDB debugging protocol");
+
+            // A debugger
+            correctionAdd("totalview", "TotalView");
+
+            correctionAdd("debug view", "DebugView");
+            correctionAdd("debugiview", "DebugView");
             correctionAdd("Debugview", "DebugView");
             correctionAdd("debugview", "DebugView");
-            correctionAdd("debug view", "DebugView");
             correctionAdd("Dbgview", "DebugView");
             correctionAdd("DbgView", "DebugView");
-            correctionAdd("debugiview", "DebugView");
 
             correctionAdd("XDebug", "Xdebug");
             correctionAdd("xdebug", "Xdebug");
             correctionAdd("xDebug", "Xdebug");
+
+            // A source code coverage tool
+            correctionAdd("gcov", "Gcov");
+
+            correctionAdd("Segger JLink", "J-Link");
+            correctionAdd("J Link", "J-Link");
+            correctionAdd("j link", "J-Link");
+            correctionAdd("j-link", "J-Link");
+            correctionAdd("J-link", "J-Link");
+            correctionAdd("JLink", "J-Link");
+            correctionAdd("jlink", "J-Link");
+
+            correctionAdd("BBC micro:bit", "BBC Micro Bit");
+            correctionAdd("bbc:microbit", "BBC Micro Bit");
+            correctionAdd("Micro Bit", "BBC Micro Bit");
+            correctionAdd("micro:bit", "BBC Micro Bit");
+            correctionAdd("micro bit", "BBC Micro Bit");
 
             correctionAdd("manace", "menace");
 
@@ -59988,9 +60141,6 @@ namespace OverflowHelper.core
 
             correctionAdd("Function calls", "function calls");
 
-            correctionAdd("Function-Based View", "function-based view");
-            correctionAdd("FBV", "function-based view");
-
             correctionAdd("Prime Counting Function", "prime-counting function");
             correctionAdd("prime counting function", "prime-counting function");
 
@@ -60006,6 +60156,42 @@ namespace OverflowHelper.core
 
             correctionAdd("psf", "point spread function");
             correctionAdd("PSF", "point spread function");
+
+            correctionAdd("Function-Based View", "function-based view");
+            correctionAdd("FBV", "function-based view");
+
+            correctionAdd("Class-Based Views", "class-based view");
+            correctionAdd("CBV", "class-based view");
+
+            // Note: "classes" is in an alternative word set
+            correctionAdd("classe", "class");
+            correctionAdd("Classs", "class");
+            correctionAdd("classs", "class");
+            correctionAdd("calss", "class");
+            correctionAdd("Class", "class");
+            correctionAdd("clase", "class");
+
+            // The verb
+            correctionAdd("sub class", "subclass");
+
+            // The noun
+            correctionAdd("sub-classes", "subclasses");
+
+            correctionAdd("sub classing", "subclassing");
+            correctionAdd("sub-classing", "subclassing");
+
+            correctionAdd("meta class", "metaclass");
+            correctionAdd("metaclas", "metaclass");
+
+            correctionAdd("metaclases", "metaclasses");
+
+            correctionAdd("classmethod", "class method");
+
+            correctionAdd("class-library", "class library");
+
+            correctionAdd("first-class", "first class");
+
+            correctionAdd("CIDR", "Classless Inter-Domain Routing");
 
             correctionAdd("for ever", "forever");
             correctionAdd("forerver", "forever");
@@ -62948,39 +63134,6 @@ namespace OverflowHelper.core
             // Web sites and applications (e.g., Geany)
             correctionAdd("darkmode", "dark mode");
 
-            // Note: "classes" is in an alternative word set
-            correctionAdd("classe", "class");
-            correctionAdd("Classs", "class");
-            correctionAdd("classs", "class");
-            correctionAdd("calss", "class");
-            correctionAdd("Class", "class");
-            correctionAdd("clase", "class");
-
-            // The verb
-            correctionAdd("sub class", "subclass");
-
-            // The noun
-            correctionAdd("sub-classes", "subclasses");
-
-            correctionAdd("sub classing", "subclassing");
-            correctionAdd("sub-classing", "subclassing");
-
-            correctionAdd("meta class", "metaclass");
-            correctionAdd("metaclas", "metaclass");
-
-            correctionAdd("metaclases", "metaclasses");
-
-            correctionAdd("classmethod", "class method");
-
-            correctionAdd("class-library", "class library");
-
-            correctionAdd("Class-Based Views", "class-based view");
-            correctionAdd("CBV", "class-based view");
-
-            correctionAdd("first-class", "first class");
-
-            correctionAdd("CIDR", "Classless Inter-Domain Routing");
-
             // The noun
             correctionAdd("prograame", "program");
             correctionAdd("programm", "program");
@@ -64379,6 +64532,7 @@ namespace OverflowHelper.core
             correctionAdd("ECommerce", "E-commerce");
             correctionAdd("Ecommerce", "E-commerce");
             correctionAdd("eccomerce", "E-commerce");
+            correctionAdd("ecomerece", "E-commerce");
             correctionAdd("ecomerce", "E-commerce");
             correctionAdd("ecom", "E-commerce");
 
@@ -64545,17 +64699,6 @@ namespace OverflowHelper.core
             correctionAdd("opporunity", "opportunity");
 
             correctionAdd("oportunities", "opportunities");
-
-            correctionAdd("veiw", "view");
-
-            correctionAdd("vies", "views");
-
-            correctionAdd("view point", "viewpoint");
-
-            correctionAdd("view port", "viewport");
-            correctionAdd("veiwport", "viewport");
-
-            correctionAdd("veiwers", "viewers");
 
             correctionAdd("At the least", "at least");
             correctionAdd("at the least", "at least");
@@ -66484,6 +66627,7 @@ namespace OverflowHelper.core
             correctionAdd("abrv", "abbreviation");
             correctionAdd("abbr", "abbreviation");
 
+            correctionAdd("Abbreviations", "abbreviations");
             correctionAdd("abbreviatons", "abbreviations");
             correctionAdd("abbrs", "abbreviations");
 
@@ -82808,6 +82952,11 @@ namespace OverflowHelper.core
             correctionAdd("advertasing", "advertising");
             correctionAdd("advertizing", "advertising");
 
+            // Advertisements
+            correctionAdd("cost per acquisition", "CPA");
+            correctionAdd("cost per action", "CPA");
+            correctionAdd("cpa", "CPA");
+
             correctionAdd("Google Adwords", "AdWords");
             correctionAdd("Google AdWords", "AdWords");
             correctionAdd("Ad Words", "AdWords");
@@ -82840,6 +82989,7 @@ namespace OverflowHelper.core
             correctionAdd("isnide", "inside");
             correctionAdd("indide", "inside");
             correctionAdd("insie", "inside");
+            correctionAdd("insde", "inside");
 
             correctionAdd("precident", "president");
             correctionAdd("pr3sident", "president"); // A true typo...
@@ -83770,6 +83920,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("playewright", "Playwright"); // A true typo
             correctionAdd("playwright", "Playwright");
+            correctionAdd("PlayWright", "Playwright");
 
             correctionAdd("confrontaction", "confrontation");
 
@@ -85300,6 +85451,7 @@ namespace OverflowHelper.core
             correctionAdd("temporalily", "temporarily");
             correctionAdd("temporality", "temporarily");
             correctionAdd("Temporaryly", "temporarily");
+            correctionAdd("temperarily", "temporarily");
             correctionAdd("temorarily", "temporarily");
             correctionAdd("temprarily", "temporarily");
             correctionAdd("Temporily", "temporarily");
@@ -85422,50 +85574,6 @@ namespace OverflowHelper.core
             correctionAdd("mish mash", "mishmash");
 
             correctionAdd("SmashingMagazine", "Smashing Magazine");
-
-            correctionAdd("maschine", "machine");
-            correctionAdd("mahcine", "machine");
-            correctionAdd("Machine", "machine");
-            correctionAdd("machinr", "machine");
-            correctionAdd("mascine", "machine");
-            correctionAdd("mashine", "machine");
-            correctionAdd("machin", "machine");
-
-            correctionAdd("State Design Pattern", "state design pattern");
-            correctionAdd("state pattern", "state design pattern");
-            correctionAdd("StatePattern", "state design pattern");
-
-            correctionAdd("Finite State machine", "finite-state machine");
-            correctionAdd("finite state machine", "finite-state machine");
-            correctionAdd("Finite State Machine", "finite-state machine");
-            correctionAdd("state machine", "finite-state machine");
-            correctionAdd("State Machine", "finite-state machine");
-            correctionAdd("state-machine", "finite-state machine");
-            correctionAdd("statemachine", "finite-state machine");
-            correctionAdd("FSM", "finite-state machine");
-            correctionAdd("fsm", "finite-state machine");
-
-            correctionAdd("Finite State Machines", "finite-state machines");
-            correctionAdd("finite state machines", "finite-state machines");
-            correctionAdd("state machines", "finite-state machines");
-            correctionAdd("state-machines", "finite-state machines");
-            correctionAdd("FSMs", "finite-state machines");
-            correctionAdd("fsms", "finite-state machines");
-
-            correctionAdd("Finite-State-Automata", "finite-state automaton"); // Plural?
-            correctionAdd("finite state automata", "finite-state automaton");
-            correctionAdd("finite-state automata", "finite-state automaton");
-            correctionAdd("FSA", "finite-state automaton");
-
-            correctionAdd("nondeterministic finite-state machine", "nondeterministic finite automaton");
-            correctionAdd("Nondeterministic Finite Automaton", "nondeterministic finite automaton");
-            correctionAdd("NFA", "nondeterministic finite automaton");
-
-            correctionAdd("DFA", "deterministic finite automaton");
-
-            correctionAdd("Mealy Machine", "Mealy machine");
-
-            correctionAdd("Moore Machine", "Moore machine");
 
             correctionAdd("schtick", "shtick");
 
@@ -99497,6 +99605,8 @@ namespace OverflowHelper.core
             correctionAdd("Googlefu", "Google-fu");
             correctionAdd("GoogleFu", "Google-fu");
 
+            correctionAdd("google street view", "Google Street View");
+
             correctionAdd("Apps Script", "Google Apps Script");
             correctionAdd("apps script", "Google Apps Script");
             correctionAdd("app Script", "Google Apps Script");
@@ -99686,8 +99796,6 @@ namespace OverflowHelper.core
             correctionAdd("Google tag manager", "Google Tag Manager");
 
             correctionAdd("google authenticator", "Google Authenticator");
-
-            correctionAdd("google street view", "Google Street View");
 
             correctionAdd("Google Spreadsheets", "Google Sheets");
             correctionAdd("Google Spreadsheet", "Google Sheets");
@@ -103008,49 +103116,6 @@ namespace OverflowHelper.core
             // An extension of an LR parser algorithm
             correctionAdd("glr", "GLR");
 
-            // A debugger
-            correctionAdd("GNU DeBugger", "GDB");
-            correctionAdd("GNU Debugger", "GDB");
-            correctionAdd("gdb", "GDB");
-            correctionAdd("Gdb", "GDB");
-            correctionAdd("GBD", "GDB");
-            correctionAdd("DGB", "GDB");
-
-            // GDB. Not to be confused with the general term
-            // 'terminal user interface' or
-            // 'text-based user interface'
-            //
-            correctionAdd("Text User Interface", "TUI");
-            correctionAdd("text user interface", "TUI");
-            correctionAdd("tui", "TUI");
-
-            correctionAdd("visualgdb", "VisualGDB");
-            correctionAdd("visualGDB", "VisualGDB");
-
-            correctionAdd("kgdb", "KGDB");
-
-            correctionAdd("GDB debugging", "GDB debugging protocol");
-
-            // A debugger
-            correctionAdd("totalview", "TotalView");
-
-            // A source code coverage tool
-            correctionAdd("gcov", "Gcov");
-
-            correctionAdd("Segger JLink", "J-Link");
-            correctionAdd("J Link", "J-Link");
-            correctionAdd("j link", "J-Link");
-            correctionAdd("j-link", "J-Link");
-            correctionAdd("J-link", "J-Link");
-            correctionAdd("JLink", "J-Link");
-            correctionAdd("jlink", "J-Link");
-
-            correctionAdd("BBC micro:bit", "BBC Micro Bit");
-            correctionAdd("bbc:microbit", "BBC Micro Bit");
-            correctionAdd("Micro Bit", "BBC Micro Bit");
-            correctionAdd("micro:bit", "BBC Micro Bit");
-            correctionAdd("micro bit", "BBC Micro Bit");
-
             correctionAdd("Rubik's cube", "Rubik's Cube");
 
             correctionAdd("Wannabe", "wannabe");
@@ -103323,11 +103388,6 @@ namespace OverflowHelper.core
             correctionAdd("Latin2", "ISO 8859-2");
 
             correctionAdd("iso-8859-15", "ISO 8859-15");
-
-            correctionAdd("Finite element analysis", "finite element method");
-            correctionAdd("finite element analysis", "finite element method");
-            correctionAdd("fem", "finite element method");
-            correctionAdd("FEM", "finite element method");
 
             correctionAdd("monte carlo", "Monte Carlo method");
             correctionAdd("monte-carlo", "Monte Carlo method");
@@ -104038,10 +104098,6 @@ namespace OverflowHelper.core
 
             correctionAdd("awt", "AWT");
 
-            correctionAdd("irfan view", "IrfanView");
-            correctionAdd("irfanview", "IrfanView");
-            correctionAdd("Irfanview", "IrfanView");
-
             correctionAdd("dicotomi", "dichotomy");
             correctionAdd("dicotomy", "dichotomy");
 
@@ -104376,11 +104432,6 @@ namespace OverflowHelper.core
             correctionAdd("Multiwii", "MultiWii");
 
             correctionAdd("xul", "XUL");
-
-            correctionAdd("LabView", "LabVIEW");
-            correctionAdd("Labview", "LabVIEW");
-            correctionAdd("labview", "LabVIEW");
-            correctionAdd("labVIEW", "LabVIEW");
 
             correctionAdd("Red Gate Software", "Redgate Software"); // The old name...
             correctionAdd("Red-gate", "Redgate Software");
@@ -107446,8 +107497,6 @@ namespace OverflowHelper.core
             correctionAdd("leafpad", "Leafpad");
             correctionAdd("LeafPad", "Leafpad");
 
-            correctionAdd("birdseye view", "bird's-eye view");
-
             // A (literal) parrot (bird)
             correctionAdd("Macaw", "macaw");
 
@@ -109953,8 +110002,6 @@ namespace OverflowHelper.core
 
             correctionAdd("ccxt", "CCXT");
 
-            correctionAdd("over view", "overview");
-
             correctionAdd("recharts", "Recharts");
 
             correctionAdd("re-ingest", "reingest");
@@ -110506,6 +110553,8 @@ namespace OverflowHelper.core
             correctionAdd("f**k up", "fuckup");
             correctionAdd("F-Up", "fuckup");
             correctionAdd("f-up", "fuckup");
+
+            correctionAdd("f*cker", "fucker");
 
             correctionAdd("f*ckers", "fuckers");
 
@@ -112627,8 +112676,6 @@ namespace OverflowHelper.core
 
             URL_Add("apparent", "https://en.wiktionary.org/wiki/apparent#Adjective");
 
-            URL_Add("initialise", "https://en.wiktionary.org/wiki/initialise#Verb");
-
             URL_Add("previous", "https://en.wiktionary.org/wiki/previous#Adjective");
 
             URL_Add("standard error", "https://en.wikipedia.org/wiki/Standard_streams#Standard_error_(stderr)");
@@ -112734,8 +112781,6 @@ namespace OverflowHelper.core
             URL_Add("Cordova", "https://en.wikipedia.org/wiki/Apache_Cordova");
 
             URL_Add("attention", "https://en.wiktionary.org/wiki/attention#Noun");
-
-            URL_Add("infinite", "https://en.wiktionary.org/wiki/infinite#Adjective");
 
             URL_Add("JFrog", "https://en.wikipedia.org/wiki/Software_repository#Repository_managers");
 
@@ -114691,8 +114736,6 @@ namespace OverflowHelper.core
 
             URL_Add("Domain Name System Security Extensions", "https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions");
 
-            URL_Add("IIR", "https://en.wikipedia.org/wiki/Infinite_impulse_response");
-
             URL_Add("SaltStack", "https://en.wikipedia.org/wiki/Salt_(software)");
 
             URL_Add("advising", "https://en.wiktionary.org/wiki/advise#Verb");
@@ -114931,8 +114974,6 @@ namespace OverflowHelper.core
 
             URL_Add("avatar", "https://en.wiktionary.org/wiki/avatar#Noun");
 
-            URL_Add("finite element method", "https://en.wikipedia.org/wiki/Finite_element_method");
-
             URL_Add("specifying", "https://en.wiktionary.org/wiki/specify#Verb");
 
             URL_Add("OmniSharp", "https://www.omnisharp.net/#portfolioModal-vscode");
@@ -115164,8 +115205,6 @@ namespace OverflowHelper.core
             URL_Add("preeminent", "https://en.wiktionary.org/wiki/preeminent#Adjective");
 
             URL_Add("succinctly", "https://en.wiktionary.org/wiki/succinctly#Adverb");
-
-            URL_Add("infinitely", "https://en.wiktionary.org/wiki/infinitely#Adverb");
 
             URL_Add("PARI/GP", "https://en.wikipedia.org/wiki/PARI/GP");
 
@@ -117181,8 +117220,6 @@ namespace OverflowHelper.core
 
             URL_Add("censorship", "https://en.wiktionary.org/wiki/censorship#Noun");
 
-            URL_Add("initial", "https://en.wiktionary.org/wiki/initial#Adjective");
-
             URL_Add("provide", "https://en.wiktionary.org/wiki/provide#Verb");
 
             URL_Add("speech", "https://en.wiktionary.org/wiki/speech#Noun");
@@ -117999,8 +118036,6 @@ namespace OverflowHelper.core
 
             URL_Add("etiquette", "https://en.wiktionary.org/wiki/etiquette#Noun");
 
-            URL_Add("Galilean relativity", "https://en.wikipedia.org/wiki/Galilean_invariance");
-
             URL_Add("nirvana", "https://en.wiktionary.org/wiki/nirvana#Noun");
 
             URL_Add("Framework7", "https://en.wikipedia.org/wiki/Framework7");
@@ -118499,8 +118534,6 @@ namespace OverflowHelper.core
 
             URL_Add("graceful degradation", "https://en.wikipedia.org/wiki/Progressive_enhancement#Introduction");
 
-            URL_Add("initially", "https://en.wiktionary.org/wiki/initially#Adverb");
-
             URL_Add("noninteger", "https://en.wiktionary.org/wiki/noninteger#Adjective");
 
             URL_Add("payrise", "https://en.wiktionary.org/wiki/payrise#Noun");
@@ -118578,8 +118611,6 @@ namespace OverflowHelper.core
             URL_Add("saving", "https://en.wiktionary.org/wiki/save#Verb");
 
             URL_Add("Bharti Airtel", "https://en.wikipedia.org/wiki/Bharti_Airtel");
-
-            URL_Add("DTD", "https://en.wikipedia.org/wiki/Document_type_definition");
 
             URL_Add("Kiwi TCMS", "https://kiwitcms.org/");
 
@@ -119155,8 +119186,6 @@ namespace OverflowHelper.core
 
             URL_Add("improper", "https://en.wiktionary.org/wiki/improper#Adjective");
 
-            URL_Add("infinite recursion", "https://en.wikipedia.org/wiki/Infinite_loop#Infinite_recursion");
-
             URL_Add("inspection", "https://en.wiktionary.org/wiki/inspection#Noun");
 
             URL_Add("inspections", "https://en.wiktionary.org/wiki/inspection#Noun");
@@ -119346,8 +119375,6 @@ namespace OverflowHelper.core
             URL_Add("George Orwell", "https://en.wikipedia.org/wiki/George_Orwell");
 
             URL_Add("ZipRecruiter", "https://en.wikipedia.org/wiki/ZipRecruiter");
-
-            URL_Add("adult child", "https://www.lexico.com/definition/adult_child");
 
             URL_Add("hospitalisation", "https://en.wiktionary.org/wiki/hospitalisation#Noun");
 
@@ -119634,8 +119661,6 @@ namespace OverflowHelper.core
             URL_Add("screen reader", "https://en.wiktionary.org/wiki/screen_reader#Noun");
 
             URL_Add("in dubio pro reo", "https://en.wikipedia.org/wiki/In_dubio_pro_reo");
-
-            URL_Add("infinitesimal", "https://en.wiktionary.org/wiki/infinitesimal#Adjective");
 
             URL_Add("self-harm", "https://en.wiktionary.org/wiki/self-harm#Noun");
 
@@ -120022,8 +120047,6 @@ namespace OverflowHelper.core
             URL_Add("coercion", "https://en.wiktionary.org/wiki/coercion#Noun");
 
             URL_Add("gatekeeping", "https://en.wiktionary.org/wiki/gatekeep#Verb");
-
-            URL_Add("bobby-dazzler", "https://www.lexico.com/definition/bobby_dazzler");
 
             URL_Add("imagination", "https://en.wiktionary.org/wiki/imagination#Noun");
 
@@ -122961,8 +122984,6 @@ namespace OverflowHelper.core
 
             URL_Add("Acer", "https://en.wikipedia.org/wiki/Acer_Inc.");
 
-            URL_Add("adversarially", "https://en.wiktionary.org/wiki/adversarially#Adverb");
-
             URL_Add("PearPC", "https://en.wikipedia.org/wiki/PearPC");
 
             URL_Add("Google Mock", "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks#C++");
@@ -123134,8 +123155,6 @@ namespace OverflowHelper.core
             URL_Add("typography", "https://en.wiktionary.org/wiki/typography#Noun");
 
             URL_Add("amoeba", "https://en.wikipedia.org/wiki/Amoeba");
-
-            URL_Add("initial ramdisk", "https://en.wikipedia.org/wiki/Initial_ramdisk");
 
             URL_Add("irradicate", "https://en.wiktionary.org/wiki/irradicate#Verb");
 
@@ -123470,8 +123489,6 @@ namespace OverflowHelper.core
             URL_Add("distance", "https://en.wiktionary.org/wiki/distance#Noun");
 
             URL_Add("in lieu", "https://en.wiktionary.org/wiki/in_lieu#Adverb");
-
-            URL_Add("finite impulse response", "https://en.wikipedia.org/wiki/Finite_impulse_response");
 
             URL_Add("outweighed", "https://en.wiktionary.org/wiki/outweigh#Verb");
 
@@ -124101,8 +124118,6 @@ namespace OverflowHelper.core
 
             URL_Add("tendency", "https://en.wiktionary.org/wiki/tendency#Noun");
 
-            URL_Add("initiated", "https://en.wiktionary.org/wiki/initiate#Verb");
-
             URL_Add("moment of inertia", "https://en.wiktionary.org/wiki/moment_of_inertia#Noun");
 
             URL_Add("out loud", "https://en.wiktionary.org/wiki/out_loud#Adverb");
@@ -124248,8 +124263,6 @@ namespace OverflowHelper.core
             URL_Add("juggling", "https://en.wiktionary.org/wiki/juggle#Verb");
 
             URL_Add("nonfiltered", "https://en.wiktionary.org/wiki/nonfiltered#Adjective");
-
-            URL_Add("initramfs", "https://en.wikipedia.org/wiki/Initial_ramdisk");
 
             URL_Add("bridging", "https://en.wiktionary.org/wiki/bridge#Verb");
 
@@ -125269,8 +125282,6 @@ namespace OverflowHelper.core
 
             URL_Add("survive", "https://en.wiktionary.org/wiki/survive#Verb");
 
-            URL_Add("initialising", "https://en.wiktionary.org/wiki/initialise#Verb");
-
             URL_Add("left parenthesis", "https://en.wikipedia.org/wiki/Bracket#Parentheses_or_round_brackets");
 
             URL_Add("right parenthesis", "https://en.wikipedia.org/wiki/Bracket#Parentheses_or_round_brackets");
@@ -125882,8 +125893,6 @@ namespace OverflowHelper.core
             URL_Add("pornography", "https://en.wiktionary.org/wiki/pornography#Noun");
 
             URL_Add("farming", "https://en.wiktionary.org/wiki/farm#Verb");
-
-            URL_Add("initialised", "https://en.wiktionary.org/wiki/initialise#Verb");
 
             URL_Add("roll your own", "https://en.wiktionary.org/wiki/roll_one%27s_own#Verb");
 
@@ -127961,8 +127970,6 @@ namespace OverflowHelper.core
 
             URL_Add("Bosch", "https://en.wikipedia.org/wiki/Bosch_(company)");
 
-            URL_Add("&nbsp;kilobaud", "https://en.wikipedia.org/wiki/Baud#Definitions");
-
             URL_Add("revving", "https://en.wiktionary.org/wiki/rev#Verb");
 
             URL_Add("Škoda", "https://en.wikipedia.org/wiki/List_of_%C5%A0koda_vehicles");
@@ -128022,10 +128029,6 @@ namespace OverflowHelper.core
             URL_Add("LKBT51", "https://www.reddit.com/r/Keychron/comments/1j7593h/comment/mgvxeqh/");
 
             URL_Add("squiggly", "https://en.wiktionary.org/wiki/squiggly#Adjective");
-
-            URL_Add("Allan variance", "https://en.wikipedia.org/wiki/Allan_variance");
-
-            URL_Add("Allan deviation", "https://en.wikipedia.org/wiki/Allan_variance");
 
             URL_Add("Laptop Mode Tools", "https://wiki.archlinux.org/title/Laptop_Mode_Tools");
 
@@ -129699,8 +129702,6 @@ namespace OverflowHelper.core
 
             URL_Add("asynchronous serial communication", "https://en.wikipedia.org/wiki/Asynchronous_serial_communication");
 
-            URL_Add("AMD module", "https://en.wikipedia.org/wiki/Asynchronous_module_definition");
-
             URL_Add("asynchronous I/O", "https://en.wikipedia.org/wiki/Asynchronous_I/O");
 
             URL_Add("the bare minimum", "https://www.youtube.com/watch?v=_ChQK8j6so8");
@@ -130577,32 +130578,6 @@ namespace OverflowHelper.core
 
             URL_Add("OpenClaw", "https://en.wikipedia.org/wiki/OpenClaw");
 
-            URL_Add("variable", "https://en.wikipedia.org/wiki/Variable_%28computer_science%29");
-
-            URL_Add("variables", "https://en.wikipedia.org/wiki/Variable_%28computer_science%29");
-
-            URL_Add("variable refresh rate", "https://en.wikipedia.org/wiki/Variable_refresh_rate");
-
-            URL_Add("variable-length encoding", "https://en.wikipedia.org/wiki/Power_ISA");
-
-            URL_Add("variable-length array", "https://en.wikipedia.org/wiki/Variable-length_array");
-
-            URL_Add("variant", "https://en.wiktionary.org/wiki/variant#Noun");
-
-            URL_Add("variance", "https://en.wikipedia.org/wiki/Variance");
-
-            URL_Add("variability", "https://en.wiktionary.org/wiki/variability#Noun");
-
-            URL_Add("variation", "https://en.wiktionary.org/wiki/variation#Noun");
-
-            URL_Add("variations", "https://en.wiktionary.org/wiki/variation#Noun");
-
-            URL_Add("variational Bayes", "https://en.wikipedia.org/wiki/Variational_Bayesian_methods");
-
-            URL_Add("variational autoencoder", "https://en.wikipedia.org/wiki/Variational_autoencoder");
-
-            URL_Add("variadic function", "https://en.wikipedia.org/wiki/Variadic_function");
-
             URL_Add("poisoning", "https://en.wiktionary.org/wiki/poisoning#Noun");
 
             URL_Add("poisoned", "https://en.wiktionary.org/wiki/poison#Verb");
@@ -130756,8 +130731,6 @@ namespace OverflowHelper.core
             URL_Add("epigenetics", "https://en.wikipedia.org/wiki/Epigenetics");
 
             URL_Add("Epicurus", "https://en.wiktionary.org/wiki/Epicurus#Proper_noun");
-
-            URL_Add("Epic", "https://www.yodiz.com/blog/what-is-epic-in-agile-methodology-definition-and-template-of-epic/");
 
             URL_Add("except", "https://en.wiktionary.org/wiki/except#Conjunction");
 
@@ -131181,12 +131154,6 @@ namespace OverflowHelper.core
 
             URL_Add("MechWarrior 5: Mercenaries", "https://en.wikipedia.org/wiki/MechWarrior_5:_Mercenaries");
 
-            URL_Add("240p", "https://en.wikipedia.org/wiki/Low-definition_television#Sources");
-
-            URL_Add("high dynamic range", "https://en.wikipedia.org/wiki/High-dynamic-range_television#Displays");
-
-            URL_Add("Retina display", "https://en.wikipedia.org/wiki/Retina_display");
-
             URL_Add("coincides", "https://en.wiktionary.org/wiki/coincide#Verb");
 
             URL_Add("coincided", "https://en.wiktionary.org/wiki/coincide#Verb");
@@ -131457,15 +131424,19 @@ namespace OverflowHelper.core
 
             URL_Add("CodePad", "https://en.wikipedia.org/wiki/Comparison_of_online_source_code_playgrounds#Online_compiled_source_code_playgrounds");
 
+            URL_Add("advertise", "https://en.wiktionary.org/wiki/advertise#Verb");
+
+            URL_Add("advertised", "https://en.wiktionary.org/wiki/advertise#Verb");
+
             URL_Add("advertisement", "https://en.wikipedia.org/wiki/Advertisements");
 
             URL_Add("advertisements", "https://en.wikipedia.org/wiki/Advertisements");
 
             URL_Add("advertising", "https://en.wiktionary.org/wiki/advertising#Noun");
 
-            URL_Add("advertise", "https://en.wiktionary.org/wiki/advertise#Verb");
+            URL_Add("CPA", "https://en.wikipedia.org/wiki/Cost_per_action");
 
-            URL_Add("advertised", "https://en.wiktionary.org/wiki/advertise#Verb");
+            URL_Add("adversarially", "https://en.wiktionary.org/wiki/adversarially#Adverb");
 
             URL_Add("advertently", "https://en.wiktionary.org/wiki/advertently#Adverb");
 
@@ -132699,8 +132670,6 @@ namespace OverflowHelper.core
 
             URL_Add("Kronig–Penney model", "https://en.wikipedia.org/wiki/Particle_in_a_one-dimensional_lattice#Kronig%E2%80%93Penney_model");
 
-            URL_Add("Kruskal–Wallis", "https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_one-way_analysis_of_variance");
-
             URL_Add("Jan-Krzysztof Duda", "https://en.wikipedia.org/wiki/Jan-Krzysztof_Duda");
 
             URL_Add("Pentala Harikrishna", "https://en.wikipedia.org/wiki/Pentala_Harikrishna");
@@ -133735,20 +133704,6 @@ namespace OverflowHelper.core
 
             URL_Add("PWD", "https://unix.stackexchange.com/questions/174990/what-is-pwd-vs-current-working-directory");
 
-            URL_Add("vectorizing", "https://en.wiktionary.org/wiki/vectorize#Verb");
-
-            URL_Add("vectorized", "https://en.wiktionary.org/wiki/vectorize#Verb");
-
-            URL_Add("vectorially", "https://en.wiktionary.org/wiki/vectorially#Adverb");
-
-            URL_Add("vector projection", "https://en.wikipedia.org/wiki/Vector_projection");
-
-            URL_Add("initialization vector", "https://en.wikipedia.org/wiki/Initialization_vector");
-
-            URL_Add("AVX", "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions");
-
-            URL_Add("AVX2", "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#Advanced_Vector_Extensions_2");
-
             URL_Add("Asymptote", "https://en.wikipedia.org/wiki/Asymptote_(vector_graphics_language)");
 
             URL_Add("SVG", "https://en.wikipedia.org/wiki/SVG"); // Old: https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
@@ -133858,8 +133813,6 @@ namespace OverflowHelper.core
             URL_Add("UnityScript", "https://en.wikipedia.org/wiki/Unity_(game_engine)#Features"); // Old: https://en.wikipedia.org/wiki/Unity_(game_engine)#Overview
 
             URL_Add("future-proof", "https://en.wiktionary.org/wiki/future-proof#Adjective");
-
-            URL_Add("ODR", "https://en.wikipedia.org/wiki/One_Definition_Rule");
 
             URL_Add("thumbnail", "https://en.wiktionary.org/wiki/thumbnail#Noun");
 
@@ -134174,26 +134127,6 @@ namespace OverflowHelper.core
             URL_Add("levelled", "https://en.wiktionary.org/wiki/level#Verb");
 
             URL_Add("smiley", "https://en.wikipedia.org/wiki/Smiley");
-
-            URL_Add("low-level", "https://en.wiktionary.org/wiki/low-level#Adjective");
-
-            URL_Add("lower-level", "https://www.lexico.com/en/definition/lower-level");
-
-            URL_Add("top-level", "https://en.wiktionary.org/wiki/top-level#Adjective");
-
-            URL_Add("first-level", "https://english.stackexchange.com/questions/71334/meaning-of-first-level-second-level-in-general");
-
-            URL_Add("midlevel", "https://en.wiktionary.org/wiki/midlevel#Adjective");
-
-            URL_Add("high-level", "https://en.wiktionary.org/wiki/high-level#Adjective");
-
-            URL_Add("higher-level", "https://en.wiktionary.org/wiki/higher-level#Adjective");
-
-            URL_Add("wear leveling", "https://en.wikipedia.org/wiki/Wear_leveling#Rationale");
-
-            URL_Add("high-level programming language", "https://en.wikipedia.org/wiki/High-level_programming_language");
-
-            URL_Add("safety integrity level", "https://en.wikipedia.org/wiki/Safety_integrity_level");
 
             URL_Add("dark mode", "https://en.wikipedia.org/wiki/Light-on-dark_color_scheme");
 
@@ -135797,8 +135730,6 @@ namespace OverflowHelper.core
 
             URL_Add("I am not a lawyer", "https://en.wiktionary.org/wiki/IANAL#Phrase");
 
-            URL_Add("ANOVA", "https://en.wikipedia.org/wiki/Analysis_of_variance");
-
             URL_Add("HTC", "https://en.wikipedia.org/wiki/HTC#Android");
 
             URL_Add("HTC One series", "https://en.wikipedia.org/wiki/HTC_One_series");
@@ -137288,8 +137219,6 @@ namespace OverflowHelper.core
 
             URL_Add("-fno-exceptions", "https://gcc.gnu.org/onlinedocs/gcc/Code-Gen-Options.html#index-fexceptions"); // The anchor is correct. "-fno-exceptions" isn't explicitly on the page, only "-fexceptions".
 
-            URL_Add("-Wold-style-definition", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wold-style-definition");
-
             URL_Add("-fno-unroll-loops", "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html#index-funroll-loops");
 
             URL_Add("-Wno-deprecated-declarations", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wno-deprecated-declarations");
@@ -137347,6 +137276,8 @@ namespace OverflowHelper.core
             URL_Add("-Wundef", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wundef");
 
             URL_Add("-Wempty-body", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wempty-body");
+
+            URL_Add("-Wold-style-definition", "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wold-style-definition");
 
             URL_Add("collect2: error: ld returned 1 exit status", "https://stackoverflow.com/questions/16437383/linker-error-gcc");
 
@@ -137999,32 +137930,6 @@ namespace OverflowHelper.core
             URL_Add("Paul Dirac", "https://en.wikipedia.org/wiki/Paul_Dirac");
 
             URL_Add("word game", "https://en.wiktionary.org/wiki/word_game#Noun");
-
-            URL_Add("NTFS", "https://en.wikipedia.org/wiki/NTFS");
-
-            URL_Add("ZFS", "https://en.wikipedia.org/wiki/ZFS");
-
-            URL_Add("OpenZFS", "https://en.wikipedia.org/wiki/OpenZFS");
-
-            URL_Add("HFS", "https://en.wikipedia.org/wiki/Hierarchical_File_System_(Apple)"); // Old: <https://en.wikipedia.org/wiki/Hierarchical_File_System>
-
-            URL_Add("HFS Plus", "https://en.wikipedia.org/wiki/HFS_Plus");
-
-            URL_Add("SSHFS", "https://en.wikipedia.org/wiki/SSHFS");
-
-            URL_Add("SquashFS", "https://en.wikipedia.org/wiki/SquashFS");
-
-            URL_Add("HDFS", "https://en.wikipedia.org/wiki/Apache_Hadoop#Hadoop_distributed_file_system");
-
-            URL_Add("XFS", "https://en.wikipedia.org/wiki/XFS");
-
-            URL_Add("GlusterFS", "https://en.wikipedia.org/wiki/Gluster#GlusterFS");
-
-            URL_Add("mklink", "https://en.wikipedia.org/wiki/NTFS_links#Command-line_tools");
-
-            URL_Add("junction point", "https://en.wikipedia.org/wiki/NTFS_links");
-
-            URL_Add("MFT", "https://en.wikipedia.org/wiki/NTFS#Internals");
 
             URL_Add("flashing", "https://en.wiktionary.org/wiki/flash#Verb");
 
@@ -144452,24 +144357,6 @@ namespace OverflowHelper.core
 
             URL_Add("context is king", "https://contextisking.com/2020/12/06/the-origins-and-paradox-of-content-is-king/");
 
-            URL_Add("machine", "https://en.wiktionary.org/wiki/machine#Noun");
-
-            URL_Add("pick-and-place machine", "https://en.wikipedia.org/wiki/Pick-and-place_machine");
-
-            URL_Add("machine language instructions", "https://en.wikipedia.org/wiki/Machine_code");
-
-            URL_Add("machine-translated", "https://en.wiktionary.org/wiki/machine-translate#Verb");
-
-            URL_Add("finite-state machine", "https://en.wikipedia.org/wiki/Finite-state_machine"); // Old: https://en.wiktionary.org/wiki/state_machine#Noun
-
-            URL_Add("finite-state machines", "https://en.wikipedia.org/wiki/Finite-state_machine");
-
-            URL_Add("von Neumann machine", "https://en.wikipedia.org/wiki/Von_Neumann_architecture");
-
-            URL_Add("machine learning", "https://en.wikipedia.org/wiki/Machine_learning");
-
-            URL_Add("automated machine learning", "https://en.wikipedia.org/wiki/Automated_machine_learning");
-
             URL_Add("orthonormal", "https://en.wiktionary.org/wiki/orthonormal#Adjective");
 
             URL_Add("Standard for machine learning questions", "https://meta.stackoverflow.com/questions/380942/standard-for-machine-learning-questions");
@@ -144495,12 +144382,6 @@ namespace OverflowHelper.core
             URL_Add("HKEY_CURRENT_USER", "https://en.wikipedia.org/wiki/Windows_Registry#HKEY_CURRENT_USER_(HKCU)");
 
             URL_Add("Lenna", "https://en.wikipedia.org/wiki/Lenna");
-
-            URL_Add("finite-state automaton", "https://en.wikipedia.org/wiki/Finite-state_automaton");
-
-            URL_Add("nondeterministic finite automaton", "https://en.wikipedia.org/wiki/Nondeterministic_finite_automaton");
-
-            URL_Add("deterministic finite automaton", "https://en.wikipedia.org/wiki/Deterministic_finite_automaton");
 
             URL_Add("auto shift", "https://docs.qmk.fm/features/auto_shift");
 
@@ -145308,7 +145189,137 @@ namespace OverflowHelper.core
 
             URL_Add("analogue", "https://en.wiktionary.org/wiki/analogue#Adjective");
 
+            URL_Add("variable", "https://en.wikipedia.org/wiki/Variable_%28computer_science%29");
+
+            URL_Add("variables", "https://en.wikipedia.org/wiki/Variable_%28computer_science%29");
+
+            URL_Add("variable refresh rate", "https://en.wikipedia.org/wiki/Variable_refresh_rate");
+
+            URL_Add("variable-length encoding", "https://en.wikipedia.org/wiki/Power_ISA");
+
+            URL_Add("variable-length array", "https://en.wikipedia.org/wiki/Variable-length_array");
+
+            URL_Add("variant", "https://en.wiktionary.org/wiki/variant#Noun");
+
+            URL_Add("variability", "https://en.wiktionary.org/wiki/variability#Noun");
+
+            URL_Add("variation", "https://en.wiktionary.org/wiki/variation#Noun");
+
+            URL_Add("variations", "https://en.wiktionary.org/wiki/variation#Noun");
+
+            URL_Add("variational Bayes", "https://en.wikipedia.org/wiki/Variational_Bayesian_methods");
+
+            URL_Add("variational autoencoder", "https://en.wikipedia.org/wiki/Variational_autoencoder");
+
+            URL_Add("variadic function", "https://en.wikipedia.org/wiki/Variadic_function");
+
+            URL_Add("variance", "https://en.wikipedia.org/wiki/Variance");
+
+            URL_Add("Allan deviation", "https://en.wikipedia.org/wiki/Allan_variance");
+
+            URL_Add("Allan variance", "https://en.wikipedia.org/wiki/Allan_variance");
+
+            URL_Add("ANOVA", "https://en.wikipedia.org/wiki/Analysis_of_variance");
+
             URL_Add("two-way analysis of variance", "https://en.wikipedia.org/wiki/Two-way_analysis_of_variance");
+
+            URL_Add("analysis of covariance", "https://en.wikipedia.org/wiki/Analysis_of_covariance");
+
+            URL_Add("covariance matrix", "https://en.wikipedia.org/wiki/Covariance_matrix");
+
+            URL_Add("Kruskal–Wallis", "https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_one-way_analysis_of_variance");
+
+            URL_Add("Galilean relativity", "https://en.wikipedia.org/wiki/Galilean_invariance");
+
+            URL_Add("Welford's algorithm", "https://en.wikipedia.org/wiki/Algorithms_for_calculating_variance#Welford's_online_algorithm");
+
+            URL_Add("livelihood", "https://en.wiktionary.org/wiki/livelihood#Noun");
+
+            URL_Add("likelihood", "https://en.wiktionary.org/wiki/likelihood#Noun");
+
+            URL_Add("maximum likelihood estimation", "https://en.wikipedia.org/wiki/Maximum_likelihood_estimation");
+
+            URL_Add("neighbourhood", "https://en.wiktionary.org/wiki/neighbourhood#Noun"); // Old: https://en.wiktionary.org/wiki/neighbourhood
+
+            URL_Add("neighborhood", "https://en.wiktionary.org/wiki/neighborhood#Noun");
+
+            URL_Add("under the hood", "https://en.wiktionary.org/wiki/under_the_hood#Prepositional_phrase");
+
+            URL_Add("neighbour", "https://en.wiktionary.org/wiki/neighbour#Noun");
+
+            URL_Add("neighbouring", "https://en.wiktionary.org/wiki/neighbouring#Adjective");
+
+            URL_Add("neighbours", "https://en.wiktionary.org/wiki/neighbour#Noun");
+
+            URL_Add("t-distributed stochastic neighbor embedding", "https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding");
+
+            URL_Add("k-nearest neighbors algorithm", "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm");
+
+            URL_Add("matrix", "https://en.wiktionary.org/wiki/matrix#Noun");
+
+            URL_Add("matrices", "https://en.wiktionary.org/wiki/matrices#Noun");
+
+            URL_Add("determinant", "https://en.wikipedia.org/wiki/Determinant");
+
+            URL_Add("decomposition", "https://en.wiktionary.org/wiki/decomposition#Noun");
+
+            URL_Add("LU decomposition", "https://en.wikipedia.org/wiki/LU_decomposition");
+
+            URL_Add("Cholesky decomposition", "https://en.wikipedia.org/wiki/Cholesky_decomposition");
+
+            URL_Add("Hermitian", "https://en.wiktionary.org/wiki/Hermitian#Adjective");
+
+            URL_Add("Jacobian", "https://en.wiktionary.org/wiki/Jacobian#Adjective");
+
+            URL_Add("Jacobian matrix", "https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant");
+
+            URL_Add("Hilbert matrix", "https://en.wikipedia.org/wiki/Hilbert_matrix");
+
+            URL_Add("Hessian matrix", "https://en.wikipedia.org/wiki/Hessian_matrix");
+
+            URL_Add("Householder matrix", "https://en.wikipedia.org/wiki/Householder_transformation#Householder_matrix");
+
+            URL_Add("Eisenhower matrix", "https://en.wikipedia.org/wiki/Time_management#The_Eisenhower_Method");
+
+            URL_Add("confusion matrix", "https://en.wikipedia.org/wiki/Confusion_matrix");
+
+            URL_Add("singular value decomposition", "https://en.wikipedia.org/wiki/Singular_value_decomposition");
+
+            URL_Add("principal component analysis", "https://en.wikipedia.org/wiki/Principal_component_analysis");
+
+            URL_Add("principal components", "https://en.wikipedia.org/wiki/Principal_component_analysis");
+
+            URL_Add("information gain", "https://en.wikipedia.org/wiki/Information_gain_(decision_tree)");
+
+            URL_Add("varimax rotation", "https://en.wikipedia.org/wiki/Varimax_rotation");
+
+            URL_Add("recursive feature elimination", "https://en.wikipedia.org/wiki/Feature_selection#Introduction");
+
+            URL_Add("Beowulf cluster", "https://en.wikipedia.org/wiki/Beowulf_cluster");
+
+            URL_Add("clustering", "https://en.wiktionary.org/wiki/cluster#Verb");
+
+            URL_Add("nonclustered", "https://en.wiktionary.org/wiki/nonclustered#Adjective");
+
+            URL_Add("k-means clustering", "https://en.wikipedia.org/wiki/K-means_clustering");
+
+            URL_Add("F-test", "https://en.wikipedia.org/wiki/F-test");
+
+            URL_Add("random sample consensus", "https://en.wikipedia.org/wiki/Random_sample_consensus");
+
+            URL_Add("generative adversarial network", "https://en.wikipedia.org/wiki/Generative_adversarial_network");
+
+            URL_Add("centroid", "https://en.wikipedia.org/wiki/Centroid");
+
+            URL_Add("centroids", "https://en.wiktionary.org/wiki/centroid#Noun");
+
+            URL_Add("kernel size", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Kernel_size");
+
+            URL_Add("padding", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Padding");
+
+            URL_Add("stride", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Stride");
+
+            URL_Add("Rectified Linear Unit", "https://en.wikipedia.org/wiki/Rectifier_(neural_networks)");
 
             URL_Add("spectrum analyser", "https://en.wikipedia.org/wiki/Spectrum_analyzer");
 
@@ -149986,6 +149997,8 @@ namespace OverflowHelper.core
 
             URL_Add("fuckup", "https://en.wiktionary.org/wiki/fuckup#Noun");
 
+            URL_Add("fucker", "https://en.wiktionary.org/wiki/fucker#Noun");
+
             URL_Add("fuckers", "https://en.wiktionary.org/wiki/fucker#Noun");
 
             URL_Add("fuck boy", "https://en.wiktionary.org/wiki/fuck_boy#Noun");
@@ -151017,8 +151030,6 @@ namespace OverflowHelper.core
 
             URL_Add("well-established", "https://en.wiktionary.org/wiki/well-established#Adjective");
 
-            URL_Add("Welford's algorithm", "https://en.wikipedia.org/wiki/Algorithms_for_calculating_variance#Welford's_online_algorithm");
-
             URL_Add("Well, you know, that's just like, your opinion, man", "https://www.youtube.com/watch?v=V0aDEvmf5u0&t=2m43s");
 
             URL_Add("Weller", "https://en.wikipedia.org/wiki/Apex_Tool_Group#Power_tool_brands");
@@ -152007,8 +152018,6 @@ namespace OverflowHelper.core
 
             URL_Add("unscrollable", "https://en.wiktionary.org/wiki/unscrollable#Adjective");
 
-            URL_Add("infinite scroll", "https://en.wikipedia.org/wiki/Infinite_scrolling");
-
             URL_Add("mouse scroll wheel", "https://en.wikipedia.org/wiki/Scroll_wheel");
 
             URL_Add("mouse", "https://en.wiktionary.org/wiki/mouse#Noun");
@@ -152872,23 +152881,11 @@ namespace OverflowHelper.core
 
             URL_Add("deferring", "https://en.wiktionary.org/wiki/defer#Verb");
 
-            URL_Add("definite", "https://en.wiktionary.org/wiki/definite#Adjective");
-
-            URL_Add("definitely", "https://en.wiktionary.org/wiki/definitely#Adverb"); // Funny alternative URL: <http://d-e-f-i-n-i-t-e-l-y.com/>. Old: https://en.wiktionary.org/wiki/definately
-
-            URL_Add("indefinitely", "https://en.wiktionary.org/wiki/indefinitely#Adverb");
-
-            URL_Add("defined", "https://en.wiktionary.org/wiki/defined#Adjective");
-
-            URL_Add("definitions", "https://en.wiktionary.org/wiki/definition#Noun");
-
             URL_Add("defensibility", "https://en.wiktionary.org/wiki/defensibility#Noun");
 
             URL_Add("defence", "https://en.wiktionary.org/wiki/defence#Noun");
 
-            URL_Add("definitive", "https://en.wiktionary.org/wiki/definitive#Adjective");
-
-            URL_Add("definitively", "https://en.wiktionary.org/wiki/definitively#Adverb");
+            URL_Add("defined", "https://en.wiktionary.org/wiki/defined#Adjective");
 
             URL_Add("defective", "https://en.wiktionary.org/wiki/defective#Adjective");
 
@@ -152901,10 +152898,6 @@ namespace OverflowHelper.core
             URL_Add("deficiencies", "https://en.wiktionary.org/wiki/deficiency#Noun");
 
             URL_Add("higher", "https://en.wiktionary.org/wiki/higher#Adverb");
-
-            URL_Add("high definition", "https://en.wiktionary.org/wiki/high_definition#Noun");
-
-            URL_Add("The definition of insanity is doing the same thing over and over again, but expecting different results (misattributed to Einstein)", "https://quoteinvestigator.com/2017/03/23/same/");
 
             URL_Add("complain", "https://en.wiktionary.org/wiki/complain#Verb");
 
@@ -153516,96 +153509,6 @@ namespace OverflowHelper.core
 
             URL_Add("npm-check-updates", "https://github.com/raineorshine/npm-check-updates");
 
-            URL_Add("livelihood", "https://en.wiktionary.org/wiki/livelihood#Noun");
-
-            URL_Add("likelihood", "https://en.wiktionary.org/wiki/likelihood#Noun");
-
-            URL_Add("maximum likelihood estimation", "https://en.wikipedia.org/wiki/Maximum_likelihood_estimation");
-
-            URL_Add("neighbourhood", "https://en.wiktionary.org/wiki/neighbourhood#Noun"); // Old: https://en.wiktionary.org/wiki/neighbourhood
-
-            URL_Add("neighborhood", "https://en.wiktionary.org/wiki/neighborhood#Noun");
-
-            URL_Add("under the hood", "https://en.wiktionary.org/wiki/under_the_hood#Prepositional_phrase");
-
-            URL_Add("neighbour", "https://en.wiktionary.org/wiki/neighbour#Noun");
-
-            URL_Add("neighbouring", "https://en.wiktionary.org/wiki/neighbouring#Adjective");
-
-            URL_Add("neighbours", "https://en.wiktionary.org/wiki/neighbour#Noun");
-
-            URL_Add("t-distributed stochastic neighbor embedding", "https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding");
-
-            URL_Add("k-nearest neighbors algorithm", "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm");
-
-            URL_Add("matrix", "https://en.wiktionary.org/wiki/matrix#Noun");
-
-            URL_Add("matrices", "https://en.wiktionary.org/wiki/matrices#Noun");
-
-            URL_Add("determinant", "https://en.wikipedia.org/wiki/Determinant");
-
-            URL_Add("decomposition", "https://en.wiktionary.org/wiki/decomposition#Noun");
-
-            URL_Add("LU decomposition", "https://en.wikipedia.org/wiki/LU_decomposition");
-
-            URL_Add("Cholesky decomposition", "https://en.wikipedia.org/wiki/Cholesky_decomposition");
-
-            URL_Add("Hermitian", "https://en.wiktionary.org/wiki/Hermitian#Adjective");
-
-            URL_Add("covariance matrix", "https://en.wikipedia.org/wiki/Covariance_matrix");
-
-            URL_Add("Jacobian", "https://en.wiktionary.org/wiki/Jacobian#Adjective");
-
-            URL_Add("Jacobian matrix", "https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant");
-
-            URL_Add("Hilbert matrix", "https://en.wikipedia.org/wiki/Hilbert_matrix");
-
-            URL_Add("Hessian matrix", "https://en.wikipedia.org/wiki/Hessian_matrix");
-
-            URL_Add("Householder matrix", "https://en.wikipedia.org/wiki/Householder_transformation#Householder_matrix");
-
-            URL_Add("Eisenhower matrix", "https://en.wikipedia.org/wiki/Time_management#The_Eisenhower_Method");
-
-            URL_Add("confusion matrix", "https://en.wikipedia.org/wiki/Confusion_matrix");
-
-            URL_Add("singular value decomposition", "https://en.wikipedia.org/wiki/Singular_value_decomposition");
-
-            URL_Add("principal component analysis", "https://en.wikipedia.org/wiki/Principal_component_analysis");
-
-            URL_Add("principal components", "https://en.wikipedia.org/wiki/Principal_component_analysis");
-
-            URL_Add("information gain", "https://en.wikipedia.org/wiki/Information_gain_(decision_tree)");
-
-            URL_Add("varimax rotation", "https://en.wikipedia.org/wiki/Varimax_rotation");
-
-            URL_Add("recursive feature elimination", "https://en.wikipedia.org/wiki/Feature_selection#Introduction");
-
-            URL_Add("Beowulf cluster", "https://en.wikipedia.org/wiki/Beowulf_cluster");
-
-            URL_Add("clustering", "https://en.wiktionary.org/wiki/cluster#Verb");
-
-            URL_Add("nonclustered", "https://en.wiktionary.org/wiki/nonclustered#Adjective");
-
-            URL_Add("k-means clustering", "https://en.wikipedia.org/wiki/K-means_clustering");
-
-            URL_Add("F-test", "https://en.wikipedia.org/wiki/F-test");
-
-            URL_Add("random sample consensus", "https://en.wikipedia.org/wiki/Random_sample_consensus");
-
-            URL_Add("generative adversarial network", "https://en.wikipedia.org/wiki/Generative_adversarial_network");
-
-            URL_Add("centroid", "https://en.wikipedia.org/wiki/Centroid");
-
-            URL_Add("centroids", "https://en.wiktionary.org/wiki/centroid#Noun");
-
-            URL_Add("kernel size", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Kernel_size");
-
-            URL_Add("padding", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Padding");
-
-            URL_Add("stride", "https://en.wikipedia.org/wiki/Convolutional_neural_network#Stride");
-
-            URL_Add("Rectified Linear Unit", "https://en.wikipedia.org/wiki/Rectifier_(neural_networks)");
-
             URL_Add("maximising", "https://en.wiktionary.org/wiki/maximise#Verb");
 
             URL_Add("maximises", "https://en.wiktionary.org/wiki/maximise#Verb");
@@ -154062,6 +153965,166 @@ namespace OverflowHelper.core
 
             URL_Add("Ghost (blogging platform)", "https://en.wikipedia.org/wiki/Ghost_(blogging_platform)");
 
+            URL_Add("disclosure", "https://en.wiktionary.org/wiki/disclosure#Noun");
+
+            URL_Add("NATS Messaging", "https://en.wikipedia.org/wiki/NATS_Messaging");
+
+            URL_Add("truckloads", "https://en.wiktionary.org/wiki/truckload#Noun");
+
+            URL_Add("definitions", "https://en.wiktionary.org/wiki/definition#Noun");
+
+            URL_Add("high definition", "https://en.wiktionary.org/wiki/high_definition#Noun");
+
+            URL_Add("The definition of insanity is doing the same thing over and over again, but expecting different results (misattributed to Einstein)", "https://quoteinvestigator.com/2017/03/23/same/");
+
+            URL_Add("definite", "https://en.wiktionary.org/wiki/definite#Adjective");
+
+            URL_Add("definitely", "https://en.wiktionary.org/wiki/definitely#Adverb"); // Funny alternative URL: <http://d-e-f-i-n-i-t-e-l-y.com/>. Old: https://en.wiktionary.org/wiki/definately
+
+            URL_Add("indefinitely", "https://en.wiktionary.org/wiki/indefinitely#Adverb");
+
+            URL_Add("definitive", "https://en.wiktionary.org/wiki/definitive#Adjective");
+
+            URL_Add("definitively", "https://en.wiktionary.org/wiki/definitively#Adverb");
+
+            URL_Add("finite element method", "https://en.wikipedia.org/wiki/Finite_element_method");
+
+            URL_Add("finite impulse response", "https://en.wikipedia.org/wiki/Finite_impulse_response");
+
+            URL_Add("finite-state machine", "https://en.wikipedia.org/wiki/Finite-state_machine"); // Old: https://en.wiktionary.org/wiki/state_machine#Noun
+
+            URL_Add("finite-state machines", "https://en.wikipedia.org/wiki/Finite-state_machine");
+
+            URL_Add("finite-state automaton", "https://en.wikipedia.org/wiki/Finite-state_automaton");
+
+            URL_Add("nondeterministic finite automaton", "https://en.wikipedia.org/wiki/Nondeterministic_finite_automaton");
+
+            URL_Add("deterministic finite automaton", "https://en.wikipedia.org/wiki/Deterministic_finite_automaton");
+
+            URL_Add("infinite", "https://en.wiktionary.org/wiki/infinite#Adjective");
+
+            URL_Add("infinitely", "https://en.wiktionary.org/wiki/infinitely#Adverb");
+
+            URL_Add("infinite recursion", "https://en.wikipedia.org/wiki/Infinite_loop#Infinite_recursion");
+
+            URL_Add("infinitesimal", "https://en.wiktionary.org/wiki/infinitesimal#Adjective");
+
+            URL_Add("infinite scroll", "https://en.wikipedia.org/wiki/Infinite_scrolling");
+
+            URL_Add("IIR", "https://en.wikipedia.org/wiki/Infinite_impulse_response");
+
+            URL_Add("machine", "https://en.wiktionary.org/wiki/machine#Noun");
+
+            URL_Add("pick-and-place machine", "https://en.wikipedia.org/wiki/Pick-and-place_machine");
+
+            URL_Add("machine language instructions", "https://en.wikipedia.org/wiki/Machine_code");
+
+            URL_Add("machine-translated", "https://en.wiktionary.org/wiki/machine-translate#Verb");
+
+            URL_Add("von Neumann machine", "https://en.wikipedia.org/wiki/Von_Neumann_architecture");
+
+            URL_Add("machine learning", "https://en.wikipedia.org/wiki/Machine_learning");
+
+            URL_Add("automated machine learning", "https://en.wikipedia.org/wiki/Automated_machine_learning");
+
+            URL_Add("DTD", "https://en.wikipedia.org/wiki/Document_type_definition");
+
+            URL_Add("adult child", "https://www.lexico.com/definition/adult_child");
+
+            URL_Add("bobby-dazzler", "https://www.lexico.com/definition/bobby_dazzler");
+
+            URL_Add("&nbsp;kilobaud", "https://en.wikipedia.org/wiki/Baud#Definitions");
+
+            URL_Add("AMD module", "https://en.wikipedia.org/wiki/Asynchronous_module_definition");
+
+            URL_Add("Epic", "https://www.yodiz.com/blog/what-is-epic-in-agile-methodology-definition-and-template-of-epic/");
+
+            URL_Add("240p", "https://en.wikipedia.org/wiki/Low-definition_television#Sources");
+
+            URL_Add("high dynamic range", "https://en.wikipedia.org/wiki/High-dynamic-range_television#Displays");
+
+            URL_Add("Retina display", "https://en.wikipedia.org/wiki/Retina_display");
+
+            URL_Add("low-level", "https://en.wiktionary.org/wiki/low-level#Adjective");
+
+            URL_Add("ODR", "https://en.wikipedia.org/wiki/One_Definition_Rule");
+
+            URL_Add("lower-level", "https://www.lexico.com/en/definition/lower-level");
+
+            URL_Add("top-level", "https://en.wiktionary.org/wiki/top-level#Adjective");
+
+            URL_Add("first-level", "https://english.stackexchange.com/questions/71334/meaning-of-first-level-second-level-in-general");
+
+            URL_Add("midlevel", "https://en.wiktionary.org/wiki/midlevel#Adjective");
+
+            URL_Add("high-level", "https://en.wiktionary.org/wiki/high-level#Adjective");
+
+            URL_Add("higher-level", "https://en.wiktionary.org/wiki/higher-level#Adjective");
+
+            URL_Add("wear leveling", "https://en.wikipedia.org/wiki/Wear_leveling#Rationale");
+
+            URL_Add("high-level programming language", "https://en.wikipedia.org/wiki/High-level_programming_language");
+
+            URL_Add("safety integrity level", "https://en.wikipedia.org/wiki/Safety_integrity_level");
+
+            URL_Add("initiated", "https://en.wiktionary.org/wiki/initiate#Verb");
+
+            URL_Add("initial", "https://en.wiktionary.org/wiki/initial#Adjective");
+
+            URL_Add("initially", "https://en.wiktionary.org/wiki/initially#Adverb");
+
+            URL_Add("initial ramdisk", "https://en.wikipedia.org/wiki/Initial_ramdisk");
+
+            URL_Add("initramfs", "https://en.wikipedia.org/wiki/Initial_ramdisk");
+
+            URL_Add("SquashFS", "https://en.wikipedia.org/wiki/SquashFS");
+
+            URL_Add("initialise", "https://en.wiktionary.org/wiki/initialise#Verb");
+
+            URL_Add("initialising", "https://en.wiktionary.org/wiki/initialise#Verb");
+
+            URL_Add("initialised", "https://en.wiktionary.org/wiki/initialise#Verb");
+
+            URL_Add("initialiser", "https://en.wiktionary.org/wiki/initialiser#Noun");
+
+            URL_Add("initialization vector", "https://en.wikipedia.org/wiki/Initialization_vector");
+
+            URL_Add("vectorizing", "https://en.wiktionary.org/wiki/vectorize#Verb");
+
+            URL_Add("vectorized", "https://en.wiktionary.org/wiki/vectorize#Verb");
+
+            URL_Add("vectorially", "https://en.wiktionary.org/wiki/vectorially#Adverb");
+
+            URL_Add("vector projection", "https://en.wikipedia.org/wiki/Vector_projection");
+
+            URL_Add("AVX", "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions");
+
+            URL_Add("AVX2", "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#Advanced_Vector_Extensions_2");
+
+            URL_Add("NTFS", "https://en.wikipedia.org/wiki/NTFS");
+
+            URL_Add("ZFS", "https://en.wikipedia.org/wiki/ZFS");
+
+            URL_Add("OpenZFS", "https://en.wikipedia.org/wiki/OpenZFS");
+
+            URL_Add("HFS", "https://en.wikipedia.org/wiki/Hierarchical_File_System_(Apple)"); // Old: <https://en.wikipedia.org/wiki/Hierarchical_File_System>
+
+            URL_Add("HFS Plus", "https://en.wikipedia.org/wiki/HFS_Plus");
+
+            URL_Add("SSHFS", "https://en.wikipedia.org/wiki/SSHFS");
+
+            URL_Add("HDFS", "https://en.wikipedia.org/wiki/Apache_Hadoop#Hadoop_distributed_file_system");
+
+            URL_Add("XFS", "https://en.wikipedia.org/wiki/XFS");
+
+            URL_Add("GlusterFS", "https://en.wikipedia.org/wiki/Gluster#GlusterFS");
+
+            URL_Add("mklink", "https://en.wikipedia.org/wiki/NTFS_links#Command-line_tools");
+
+            URL_Add("junction point", "https://en.wikipedia.org/wiki/NTFS_links");
+
+            URL_Add("MFT", "https://en.wikipedia.org/wiki/NTFS#Internals");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -154098,6 +154161,10 @@ namespace OverflowHelper.core
         {
             // Note: Due to a glitch in a checking Perl script, there should
             //       be an empty line before the first block...
+
+            correctionAdd("RIGHTWARDS ARROW_", "→_");
+            correctionAdd("&rarr;_", "→_");
+            correctionAdd("->_", "→_");
 
             correctionAdd("Lunar_", "lunar_");
 
@@ -154468,9 +154535,9 @@ namespace OverflowHelper.core
             correctionAdd("difinition_", "definition_");
             correctionAdd("defenition_", "definition_");
             correctionAdd("definetion_", "definition_");
-            correctionAdd("Definition_", "definition_");
             correctionAdd("Defination_", "definition_");
             correctionAdd("defination_", "definition_");
+            correctionAdd("Definition_", "definition_");
             correctionAdd("defintion_", "definition_");
             correctionAdd("Defintion_", "definition_");
             correctionAdd("definiton_", "definition_");
@@ -164257,6 +164324,14 @@ namespace OverflowHelper.core
             correctionAdd("Gm_", "Grandmaster_");
 
             // Chess
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=rcQA8LOY7OU&t=36s>
+            //     "...Magnus is not just anyone. He is Magnus Carlsen."
+            //
+            //     -- Antonio Radić
+            //
             correctionAdd("the greatest positional pickpocket of our time_", "Magnus Carlsen_");
             correctionAdd("the wizard of Oslo_", "Magnus Carlsen_");
             correctionAdd("Moustache Magnus_", "Magnus Carlsen_");
@@ -170709,6 +170784,7 @@ namespace OverflowHelper.core
 
             correctionAdd("Load Balancer_", "load balancer_");
             correctionAdd("load-balancer_", "load balancer_");
+            correctionAdd("loadbalancer_", "load balancer_");
             correctionAdd("lb_", "load balancer_");
             correctionAdd("LB_", "load balancer_");
 
@@ -172881,8 +172957,6 @@ namespace OverflowHelper.core
 
             URL_Add("Leo Laporte_", "https://en.wikipedia.org/wiki/Leo_Laporte");
 
-            URL_Add("CDC_", "https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention");
-
             URL_Add("MCU_", "https://en.wikipedia.org/wiki/Microcontroller");
 
             URL_Add("Open Sound Control_", "https://en.wikipedia.org/wiki/Open_Sound_Control");
@@ -174331,12 +174405,6 @@ namespace OverflowHelper.core
 
             URL_Add("ods_", "https://en.wikipedia.org/wiki/OpenDocument_technical_specification#Document_representation");
 
-            URL_Add("Definition of Done_", "https://en.wikipedia.org/wiki/Scrum_(software_development)#Sprint_retrospective");
-
-            URL_Add("defines_", "https://en.wiktionary.org/wiki/define#Verb");
-
-            URL_Add("definition_", "https://en.wiktionary.org/wiki/definition#Noun"); // Old: https://en.wiktionary.org/wiki/definition
-
             URL_Add("infection fatality rate_", "https://en.wikipedia.org/wiki/Case_fatality_rate#Infection_fatality_rate");
 
             URL_Add("true negative_", "https://en.wikipedia.org/wiki/True_negative");
@@ -175692,6 +175760,16 @@ namespace OverflowHelper.core
             URL_Add("split ortholinear mechanical keyboard_", "https://en.wikipedia.org/wiki/Ergonomic_keyboard#Vertical_column_layout");
 
             URL_Add("asks_", "https://en.wiktionary.org/wiki/ask#Verb");
+
+            URL_Add("→_", "https://en.wikipedia.org/wiki/Arrow_(symbol)");
+
+            URL_Add("defines_", "https://en.wiktionary.org/wiki/define#Verb");
+
+            URL_Add("definition_", "https://en.wiktionary.org/wiki/definition#Noun"); // Old: https://en.wiktionary.org/wiki/definition
+
+            URL_Add("Definition of Done_", "https://en.wikipedia.org/wiki/Scrum_(software_development)#Sprint_retrospective");
+
+            URL_Add("CDC_", "https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention");
 
         } //addLookupData_alternativeWordSet()
 
@@ -186181,6 +186259,8 @@ namespace OverflowHelper.core
             correctionAdd("U+201D____", "RIGHT DOUBLE QUOTATION MARK____");
             correctionAdd("201D____", "RIGHT DOUBLE QUOTATION MARK____");
 
+            correctionAdd("U+2192____", "RIGHTWARDS ARROW____");
+
             correctionAdd("U+2217____", "ASTERISK OPERATOR____");
             correctionAdd("2217____", "ASTERISK OPERATOR____");
 
@@ -188475,10 +188555,6 @@ namespace OverflowHelper.core
 
             URL_Add("high school____", "https://en.wikipedia.org/wiki/High_school_(North_America)");
 
-            URL_Add("ASTERISK OPERATOR____", "https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8704&number=128");
-
-            URL_Add("MINUS SIGN____", "https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8704&number=128");
-
             URL_Add("RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK____", "https://www.utf8-chartable.de/unicode-utf8-table.pl?start=128");
 
             URL_Add("LATIN SMALL LETTER I WITH DIAERESIS____", "https://www.utf8-chartable.de/unicode-utf8-table.pl?start=235&number=128");
@@ -188490,6 +188566,12 @@ namespace OverflowHelper.core
             URL_Add("LEFT DOUBLE QUOTATION MARK____", "https://www.charset.org/utf-8/9"); // Old: https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8192&number=128
 
             URL_Add("RIGHT DOUBLE QUOTATION MARK____", "https://www.charset.org/utf-8/9"); // Old: https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8192&number=128
+
+            URL_Add("RIGHTWARDS ARROW____", "https://www.charset.org/utf-8/9");
+
+            URL_Add("ASTERISK OPERATOR____", "https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8704&number=128");
+
+            URL_Add("MINUS SIGN____", "https://www.utf8-chartable.de/unicode-utf8-table.pl?start=8704&number=128");
 
             URL_Add("usability____", "https://www.joelonsoftware.com/2000/08/09/the-joel-test-12-steps-to-better-code/");
 
@@ -190426,6 +190508,7 @@ namespace OverflowHelper.core
             correctionAdd("zu______", "to______"); // A typo using a German keyboard layout: A slide by one position (of both keys)
             correctionAdd("2______", "to______");
             correctionAdd("t______", "to______");
+            correctionAdd("→______", "to______");
 
             // correctionAdd("by______", "but______");  Current a conflict
             //    Though it is actually very common!!!
@@ -190708,14 +190791,6 @@ namespace OverflowHelper.core
 
             URL_Add("CyanogenMod______", "https://en.wikipedia.org/wiki/CyanogenMod");
 
-            URL_Add("on______", "https://en.wiktionary.org/wiki/on#Preposition");
-
-            URL_Add("but______", "https://en.wiktionary.org/wiki/but#Conjunction");
-
-            URL_Add("to______", "https://en.wiktionary.org/wiki/to#Particle");
-
-            URL_Add("via______", "https://en.wiktionary.org/wiki/via#Preposition");
-
             URL_Add("larger than______", "https://en.wiktionary.org/wiki/larger_than_life#Adjective");
 
             URL_Add("single quote______", "https://en.wiktionary.org/wiki/single_quote#Noun");
@@ -190778,11 +190853,19 @@ namespace OverflowHelper.core
 
             URL_Add("40 °F______", "https://en.wikipedia.org/wiki/Fahrenheit#Definition_and_conversion");
 
+            URL_Add("windowing______", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
+
             URL_Add("than______", "https://en.wiktionary.org/wiki/than#Conjunction");
+
+            URL_Add("but______", "https://en.wiktionary.org/wiki/but#Conjunction");
+
+            URL_Add("via______", "https://en.wiktionary.org/wiki/via#Preposition");
 
             URL_Add("be______", "https://en.wiktionary.org/wiki/be#Verb");
 
-            URL_Add("windowing______", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
+            URL_Add("on______", "https://en.wiktionary.org/wiki/on#Preposition");
+
+            URL_Add("to______", "https://en.wiktionary.org/wiki/to#Particle");
 
         } //addLookupData_alternativeWordSet6()
 
