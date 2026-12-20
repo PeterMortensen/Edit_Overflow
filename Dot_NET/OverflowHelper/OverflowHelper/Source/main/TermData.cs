@@ -764,6 +764,7 @@ namespace OverflowHelper.core
             correctionAdd("Rog", "Republic of Gamers");
 
             // Asus
+            correctionAdd("eee pc", "Eee PC");
             correctionAdd("eeepc", "Eee PC");
 
             // A reputable reviewer of PC hardware
@@ -2265,6 +2266,87 @@ namespace OverflowHelper.core
             correctionAdd("npe", "null pointer exception");
             correctionAdd("NPE", "null pointer exception");
 
+            // Note: "minimum" is in an alternative word set
+            correctionAdd("minimize", "minimise");
+
+            correctionAdd("minimized", "minimised");
+
+            correctionAdd("miniscule", "minuscule");
+
+            correctionAdd("minnest", "miniest");
+
+            correctionAdd("miminal", "minimal");
+            correctionAdd("minimul", "minimal");
+            correctionAdd("minial", "minimal");
+            correctionAdd("minal", "minimal");
+
+            correctionAdd("minamilism", "minimalism");
+            correctionAdd("miNiMaLisM", "minimalism");
+
+            correctionAdd("minmalistic", "minimalistic");
+
+            correctionAdd("Minimum Viable Product", "minimum viable product");
+            correctionAdd("MVP", "minimum viable product");
+
+            correctionAdd("MOQ", "minimum order quantity");
+
+            // Related to tariff (a threshold for it)
+            correctionAdd("minimis", "de minimis");
+
+            correctionAdd("minifig", "minifigure");
+
+            correctionAdd("minififed", "minified");
+
+            // Alternative URLs:
+            //
+            //   <https://en.wiktionary.org/wiki/minify#Verb>
+            //
+            correctionAdd("Minifying", "minifying");
+
+            // Alternative URL:
+            //
+            //   <https://en.wikipedia.org/wiki/Minification_(programming)>
+            //
+            correctionAdd("minifiacation", "minification");
+            correctionAdd("Minifiacation", "minification");
+            correctionAdd("mnification", "minification");
+            correctionAdd("minifiers", "minification");
+            correctionAdd("minifier", "minification");
+            correctionAdd("minify", "minification"); // For the cross-reference
+
+            correctionAdd("minizinc", "MiniZinc");
+
+            correctionAdd("mini map", "minimap");
+            correctionAdd("Minimap", "minimap");
+
+            // Note: "maximum" is in an alternative word set
+            //
+            correctionAdd("maximizes", "maximises");
+
+            correctionAdd("maximizing", "maximising");
+
+            correctionAdd("maximized", "maximised");
+
+            correctionAdd("Minimax", "minimax");
+
+            correctionAdd("mineing", "mining");
+
+            correctionAdd("maxing", "mixing");
+
+            correctionAdd("mix-up", "mix up");
+            correctionAdd("mixup", "mix up");
+
+            correctionAdd("mixed upp", "mixed up");
+
+            // Idiomatic
+            correctionAdd("missed blessing", "mixed blessing");
+
+            // Python
+            correctionAdd("mix-ins", "mixins");
+
+            // Statistics
+            correctionAdd("Mixture Model", "mixture model");
+
             // Related to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
             correctionAdd("Machine Learning", "machine learning");
@@ -3441,12 +3523,6 @@ namespace OverflowHelper.core
 
             correctionAdd("atomospheric", "atmospheric");
             correctionAdd("atmosferic", "atmospheric");
-
-            correctionAdd("miniscule", "minuscule");
-
-            correctionAdd("minnest", "miniest");
-
-            correctionAdd("mineing", "mining");
 
             // Note: "choose" and "chose" are in an alternative word set
             correctionAdd("choosen", "chosen");
@@ -11821,6 +11897,7 @@ namespace OverflowHelper.core
             correctionAdd("Quad Core", "quad-core");
             correctionAdd("quad core", "quad-core");
             correctionAdd("quadcore", "quad-core");
+            correctionAdd("QuadCore", "quad-core");
 
             correctionAdd("8 core", "8-core");
 
@@ -13204,6 +13281,11 @@ namespace OverflowHelper.core
 
             // Related to GNOME
             correctionAdd("mutter", "Mutter");
+
+            // Linux. GUI. A dock
+            correctionAdd("AWN", "Avant Window Navigator");
+            correctionAdd("Awn", "Avant Window Navigator");
+            correctionAdd("awn", "Avant Window Navigator");
 
             correctionAdd("Gnome-Latex", "GNOME LaTeX");
 
@@ -15953,57 +16035,12 @@ namespace OverflowHelper.core
             // Idiomatic
             correctionAdd("useless to say", "needless to say");
 
-            correctionAdd("maximizes", "maximises");
-
-            correctionAdd("maximizing", "maximising");
-
-            correctionAdd("maxing", "mixing");
-
-            correctionAdd("mix-up", "mix up");
-            correctionAdd("mixup", "mix up");
-
-            correctionAdd("mixed upp", "mixed up");
-
-            // Idiomatic
-            correctionAdd("missed blessing", "mixed blessing");
-
-            // Python
-            correctionAdd("mix-ins", "mixins");
-
-            // Statistics
-            correctionAdd("Mixture Model", "mixture model");
-
             correctionAdd("curser", "cursor");
             correctionAdd("curso", "cursor");
 
             correctionAdd("cuss", "curse");
 
             correctionAdd("blessing and curse", "a blessing and a curse");
-
-            correctionAdd("Minimax", "minimax");
-
-            // Note: "minimum" is in an alternative word set
-            correctionAdd("minimize", "minimise");
-
-            correctionAdd("minimized", "minimised");
-
-            correctionAdd("miminal", "minimal");
-            correctionAdd("minimul", "minimal");
-            correctionAdd("minial", "minimal");
-            correctionAdd("minal", "minimal");
-
-            correctionAdd("minamilism", "minimalism");
-            correctionAdd("miNiMaLisM", "minimalism");
-
-            correctionAdd("minmalistic", "minimalistic");
-
-            correctionAdd("Minimum Viable Product", "minimum viable product");
-            correctionAdd("MVP", "minimum viable product");
-
-            correctionAdd("MOQ", "minimum order quantity");
-
-            // Related to tariff (a threshold for it)
-            correctionAdd("minimis", "de minimis");
 
             // A verb
             correctionAdd("ackknowledge", "acknowledge");
@@ -17813,6 +17850,9 @@ namespace OverflowHelper.core
             correctionAdd("consequenses", "consequences");
 
             correctionAdd("conseqeuent", "consequent");
+            correctionAdd("consiquent", "consequent");
+
+            correctionAdd("consiquently", "consequently");
 
             correctionAdd("inconsequantial", "inconsequential");
             correctionAdd("inconsequentail", "inconsequential");
@@ -18987,6 +19027,7 @@ namespace OverflowHelper.core
             correctionAdd("ifone", "iPhone"); // Misspelling.
 
             correctionAdd("iPhone xs", "iPhone XS");
+            correctionAdd("iphone xs", "iPhone XS");
 
             correctionAdd("iPhone xr", "iPhone XR");
 
@@ -24888,6 +24929,8 @@ namespace OverflowHelper.core
 
             correctionAdd("synaptic package manager", "Synaptic");
             correctionAdd("Synaptic Package Manager", "Synaptic");
+            correctionAdd("synaptics manager", "Synaptic");
+            correctionAdd("synaptic manager", "Synaptic");
             correctionAdd("synaptic", "Synaptic");
 
             // Linux package management
@@ -28078,6 +28121,7 @@ namespace OverflowHelper.core
 
             correctionAdd("lan", "LAN");
             correctionAdd("Lan", "LAN");
+            correctionAdd("LAn", "LAN");
 
             correctionAdd("wlan", "WLAN");
             correctionAdd("WLan", "WLAN");
@@ -37909,8 +37953,7 @@ namespace OverflowHelper.core
             correctionAdd("Ther's", "there’s");
             correctionAdd("ther's", "there’s");
 
-            correctionAdd("there're", "there are");
-            correctionAdd("There're", "there are");
+            correctionAdd("there’re", "there are"); // For the cross-reference
             correctionAdd("therer", "there are");
 
             correctionAdd("there after", "thereafter");
@@ -42750,6 +42793,9 @@ namespace OverflowHelper.core
             correctionAdd("coinbase", "Coinbase");
             correctionAdd("COINBASE", "Coinbase");
 
+            // A (former) cryptocurrency exchange
+            correctionAdd("coinex", "CoinEx");
+
             // Cryptocurrency
             correctionAdd("UTXO", "unspent transaction output");
 
@@ -44250,34 +44296,8 @@ namespace OverflowHelper.core
 
             correctionAdd("dispell", "dispel");
 
-            correctionAdd("minifig", "minifigure");
-
-            correctionAdd("minififed", "minified");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wiktionary.org/wiki/minify#Verb>
-            //
-            correctionAdd("Minifying", "minifying");
-
             // Where is the Wikipedia page for it???
             correctionAdd("Figure Caption", "figure caption");
-
-            // Alternative URL:
-            //
-            //   <https://en.wikipedia.org/wiki/Minification_(programming)>
-            //
-            correctionAdd("minifiacation", "minification");
-            correctionAdd("Minifiacation", "minification");
-            correctionAdd("mnification", "minification");
-            correctionAdd("minifiers", "minification");
-            correctionAdd("minifier", "minification");
-            correctionAdd("minify", "minification"); // For the cross-reference
-
-            correctionAdd("minizinc", "MiniZinc");
-
-            correctionAdd("mini map", "minimap");
-            correctionAdd("Minimap", "minimap");
 
             correctionAdd("spalling", "spelling");
             correctionAdd("speling", "spelling");
@@ -56106,8 +56126,6 @@ namespace OverflowHelper.core
 
             correctionAdd("responsing", "responding"); // Possibly a true typo
 
-            correctionAdd("ressponded", "responded");
-
             correctionAdd("resoponsive", "responsive");
             correctionAdd("responive", "responsive");
             correctionAdd("resposive", "responsive");
@@ -62824,6 +62842,7 @@ namespace OverflowHelper.core
             correctionAdd("specifially", "specifically");
             correctionAdd("speficially", "specifically");
             correctionAdd("specificly", "specifically");
+            correctionAdd("specically", "specifically");
 
             correctionAdd("specifiying", "specifying");
             correctionAdd("specifing", "specifying");
@@ -77361,6 +77380,9 @@ namespace OverflowHelper.core
             correctionAdd("nagivate", "navigate");
             correctionAdd("naviagte", "navigate"); // A true typo
 
+            correctionAdd("side bar", "sidebar");
+            correctionAdd("siderbar", "sidebar");
+
             correctionAdd("nav bar", "navigation bar");
             correctionAdd("Nav bar", "navigation bar");
 
@@ -83422,6 +83444,7 @@ namespace OverflowHelper.core
 
             // The noun
             correctionAdd("approcach", "approach");
+            correctionAdd("approache", "approach");
             correctionAdd("aprroach", "approach");
             correctionAdd("appraoch", "approach");
             correctionAdd("apporach", "approach");
@@ -99607,6 +99630,9 @@ namespace OverflowHelper.core
 
             correctionAdd("google street view", "Google Street View");
 
+            correctionAdd("Google Personalized Homepage", "iGoogle");
+            correctionAdd("igoogle", "iGoogle");
+
             correctionAdd("Apps Script", "Google Apps Script");
             correctionAdd("apps script", "Google Apps Script");
             correctionAdd("app Script", "Google Apps Script");
@@ -111758,8 +111784,6 @@ namespace OverflowHelper.core
 
             URL_Add("Rake", "https://en.wikipedia.org/wiki/Rake_(software)");
 
-            URL_Add("Google-fu", "https://en.wiktionary.org/wiki/Google-fu#Noun"); // Old: https://en.wiktionary.org/wiki/Google-fu
-
             URL_Add("FAQ", "https://en.wikipedia.org/wiki/FAQ");
 
             URL_Add("eBay", "https://en.wikipedia.org/wiki/EBay");
@@ -111831,10 +111855,6 @@ namespace OverflowHelper.core
             URL_Add("because", "https://en.wiktionary.org/wiki/because#Conjunction"); // Old: https://en.wiktionary.org/wiki/because
 
             URL_Add("JIT", "https://en.wikipedia.org/wiki/Just-in-time_compilation");
-
-            URL_Add("GRUB", "https://en.wikipedia.org/wiki/GNU_GRUB");
-
-            URL_Add("GNOME", "https://en.wikipedia.org/wiki/GNOME");
 
             URL_Add("Boo", "https://en.wikipedia.org/wiki/Boo_%28programming_language%29");
 
@@ -111933,8 +111953,6 @@ namespace OverflowHelper.core
             URL_Add("duplicate", "https://en.wiktionary.org/wiki/duplicate#Noun"); // Old: https://en.wiktionary.org/wiki/duplicate
 
             URL_Add("ExecJS", "https://rubygems.org/gems/execjs"); // Old: <http://rubygems.org/gems/execjs>
-
-            URL_Add("TrueCrypt", "https://en.wikipedia.org/wiki/TrueCrypt");
 
             URL_Add("PDB", "https://en.wikipedia.org/wiki/Program_database");
 
@@ -112204,8 +112222,6 @@ namespace OverflowHelper.core
 
             URL_Add("SCART", "https://en.wikipedia.org/wiki/SCART");
 
-            URL_Add("GUIMiner", "https://guiminer.org/");
-
             URL_Add("Ctags", "https://en.wikipedia.org/wiki/Ctags");
 
             URL_Add("Codecademy", "https://en.wikipedia.org/wiki/Codecademy");
@@ -112399,8 +112415,6 @@ namespace OverflowHelper.core
             URL_Add("stand-alone", "https://en.wiktionary.org/wiki/stand-alone#Adjective");
 
             URL_Add("Airbnb", "https://en.wikipedia.org/wiki/Airbnb");
-
-            URL_Add("Nautilus", "https://en.wikipedia.org/wiki/GNOME_Files");
 
             URL_Add("File Roller", "https://en.wikipedia.org/wiki/File_Roller");
 
@@ -112743,8 +112757,6 @@ namespace OverflowHelper.core
             URL_Add("rather", "https://en.wiktionary.org/wiki/rather#Adverb");
 
             URL_Add("todo", "https://en.wiktionary.org/wiki/todo#Noun");
-
-            URL_Add("googling", "https://en.wiktionary.org/wiki/google#Verb_2");
 
             URL_Add("OCD", "https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder");
 
@@ -113482,8 +113494,6 @@ namespace OverflowHelper.core
 
             URL_Add("voluntarily", "https://en.wiktionary.org/wiki/voluntarily#Adverb");
 
-            URL_Add("Ethereum", "https://en.wikipedia.org/wiki/Ethereum");
-
             URL_Add("amend", "https://en.wiktionary.org/wiki/amend#Verb");
 
             URL_Add("JMeter", "https://en.wikipedia.org/wiki/Apache_JMeter");
@@ -114004,8 +114014,6 @@ namespace OverflowHelper.core
 
             URL_Add("gets", "https://en.wiktionary.org/wiki/gets#Verb");
 
-            URL_Add("googleable", "https://en.wiktionary.org/wiki/googleable#Adjective");
-
             URL_Add("in-between", "https://en.wiktionary.org/wiki/in-between#Adjective");
 
             URL_Add("minefield", "https://en.wiktionary.org/wiki/minefield#Noun");
@@ -114393,8 +114401,6 @@ namespace OverflowHelper.core
             URL_Add("generalising", "https://en.wiktionary.org/wiki/generalising#Verb"); // Old: https://en.wiktionary.org/wiki/generalising
 
             URL_Add("EAGLE", "https://en.wikipedia.org/wiki/EAGLE_(program)");
-
-            URL_Add("googled", "https://en.wiktionary.org/wiki/google#Verb_2");
 
             URL_Add("Alexander Grischuk", "https://en.wikipedia.org/wiki/Alexander_Grischuk");
 
@@ -116140,7 +116146,157 @@ namespace OverflowHelper.core
 
             URL_Add("participated", "https://en.wiktionary.org/wiki/participate#Verb");
 
+            URL_Add("password reuse", "https://en.wikipedia.org/wiki/Wikipedia:10,000_most_common_passwords#Top_100");
+
+            URL_Add("cryptographic", "https://en.wiktionary.org/wiki/cryptographic#Adjective");
+
+            URL_Add("cryptographically", "https://en.wiktionary.org/wiki/cryptographically#Adverb");
+
+            URL_Add("cryptographically secure", "https://en.wikipedia.org/wiki/Cryptographically-secure_pseudorandom_number_generator");
+
+            URL_Add("cryptographic nonce", "https://en.wikipedia.org/wiki/Cryptographic_nonce");
+
+            URL_Add("Cryptographic Message Syntax", "https://en.wikipedia.org/wiki/Cryptographic_Message_Syntax");
+
+            URL_Add("cipher", "https://en.wikipedia.org/wiki/Cipher");
+
+            URL_Add("decipher", "https://en.wiktionary.org/wiki/decipher#Verb");
+
+            URL_Add("ciphertext", "https://en.wikipedia.org/wiki/Ciphertext");
+
+            URL_Add("Vigenère cipher", "https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher");
+
+            URL_Add("Caesar cipher", "https://en.wikipedia.org/wiki/Caesar_cipher");
+
+            URL_Add("XOR cipher", "https://en.wikipedia.org/wiki/XOR_cipher");
+
+            URL_Add("ECB", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Electronic_codebook_(ECB)");
+
+            URL_Add("CTR", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Counter_(CTR)");
+
+            URL_Add("OFB", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Output_feedback_(OFB)");
+
+            URL_Add("Blowfish", "https://en.wikipedia.org/wiki/Blowfish_(cipher)");
+
+            URL_Add("decisional Diffie–Hellman", "https://en.wikipedia.org/wiki/Decisional_Diffie%E2%80%93Hellman_assumption");
+
+            URL_Add("Diffie–Hellman key exchange", "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange");
+
+            URL_Add("TrueCrypt", "https://en.wikipedia.org/wiki/TrueCrypt");
+
+            URL_Add("subcontract", "https://en.wiktionary.org/wiki/subcontract#Verb");
+
+            URL_Add("noncontraction", "https://en.wiktionary.org/wiki/noncontraction#Noun");
+
+            URL_Add("contrary", "https://en.wiktionary.org/wiki/contrary#Noun");
+
+            URL_Add("contradictory", "https://en.wiktionary.org/wiki/contradictory#Adjective");
+
+            URL_Add("contradictions", "https://en.wiktionary.org/wiki/contradiction#Noun");
+
+            URL_Add("contraindication", "https://en.wiktionary.org/wiki/contraindication#Noun");
+
+            URL_Add("contrary to popular belief", "https://en.wiktionary.org/wiki/contrary_to_popular_belief#Phrase");
+
+            URL_Add("contrast", "https://en.wiktionary.org/wiki/contrast#Noun");
+
+            URL_Add("block", "https://en.wiktionary.org/wiki/block#Noun");
+
+            URL_Add("blockquote", "https://en.wiktionary.org/wiki/blockquote#Noun");
+
+            URL_Add("’", "https://en.wikipedia.org/wiki/Right_single_quotation_mark");
+
+            URL_Add("uBlock Origin", "https://en.wikipedia.org/wiki/UBlock_Origin");
+
+            URL_Add("bit stuffing", "https://en.wikipedia.org/wiki/Bit_stuffing");
+
+            URL_Add("bit bang", "https://en.wikipedia.org/wiki/Bit_banging");
+
+            URL_Add("bit banging", "https://en.wiktionary.org/wiki/bit_banging#Noun");
+
+            URL_Add("bit-banding", "https://electronics.stackexchange.com/questions/27550/what-is-bit-banding");
+
+            URL_Add("bitrate", "https://en.wiktionary.org/wiki/bitrate#Noun");
+
+            URL_Add("bitrates", "https://en.wiktionary.org/wiki/bitrate#Noun");
+
+            URL_Add("bitterly", "https://en.wiktionary.org/wiki/bitterly#Adverb");
+
+            URL_Add("bitch", "https://en.wiktionary.org/wiki/bitch#Noun");
+
+            URL_Add("Bitly", "https://en.wikipedia.org/wiki/Bitly");
+
+            URL_Add("Bitnami", "https://en.wikipedia.org/wiki/Bitnami#Technology_overview");
+
+            URL_Add("BitLocker", "https://en.wikipedia.org/wiki/BitLocker");
+
+            URL_Add("BitKeeper", "https://en.wikipedia.org/wiki/BitKeeper");
+
+            URL_Add("Bitbucket", "https://en.wikipedia.org/wiki/Bitbucket");
+
+            URL_Add("BitClout", "https://en.wikipedia.org/wiki/BitClout");
+
+            URL_Add("BitChute", "https://en.wikipedia.org/wiki/BitChute");
+
+            URL_Add("Bitwarden", "https://en.wikipedia.org/wiki/Bitwarden");
+
+            URL_Add("BitBake", "https://en.wikipedia.org/wiki/BitBake");
+
+            URL_Add("Bitdefender", "https://en.wikipedia.org/wiki/Bitdefender#Bitdefender_products");
+
+            URL_Add("blockchain", "https://en.wikipedia.org/wiki/Blockchain");
+
+            URL_Add("Rootstock blockchain", "https://blockgeeks.com/guides/rootstock-blockchain/");
+
+            URL_Add("Cardano", "https://en.wikipedia.org/wiki/Cardano_(blockchain_platform)");
+
+            URL_Add("Solana", "https://en.wikipedia.org/wiki/Solana_(blockchain_platform)");
+
+            URL_Add("Plutus", "https://en.wikipedia.org/wiki/Cardano_(blockchain_platform)#Technical_aspects");
+
+            URL_Add("smart contract", "https://en.wikipedia.org/wiki/Smart_contract");
+
+            URL_Add("currency", "https://en.wiktionary.org/wiki/currency#Noun");
+
+            URL_Add("cryptocurrency", "https://en.wikipedia.org/wiki/Cryptocurrency");
+
+            URL_Add("bitcoin", "https://en.wikipedia.org/wiki/Bitcoin");
+
+            URL_Add("NFT", "https://en.wikipedia.org/wiki/Non-fungible_token#Description");
+
+            URL_Add("Satoshi Nakamoto", "https://en.wikipedia.org/wiki/Satoshi_Nakamoto");
+
+            URL_Add("Craig Wright", "https://en.wikipedia.org/wiki/Satoshi_Nakamoto#Craig_Wright");
+
+            URL_Add("Bitcoin-Qt", "https://en.bitcoin.it/wiki/Bitcoin-Qt");
+
+            URL_Add("GUIMiner", "https://guiminer.org/");
+
+            URL_Add("Bitcoin Cash", "https://en.wikipedia.org/wiki/Bitcoin_Cash");
+
+            URL_Add("Ethereum", "https://en.wikipedia.org/wiki/Ethereum");
+
+            URL_Add("EVM", "https://en.wikipedia.org/wiki/Ethereum#Virtual_machine");
+
+            URL_Add("Besu", "https://en.wikipedia.org/wiki/Hyperledger#Hyperledger_Besu");
+
+            URL_Add("Brownie", "https://eth-brownie.readthedocs.io/en/stable/compile.html");
+
+            URL_Add("hyperledger", "https://en.wiktionary.org/wiki/hyperledger#Noun");
+
+            URL_Add("Polkadot", "https://en.wikipedia.org/wiki/Polkadot_(cryptocurrency)");
+
+            URL_Add("polkadot-js", "https://polkadot.js.org/");
+
+            URL_Add("polkadot{.js}", "https://sourceforge.net/software/product/polkadot.js/");
+
+            URL_Add("Tether", "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)");
+
+            URL_Add("TRX", "https://en.wikipedia.org/wiki/Tron_(cryptocurrency)");
+
             URL_Add("Coinbase", "https://en.wikipedia.org/wiki/Coinbase");
+
+            URL_Add("CoinEx", "https://en.wikipedia.org/wiki/CoinEx");
 
             URL_Add("JBehave", "https://en.wikipedia.org/wiki/Behavior-driven_development#Tooling_principles");
 
@@ -117164,8 +117320,6 @@ namespace OverflowHelper.core
 
             URL_Add("insincere", "https://en.wiktionary.org/wiki/insincere#Adjective");
 
-            URL_Add("NFT", "https://en.wikipedia.org/wiki/Non-fungible_token#Description");
-
             URL_Add("Rick Astley", "https://en.wikipedia.org/wiki/Rick_Astley");
 
             URL_Add("failure", "https://en.wiktionary.org/wiki/failure#Noun");
@@ -117507,8 +117661,6 @@ namespace OverflowHelper.core
             URL_Add("never", "https://en.wiktionary.org/wiki/never#Adverb");
 
             URL_Add("outrageous", "https://en.wiktionary.org/wiki/outrageous#Adjective");
-
-            URL_Add("Google Street View", "https://en.wikipedia.org/wiki/Google_Street_View");
 
             URL_Add("ProGuard", "https://en.wikipedia.org/wiki/ProGuard_(software)");
 
@@ -117861,8 +118013,6 @@ namespace OverflowHelper.core
             URL_Add("Q&A", "https://en.wikipedia.org/wiki/Q%26A_software");
 
             URL_Add("Volley", "https://developer.android.com/training/volley/");
-
-            URL_Add("currency", "https://en.wiktionary.org/wiki/currency#Noun");
 
             URL_Add("one-off", "https://en.wiktionary.org/wiki/one-off#Adjective");
 
@@ -118714,8 +118864,6 @@ namespace OverflowHelper.core
 
             URL_Add("Oracle Developer Studio", "https://en.wikipedia.org/wiki/Oracle_Developer_Studio");
 
-            URL_Add("Satoshi Nakamoto", "https://en.wikipedia.org/wiki/Satoshi_Nakamoto");
-
             URL_Add("Xtensa", "https://en.wikipedia.org/wiki/Tensilica");
 
             URL_Add("attributed", "https://en.wiktionary.org/wiki/attribute#Verb");
@@ -118781,8 +118929,6 @@ namespace OverflowHelper.core
             URL_Add("helper", "https://en.wiktionary.org/wiki/helper#Noun");
 
             URL_Add("Core Audio", "https://en.wikipedia.org/wiki/Core_Audio");
-
-            URL_Add("Google Apps Script", "https://en.wikipedia.org/wiki/Google_Apps_Script");
 
             URL_Add("SystemC", "https://en.wikipedia.org/wiki/SystemC");
 
@@ -119179,8 +119325,6 @@ namespace OverflowHelper.core
             URL_Add("higher-order", "https://en.wiktionary.org/wiki/higher-order#Adjective");
 
             URL_Add("unofficial", "https://en.wiktionary.org/wiki/unofficial#Adjective");
-
-            URL_Add("Cardano", "https://en.wikipedia.org/wiki/Cardano_(blockchain_platform)");
 
             URL_Add("boys", "https://en.wiktionary.org/wiki/boy#Noun");
 
@@ -119679,10 +119823,6 @@ namespace OverflowHelper.core
             URL_Add("sanitizing", "https://en.wiktionary.org/wiki/sanitize#Verb");
 
             URL_Add("tip of the iceberg", "https://en.wiktionary.org/wiki/tip_of_the_iceberg#Noun");
-
-            URL_Add("PageRank", "https://en.wikipedia.org/wiki/PageRank");
-
-            URL_Add("google", "https://en.wiktionary.org/wiki/google#Verb_2");
 
             URL_Add("admirable", "https://en.wiktionary.org/wiki/admirable#Adjective");
 
@@ -120620,12 +120760,6 @@ namespace OverflowHelper.core
 
             URL_Add("potential", "https://en.wiktionary.org/wiki/potential#Noun");
 
-            URL_Add("Polkadot", "https://en.wikipedia.org/wiki/Polkadot_(cryptocurrency)");
-
-            URL_Add("polkadot-js", "https://polkadot.js.org/");
-
-            URL_Add("polkadot{.js}", "https://sourceforge.net/software/product/polkadot.js/");
-
             URL_Add("sums", "https://en.wiktionary.org/wiki/sum#Noun");
 
             URL_Add("vanilla JavaScript", "https://en.wikipedia.org/wiki/Vanilla_software");
@@ -120935,8 +121069,6 @@ namespace OverflowHelper.core
             URL_Add("automotive", "https://en.wiktionary.org/wiki/automotive#Adjective");
 
             URL_Add("behind the scenes", "https://en.wiktionary.org/wiki/behind_the_scenes#Prepositional_phrase");
-
-            URL_Add("Solana", "https://en.wikipedia.org/wiki/Solana_(blockchain_platform)");
 
             URL_Add("associativity", "https://en.wiktionary.org/wiki/associativity#Noun");
 
@@ -121972,8 +122104,6 @@ namespace OverflowHelper.core
 
             URL_Add("auto_ptr", "https://en.wikipedia.org/wiki/Auto_ptr");
 
-            URL_Add("GNOME 3", "https://en.wikipedia.org/wiki/GNOME_3");
-
             URL_Add("INI file", "https://en.wikipedia.org/wiki/INI_file");
 
             URL_Add("tool", "https://en.wiktionary.org/wiki/tool#Noun");
@@ -122423,10 +122553,6 @@ namespace OverflowHelper.core
             URL_Add("self-contradictory", "https://en.wiktionary.org/wiki/self-contradictory#Adjective");
 
             URL_Add("Darwin", "https://en.wikipedia.org/wiki/Darwin_(operating_system)");
-
-            URL_Add("Besu", "https://en.wikipedia.org/wiki/Hyperledger#Hyperledger_Besu");
-
-            URL_Add("hyperledger", "https://en.wiktionary.org/wiki/hyperledger#Noun");
 
             URL_Add("landscape", "https://en.wiktionary.org/wiki/landscape#Noun");
 
@@ -123314,10 +123440,6 @@ namespace OverflowHelper.core
 
             URL_Add("templated", "https://en.wiktionary.org/wiki/template#Verb");
 
-            URL_Add("Tether", "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)");
-
-            URL_Add("TRX", "https://en.wikipedia.org/wiki/Tron_(cryptocurrency)");
-
             URL_Add("Prosus", "https://en.wikipedia.org/wiki/Prosus#Business");
 
             URL_Add("mispaste", "https://en.wiktionary.org/wiki/mispaste#Verb");
@@ -123518,9 +123640,19 @@ namespace OverflowHelper.core
 
             URL_Add("environment variables", "https://en.wikipedia.org/wiki/Environment_variable#DOS,_OS/2_and_Windows"); // Old: <https://en.wiktionary.org/wiki/environment_variable#Noun>
 
-            URL_Add("DISPLAY environment variable", "https://en.wikipedia.org/wiki/Environment_variable#True_environment_variables");
+            URL_Add("Performance Monitor", "https://en.wikipedia.org/wiki/Performance_Monitor");
 
-            URL_Add("GNOME Display Manager", "https://en.wikipedia.org/wiki/GNOME_Display_Manager");
+            URL_Add("Network Monitor", "https://en.wikipedia.org/wiki/Microsoft_Network_Monitor");
+
+            URL_Add("Activity Monitor", "https://en.wikipedia.org/wiki/List_of_macOS_components#Activity_Monitor");
+
+            URL_Add("Open Hardware Monitor", "https://openhardwaremonitor.org/");
+
+            URL_Add("S.M.A.R.T", "https://en.wikipedia.org/wiki/Self-Monitoring,_Analysis_and_Reporting_Technology");
+
+            URL_Add("GRUB", "https://en.wikipedia.org/wiki/GNU_GRUB");
+
+            URL_Add("DISPLAY environment variable", "https://en.wikipedia.org/wiki/Environment_variable#True_environment_variables");
 
             URL_Add("Cinnamon", "https://en.wikipedia.org/wiki/Cinnamon_(desktop_environment)");
 
@@ -123529,6 +123661,66 @@ namespace OverflowHelper.core
             URL_Add("Budgie", "https://en.wikipedia.org/wiki/Budgie_(desktop_environment)");
 
             URL_Add("Advanced Programming in the Unix Environment", "https://en.wikipedia.org/wiki/Advanced_Programming_in_the_Unix_Environment");
+
+            URL_Add("GNOME", "https://en.wikipedia.org/wiki/GNOME");
+
+            URL_Add("GNOME 3", "https://en.wikipedia.org/wiki/GNOME_3");
+
+            URL_Add("GNOME 40", "https://en.wikipedia.org/wiki/GNOME#GNOME_40");
+
+            URL_Add("Avant Window Navigator", "https://en.wikipedia.org/wiki/Avant_Window_Navigator");
+
+            URL_Add("Nautilus", "https://en.wikipedia.org/wiki/GNOME_Files");
+
+            URL_Add("GNOME Display Manager", "https://en.wikipedia.org/wiki/GNOME_Display_Manager");
+
+            URL_Add("GNOME Web", "https://en.wikipedia.org/wiki/GNOME_Web");
+
+            URL_Add("GNOME Terminal", "https://en.wikipedia.org/wiki/GNOME_Terminal");
+
+            URL_Add("GObject Introspection", "https://github.com/GNOME/gobject-introspection");
+
+            URL_Add("GNOME LaTeX", "https://wiki.gnome.org/Apps/GNOME-LaTeX");
+
+            URL_Add("GNOME System Monitor", "https://en.wikipedia.org/wiki/GNOME_Core_Applications#System");
+
+            URL_Add("TeX", "https://en.wikipedia.org/wiki/TeX");
+
+            URL_Add("The TeXbook", "https://archive.org/details/texbook00dona/page/n3/mode/2up");
+
+            URL_Add("LaTeX", "https://en.wikipedia.org/wiki/LaTeX");
+
+            URL_Add("AUCTeX", "https://en.wikipedia.org/wiki/AUCTeX");
+
+            URL_Add("LuaTeX", "https://en.wikipedia.org/wiki/LuaTeX");
+
+            URL_Add("KaTeX", "https://en.wikipedia.org/wiki/KaTeX");
+
+            URL_Add("PyLaTeX", "https://github.com/JelteF/PyLaTeX/");
+
+            URL_Add("BibTeX", "https://en.wikipedia.org/wiki/BibTeX");
+
+            URL_Add("LaXeTeX", "https://en.wikipedia.org/wiki/XeTeX#Example");
+
+            URL_Add("XeTeX", "https://en.wikipedia.org/wiki/XeTeX");
+
+            URL_Add("Texinfo", "https://en.wikipedia.org/wiki/Texinfo");
+
+            URL_Add("Montpellier", "https://latex-beamer.com/tutorials/beamer-themes/4/#Montpellier");
+
+            URL_Add("TeX4ht", "https://en.wikipedia.org/wiki/TeX4ht");
+
+            URL_Add("PDFtk", "https://en.wikipedia.org/wiki/PDFtk");
+
+            URL_Add("Pdfjam", "https://github.com/pdfjam/pdfjam");
+
+            URL_Add("pdfTeX", "https://tug.org/applications/pdftex/"); // Old: <http://tug.org/applications/pdftex/>
+
+            URL_Add("Beamer", "https://en.wikipedia.org/wiki/Beamer_(LaTeX)");
+
+            URL_Add("PDF", "https://en.wikipedia.org/wiki/Portable_Document_Format");
+
+            URL_Add("PDF files", "https://en.wikipedia.org/wiki/Portable_Document_Format");
 
             URL_Add("hexdump", "https://linux.die.net/man/1/hexdump");
 
@@ -123645,6 +123837,8 @@ namespace OverflowHelper.core
             URL_Add("underrated", "https://en.wiktionary.org/wiki/underrated#Adjective");
 
             URL_Add("iOS 13", "https://en.wikipedia.org/wiki/IOS_13");
+
+            URL_Add("sidebar", "https://en.wiktionary.org/wiki/sidebar#Noun");
 
             URL_Add("navigation bar", "https://en.wikipedia.org/wiki/Navigation_bar");
 
@@ -124633,8 +124827,6 @@ namespace OverflowHelper.core
             URL_Add("synchronised", "https://en.wiktionary.org/wiki/synchronise#Verb");
 
             URL_Add("w3m", "https://en.wikipedia.org/wiki/W3m");
-
-            URL_Add("GNOME Web", "https://en.wikipedia.org/wiki/GNOME_Web");
 
             URL_Add("Falkon", "https://en.wikipedia.org/wiki/Falkon");
 
@@ -126190,8 +126382,6 @@ namespace OverflowHelper.core
 
             URL_Add("emergency", "https://en.wiktionary.org/wiki/emergency#Noun");
 
-            URL_Add("GNOME Terminal", "https://en.wikipedia.org/wiki/GNOME_Terminal");
-
             URL_Add("shipped", "https://en.wiktionary.org/wiki/ship#Verb");
 
             URL_Add("fun fact", "https://en.wiktionary.org/wiki/fun_fact#Noun");
@@ -127271,8 +127461,6 @@ namespace OverflowHelper.core
             URL_Add("H-1B visa", "https://en.wikipedia.org/wiki/H-1B_visa");
 
             URL_Add("migration", "https://en.wiktionary.org/wiki/migration#Noun");
-
-            URL_Add("GNOME 40", "https://en.wikipedia.org/wiki/GNOME#GNOME_40");
 
             URL_Add("WD-40", "https://en.wikipedia.org/wiki/WD-40");
 
@@ -128690,8 +128878,6 @@ namespace OverflowHelper.core
 
             URL_Add("Dapper", "https://en.wikipedia.org/wiki/Dapper_ORM");
 
-            URL_Add("Plutus", "https://en.wikipedia.org/wiki/Cardano_(blockchain_platform)#Technical_aspects");
-
             URL_Add("separation of concerns", "https://en.wikipedia.org/wiki/Separation_of_concerns");
 
             URL_Add("cross-cutting concerns", "https://en.wikipedia.org/wiki/Cross-cutting_concern");
@@ -130020,8 +130206,6 @@ namespace OverflowHelper.core
 
             URL_Add("FiveM", "https://github.com/citizenfx/fivem");
 
-            URL_Add("GObject Introspection", "https://github.com/GNOME/gobject-introspection");
-
             URL_Add("Pycom", "https://github.com/pycom/pycom-documentation");
 
             URL_Add("TensorFlow.NET", "https://github.com/SciSharp/TensorFlow.NET");
@@ -131126,8 +131310,6 @@ namespace OverflowHelper.core
 
             URL_Add("toolkit", "https://en.wiktionary.org/wiki/toolkit#Noun");
 
-            URL_Add("Google Web Toolkit", "https://en.wikipedia.org/wiki/Google_Web_Toolkit");
-
             URL_Add("OpenGL Utility Toolkit", "https://en.wikipedia.org/wiki/OpenGL_Utility_Toolkit");
 
             URL_Add("Glamorous Toolkit", "https://github.com/feenkcom/gtoolkit");
@@ -131138,11 +131320,35 @@ namespace OverflowHelper.core
 
             URL_Add("MKS Toolkit", "https://en.wikipedia.org/wiki/MKS_Toolkit");
 
+            URL_Add("Microsoft Translator", "https://en.wikipedia.org/wiki/Microsoft_Translator#History");
+
             URL_Add("Google Translator Toolkit", "https://en.wikipedia.org/wiki/Google_Translator_Toolkit");
 
             URL_Add("Google Translate", "https://en.wikipedia.org/wiki/Google_Translate");
 
-            URL_Add("Microsoft Translator", "https://en.wikipedia.org/wiki/Microsoft_Translator#History");
+            URL_Add("PageRank", "https://en.wikipedia.org/wiki/PageRank");
+
+            URL_Add("google", "https://en.wiktionary.org/wiki/google#Verb_2");
+
+            URL_Add("googling", "https://en.wiktionary.org/wiki/google#Verb_2");
+
+            URL_Add("googled", "https://en.wiktionary.org/wiki/google#Verb_2");
+
+            URL_Add("googleable", "https://en.wiktionary.org/wiki/googleable#Adjective");
+
+            URL_Add("Google-fu", "https://en.wiktionary.org/wiki/Google-fu#Noun"); // Old: https://en.wiktionary.org/wiki/Google-fu
+
+            URL_Add("Google Street View", "https://en.wikipedia.org/wiki/Google_Street_View");
+
+            URL_Add("iGoogle", "https://en.wikipedia.org/wiki/IGoogle");
+
+            URL_Add("Google Apps Script", "https://en.wikipedia.org/wiki/Google_Apps_Script");
+
+            URL_Add("G Suite", "https://en.wikipedia.org/wiki/Google_Workspace"); // Old: https://en.wikipedia.org/wiki/G_Suite
+
+            URL_Add("Google Hangouts Meet", "https://en.wikipedia.org/wiki/Google_Hangouts#Google_Hangouts_Meet");
+
+            URL_Add("Google Web Toolkit", "https://en.wikipedia.org/wiki/Google_Web_Toolkit");
 
             URL_Add("SWT", "https://en.wikipedia.org/wiki/Standard_Widget_Toolkit");
 
@@ -131244,7 +131450,21 @@ namespace OverflowHelper.core
 
             URL_Add("nonsequential", "https://en.wiktionary.org/wiki/nonsequential#Adjective");
 
+            URL_Add("consequent", "https://en.wiktionary.org/wiki/consequent#Adjective");
+
+            URL_Add("consequently", "https://en.wiktionary.org/wiki/consequently#Adverb");
+
             URL_Add("inconsequential", "https://en.wiktionary.org/wiki/inconsequential#Adjective");
+
+            URL_Add("consequence", "https://en.wiktionary.org/wiki/consequence#Noun");
+
+            URL_Add("consequences", "https://en.wiktionary.org/wiki/consequence#Noun");
+
+            URL_Add("unsequenced", "https://en.wiktionary.org/wiki/unsequenced#Adjective");
+
+            URL_Add("subsequent", "https://en.wiktionary.org/wiki/subsequent#Adjective");
+
+            URL_Add("subsequently", "https://en.wiktionary.org/wiki/subsequently#Adverb");
 
             URL_Add("GNU C", "https://www.gnu.org/software/gnu-c-manual/gnu-c-manual.html");
 
@@ -131539,8 +131759,6 @@ namespace OverflowHelper.core
             URL_Add("Buildroot", "https://en.wikipedia.org/wiki/Buildroot");
 
             URL_Add("Webroot", "https://en.wikipedia.org/wiki/Webroot");
-
-            URL_Add("Rootstock blockchain", "https://blockgeeks.com/guides/rootstock-blockchain/");
 
             URL_Add("rootfs", "https://wiki.debian.org/rootfs");
 
@@ -132455,8 +132673,6 @@ namespace OverflowHelper.core
             URL_Add("nice to meet you", "https://en.wiktionary.org/wiki/nice_to_meet_you#Phrase");
 
             URL_Add("daily stand-up meeting", "https://en.wikipedia.org/wiki/Stand-up_meeting#Software_development");
-
-            URL_Add("Google Hangouts Meet", "https://en.wikipedia.org/wiki/Google_Hangouts#Google_Hangouts_Meet");
 
             URL_Add("Jitsi Meet", "https://en.wikipedia.org/wiki/Jitsi#Jitsi_Meet");
 
@@ -134008,46 +134224,6 @@ namespace OverflowHelper.core
 
             URL_Add("PowerGREP", "https://www.powergrep.com/");
 
-            URL_Add("PDF", "https://en.wikipedia.org/wiki/Portable_Document_Format");
-
-            URL_Add("PDF files", "https://en.wikipedia.org/wiki/Portable_Document_Format");
-
-            URL_Add("PDFtk", "https://en.wikipedia.org/wiki/PDFtk");
-
-            URL_Add("Pdfjam", "https://github.com/pdfjam/pdfjam");
-
-            URL_Add("pdfTeX", "https://tug.org/applications/pdftex/"); // Old: <http://tug.org/applications/pdftex/>
-
-            URL_Add("TeX", "https://en.wikipedia.org/wiki/TeX");
-
-            URL_Add("LaTeX", "https://en.wikipedia.org/wiki/LaTeX");
-
-            URL_Add("AUCTeX", "https://en.wikipedia.org/wiki/AUCTeX");
-
-            URL_Add("LuaTeX", "https://en.wikipedia.org/wiki/LuaTeX");
-
-            URL_Add("KaTeX", "https://en.wikipedia.org/wiki/KaTeX");
-
-            URL_Add("PyLaTeX", "https://github.com/JelteF/PyLaTeX/");
-
-            URL_Add("BibTeX", "https://en.wikipedia.org/wiki/BibTeX");
-
-            URL_Add("LaXeTeX", "https://en.wikipedia.org/wiki/XeTeX#Example");
-
-            URL_Add("XeTeX", "https://en.wikipedia.org/wiki/XeTeX");
-
-            URL_Add("GNOME LaTeX", "https://wiki.gnome.org/Apps/GNOME-LaTeX");
-
-            URL_Add("Texinfo", "https://en.wikipedia.org/wiki/Texinfo");
-
-            URL_Add("Montpellier", "https://latex-beamer.com/tutorials/beamer-themes/4/#Montpellier");
-
-            URL_Add("TeX4ht", "https://en.wikipedia.org/wiki/TeX4ht");
-
-            URL_Add("The TeXbook", "https://archive.org/details/texbook00dona/page/n3/mode/2up");
-
-            URL_Add("Beamer", "https://en.wikipedia.org/wiki/Beamer_(LaTeX)");
-
             URL_Add("PNG", "https://en.wikipedia.org/wiki/Portable_Network_Graphics");
 
             URL_Add("GIF", "https://en.wikipedia.org/wiki/Graphics_Interchange_Format");
@@ -134632,24 +134808,6 @@ namespace OverflowHelper.core
 
             URL_Add("autodelete", "https://en.wiktionary.org/wiki/autodelete#Verb");
 
-            URL_Add("smart contract", "https://en.wikipedia.org/wiki/Smart_contract");
-
-            URL_Add("subcontract", "https://en.wiktionary.org/wiki/subcontract#Verb");
-
-            URL_Add("noncontraction", "https://en.wiktionary.org/wiki/noncontraction#Noun");
-
-            URL_Add("contrary", "https://en.wiktionary.org/wiki/contrary#Noun");
-
-            URL_Add("contradictory", "https://en.wiktionary.org/wiki/contradictory#Adjective");
-
-            URL_Add("contradictions", "https://en.wiktionary.org/wiki/contradiction#Noun");
-
-            URL_Add("contraindication", "https://en.wiktionary.org/wiki/contraindication#Noun");
-
-            URL_Add("contrary to popular belief", "https://en.wiktionary.org/wiki/contrary_to_popular_belief#Phrase");
-
-            URL_Add("contrast", "https://en.wiktionary.org/wiki/contrast#Noun");
-
             URL_Add("self-studying", "https://en.wiktionary.org/wiki/self-study#Noun");
 
             URL_Add("automatic semicolon insertion", "https://en.wikipedia.org/wiki/JavaScript_syntax#Whitespace_and_semicolons");
@@ -134969,18 +135127,6 @@ namespace OverflowHelper.core
             URL_Add("subtleties", "https://en.wiktionary.org/wiki/subtlety#Noun");
 
             URL_Add("XSUB", "https://perldoc.perl.org/perlxs");
-
-            URL_Add("subsequent", "https://en.wiktionary.org/wiki/subsequent#Adjective");
-
-            URL_Add("subsequently", "https://en.wiktionary.org/wiki/subsequently#Adverb");
-
-            URL_Add("consequent", "https://en.wiktionary.org/wiki/consequent#Adjective");
-
-            URL_Add("consequence", "https://en.wiktionary.org/wiki/consequence#Noun");
-
-            URL_Add("consequences", "https://en.wiktionary.org/wiki/consequence#Noun");
-
-            URL_Add("unsequenced", "https://en.wiktionary.org/wiki/unsequenced#Adjective");
 
             URL_Add("question generation", "https://meta.stackoverflow.com/questions/425647/questions-and-answers-success-rate-improval-by-research-with-llm");
 
@@ -135337,8 +135483,6 @@ namespace OverflowHelper.core
             URL_Add("Amazon Linux 2", "https://en.wikipedia.org/wiki/Amazon_Machine_Image#Amazon_Linux_AMI");
 
             URL_Add("BEAM", "https://en.wikipedia.org/wiki/BEAM_(Erlang_virtual_machine)");
-
-            URL_Add("EVM", "https://en.wikipedia.org/wiki/Ethereum#Virtual_machine");
 
             URL_Add("one-hot encoding", "https://en.wikipedia.org/wiki/One-hot#Machine_learning_and_statistics");
 
@@ -139468,12 +139612,6 @@ namespace OverflowHelper.core
             URL_Add("decision tree", "https://en.wikipedia.org/wiki/Decision_tree");
 
             URL_Add("Decision Model and Notation", "https://en.wikipedia.org/wiki/Decision_Model_and_Notation");
-
-            URL_Add("decisional Diffie–Hellman", "https://en.wikipedia.org/wiki/Decisional_Diffie%E2%80%93Hellman_assumption");
-
-            URL_Add("decipher", "https://en.wiktionary.org/wiki/decipher#Verb");
-
-            URL_Add("Diffie–Hellman key exchange", "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange");
 
             URL_Add("shtick", "https://en.wiktionary.org/wiki/shtick#Noun");
 
@@ -144391,48 +144529,6 @@ namespace OverflowHelper.core
 
             URL_Add("Lamb shift", "https://en.wikipedia.org/wiki/Lamb_shift");
 
-            URL_Add("bit stuffing", "https://en.wikipedia.org/wiki/Bit_stuffing");
-
-            URL_Add("bit bang", "https://en.wikipedia.org/wiki/Bit_banging");
-
-            URL_Add("bit banging", "https://en.wiktionary.org/wiki/bit_banging#Noun");
-
-            URL_Add("bit-banding", "https://electronics.stackexchange.com/questions/27550/what-is-bit-banding");
-
-            URL_Add("bitrate", "https://en.wiktionary.org/wiki/bitrate#Noun");
-
-            URL_Add("bitrates", "https://en.wiktionary.org/wiki/bitrate#Noun");
-
-            URL_Add("bitterly", "https://en.wiktionary.org/wiki/bitterly#Adverb");
-
-            URL_Add("bitch", "https://en.wiktionary.org/wiki/bitch#Noun");
-
-            URL_Add("bitcoin", "https://en.wikipedia.org/wiki/Bitcoin");
-
-            URL_Add("Bitly", "https://en.wikipedia.org/wiki/Bitly");
-
-            URL_Add("Bitnami", "https://en.wikipedia.org/wiki/Bitnami#Technology_overview");
-
-            URL_Add("BitLocker", "https://en.wikipedia.org/wiki/BitLocker");
-
-            URL_Add("BitKeeper", "https://en.wikipedia.org/wiki/BitKeeper");
-
-            URL_Add("Bitbucket", "https://en.wikipedia.org/wiki/Bitbucket");
-
-            URL_Add("Bitcoin-Qt", "https://en.bitcoin.it/wiki/Bitcoin-Qt");
-
-            URL_Add("Bitcoin Cash", "https://en.wikipedia.org/wiki/Bitcoin_Cash");
-
-            URL_Add("BitClout", "https://en.wikipedia.org/wiki/BitClout");
-
-            URL_Add("BitChute", "https://en.wikipedia.org/wiki/BitChute");
-
-            URL_Add("Bitwarden", "https://en.wikipedia.org/wiki/Bitwarden");
-
-            URL_Add("BitBake", "https://en.wikipedia.org/wiki/BitBake");
-
-            URL_Add("Bitdefender", "https://en.wikipedia.org/wiki/Bitdefender#Bitdefender_products");
-
             URL_Add("SpaceFM", "https://en.wikipedia.org/wiki/SpaceFM");
 
             URL_Add("Spacemacs", "https://en.wikipedia.org/wiki/Spacemacs");
@@ -144446,8 +144542,6 @@ namespace OverflowHelper.core
             URL_Add("Squarespace", "https://en.wikipedia.org/wiki/Squarespace#Product_/_business_model"); // Old: https://en.wikipedia.org/wiki/Squarespace#Software
 
             URL_Add("Office Space", "https://en.wikipedia.org/wiki/Office_Space");
-
-            URL_Add("G Suite", "https://en.wikipedia.org/wiki/Google_Workspace"); // Old: https://en.wikipedia.org/wiki/G_Suite
 
             URL_Add("SKALE", "https://skale.space/");
 
@@ -144470,8 +144564,6 @@ namespace OverflowHelper.core
             URL_Add("hindsight", "https://en.wiktionary.org/wiki/hindsight#Noun");
 
             URL_Add("insight", "https://en.wiktionary.org/wiki/insight#Noun");
-
-            URL_Add("Craig Wright", "https://en.wikipedia.org/wiki/Satoshi_Nakamoto#Craig_Wright");
 
             URL_Add("eyesight", "https://en.wiktionary.org/wiki/eyesight#Noun");
 
@@ -144663,16 +144755,6 @@ namespace OverflowHelper.core
 
             URL_Add("mileage", "https://en.wiktionary.org/wiki/mileage#Noun");
 
-            URL_Add("block", "https://en.wiktionary.org/wiki/block#Noun");
-
-            URL_Add("blockquote", "https://en.wiktionary.org/wiki/blockquote#Noun");
-
-            URL_Add("’", "https://en.wikipedia.org/wiki/Right_single_quotation_mark");
-
-            URL_Add("blockchain", "https://en.wikipedia.org/wiki/Blockchain");
-
-            URL_Add("uBlock Origin", "https://en.wikipedia.org/wiki/UBlock_Origin");
-
             URL_Add("search", "https://en.wiktionary.org/wiki/search#Verb");
 
             URL_Add("searches", "https://en.wiktionary.org/wiki/search#Verb");
@@ -144718,38 +144800,6 @@ namespace OverflowHelper.core
             URL_Add("style", "https://en.wiktionary.org/wiki/style#Noun");
 
             URL_Add("Polymer", "https://en.wikipedia.org/wiki/Polymer_(library)");
-
-            URL_Add("password reuse", "https://en.wikipedia.org/wiki/Wikipedia:10,000_most_common_passwords#Top_100");
-
-            URL_Add("cipher", "https://en.wikipedia.org/wiki/Cipher");
-
-            URL_Add("ciphertext", "https://en.wikipedia.org/wiki/Ciphertext");
-
-            URL_Add("Vigenère cipher", "https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher");
-
-            URL_Add("Caesar cipher", "https://en.wikipedia.org/wiki/Caesar_cipher");
-
-            URL_Add("XOR cipher", "https://en.wikipedia.org/wiki/XOR_cipher");
-
-            URL_Add("ECB", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Electronic_codebook_(ECB)");
-
-            URL_Add("CTR", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Counter_(CTR)");
-
-            URL_Add("OFB", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Output_feedback_(OFB)");
-
-            URL_Add("Blowfish", "https://en.wikipedia.org/wiki/Blowfish_(cipher)");
-
-            URL_Add("cryptographic", "https://en.wiktionary.org/wiki/cryptographic#Adjective");
-
-            URL_Add("cryptographically", "https://en.wiktionary.org/wiki/cryptographically#Adverb");
-
-            URL_Add("cryptographically secure", "https://en.wikipedia.org/wiki/Cryptographically-secure_pseudorandom_number_generator");
-
-            URL_Add("cryptographic nonce", "https://en.wikipedia.org/wiki/Cryptographic_nonce");
-
-            URL_Add("cryptocurrency", "https://en.wikipedia.org/wiki/Cryptocurrency");
-
-            URL_Add("Cryptographic Message Syntax", "https://en.wikipedia.org/wiki/Cryptographic_Message_Syntax");
 
             URL_Add("P/Invoke", "https://en.wikipedia.org/wiki/Platform_Invocation_Services");
 
@@ -145058,18 +145108,6 @@ namespace OverflowHelper.core
             URL_Add("reexport", "https://en.wiktionary.org/wiki/reexport#Verb");
 
             URL_Add("stylesheet export file", "https://www.saxonica.com/documentation10/#!using-xsl/compiling");
-
-            URL_Add("Performance Monitor", "https://en.wikipedia.org/wiki/Performance_Monitor");
-
-            URL_Add("Network Monitor", "https://en.wikipedia.org/wiki/Microsoft_Network_Monitor");
-
-            URL_Add("Activity Monitor", "https://en.wikipedia.org/wiki/List_of_macOS_components#Activity_Monitor");
-
-            URL_Add("GNOME System Monitor", "https://en.wikipedia.org/wiki/GNOME_Core_Applications#System");
-
-            URL_Add("Open Hardware Monitor", "https://openhardwaremonitor.org/");
-
-            URL_Add("S.M.A.R.T", "https://en.wikipedia.org/wiki/Self-Monitoring,_Analysis_and_Reporting_Technology");
 
             URL_Add("solder", "https://en.wikipedia.org/wiki/Solder");
 
@@ -146953,8 +146991,6 @@ namespace OverflowHelper.core
 
             URL_Add("responding", "https://en.wiktionary.org/wiki/respond#Verb");
 
-            URL_Add("responded", "https://en.wiktionary.org/wiki/respond#Verb");
-
             URL_Add("responsible", "https://en.wiktionary.org/wiki/responsible#Adjective");
 
             URL_Add("responsibility", "https://en.wiktionary.org/wiki/responsibility#Noun");
@@ -147406,8 +147442,6 @@ namespace OverflowHelper.core
             URL_Add("Redditors", "https://en.wiktionary.org/wiki/Redditor#Noun");
 
             URL_Add("Blue Origin", "https://en.wikipedia.org/wiki/Blue_Origin");
-
-            URL_Add("Brownie", "https://eth-brownie.readthedocs.io/en/stable/compile.html");
 
             URL_Add("Bluebird", "https://github.com/petkaantonov/bluebird");
 
@@ -153509,9 +153543,11 @@ namespace OverflowHelper.core
 
             URL_Add("npm-check-updates", "https://github.com/raineorshine/npm-check-updates");
 
+            URL_Add("maximises", "https://en.wiktionary.org/wiki/maximise#Verb");
+
             URL_Add("maximising", "https://en.wiktionary.org/wiki/maximise#Verb");
 
-            URL_Add("maximises", "https://en.wiktionary.org/wiki/maximise#Verb");
+            URL_Add("maximised", "https://en.wiktionary.org/wiki/maximise#Verb");
 
             URL_Add("maximum a posteriori estimation", "https://en.wikipedia.org/wiki/Maximum_a_posteriori_estimation");
 
@@ -156150,6 +156186,40 @@ namespace OverflowHelper.core
             // PHP. Laravel
             correctionAdd("Laravel pusher_", "Laravel Pusher Channels_");
             correctionAdd("pusher_", "Laravel Pusher Channels_");
+
+            correctionAdd("minimium_", "minimum_");
+            correctionAdd("mininum_", "minimum_");
+            correctionAdd("minumum_", "minimum_");
+            correctionAdd("MINIMUM_", "minimum_");
+            correctionAdd("minimun_", "minimum_");
+            correctionAdd("mimimum_", "minimum_");
+            correctionAdd("minmal_", "minimum_");
+            correctionAdd("minium_", "minimum_");
+            correctionAdd("minimu_", "minimum_");
+            correctionAdd("minim_", "minimum_");
+            correctionAdd("minum_", "minimum_");
+            correctionAdd("min_", "minimum_");
+            correctionAdd("Min_", "minimum_");
+
+            correctionAdd("Max imam_", "maximum_");
+            correctionAdd("max imam_", "maximum_");
+            correctionAdd("Maximam_", "maximum_");
+            correctionAdd("maximam_", "maximum_");
+            correctionAdd("maximun_", "maximum_");
+            correctionAdd("Maximun_", "maximum_");
+            correctionAdd("maxium_", "maximum_");
+            correctionAdd("Max_", "maximum_");
+            correctionAdd("max_", "maximum_");
+            correctionAdd("Mx_", "maximum_"); // A true typo
+            correctionAdd("mx_", "maximum_"); // A true typo
+
+            correctionAdd("Mind_", "mind_");
+            correctionAdd("MInd_", "mind_");
+
+            correctionAdd("mints_", "minks_");
+            correctionAdd("minx_", "minks_");
+
+            correctionAdd("mine_", "main_");
 
             // E.g., of JavaScript code
             correctionAdd("minification_", "minify_");
@@ -164142,9 +164212,12 @@ namespace OverflowHelper.core
             correctionAdd("ant_", "want_");
             correctionAdd("wan_", "want_");
 
-            correctionAdd("there are_", "there’re_");
+            correctionAdd("there are_", "there’re_"); // For the cross-reference
             correctionAdd("there'are_", "there’re_");
+            correctionAdd("There 're_", "there’re_");
+            correctionAdd("there 're_", "there’re_");
             correctionAdd("there're_", "there’re_");
+            correctionAdd("There're_", "there’re_");
 
             correctionAdd("they re_", "they’re_");
             correctionAdd("they're_", "they’re_");
@@ -164698,40 +164771,6 @@ namespace OverflowHelper.core
             correctionAdd("torn_", "turn_");
             correctionAdd("run_", "turn_");
 
-            correctionAdd("Max imam_", "maximum_");
-            correctionAdd("max imam_", "maximum_");
-            correctionAdd("Maximam_", "maximum_");
-            correctionAdd("maximam_", "maximum_");
-            correctionAdd("maximun_", "maximum_");
-            correctionAdd("Maximun_", "maximum_");
-            correctionAdd("maxium_", "maximum_");
-            correctionAdd("Max_", "maximum_");
-            correctionAdd("max_", "maximum_");
-            correctionAdd("Mx_", "maximum_"); // A true typo
-            correctionAdd("mx_", "maximum_"); // A true typo
-
-            correctionAdd("minimium_", "minimum_");
-            correctionAdd("mininum_", "minimum_");
-            correctionAdd("minumum_", "minimum_");
-            correctionAdd("MINIMUM_", "minimum_");
-            correctionAdd("minimun_", "minimum_");
-            correctionAdd("mimimum_", "minimum_");
-            correctionAdd("minmal_", "minimum_");
-            correctionAdd("minium_", "minimum_");
-            correctionAdd("minimu_", "minimum_");
-            correctionAdd("minim_", "minimum_");
-            correctionAdd("minum_", "minimum_");
-            correctionAdd("min_", "minimum_");
-            correctionAdd("Min_", "minimum_");
-
-            correctionAdd("Mind_", "mind_");
-            correctionAdd("MInd_", "mind_");
-
-            correctionAdd("mints_", "minks_");
-            correctionAdd("minx_", "minks_");
-
-            correctionAdd("mine_", "main_");
-
             correctionAdd("system administrator_", "administration_"); // For the cross-reference
             correctionAdd("adminstration_", "administration_");
             correctionAdd("admin_", "administration_");
@@ -165210,20 +165249,6 @@ namespace OverflowHelper.core
             correctionAdd("Red Hat Enterprise Linux_", "RHEL_");
             correctionAdd("rhel_", "RHEL_"); // Not strictly necessary (as there is the cross-reference), but it is for a direct lookup.
             correctionAdd("RHE_", "RHEL_"); // Not strictly necessary (as there is the cross-reference), but it is for a direct lookup.
-
-            // Related to Pop!_OS (Linux) and GNOME
-            //
-            // Not to be confused with Ubuntu 18.10 (Cosmic Cuttlefish),
-            // Cosmic C compiler (embedded systems), or Cosmos Keyboards
-            // (a configurator for split mechanical keyboards).
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Pop!_OS#Features>
-            //
-            correctionAdd("Cosmic_", "COSMIC_");
-            correctionAdd("cosmic_", "COSMIC_");
-            correctionAdd("Comic_", "COSMIC_");
 
             // Linux. A Debian version
             //
@@ -169168,6 +169193,9 @@ namespace OverflowHelper.core
             correctionAdd("expetation_", "expectation_");
             correctionAdd("expection_", "expectation_");
 
+            correctionAdd("ressponded_", "responded_");
+            correctionAdd("responsed_", "responded_"); // Possibly a true typo
+
             correctionAdd("responswe_", "response_");
             correctionAdd("ressponse_", "response_");
             correctionAdd("responmse_", "response_"); // A true typo
@@ -170945,6 +170973,20 @@ namespace OverflowHelper.core
             correctionAdd("MFCC_", "Mel-frequency cepstral coefficients_");
 
             correctionAdd("MFC_", "mel-frequency cepstrum_");
+
+            // Related to Pop!_OS (Linux) and GNOME
+            //
+            // Not to be confused with Ubuntu 18.10 (Cosmic Cuttlefish),
+            // Cosmic C compiler (embedded systems), or Cosmos Keyboards
+            // (a configurator for split mechanical keyboards).
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Pop!_OS#Features>
+            //
+            correctionAdd("Cosmic_", "COSMIC_");
+            correctionAdd("cosmic_", "COSMIC_");
+            correctionAdd("Comic_", "COSMIC_");
 
             // C. A book
             //
@@ -173457,8 +173499,6 @@ namespace OverflowHelper.core
 
             URL_Add("methodologies_", "https://en.wiktionary.org/wiki/methodology#Noun");
 
-            URL_Add("blockchain oracle_", "https://en.wikipedia.org/wiki/Blockchain_oracle");
-
             URL_Add("Poppler_", "https://www.freedesktop.org/wiki/Software/poppler/");
 
             URL_Add("The Cathedral and the Bazaar_", "http://www.laputan.org/pub/papers/Cathedral-Paper.pdf");
@@ -173907,10 +173947,6 @@ namespace OverflowHelper.core
 
             URL_Add("customise_", "https://en.wiktionary.org/wiki/customise#Verb");
 
-            URL_Add("DES_", "https://en.wikipedia.org/wiki/Data_Encryption_Standard");
-
-            URL_Add("CBC_", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Cipher_block_chaining_(CBC)");
-
             URL_Add("photonic-crystal fiber_", "https://en.wikipedia.org/wiki/Photonic-crystal_fiber");
 
             URL_Add("versions_", "https://en.wiktionary.org/wiki/version#Noun");
@@ -174268,8 +174304,6 @@ namespace OverflowHelper.core
             URL_Add("Stylus_", "https://en.wikipedia.org/wiki/Stylus_(browser_extension)");
 
             URL_Add("ångström_", "https://en.wikipedia.org/wiki/Angstrom");
-
-            URL_Add("COSMIC_", "https://en.wikipedia.org/wiki/COSMIC_desktop"); // Old: <https://en.wikipedia.org/wiki/Pop!_OS#Features>, <https://en.wikipedia.org/wiki/COSMIC_(desktop_environment)>
 
             URL_Add("hot-swap_", "https://en.wiktionary.org/wiki/hot-swap#Verb");
 
@@ -174812,6 +174846,8 @@ namespace OverflowHelper.core
             URL_Add("reseated_", "https://en.wiktionary.org/wiki/reseat#Verb");
 
             URL_Add("reseating_", "https://en.wikipedia.org/wiki/Electrical_connector#Failure_modes");
+
+            URL_Add("responded_", "https://en.wiktionary.org/wiki/respond#Verb");
 
             URL_Add("response_", "https://en.wiktionary.org/wiki/response#Noun");
 
@@ -175770,6 +175806,14 @@ namespace OverflowHelper.core
             URL_Add("Definition of Done_", "https://en.wikipedia.org/wiki/Scrum_(software_development)#Sprint_retrospective");
 
             URL_Add("CDC_", "https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention");
+
+            URL_Add("blockchain oracle_", "https://en.wikipedia.org/wiki/Blockchain_oracle");
+
+            URL_Add("DES_", "https://en.wikipedia.org/wiki/Data_Encryption_Standard");
+
+            URL_Add("CBC_", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Cipher_block_chaining_(CBC)");
+
+            URL_Add("COSMIC_", "https://en.wikipedia.org/wiki/COSMIC_desktop"); // Old: <https://en.wikipedia.org/wiki/Pop!_OS#Features>, <https://en.wikipedia.org/wiki/COSMIC_(desktop_environment)>
 
         } //addLookupData_alternativeWordSet()
 
@@ -176749,19 +176793,6 @@ namespace OverflowHelper.core
 
             // A C / C++ Standard Library function
             correctionAdd("exit__", "exit()__");
-
-            // Linux / Ubuntu
-            //
-            // GNOME / GTK. Related: Zenity, 'dialog', and 'xmessage'
-            //
-            // We need a better reference (it requires both JavaScript
-            // and manually entering "notify-send")
-            //
-            // Alternative URLs:
-            //
-            //   <https://manned.org/notify-send>
-            //
-            correctionAdd("alert__", "notify-send__");
 
             correctionAdd("main__", "main()__");
 
@@ -181222,6 +181253,16 @@ namespace OverflowHelper.core
             // The SQL thing
             correctionAdd("like__", "LIKE__");
 
+            // Databases?
+            //
+            // Alternative URLs:
+            //
+            //   <https://dba.stackexchange.com/tags/change-data-capture/info>
+            //   <https://dba.stackexchange.com/questions/tagged/cdc>
+            //     Tag synonym
+            //
+            correctionAdd("CDC__", "change data capture__");
+
             // MySQL
             //
             // Note: "mysql" is the literal name of the (system) database
@@ -181343,6 +181384,19 @@ namespace OverflowHelper.core
             correctionAdd("Codeblocks__", "Code::Blocks__");
             correctionAdd("codeblock__", "Code::Blocks__");
             correctionAdd("CB__", "Code::Blocks__"); // Definitely a SIA
+
+            // Linux / Ubuntu
+            //
+            // GNOME / GTK. Related: Zenity, 'dialog', and 'xmessage'
+            //
+            // We need a better reference (it requires both JavaScript
+            // and manually entering "notify-send")
+            //
+            // Alternative URLs:
+            //
+            //   <https://manned.org/notify-send>
+            //
+            correctionAdd("alert__", "notify-send__");
 
             // A book. For the reverse
             //
@@ -182700,6 +182754,8 @@ namespace OverflowHelper.core
             URL_Add("Stack Overflow for Teams__", "https://stackoverflow.design/brand/copywriting/naming/#specific-plans"); // Old: https://meta.stackoverflow.com/tags/stack-overflow-for-teams/info
 
             URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
+
+            URL_Add("change data capture__", "https://en.wikipedia.org/wiki/Change_data_capture");
 
         } //addLookupData_alternativeWordSet2()
 
