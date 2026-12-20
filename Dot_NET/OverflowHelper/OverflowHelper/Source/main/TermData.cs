@@ -10086,6 +10086,8 @@ namespace OverflowHelper.core
             correctionAdd("girlz", "girls");
 
             correctionAdd("wuman", "woman");
+            correctionAdd("W***", "woman");
+            correctionAdd("w***", "woman");
 
             correctionAdd("womans", "women");
             correctionAdd("wimens", "women");
@@ -11150,6 +11152,34 @@ namespace OverflowHelper.core
             correctionAdd("exercise to the reader", "exercise for the reader");
 
             correctionAdd("ereader", "e-reader");
+
+            // Note: "die" is in an alternative word set
+            correctionAdd("dieing", "dying");
+            correctionAdd("dyeing", "dying");
+            correctionAdd("dieng", "dying");
+            correctionAdd("dyeng", "dying");
+
+            correctionAdd("dieded", "died");
+            correctionAdd("Die*d", "died");
+            correctionAdd("die*d", "died");
+            correctionAdd("Died", "died");
+
+            correctionAdd("die on a pyre", "hill to die on");
+
+            correctionAdd("downill", "downhill");
+
+            correctionAdd("die-hard", "diehard");
+            correctionAdd("die hard", "diehard");
+
+            correctionAdd("obit", "obituary");
+
+            correctionAdd("Obits", "obituaries");
+            correctionAdd("obits", "obituaries");
+
+            correctionAdd("diatetics", "dietetics");
+
+            correctionAdd("Diet-Pi", "DietPi");
+            correctionAdd("DietPI", "DietPi");
 
             correctionAdd("sharted", "shared");
             correctionAdd("Shares", "shared");
@@ -13836,6 +13866,7 @@ namespace OverflowHelper.core
             correctionAdd("Debian Etch", "Debian 4.0 (Etch)");
             correctionAdd("debian etch", "Debian 4.0 (Etch)");
             correctionAdd("Etch", "Debian 4.0 (Etch)");
+            correctionAdd("etch", "Debian 4.0 (Etch)");
 
             // Linux
             correctionAdd("debian lenny", "Debian 5.0 (Lenny)");
@@ -14059,8 +14090,9 @@ namespace OverflowHelper.core
             correctionAdd("Ubuntu Hardy", "Ubuntu 8.04 (Hardy Heron)");
             correctionAdd("Ubuntu 8.04", "Ubuntu 8.04 (Hardy Heron)");
             correctionAdd("Hardy Heron", "Ubuntu 8.04 (Hardy Heron)");
-            correctionAdd("Hardy", "Ubuntu 8.04 (Hardy Heron)");
             correctionAdd("08.04", "Ubuntu 8.04 (Hardy Heron)");
+            correctionAdd("Hardy", "Ubuntu 8.04 (Hardy Heron)");
+            correctionAdd("hardy", "Ubuntu 8.04 (Hardy Heron)");
             correctionAdd("8.04", "Ubuntu 8.04 (Hardy Heron)");
 
             correctionAdd("Linux Ubuntu Intrepid Ibex", "Ubuntu 8.10 (Intrepid Ibex)");
@@ -14106,7 +14138,10 @@ namespace OverflowHelper.core
             correctionAdd("Ubuntu 10.10", "Ubuntu 10.10 (Maverick Meerkat)");
             correctionAdd("ubuntu 10.10", "Ubuntu 10.10 (Maverick Meerkat)");
             correctionAdd("ubuntu 1.10", "Ubuntu 10.10 (Maverick Meerkat)");
+            correctionAdd("Mavericks", "Ubuntu 10.10 (Maverick Meerkat)");
+            correctionAdd("mavericks", "Ubuntu 10.10 (Maverick Meerkat)");
             correctionAdd("Maverick", "Ubuntu 10.10 (Maverick Meerkat)");
+            correctionAdd("maverick", "Ubuntu 10.10 (Maverick Meerkat)");
             correctionAdd("Meerkat", "Ubuntu 10.10 (Maverick Meerkat)");
             correctionAdd("10.10", "Ubuntu 10.10 (Maverick Meerkat)");
             correctionAdd("1.10", "Ubuntu 10.10 (Maverick Meerkat)");
@@ -15704,12 +15739,14 @@ namespace OverflowHelper.core
             correctionAdd("HDR", "high dynamic range");
             correctionAdd("hdr", "high dynamic range");
 
-            correctionAdd("re-arrange", "rearrange");
-            correctionAdd("Rearrange", "rearrange");
+            correctionAdd("arange", "arrange");
+
+            correctionAdd("arrnaging", "arranging");
 
             correctionAdd("arrangment", "arrangement");
 
-            correctionAdd("arrnaging", "arranging");
+            correctionAdd("re-arrange", "rearrange");
+            correctionAdd("Rearrange", "rearrange");
 
             correctionAdd("pre-arranged", "prearranged");
 
@@ -24952,31 +24989,6 @@ namespace OverflowHelper.core
 
             correctionAdd("succomb", "succumb");
             correctionAdd("succom", "succumb");
-
-            // Note: "die" is in an alternative word set
-            correctionAdd("dieing", "dying");
-            correctionAdd("dyeing", "dying");
-            correctionAdd("dieng", "dying");
-            correctionAdd("dyeng", "dying");
-
-            correctionAdd("dieded", "died");
-
-            correctionAdd("die on a pyre", "hill to die on");
-
-            correctionAdd("downill", "downhill");
-
-            correctionAdd("die-hard", "diehard");
-            correctionAdd("die hard", "diehard");
-
-            correctionAdd("obit", "obituary");
-
-            correctionAdd("Obits", "obituaries");
-            correctionAdd("obits", "obituaries");
-
-            correctionAdd("diatetics", "dietetics");
-
-            correctionAdd("DietPI", "DietPi");
-            correctionAdd("Diet-Pi", "DietPi");
 
             // Unix / Linux
             correctionAdd("system V", "System V");
@@ -40513,7 +40525,9 @@ namespace OverflowHelper.core
             // Statistics / probability
             correctionAdd("boxplot", "box plot");
 
+            correctionAdd("Scatter plot", "scatter plot");
             correctionAdd("scatterplot", "scatter plot");
+            correctionAdd("Scatterplot", "scatter plot");
 
             // Not a typo... (***not*** 'screen')
             correctionAdd("Scree plot", "scree plot");
@@ -50671,6 +50685,7 @@ namespace OverflowHelper.core
             correctionAdd("please post it here", "DenverCoder9");
             correctionAdd("with future readers", "DenverCoder9");
             correctionAdd("What was the result", "DenverCoder9");
+            correctionAdd("share your findings", "DenverCoder9");
             correctionAdd("Please let us know", "DenverCoder9");
             correctionAdd("we will never know", "DenverCoder9");
             correctionAdd("For future readers", "DenverCoder9");
@@ -60444,6 +60459,7 @@ namespace OverflowHelper.core
             correctionAdd("new fangled", "newfangled");
             correctionAdd("new-fangled", "newfangled");
 
+            correctionAdd("supernoob", "newbie");
             correctionAdd("newwbie", "newbie");
             correctionAdd("new bee", "newbie");
             correctionAdd("new for", "newbie");
@@ -80454,17 +80470,6 @@ namespace OverflowHelper.core
 
             correctionAdd("obnoxiosly", "obnoxiously");
 
-            correctionAdd("b**ch", "bitch");
-            correctionAdd("B*tch", "bitch");
-            correctionAdd("b*tch", "bitch");
-            correctionAdd("B*TCH", "bitch");
-            correctionAdd("B***H", "bitch");
-            correctionAdd("B***h", "bitch");
-            correctionAdd("b***h", "bitch");
-
-            correctionAdd("son of a gun", "son of a bitch");
-            correctionAdd("sonofagun", "son of a bitch");
-
             correctionAdd("bitchute", "BitChute");
             correctionAdd("Bitchute", "BitChute");
 
@@ -85562,6 +85567,7 @@ namespace OverflowHelper.core
             correctionAdd("disasembling", "disassembling");
             correctionAdd("Diassembling", "disassembling");
             correctionAdd("disassembing", "disassembling");
+            correctionAdd("disssembling", "disassembling");
             correctionAdd("dissembling", "disassembling");
 
             correctionAdd("dissassembled", "disassembled");
@@ -91109,6 +91115,7 @@ namespace OverflowHelper.core
             correctionAdd("Jamesdonkey J2", "Keychron J2 (80%)");
             correctionAdd("JamesDonkey J2", "Keychron J2 (80%)"); // JamesDonkey is the correct spelling
             correctionAdd("Keychron J2", "Keychron J2 (80%)");
+            correctionAdd("J2 QMK", "Keychron J2 (80%)");
             correctionAdd("j2", "Keychron J2 (80%)");
             correctionAdd("J2", "Keychron J2 (80%)");
 
@@ -95813,6 +95820,14 @@ namespace OverflowHelper.core
             //
             //   <https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k10_he>
             //     Note: In a new Git branch, "hall_effect_playground"
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.ifixit.com/Guide/Keychron+K10+HE+Battery+Replacement/228234>
+            //     Keychron K10 HE Battery Replacement
+            //
+            //     But it likely misses that there is a hidden screw
+            //     under the plastic cover.
             //
             correctionAdd("Keychron K10 HE", "Keychron K10 HE (100%)");
             correctionAdd("keychron k10 he", "Keychron K10 HE (100%)");
@@ -110412,6 +110427,7 @@ namespace OverflowHelper.core
             correctionAdd("PDQ", "pretty damned quick");
 
             correctionAdd("Damn", "damn");
+            correctionAdd("d@mn", "damn");
             correctionAdd("d--m", "damn");
             correctionAdd("d--n", "damn");
             correctionAdd("dam", "damn");
@@ -110467,6 +110483,8 @@ namespace OverflowHelper.core
             correctionAdd("shaatty", "shitty");
             correctionAdd("shit*y", "shitty");
             correctionAdd("sh*tty", "shitty");
+            correctionAdd("SH***Y", "shitty");
+            correctionAdd("sh***y", "shitty");
             correctionAdd("$itty", "shitty");
 
             correctionAdd("shitiest", "shittiest");
@@ -110543,6 +110561,24 @@ namespace OverflowHelper.core
 
             correctionAdd("c *nt", "cunt");
             correctionAdd("c*nt", "cunt");
+            correctionAdd("c**t", "cunt");
+
+            correctionAdd("B***DS", "bitch");
+            correctionAdd("b***ds", "bitch");
+            correctionAdd("B*****", "bitch");
+            correctionAdd("b*****", "bitch");
+            correctionAdd("b**ch", "bitch");
+            correctionAdd("B*tch", "bitch");
+            correctionAdd("b*tch", "bitch");
+            correctionAdd("B*TCH", "bitch");
+            correctionAdd("B***H", "bitch");
+            correctionAdd("B***h", "bitch");
+            correctionAdd("b***h", "bitch");
+            correctionAdd("B*CH", "bitch");
+            correctionAdd("b*ch", "bitch");
+
+            correctionAdd("son of a gun", "son of a bitch");
+            correctionAdd("sonofagun", "son of a bitch");
 
             correctionAdd("sk", "suck");
 
@@ -110586,9 +110622,13 @@ namespace OverflowHelper.core
 
             correctionAdd("motherf***er", "motherfucker");
             correctionAdd("MOTHERFUCKER", "motherfucker");
+            correctionAdd("M'F*****KER", "motherfucker");
+            correctionAdd("m'f*****ker", "motherfucker");
             correctionAdd("mother fkr", "motherfucker");
             correctionAdd("mother_fkr", "motherfucker");
             correctionAdd("motherfkr", "motherfucker");
+            correctionAdd("M'F***KER", "motherfucker");
+            correctionAdd("m'f***ker", "motherfucker");
             correctionAdd("mofo", "motherfucker");
             correctionAdd("mfer", "motherfucker");
 
@@ -130583,6 +130623,8 @@ namespace OverflowHelper.core
             URL_Add("DXVK", "https://en.wikipedia.org/wiki/Proton_(software)#Overview");
 
             URL_Add("Akiba Rubinstein", "https://en.wikipedia.org/wiki/Akiba_Rubinstein");
+
+            URL_Add("arrange", "https://en.wiktionary.org/wiki/arrange#Verb");
 
             URL_Add("arranging", "https://en.wiktionary.org/wiki/arrange#Verb");
 
@@ -154815,6 +154857,7 @@ namespace OverflowHelper.core
 
             // Statistics. Machine learning?
             correctionAdd("Logistic Regression_", "logistic regression_");
+            correctionAdd("logisitc regression_", "logistic regression_"); // A true typo
             correctionAdd("LR_", "logistic regression_");
 
             correctionAdd("Computer Vision_", "computer vision_");
@@ -165964,6 +166007,8 @@ namespace OverflowHelper.core
             correctionAdd("shoot_", "shit_");
             correctionAdd("shyte_", "shit_");
             correctionAdd("s*&/!_", "shit_");
+            correctionAdd("SH***_", "shit_");
+            correctionAdd("sh***_", "shit_");
             correctionAdd("shiz_", "shit_");
             correctionAdd("shid_", "shit_");
             correctionAdd("shxt_", "shit_");
@@ -165997,6 +166042,7 @@ namespace OverflowHelper.core
             correctionAdd("poop_", "shit_");
             correctionAdd("sht_", "shit_");
             correctionAdd("shi_", "shit_");
+            correctionAdd("s*t_", "shit_");
             correctionAdd("sh_", "shit_");
 
             correctionAdd("Load of dingo's kidney_", "a load of dingo's kidneys_");
@@ -168977,6 +169023,7 @@ namespace OverflowHelper.core
 
             // The noun
             correctionAdd("screen shot_", "screenshot_");
+            correctionAdd("screeshot_", "screenshot_");
 
             // The irregular verb "lead"
             correctionAdd("leaded_", "led_");
@@ -170842,6 +170889,7 @@ namespace OverflowHelper.core
             correctionAdd("ppt_", "PBT_");
             correctionAdd("PBS_", "PBT_"); // Or is it a keycap 'profile', like the MBK keycap profile? Allegedly, uniform and for 'Penguin Belly Slide', from matt3o <https://yuzukeycaps.com/guides/keycap-profiles/pbs>: <https://matt3o.com/pbs-the-penguin-slides-fast-on-his-belly/>
             correctionAdd("pbs_", "PBT_");
+            correctionAdd("BPT_", "PBT_");
 
             // The (physical) tool
             correctionAdd("Allen wrench_", "Unbrako_");
@@ -177358,6 +177406,7 @@ namespace OverflowHelper.core
             correctionAdd("tedious modifications__", "The mitigation__");
             correctionAdd("possible to mitigate__", "The mitigation__");
             correctionAdd("The blinding light__", "The mitigation__");
+            correctionAdd("can be mitigated__", "The mitigation__");
             correctionAdd("unless modified__", "The mitigation__");
             correctionAdd("the mitatgation__", "The mitigation__");
             correctionAdd("a modification__", "The mitigation__");
@@ -178479,8 +178528,11 @@ namespace OverflowHelper.core
             correctionAdd("fu**ing__", "fucking__");
             correctionAdd("F***ING__", "fucking__");
             correctionAdd("f***ing__", "fucking__");
+            correctionAdd("F****NG__", "fucking__");
+            correctionAdd("f****ng__", "fucking__");
             correctionAdd("F*****G__", "fucking__");
             correctionAdd("f*****g__", "fucking__");
+            correctionAdd("F******__", "fucking__");
             correctionAdd("effing__", "fucking__");
             correctionAdd("fuckin__", "fucking__");
             correctionAdd("fuking__", "fucking__");
@@ -178488,8 +178540,13 @@ namespace OverflowHelper.core
             correctionAdd("F*KiNG__", "fucking__");
             correctionAdd("f*king__", "fucking__");
             correctionAdd("fu*ing__", "fucking__");
+            correctionAdd("F***NG__", "fucking__");
+            correctionAdd("f***ng__", "fucking__");
+            correctionAdd("F****G__", "fucking__");
             correctionAdd("F****g__", "fucking__");
             correctionAdd("f****g__", "fucking__");
+            correctionAdd("F*****__", "fucking__");
+            correctionAdd("f*****__", "fucking__");
             correctionAdd("F*ing__", "fucking__");
             correctionAdd("f*ing__", "fucking__");
             correctionAdd("fking__", "fucking__");
@@ -184256,6 +184313,7 @@ namespace OverflowHelper.core
             correctionAdd("wls_2025q1___", "Git branch \"wls_2025q1\" in Keychron's fork___");
             correctionAdd("wls_2025___", "Git branch \"wls_2025q1\" in Keychron's fork___");
             correctionAdd("wls2025___", "Git branch \"wls_2025q1\" in Keychron's fork___");
+            correctionAdd("wireless___", "Git branch \"wls_2025q1\" in Keychron's fork___");
             correctionAdd("wls___", "Git branch \"wls_2025q1\" in Keychron's fork___");
 
             // Note: The main entry for Keychron's Via clone is
@@ -186877,6 +186935,8 @@ namespace OverflowHelper.core
             correctionAdd("link-only____", "When should answers consisting entirely of cited, copied content be flagged?____");
             correctionAdd("link____", "When should answers consisting entirely of cited, copied content be flagged?____");
 
+            correctionAdd("F****____", "fuck____");
+            correctionAdd("f****____", "fuck____");
             correctionAdd("FUCK____", "fuck____");
             correctionAdd("FORK____", "fuck____");
             correctionAdd("fork____", "fuck____");
