@@ -672,6 +672,8 @@ namespace OverflowHelper.core
 
             correctionAdd("more short", "shorter");
 
+            correctionAdd("shortes", "shortest");
+
             correctionAdd("short", "shorten");
 
             correctionAdd("shortned", "shortened");
@@ -928,6 +930,7 @@ namespace OverflowHelper.core
             correctionAdd("manufacturet", "manufacturer"); // A true typo
             correctionAdd("manufactuer", "manufacturer");
             correctionAdd("manufacture", "manufacturer");
+            correctionAdd("fabricant", "manufacturer"); // It is an English word, but likely due to using a version of English more than 100 years old
             correctionAdd("manu", "manufacturer");
             correctionAdd("Mfgr", "manufacturer");
             correctionAdd("mfgr", "manufacturer");
@@ -2437,6 +2440,9 @@ namespace OverflowHelper.core
             correctionAdd("k-nearest neighbors", "k-nearest neighbors algorithm");
             correctionAdd("k nearest neighbors", "k-nearest neighbors algorithm");
             correctionAdd("nearest neighbors", "k-nearest neighbors algorithm");
+            correctionAdd("Nearest Neighbors", "k-nearest neighbors algorithm");
+            correctionAdd("Nearest Neigbour", "k-nearest neighbors algorithm");
+            correctionAdd("nearest neigbour", "k-nearest neighbors algorithm");
             correctionAdd("k-NN", "k-nearest neighbors algorithm");
             correctionAdd("KNN", "k-nearest neighbors algorithm");
             correctionAdd("knn", "k-nearest neighbors algorithm");
@@ -3089,9 +3095,10 @@ namespace OverflowHelper.core
             correctionAdd("usue", "use");
             correctionAdd("usur", "use");
             correctionAdd("juse", "use");
-            correctionAdd("user", "use");
             correctionAdd("Unse", "use");
             correctionAdd("unse", "use");
+            correctionAdd("user", "use");
+            correctionAdd("User", "use");
             correctionAdd("Use", "use");
             correctionAdd("USe", "use");
             correctionAdd("usd", "use");
@@ -3196,6 +3203,13 @@ namespace OverflowHelper.core
 
             correctionAdd("UNUSED", "unused");
 
+            correctionAdd("non using", "nonuse");
+            correctionAdd("non-use", "nonuse");
+            correctionAdd("non use", "nonuse");
+
+            correctionAdd("dual use", "dual-use");
+            correctionAdd("Dual use", "dual-use");
+
             correctionAdd("use full", "useful");
             correctionAdd("use-full", "useful");
             correctionAdd("userfull", "useful");
@@ -3210,6 +3224,172 @@ namespace OverflowHelper.core
             correctionAdd("usefullness", "usefulness");
 
             correctionAdd("non-useful", "nonuseful");
+
+            correctionAdd("recenltly", "recently");
+            correctionAdd("reciently", "recently");
+            correctionAdd("recentley", "recently");
+            correctionAdd("recenlty", "recently");
+            correctionAdd("recetnly", "recently");
+            correctionAdd("recemtly", "recently");
+            correctionAdd("rexently", "recently"); // A true typo
+            correctionAdd("Recenlty", "recently");
+            correctionAdd("recntly", "recently");
+
+            // A computer cache strategy/algorithm
+            correctionAdd("Least Recently Used", "least recently used");
+            correctionAdd("least-recently-used", "least recently used");
+            correctionAdd("LRU", "least recently used");
+
+            // A computer cache strategy/algorithm
+            correctionAdd("most-recently-used", "most recently used");
+            correctionAdd("MRU", "most recently used");
+
+            correctionAdd("acuse", "accuse");
+
+            // Note: "cause" and "caused" are an alternative word set
+            correctionAdd("causees", "causes");
+            correctionAdd("cuases", "causes");
+
+            correctionAdd("coursing", "causing");
+            correctionAdd("Coursing", "causing");
+
+            correctionAdd("worthy case", "worthy cause");
+
+            correctionAdd("root", "root user");
+
+            // Alternative URL:
+            //
+            //   <https://ludwig.guru/s/rooted+in+the+past  (existing)>
+            //
+            correctionAdd("routed in", "rooted in");
+
+            correctionAdd("un-rooted", "unrooted");
+
+            correctionAdd("Route Cause", "root cause");
+            correctionAdd("route cause", "root cause");
+            correctionAdd("Root Cause", "root cause");
+            correctionAdd("Root cause", "root cause");
+            correctionAdd("roor cause", "root cause"); // A true typo
+            correctionAdd("rootcause", "root cause");
+
+            //correctionAdd("bec", "because"); // Should really be "bec.".  It broke with some recent changes!!!
+            correctionAdd("bececause", "because");
+            correctionAdd("because4", "because"); // A true typo
+            correctionAdd("becaouse", "because"); // Misspelling
+            correctionAdd("becaause", "because"); // Misspelling
+            correctionAdd("Beecause", "because");
+            correctionAdd("beacause", "because"); // Likely a typo
+            correctionAdd("beacuase", "because"); // Misspelling
+            correctionAdd("beecause", "because");
+            correctionAdd("be cause", "because");
+            correctionAdd("Beacause", "because");
+            correctionAdd("bauceuse", "because");
+            correctionAdd("baecause", "because");
+            correctionAdd("lbecause", "because");
+            correctionAdd("becasuse", "because");
+            correctionAdd("beacouse", "because");
+            correctionAdd("becuase", "because");
+            correctionAdd("becouse", "because");
+            correctionAdd("beacuse", "because"); // Misspelling
+            correctionAdd("Becuase", "because"); // Not 100% correct - casing.
+            correctionAdd("becaise", "because");
+            correctionAdd("bacause", "because");
+            correctionAdd("Beacuse", "because"); // Not 100% correct - casing.
+            correctionAdd("becayse", "because");
+            correctionAdd("Because", "because");
+            correctionAdd("becanse", "because");
+            correctionAdd("becasue", "because");
+            correctionAdd("Becasue", "because"); // Not 100% correct - casing.
+            correctionAdd("becEuse", "because");
+            correctionAdd("beceuse", "because");
+            correctionAdd("Becouse", "because");
+            correctionAdd("becquse", "because");
+            correctionAdd("Beecuse", "because");
+            correctionAdd("beecuse", "because");
+            correctionAdd("becauce", "because");
+            correctionAdd("becauae", "because");
+            correctionAdd("beacsue", "because");
+            correctionAdd("becaus", "because");
+            correctionAdd("Becaus", "because");
+            correctionAdd("beazse", "because");
+            correctionAdd("becase", "because"); // Likely a typo
+            correctionAdd("beause", "because"); // Misspelling
+            correctionAdd("becuse", "because"); // Misspelling
+            correctionAdd("Becuse", "because"); // A true typo
+            correctionAdd("becaue", "because"); // Misspelling
+            correctionAdd("Bcause", "because"); // Not 100% correct - casing.
+            correctionAdd("beacus", "because");
+            correctionAdd("becors", "because");
+            correctionAdd("Becase", "because");
+            correctionAdd("becose", "because");
+            correctionAdd("'Cause", "because");
+            correctionAdd("'cause", "because");
+            correctionAdd("’Cause", "because");
+            correctionAdd("’cause", "because");
+            correctionAdd("caused", "because");
+            correctionAdd("beacue", "because");
+            correctionAdd("becurs", "because");
+            correctionAdd("becos", "because");
+            correctionAdd("becoz", "because");
+            correctionAdd("becuz", "because");
+            correctionAdd("b'caz", "because");
+            correctionAdd("b'cos", "because");
+            correctionAdd("cause", "because");
+            correctionAdd("couse", "because");
+            correctionAdd("Cause", "because"); // Not 100% correct - casing.
+            correctionAdd("cuase", "because");
+            correctionAdd("bcoz", "because");
+            correctionAdd("Bcoz", "because");
+            correctionAdd("cose", "because");
+            correctionAdd("'cos", "because");
+            correctionAdd("Bcuz", "because");
+            correctionAdd("bcuz", "because");
+            correctionAdd("bocz", "because");
+            correctionAdd("bcse", "because");
+            correctionAdd("bcos", "because");
+            correctionAdd("Bcaz", "because");
+            correctionAdd("bcaz", "because");
+            correctionAdd("B'se", "because");
+            correctionAdd("b/c", "because");
+            correctionAdd("bcs", "because");
+            correctionAdd("Bcz", "because"); // Not 100% correct - casing.
+            correctionAdd("bcz", "because");
+            correctionAdd("cuz", "because");
+            correctionAdd("Coz", "because"); // Not 100% correct - casing.
+            correctionAdd("coz", "because");
+            correctionAdd("Cos", "because");
+            correctionAdd("cos", "because");
+            correctionAdd("Cuz", "because"); // Not 100% correct - casing.
+            correctionAdd("cux", "because"); // A typo of "coz"...
+            correctionAdd("kuz", "because");
+            correctionAdd("B/c", "because");
+            correctionAdd("b.c", "because");
+            correctionAdd("cus", "because");
+            correctionAdd("bec", "because");
+            correctionAdd("cz", "because");
+            correctionAdd("Bc", "because");
+            correctionAdd("bc", "because"); // Does it conflict?
+
+            correctionAdd("Clause", "clause");
+
+            // Forum software
+            //
+            // Alternative URLs:
+            //
+            //  <https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/>
+            //    Trust levels
+            //
+            //  <https://blog.discourse.org/2016/12/discourse-new-user-tips-and-tricks/>
+            //    Discourse new user tips and tricks
+            //
+            //  <https://discover.discourse.org/>
+            //    But it seems to work poorly
+            //
+            correctionAdd("discourse", "Discourse");
+            correctionAdd("Discource", "Discourse");
+
+            correctionAdd("Dual role", "dual role");
+            correctionAdd("dual-role", "dual role");
 
             correctionAdd("sysytem", "system");
             correctionAdd("systenm", "system");
@@ -3311,14 +3491,6 @@ namespace OverflowHelper.core
             correctionAdd("CS50x", "Harvard CS50");
             correctionAdd("CS50", "Harvard CS50");
             correctionAdd("cs50", "Harvard CS50");
-
-            correctionAdd("causees", "causes");
-            correctionAdd("cuases", "causes");
-
-            correctionAdd("coursing", "causing");
-            correctionAdd("Coursing", "causing");
-
-            correctionAdd("worthy case", "worthy cause");
 
             // The common noun, not the keyboard key
             correctionAdd("space bar", "space"); // Mostly for cross-references
@@ -8659,6 +8831,52 @@ namespace OverflowHelper.core
 
             correctionAdd("PSTREE", "pstree");
 
+            correctionAdd("werehouse", "warehouse");
+            correctionAdd("warehoue", "warehouse");
+
+            correctionAdd("after-market", "aftermarket");
+            correctionAdd("after market", "aftermarket");
+
+            correctionAdd("Stock market", "stock market");
+
+            correctionAdd("stock broker", "stockbroker");
+
+            correctionAdd("hedgefund", "hedge fund");
+
+            // Stock market related
+            correctionAdd("OHLC", "open-high-low-close chart");
+
+            // Stock market related
+            correctionAdd("spx index", "S&P 500");
+            correctionAdd("SPX Index", "S&P 500");
+            correctionAdd("S&P500", "S&P 500");
+            correctionAdd("SP500", "S&P 500");
+            correctionAdd("SPX", "S&P 500");
+
+            // Stock market related
+            correctionAdd("blue chip", "bluechip");
+            correctionAdd("Blue-chip", "bluechip");
+            correctionAdd("blue-chip", "bluechip");
+
+            correctionAdd("market place", "marketplace");
+
+            correctionAdd("dutch auction", "Dutch auction");
+
+            correctionAdd("super market", "supermarket");
+            correctionAdd("Super Marker", "supermarket");
+            correctionAdd("super marker", "supermarket");
+
+            // Note: "set" is in an alternative word set
+            correctionAdd("sub set", "subset");
+            correctionAdd("sub-set", "subset");
+
+            correctionAdd("super set", "superset");
+            correctionAdd("super-set", "superset");
+            correctionAdd("SuperSet", "superset");
+
+            correctionAdd("whole-sale", "wholesale");
+            correctionAdd("whole sale", "wholesale");
+
             correctionAdd("go amis", "go amiss");
 
             correctionAdd("hitted", "hit");
@@ -10456,9 +10674,10 @@ namespace OverflowHelper.core
             correctionAdd("annot", "cannot");
             correctionAdd("cnnot", "cannot");
 
-            correctionAdd("coulld", "could");
             correctionAdd("caould", "could");
+            correctionAdd("coulld", "could");
             correctionAdd("coluld", "could");
+            correctionAdd("cuould", "could");
             correctionAdd("coult", "could");
             correctionAdd("coudl", "could");
             correctionAdd("cpuld", "could"); // A true typo
@@ -17566,52 +17785,6 @@ namespace OverflowHelper.core
 
             correctionAdd("telco", "telecommunications company");
 
-            correctionAdd("werehouse", "warehouse");
-            correctionAdd("warehoue", "warehouse");
-
-            correctionAdd("after-market", "aftermarket");
-            correctionAdd("after market", "aftermarket");
-
-            correctionAdd("Stock market", "stock market");
-
-            correctionAdd("stock broker", "stockbroker");
-
-            correctionAdd("hedgefund", "hedge fund");
-
-            // Stock market related
-            correctionAdd("OHLC", "open-high-low-close chart");
-
-            // Stock market related
-            correctionAdd("spx index", "S&P 500");
-            correctionAdd("SPX Index", "S&P 500");
-            correctionAdd("S&P500", "S&P 500");
-            correctionAdd("SP500", "S&P 500");
-            correctionAdd("SPX", "S&P 500");
-
-            // Stock market related
-            correctionAdd("blue chip", "bluechip");
-            correctionAdd("Blue-chip", "bluechip");
-            correctionAdd("blue-chip", "bluechip");
-
-            correctionAdd("market place", "marketplace");
-
-            correctionAdd("dutch auction", "Dutch auction");
-
-            correctionAdd("super market", "supermarket");
-            correctionAdd("Super Marker", "supermarket");
-            correctionAdd("super marker", "supermarket");
-
-            // Note: "set" is in an alternative word set
-            correctionAdd("sub set", "subset");
-            correctionAdd("sub-set", "subset");
-
-            correctionAdd("super set", "superset");
-            correctionAdd("super-set", "superset");
-            correctionAdd("SuperSet", "superset");
-
-            correctionAdd("whole-sale", "wholesale");
-            correctionAdd("whole sale", "wholesale");
-
             correctionAdd("speack", "speak");
             correctionAdd("speek", "speak");
             correctionAdd("soeak", "speak");
@@ -18147,8 +18320,19 @@ namespace OverflowHelper.core
             correctionAdd("Worse case", "worst-case");
             correctionAdd("worse case", "worst-case");
 
+            correctionAdd("scenerio", "scenario");
+            correctionAdd("Scanario", "scenario");
+            correctionAdd("scanario", "scenario");
+            correctionAdd("scnario", "scenario");
+            correctionAdd("senario", "scenario");
+
+            correctionAdd("scenarions", "scenarios");
+            correctionAdd("scenaria", "scenarios");
+
             correctionAdd("worst case scenario", "worst-case scenario");
             correctionAdd("Worst case scenario", "worst-case scenario");
+
+            correctionAdd("best case scenario", "best-case scenario");
 
             correctionAdd("edge-case", "edge case");
             correctionAdd("edgecase", "edge case");
@@ -18159,8 +18343,6 @@ namespace OverflowHelper.core
 
             correctionAdd("case by case", "case-by-case");
             correctionAdd("case to case", "case-by-case");
-
-            correctionAdd("best case scenario", "best-case scenario");
 
             // The verb
             correctionAdd("shoot down", "shut down"); // !!!!!
@@ -24225,6 +24407,7 @@ namespace OverflowHelper.core
             correctionAdd("andicate", "indicate");
 
             correctionAdd("andicates", "indicates");
+            correctionAdd("inidcates", "indicates");
             correctionAdd("indictes", "indicates");
 
             correctionAdd("indeicated", "indicated");
@@ -32967,6 +33150,7 @@ namespace OverflowHelper.core
             correctionAdd("quintupl", "quintuple");
 
             correctionAdd("Uncertainty", "uncertainty");
+            correctionAdd("uncertanity", "uncertainty"); // A true typo
             correctionAdd("uncertainy", "uncertainty");
 
             correctionAdd("van-der-Waals force", "van der Waals force");
@@ -35446,6 +35630,7 @@ namespace OverflowHelper.core
 
             correctionAdd("re-directs", "redirects");
             correctionAdd("redirecrs", "redirects");
+            correctionAdd("reidrects", "redirects"); // A true typo
 
             correctionAdd("reidrected", "redirected");
             correctionAdd("redircted", "redirected");
@@ -42017,6 +42202,8 @@ namespace OverflowHelper.core
             correctionAdd("Pokemon Go", "Pokémon Go");
             correctionAdd("pokemon", "Pokémon Go");
             correctionAdd("Pokemon", "Pokémon Go");
+            correctionAdd("POKEMAN", "Pokémon Go");
+            correctionAdd("pokeman", "Pokémon Go");
 
             // A computer game (sort of)
             correctionAdd("baby smash", "BabySmash");
@@ -42960,15 +43147,6 @@ namespace OverflowHelper.core
             correctionAdd("StdErr", "standard error");
             correctionAdd("stderr", "standard error");
             correctionAdd("STDERR", "standard error");
-
-            correctionAdd("std deviation", "standard deviation");
-            correctionAdd("standard dev", "standard deviation");
-            correctionAdd("std. dev", "standard deviation");
-            correctionAdd("std dev", "standard deviation");
-            correctionAdd("std-dev", "standard deviation");
-            correctionAdd("stddev", "standard deviation");
-            correctionAdd("s.d", "standard deviation");
-            correctionAdd("sd", "standard deviation");
 
             correctionAdd("flate", "flat");
 
@@ -48604,139 +48782,6 @@ namespace OverflowHelper.core
 
             correctionAdd("setling", "settling");
 
-            correctionAdd("root", "root user");
-
-            // Alternative URL:
-            //
-            //   <https://ludwig.guru/s/rooted+in+the+past  (existing)>
-            //
-            correctionAdd("routed in", "rooted in");
-
-            correctionAdd("un-rooted", "unrooted");
-
-            correctionAdd("Route Cause", "root cause");
-            correctionAdd("route cause", "root cause");
-            correctionAdd("Root Cause", "root cause");
-            correctionAdd("Root cause", "root cause");
-            correctionAdd("roor cause", "root cause"); // A true typo
-            correctionAdd("rootcause", "root cause");
-
-            //correctionAdd("bec", "because"); // Should really be "bec.".  It broke with some recent changes!!!
-            correctionAdd("bececause", "because");
-            correctionAdd("because4", "because"); // A true typo
-            correctionAdd("becaouse", "because"); // Misspelling
-            correctionAdd("becaause", "because"); // Misspelling
-            correctionAdd("Beecause", "because");
-            correctionAdd("beacause", "because"); // Likely a typo
-            correctionAdd("beacuase", "because"); // Misspelling
-            correctionAdd("beecause", "because");
-            correctionAdd("be cause", "because");
-            correctionAdd("Beacause", "because");
-            correctionAdd("bauceuse", "because");
-            correctionAdd("baecause", "because");
-            correctionAdd("lbecause", "because");
-            correctionAdd("becasuse", "because");
-            correctionAdd("beacouse", "because");
-            correctionAdd("becuase", "because");
-            correctionAdd("becouse", "because");
-            correctionAdd("beacuse", "because"); // Misspelling
-            correctionAdd("Becuase", "because"); // Not 100% correct - casing.
-            correctionAdd("becaise", "because");
-            correctionAdd("bacause", "because");
-            correctionAdd("Beacuse", "because"); // Not 100% correct - casing.
-            correctionAdd("becayse", "because");
-            correctionAdd("Because", "because");
-            correctionAdd("becanse", "because");
-            correctionAdd("becasue", "because");
-            correctionAdd("Becasue", "because"); // Not 100% correct - casing.
-            correctionAdd("becEuse", "because");
-            correctionAdd("beceuse", "because");
-            correctionAdd("Becouse", "because");
-            correctionAdd("becquse", "because");
-            correctionAdd("Beecuse", "because");
-            correctionAdd("beecuse", "because");
-            correctionAdd("becauce", "because");
-            correctionAdd("becauae", "because");
-            correctionAdd("beacsue", "because");
-            correctionAdd("becaus", "because");
-            correctionAdd("Becaus", "because");
-            correctionAdd("beazse", "because");
-            correctionAdd("becase", "because"); // Likely a typo
-            correctionAdd("beause", "because"); // Misspelling
-            correctionAdd("becuse", "because"); // Misspelling
-            correctionAdd("Becuse", "because"); // A true typo
-            correctionAdd("becaue", "because"); // Misspelling
-            correctionAdd("Bcause", "because"); // Not 100% correct - casing.
-            correctionAdd("beacus", "because");
-            correctionAdd("becors", "because");
-            correctionAdd("Becase", "because");
-            correctionAdd("becose", "because");
-            correctionAdd("'Cause", "because");
-            correctionAdd("'cause", "because");
-            correctionAdd("’Cause", "because");
-            correctionAdd("’cause", "because");
-            correctionAdd("caused", "because");
-            correctionAdd("beacue", "because");
-            correctionAdd("becurs", "because");
-            correctionAdd("becos", "because");
-            correctionAdd("becoz", "because");
-            correctionAdd("becuz", "because");
-            correctionAdd("b'caz", "because");
-            correctionAdd("b'cos", "because");
-            correctionAdd("cause", "because");
-            correctionAdd("couse", "because");
-            correctionAdd("Cause", "because"); // Not 100% correct - casing.
-            correctionAdd("cuase", "because");
-            correctionAdd("bcoz", "because");
-            correctionAdd("Bcoz", "because");
-            correctionAdd("cose", "because");
-            correctionAdd("'cos", "because");
-            correctionAdd("Bcuz", "because");
-            correctionAdd("bcuz", "because");
-            correctionAdd("bocz", "because");
-            correctionAdd("bcse", "because");
-            correctionAdd("bcos", "because");
-            correctionAdd("Bcaz", "because");
-            correctionAdd("bcaz", "because");
-            correctionAdd("B'se", "because");
-            correctionAdd("b/c", "because");
-            correctionAdd("bcs", "because");
-            correctionAdd("Bcz", "because"); // Not 100% correct - casing.
-            correctionAdd("bcz", "because");
-            correctionAdd("cuz", "because");
-            correctionAdd("Coz", "because"); // Not 100% correct - casing.
-            correctionAdd("coz", "because");
-            correctionAdd("Cos", "because");
-            correctionAdd("cos", "because");
-            correctionAdd("Cuz", "because"); // Not 100% correct - casing.
-            correctionAdd("cux", "because"); // A typo of "coz"...
-            correctionAdd("kuz", "because");
-            correctionAdd("B/c", "because");
-            correctionAdd("b.c", "because");
-            correctionAdd("cus", "because");
-            correctionAdd("bec", "because");
-            correctionAdd("cz", "because");
-            correctionAdd("Bc", "because");
-            correctionAdd("bc", "because"); // Does it conflict?
-
-            correctionAdd("Clause", "clause");
-
-            // Forum software
-            //
-            // Alternative URLs:
-            //
-            //  <https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/>
-            //    Trust levels
-            //
-            //  <https://blog.discourse.org/2016/12/discourse-new-user-tips-and-tricks/>
-            //    Discourse new user tips and tricks
-            //
-            //  <https://discover.discourse.org/>
-            //    But it seems to work poorly
-            //
-            correctionAdd("discourse", "Discourse");
-            correctionAdd("Discource", "Discourse");
-
             // Idiomatic
             correctionAdd("an arm in a leg", "an arm and a leg");
 
@@ -49793,6 +49838,8 @@ namespace OverflowHelper.core
 
             correctionAdd("load-test", "load test");
             correctionAdd("Load-test", "load test");
+
+            correctionAdd("BO", "body odour");
 
             correctionAdd("souirce", "source");
             correctionAdd("sourece", "source");
@@ -51390,6 +51437,7 @@ namespace OverflowHelper.core
 
             correctionAdd("continuate", "continue");
             correctionAdd("countinue", "continue");
+            correctionAdd("conntinue", "continue");
             correctionAdd("contiune", "continue");
             correctionAdd("contiue", "continue");
             correctionAdd("continu", "continue");
@@ -60673,6 +60721,7 @@ namespace OverflowHelper.core
             correctionAdd("benefisial", "beneficial");
             correctionAdd("benefitial", "beneficial");
             correctionAdd("beneifical", "beneficial");
+            correctionAdd("benificial", "beneficial");
             correctionAdd("benefical", "beneficial");
 
             correctionAdd("beneficient", "beneficent");
@@ -65881,6 +65930,7 @@ namespace OverflowHelper.core
             correctionAdd("random forests", "random decision forests");
             correctionAdd("random forest", "random decision forests");
             correctionAdd("Random Forest", "random decision forests");
+            correctionAdd("Random forest", "random decision forests");
             correctionAdd("RandomForests", "random decision forests");
             correctionAdd("randomforests", "random decision forests");
             correctionAdd("RandomForest", "random decision forests");
@@ -67042,6 +67092,12 @@ namespace OverflowHelper.core
 
             correctionAdd("compresional", "compressional");
 
+            // A type of lossless data compression
+            correctionAdd("Huffman Code", "Huffman code");
+            correctionAdd("huffman code", "Huffman code");
+            correctionAdd("Huffman", "Huffman code");
+            correctionAdd("huffman", "Huffman code");
+
             // A compression format.
             correctionAdd("Zip", "ZIP");
             correctionAdd("zip", "ZIP");
@@ -67600,14 +67656,6 @@ namespace OverflowHelper.core
             correctionAdd("haphardsly", "haphazardly");
 
             correctionAdd("Fiasco", "fiasco");
-
-            correctionAdd("scenerio", "scenario");
-            correctionAdd("Scanario", "scenario");
-            correctionAdd("scanario", "scenario");
-            correctionAdd("scnario", "scenario");
-
-            correctionAdd("scenarions", "scenarios");
-            correctionAdd("scenaria", "scenarios");
 
             correctionAdd("reprensent", "represent");
             correctionAdd("repreasent", "represent");
@@ -83767,8 +83815,6 @@ namespace OverflowHelper.core
 
             correctionAdd("skimable", "skimmable");
 
-            correctionAdd("acuse", "accuse");
-
             correctionAdd("home sick", "homesick");
 
             correctionAdd("home-sickness", "homesickness");
@@ -83985,35 +84031,6 @@ namespace OverflowHelper.core
 
             correctionAdd("statefull", "stateful");
             correctionAdd("stafull", "stateful");
-
-            correctionAdd("recenltly", "recently");
-            correctionAdd("reciently", "recently");
-            correctionAdd("recentley", "recently");
-            correctionAdd("recenlty", "recently");
-            correctionAdd("recetnly", "recently");
-            correctionAdd("recemtly", "recently");
-            correctionAdd("rexently", "recently"); // A true typo
-            correctionAdd("Recenlty", "recently");
-            correctionAdd("recntly", "recently");
-
-            // A computer cache strategy/algorithm
-            correctionAdd("Least Recently Used", "least recently used");
-            correctionAdd("least-recently-used", "least recently used");
-            correctionAdd("LRU", "least recently used");
-
-            // A computer cache strategy/algorithm
-            correctionAdd("most-recently-used", "most recently used");
-            correctionAdd("MRU", "most recently used");
-
-            correctionAdd("non using", "nonuse");
-            correctionAdd("non-use", "nonuse");
-            correctionAdd("non use", "nonuse");
-
-            correctionAdd("dual use", "dual-use");
-            correctionAdd("Dual use", "dual-use");
-
-            correctionAdd("Dual role", "dual role");
-            correctionAdd("dual-role", "dual role");
 
             // Is not in the dictionaries...
             correctionAdd("full speed", "full-speed");
@@ -111804,9 +111821,39 @@ namespace OverflowHelper.core
 
             URL_Add("XBee", "https://en.wikipedia.org/wiki/XBee"); // Old: https://en.wikipedia.org/wiki/Digi_International#Wireless
 
+            URL_Add("comprehensive", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
+
+            URL_Add("comprehensible", "https://en.wiktionary.org/wiki/comprehensible#Adjective");
+
             URL_Add("though", "https://en.wiktionary.org/wiki/though#Adverb"); // Old: https://en.wiktionary.org/wiki/though
 
+            URL_Add("comprehensibility", "https://en.wiktionary.org/wiki/comprehensibility#Noun");
+
+            URL_Add("comprehension", "https://en.wiktionary.org/wiki/comprehension#Noun");
+
             URL_Add("RADIUS", "https://en.wikipedia.org/wiki/RADIUS");
+
+            URL_Add("comprehending", "https://en.wiktionary.org/wiki/comprehend#Verb");
+
+            URL_Add("comprehended", "https://en.wiktionary.org/wiki/comprehend#Verb");
+
+            URL_Add("noncomprehensive", "https://en.wiktionary.org/wiki/noncomprehensive#Adjective");
+
+            URL_Add("incomprehensible", "https://en.wiktionary.org/wiki/incomprehensible#Adjective");
+
+            URL_Add("incomprehensibility", "https://en.wiktionary.org/wiki/incomprehensibility#Noun");
+
+            URL_Add("list comprehension", "https://en.wikipedia.org/wiki/List_comprehension#Python"); // Old: https://en.wikipedia.org/wiki/List_comprehension
+
+            URL_Add("compress", "https://en.wiktionary.org/wiki/compress#Verb");
+
+            URL_Add("compressional", "https://en.wiktionary.org/wiki/compressional#Adjective");
+
+            URL_Add("compression", "https://en.wiktionary.org/wiki/compression#Noun");
+
+            URL_Add("compressor", "https://en.wiktionary.org/wiki/compressor#Noun");
+
+            URL_Add("Huffman code", "https://en.wikipedia.org/wiki/Huffman_coding");
 
             URL_Add("ZIP", "https://en.wikipedia.org/wiki/ZIP_%28file_format%29");
 
@@ -111891,8 +111938,6 @@ namespace OverflowHelper.core
             URL_Add("phishing", "https://en.wikipedia.org/wiki/Phishing");
 
             URL_Add("HootSuite", "https://en.wikipedia.org/wiki/HootSuite");
-
-            URL_Add("because", "https://en.wiktionary.org/wiki/because#Conjunction"); // Old: https://en.wiktionary.org/wiki/because
 
             URL_Add("JIT", "https://en.wikipedia.org/wiki/Just-in-time_compilation");
 
@@ -126318,6 +126363,8 @@ namespace OverflowHelper.core
 
             URL_Add("code smell", "https://en.wikipedia.org/wiki/Code_smell");
 
+            URL_Add("body odour", "https://en.wiktionary.org/wiki/body_odour#Noun");
+
             URL_Add("DLNA", "https://en.wikipedia.org/wiki/DLNA");
 
             URL_Add("Ju Wenjun", "https://en.wikipedia.org/wiki/Ju_Wenjun");
@@ -139321,6 +139368,8 @@ namespace OverflowHelper.core
 
             URL_Add("shorter", "https://en.wiktionary.org/wiki/short#Adjective");
 
+            URL_Add("shortest", "https://en.wiktionary.org/wiki/shortest#Adjective");
+
             URL_Add("shorten", "https://en.wiktionary.org/wiki/shorten#Verb");
 
             URL_Add("shortened", "https://en.wiktionary.org/wiki/shorten#Verb");
@@ -140842,6 +140891,10 @@ namespace OverflowHelper.core
             URL_Add("unrooted", "https://en.wiktionary.org/wiki/unrooted#Adjective");
 
             URL_Add("root cause", "https://en.wiktionary.org/wiki/root_cause#Noun");
+
+            URL_Add("worthy cause", "https://dictionary.cambridge.org/example/english/worthy-cause");
+
+            URL_Add("because", "https://en.wiktionary.org/wiki/because#Conjunction"); // Old: https://en.wiktionary.org/wiki/because
 
             URL_Add("square root", "https://en.wiktionary.org/wiki/square_root#Noun");
 
@@ -148757,8 +148810,6 @@ namespace OverflowHelper.core
 
             URL_Add("get used to", "https://dictionary.cambridge.org/us/dictionary/english/get-used-to");
 
-            URL_Add("worthy cause", "https://dictionary.cambridge.org/example/english/worthy-cause");
-
             URL_Add("worst of all", "https://dictionary.cambridge.org/dictionary/english/worst-of-all");
 
             URL_Add("atomic level", "https://dictionary.cambridge.org/example/english/atomic-level");
@@ -150232,8 +150283,6 @@ namespace OverflowHelper.core
             URL_Add("non-Gaussian", "https://en.wiktionary.org/wiki/non-Gaussian#Adjective");
 
             URL_Add("Gaussian blur", "https://en.wikipedia.org/wiki/Gaussian_blur");
-
-            URL_Add("standard deviation", "https://en.wikipedia.org/wiki/Standard_deviation");
 
             URL_Add("Gauss's law", "https://en.wikipedia.org/wiki/Gauss's_law");
 
@@ -153203,37 +153252,9 @@ namespace OverflowHelper.core
 
             URL_Add("Shortcat", "https://www.macworld.com/article/221335/mac-gems-promising-prospect-shortcat-replaces-mouse-clicks-with-keyboard-presses.html");
 
-            URL_Add("comprehending", "https://en.wiktionary.org/wiki/comprehend#Verb");
-
-            URL_Add("comprehended", "https://en.wiktionary.org/wiki/comprehend#Verb");
-
-            URL_Add("comprehensive", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
-
-            URL_Add("comprehension", "https://en.wiktionary.org/wiki/comprehension#Noun");
-
-            URL_Add("comprehensible", "https://en.wiktionary.org/wiki/comprehensible#Adjective");
-
-            URL_Add("comprehensibility", "https://en.wiktionary.org/wiki/comprehensibility#Noun");
-
-            URL_Add("noncomprehensive", "https://en.wiktionary.org/wiki/noncomprehensive#Adjective");
-
-            URL_Add("incomprehensible", "https://en.wiktionary.org/wiki/incomprehensible#Adjective");
-
-            URL_Add("incomprehensibility", "https://en.wiktionary.org/wiki/incomprehensibility#Noun");
-
-            URL_Add("list comprehension", "https://en.wikipedia.org/wiki/List_comprehension#Python"); // Old: https://en.wikipedia.org/wiki/List_comprehension
-
             URL_Add("sensible", "https://en.wiktionary.org/wiki/sensible#Adjective");
 
             URL_Add("CTAN", "https://en.wikipedia.org/wiki/CTAN");
-
-            URL_Add("compress", "https://en.wiktionary.org/wiki/compress#Verb");
-
-            URL_Add("compressional", "https://en.wiktionary.org/wiki/compressional#Adjective");
-
-            URL_Add("compression", "https://en.wiktionary.org/wiki/compression#Noun");
-
-            URL_Add("compressor", "https://en.wiktionary.org/wiki/compressor#Noun");
 
             URL_Add("Adafruit", "https://en.wikipedia.org/wiki/Adafruit_Industries");
 
@@ -154771,6 +154792,41 @@ namespace OverflowHelper.core
             // A CSS-in-JavaScript library
             correctionAdd("emotion_", "Emotion_");
 
+            correctionAdd("sttaing_", "stating_"); // A true typo
+
+            correctionAdd("Static electricity_", "static electricity_");
+            correctionAdd("Static Energy_", "static electricity_");
+            correctionAdd("Static_", "static electricity_");
+            correctionAdd("static_", "static electricity_");
+
+            correctionAdd("std deviation_", "standard deviation_");
+            correctionAdd("standard dev_", "standard deviation_");
+            correctionAdd("std. dev_", "standard deviation_");
+            correctionAdd("std dev_", "standard deviation_");
+            correctionAdd("std-dev_", "standard deviation_");
+            correctionAdd("stddev_", "standard deviation_");
+            correctionAdd("s.d_", "standard deviation_");
+            correctionAdd("sd_", "standard deviation_");
+            correctionAdd("SD_", "standard deviation_");
+
+            // Depending on context, it is isn't a typo of "input"...
+            //
+            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
+            //
+            correctionAdd("Impute_", "impute_");
+            correctionAdd("input_", "impute_");
+            correctionAdd("imput_", "impute_");
+
+            correctionAdd("inputs_", "imputes_");
+
+            correctionAdd("inputting_", "imputing_");
+            correctionAdd("Imputing_", "imputing_");
+
+            // Depending on context, "impute" may not be a typo...
+            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
+            //
+            correctionAdd("inputted_", "imputed_");
+
             // Simulated intelligence. A company
             correctionAdd("anthropic_", "Anthropic_");
             correctionAdd("antropic_", "Anthropic_");
@@ -154845,15 +154901,31 @@ namespace OverflowHelper.core
             //   <https://en.wikipedia.org/wiki/Kernel_method>
             //
             correctionAdd("SVM_", "support vector machine_");
+            correctionAdd("svm_", "support vector machine_");
 
             // Machine learning
             correctionAdd("Support Vector Machines_", "support vector machines_");
             correctionAdd("Support Vector machines_", "support vector machines_");
             correctionAdd("Support Vector Machine_", "support vector machines_");
             correctionAdd("SVMs_", "support vector machines_");
+            correctionAdd("svms_", "support vector machines_");
 
             correctionAdd("higher dimensional_", "higher-dimensional_");
             correctionAdd("HD_", "higher-dimensional_");
+
+            // Alternative URLs:
+            //
+            //   <https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html>
+            //
+            correctionAdd("discriminant function analysis_", "linear discriminant analysis_");
+            correctionAdd("normal discriminant analysis_", "linear discriminant analysis_");
+            correctionAdd("Linear Discriminant Analysis_", "linear discriminant analysis_");
+            correctionAdd("canonical variates analysis_", "linear discriminant analysis_");
+            correctionAdd("CVA_", "linear discriminant analysis_");
+            correctionAdd("LDA_", "linear discriminant analysis_");
+            correctionAdd("NDA_", "linear discriminant analysis_");
+
+            correctionAdd("latent semantic analysis_", "LSA_");
 
             // Statistics. Machine learning?
             correctionAdd("Logistic Regression_", "logistic regression_");
@@ -155870,6 +155942,25 @@ namespace OverflowHelper.core
             correctionAdd("expept_", "expect_");
             correctionAdd("spect_", "expect_");
 
+            correctionAdd("Process Identification Number_", "PID_");
+            correctionAdd("process identification number_", "PID_");
+            correctionAdd("Process Identification_", "PID_");
+            correctionAdd("process identification_", "PID_");
+            correctionAdd("process identifier_", "PID_"); // The official name of it
+            correctionAdd("process ID_", "PID_");
+            correctionAdd("process id_", "PID_");
+            correctionAdd("pid_", "PID_");
+
+            correctionAdd("proseeded_", "proceeded_");
+
+            // The noun
+            correctionAdd("pre-processing_", "preprocessing_");
+
+            // The verb
+            correctionAdd("post-processing_", "postprocessing_");
+
+            correctionAdd("Signal Processing_", "signal processing_");
+
             correctionAdd("operatiing_", "operating_");
 
             correctionAdd("Standard Operating Procedures_", "standard operating procedure_");
@@ -155877,6 +155968,17 @@ namespace OverflowHelper.core
             correctionAdd("S.O.P_", "standard operating procedure_");
             correctionAdd("sop_", "standard operating procedure_");
             correctionAdd("SOP_", "standard operating procedure_");
+
+            correctionAdd("IQ_", "image quality_");
+
+            // E.g., image processing
+            correctionAdd("affinity_", "affine transformation_");
+
+            // Matrix. Matrices.
+            correctionAdd("QR descomposition_", "QR decomposition_");
+            correctionAdd("QR_", "QR decomposition_");
+
+            correctionAdd("Matrix_", "The Matrix_");
 
             // For the expansion
             correctionAdd("RTOS_", "real-time operating system_");
@@ -159362,20 +159464,6 @@ namespace OverflowHelper.core
             correctionAdd("sauters_", "solders_");
             correctionAdd("sauders_", "solders_");
 
-            correctionAdd("Process Identification Number_", "PID_");
-            correctionAdd("process identification number_", "PID_");
-            correctionAdd("Process Identification_", "PID_");
-            correctionAdd("process identification_", "PID_");
-            correctionAdd("process identifier_", "PID_"); // The official name of it
-            correctionAdd("process ID_", "PID_");
-            correctionAdd("process id_", "PID_");
-            correctionAdd("pid_", "PID_");
-
-            // The verb
-            correctionAdd("post-processing_", "postprocessing_");
-
-            correctionAdd("Signal Processing_", "signal processing_");
-
             correctionAdd("qota_", "quota_");
 
             correctionAdd("qotas_", "quotas_");
@@ -160470,15 +160558,6 @@ namespace OverflowHelper.core
 
             // Stack Overflow / Stack Exchange
             correctionAdd("Metasmoke_", "metasmoke_");
-
-            // Stack Overflow / Stack Exchange
-            correctionAdd("Charcoal Project_", "SmokeDetector_");
-            correctionAdd("Charcoal project_", "SmokeDetector_");
-            correctionAdd("Smoke Detector_", "SmokeDetector_");
-            correctionAdd("smoke detector_", "SmokeDetector_");
-            correctionAdd("charcoal_", "SmokeDetector_");
-            correctionAdd("Charcoal_", "SmokeDetector_");
-            correctionAdd("SD_", "SmokeDetector_");
 
             // Stack Overflow
             //
@@ -162068,8 +162147,8 @@ namespace OverflowHelper.core
             correctionAdd("Intel hex_", "Intel HEX_");
             correctionAdd("hex_", "Intel HEX_");
 
-            // A file format. For word processing documents,
-            // spreadsheets, etc.
+            // A file format. For word processing
+            // documents, spreadsheets, etc.
             correctionAdd("ODS_", "ods_");
 
             // COM (and .NET)
@@ -162363,7 +162442,7 @@ namespace OverflowHelper.core
 
             correctionAdd("JWT_", "JSON Web Token_");
 
-            // A macro processor, e.g, for text templates
+            // A macro processor, e.g, for text templates.
             // Linux / Unix.
             //
             correctionAdd("M4_", "m4_");
@@ -162451,17 +162530,6 @@ namespace OverflowHelper.core
             correctionAdd("IneriaJS_", "Inertia.js_");
             correctionAdd("Inertia_", "Inertia.js_");
             correctionAdd("inertia_", "Inertia.js_");
-
-            correctionAdd("IQ_", "image quality_");
-
-            // E.g., image processing
-            correctionAdd("affinity_", "affine transformation_");
-
-            // Matrix. Matrices.
-            correctionAdd("QR descomposition_", "QR decomposition_");
-            correctionAdd("QR_", "QR decomposition_");
-
-            correctionAdd("Matrix_", "The Matrix_");
 
             // System updates as one single image instead
             // of updating individual files
@@ -166236,9 +166304,6 @@ namespace OverflowHelper.core
             correctionAdd("open source_", "Open Source (Stack Exchange site)_");
             correctionAdd("Open Source_", "Open Source (Stack Exchange site)_");
 
-            correctionAdd("engineering_", "Engineering (Stack Exchange site)_");
-            correctionAdd("Engineering_", "Engineering (Stack Exchange site)_"); // Sort of identity mapping
-
             correctionAdd("datascience.stackexchange.com_", "Data Science (Stack Exchange site)_");
             correctionAdd("Data Science SE_", "Data Science (Stack Exchange site)_");
             correctionAdd("datascience.SE_", "Data Science (Stack Exchange site)_");
@@ -166337,21 +166402,6 @@ namespace OverflowHelper.core
             correctionAdd("swrecs_", "Software Recommendations (Stack Exchange site)_");
             correctionAdd("SR_", "Software Recommendations (Stack Exchange site)_");
 
-            correctionAdd("stats.stackexchange.com_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("Stats Stack Exchange_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("Stats stackexchange_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("CrossValidated.SE_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("cross-validated_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("Cross validated_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("Cross Validated_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("cross validated_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("CrossValidated_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("StatsExchange_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("stats.SE_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("Stats.SE_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("stats_", "Cross Validated (Stack Exchange site)_");
-            correctionAdd("Stats_", "Cross Validated (Stack Exchange site)_");
-
             correctionAdd("music Stack Exchange site_", "Music: Practice & Theory (Stack Exchange site)_");
             correctionAdd("Music: Practice & Theory_", "Music: Practice & Theory (Stack Exchange site)_"); // Sort of identity mapping
             correctionAdd("music Stack Exchange_", "Music: Practice & Theory (Stack Exchange site)_");
@@ -166389,6 +166439,21 @@ namespace OverflowHelper.core
             correctionAdd("diy_", "Home Improvement (Stack Exchange site)_");
             correctionAdd("DIY_", "Home Improvement (Stack Exchange site)_");
 
+            correctionAdd("stats.stackexchange.com_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("Stats Stack Exchange_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("Stats stackexchange_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("CrossValidated.SE_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("cross-validated_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("Cross validated_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("Cross Validated_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("cross validated_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("CrossValidated_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("StatsExchange_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("stats.SE_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("Stats.SE_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("stats_", "Cross Validated (Stack Exchange site)_");
+            correctionAdd("Stats_", "Cross Validated (Stack Exchange site)_");
+
             correctionAdd("Stack-exchange Meta_", "Meta Stack Exchange_");
             correctionAdd("Stack exchange Meta_", "Meta Stack Exchange_");
             correctionAdd("meta stock exchange_", "Meta Stack Exchange_");
@@ -166415,38 +166480,6 @@ namespace OverflowHelper.core
             correctionAdd("MSE_", "Meta Stack Exchange_");
 
             correctionAdd("SEDE_", "Stack Exchange Data Explorer_");
-
-            // Depending on context, it is isn't a typo of "input"...
-            //
-            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
-            //
-            correctionAdd("Impute_", "impute_");
-            correctionAdd("input_", "impute_");
-            correctionAdd("imput_", "impute_");
-
-            correctionAdd("inputs_", "imputes_");
-
-            correctionAdd("inputting_", "imputing_");
-            correctionAdd("Imputing_", "imputing_");
-
-            // Depending on context, "impute" may not be a typo...
-            // See e.g. <https://en.wikipedia.org/wiki/Imputation_(statistics)>.
-            //
-            correctionAdd("inputted_", "imputed_");
-
-            // Alternative URLs:
-            //
-            //   <https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html>
-            //
-            correctionAdd("discriminant function analysis_", "linear discriminant analysis_");
-            correctionAdd("normal discriminant analysis_", "linear discriminant analysis_");
-            correctionAdd("Linear Discriminant Analysis_", "linear discriminant analysis_");
-            correctionAdd("canonical variates analysis_", "linear discriminant analysis_");
-            correctionAdd("CVA_", "linear discriminant analysis_");
-            correctionAdd("LDA_", "linear discriminant analysis_");
-            correctionAdd("NDA_", "linear discriminant analysis_");
-
-            correctionAdd("latent semantic analysis_", "LSA_");
 
             correctionAdd("un do_", "undo_");
 
@@ -168193,11 +168226,6 @@ namespace OverflowHelper.core
             correctionAdd("latex_", "LaTex (tag wiki)_");
             correctionAdd("LaTex_", "LaTex (tag wiki)_");
 
-            correctionAdd("[tag:processing]_", "Processing (tag wiki)_");
-            correctionAdd("tag:processing_", "Processing (tag wiki)_");
-            correctionAdd("processing_", "Processing (tag wiki)_");
-            correctionAdd("Processing_", "Processing (tag wiki)_");
-
             correctionAdd("[tag:discord]_", "Discord (tag wiki)_");
             correctionAdd("tag:discord_", "Discord (tag wiki)_");
             correctionAdd("discord_", "Discord (tag wiki)_");
@@ -168633,6 +168661,11 @@ namespace OverflowHelper.core
             correctionAdd("tag:objective-c_", "Objective-C (tag wiki)_");
             correctionAdd("objective-c_", "Objective-C (tag wiki)_");
             correctionAdd("Objective-C_", "Objective-C (tag wiki)_");
+
+            correctionAdd("[tag:processing]_", "Processing (tag wiki)_");
+            correctionAdd("tag:processing_", "Processing (tag wiki)_");
+            correctionAdd("processing_", "Processing (tag wiki)_");
+            correctionAdd("Processing_", "Processing (tag wiki)_");
 
             //// Wrong URL... It should be:
             //
@@ -169462,13 +169495,6 @@ namespace OverflowHelper.core
 
             correctionAdd("DB_", "Deutsche Bahn_");
 
-            correctionAdd("sttaing_", "stating_"); // A true typo
-
-            correctionAdd("Static electricity_", "static electricity_");
-            correctionAdd("Static Energy_", "static electricity_");
-            correctionAdd("Static_", "static electricity_");
-            correctionAdd("static_", "static electricity_");
-
             correctionAdd("bit torrent_", "BitTorrent_");
             correctionAdd("Bit Torrent_", "BitTorrent_");
             correctionAdd("Bittorrent_", "BitTorrent_");
@@ -170004,6 +170030,7 @@ namespace OverflowHelper.core
             correctionAdd("SIP_", "System Integrity Protection_");
 
             correctionAdd("egine_", "engine_");
+            correctionAdd("engin_", "engine_");
 
             // United Kingdom
             correctionAdd("Johnson_", "Boris Johnson_");
@@ -170094,8 +170121,6 @@ namespace OverflowHelper.core
 
             // The food thing...
             correctionAdd("tako_", "taco_");
-
-            correctionAdd("proseeded_", "proceeded_");
 
             correctionAdd("svereral_", "several_");
             correctionAdd("sevreral_", "several_");
@@ -171329,8 +171354,6 @@ namespace OverflowHelper.core
 
             URL_Add("nginx (tag wiki)_", "https://stackoverflow.com/questions/tagged/nginx");
 
-            URL_Add("Processing (tag wiki)_", "https://stackoverflow.com/questions/tagged/processing");
-
             URL_Add("LaTex (tag wiki)_", "https://stackoverflow.com/questions/tagged/latex");
 
             URL_Add("Discord (tag wiki)_", "https://stackoverflow.com/questions/tagged/discord");
@@ -171506,6 +171529,8 @@ namespace OverflowHelper.core
             URL_Add("MongoDB (tag wiki)_", "https://stackoverflow.com/questions/tagged/mongodb");
 
             URL_Add("Objective-C (tag wiki)_", "https://stackoverflow.com/questions/tagged/objective-c");
+
+            URL_Add("Processing (tag wiki)_", "https://stackoverflow.com/questions/tagged/processing");
 
             //URL_Add("Zephyr RTOS (tag wiki)_", "https://stackoverflow.com/questions/tagged/zephyr-rtos");
             //
@@ -173179,6 +173204,8 @@ namespace OverflowHelper.core
 
             URL_Add("postscript_", "https://en.wiktionary.org/wiki/postscript#Noun");
 
+            URL_Add("preprocessing_", "https://en.wiktionary.org/wiki/preprocessing#Noun");
+
             URL_Add("postprocessing_", "https://en.wiktionary.org/wiki/postprocess#Verb");
 
             URL_Add("bicycle_", "https://en.wiktionary.org/wiki/bicycle#Noun");
@@ -173533,8 +173560,6 @@ namespace OverflowHelper.core
 
             URL_Add("showed_", "https://en.wiktionary.org/wiki/show#Verb");
 
-            URL_Add("SmokeDetector_", "https://stackoverflow.blog/2020/06/25/how-does-spam-protection-work-on-stack-exchange/");
-
             URL_Add("capable_", "https://en.wiktionary.org/wiki/capable#Adjective");
 
             URL_Add("uncapaple_", "https://en.wiktionary.org/wiki/incapable#Adjective");
@@ -173698,10 +173723,6 @@ namespace OverflowHelper.core
             URL_Add("Byte magazine_", "https://en.wikipedia.org/wiki/Byte_(magazine)");
 
             URL_Add("IR_", "https://en.wikipedia.org/wiki/Intermediate_representation");
-
-            URL_Add("comprehensive_", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
-
-            URL_Add("list comprehension_", "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions");
 
             URL_Add("compilation_", "https://en.wiktionary.org/wiki/compilation#Noun");
 
@@ -174604,8 +174625,6 @@ namespace OverflowHelper.core
             URL_Add("Medical Sciences (Stack Exchange site)_", "https://medicalsciences.stackexchange.com/tour");
 
             URL_Add("Software Quality Assurance & Testing (Stack Exchange site)_", "https://sqa.stackexchange.com/tour");
-
-            URL_Add("Engineering (Stack Exchange site)_", "https://engineering.stackexchange.com/tour");
 
             URL_Add("Electrical Engineering (Stack Exchange site)_", "https://electronics.stackexchange.com/tour");
 
@@ -175862,6 +175881,12 @@ namespace OverflowHelper.core
             URL_Add("CBC_", "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Cipher_block_chaining_(CBC)");
 
             URL_Add("COSMIC_", "https://en.wikipedia.org/wiki/COSMIC_desktop"); // Old: <https://en.wikipedia.org/wiki/Pop!_OS#Features>, <https://en.wikipedia.org/wiki/COSMIC_(desktop_environment)>
+
+            URL_Add("standard deviation_", "https://en.wikipedia.org/wiki/Standard_deviation");
+
+            URL_Add("comprehensive_", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
+
+            URL_Add("list comprehension_", "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions");
 
         } //addLookupData_alternativeWordSet()
 
@@ -178957,6 +178982,9 @@ namespace OverflowHelper.core
             correctionAdd("AskUbunut__", "Ask Ubuntu (Stack Exchange site)__");
             correctionAdd("AU.SE__", "Ask Ubuntu (Stack Exchange site)__");
             correctionAdd("AU__", "Ask Ubuntu (Stack Exchange site)__");
+
+            correctionAdd("engineering__", "Engineering (Stack Exchange site)__");
+            correctionAdd("Engineering__", "Engineering (Stack Exchange site)__"); // Sort of identity mapping
 
             // Verbose version of "uses" (as a noun)
             //
@@ -182588,9 +182616,11 @@ namespace OverflowHelper.core
 
             URL_Add("Experts-Exchange__", "https://en.wikipedia.org/wiki/Experts_Exchange"); // Old: https://en.wikipedia.org/wiki/Experts-Exchange - though it loses the hyphen...
 
+            URL_Add("Arduino (Stack Exchange site)__", "https://arduino.stackexchange.com/tour");
+
             URL_Add("Ask Ubuntu (Stack Exchange site)__", "https://askubuntu.com/tour");
 
-            URL_Add("Arduino (Stack Exchange site)__", "https://arduino.stackexchange.com/tour");
+            URL_Add("Engineering (Stack Exchange site)__", "https://engineering.stackexchange.com/tour");
 
             URL_Add("Late answers review queue__", "https://stackoverflow.com/review");
 
@@ -183978,6 +184008,28 @@ namespace OverflowHelper.core
             correctionAdd("image___", "text as an image___");
             correctionAdd("text___", "text as an image___");
 
+            // Stack Overflow
+            correctionAdd("Staging ground___", "Staging Ground___");
+            correctionAdd("staging ground___", "Staging Ground___");
+            correctionAdd("staging-around___", "Staging Ground___");
+            correctionAdd("staying ground___", "Staging Ground___");
+            correctionAdd("Stagin Ground___", "Staging Ground___");
+            correctionAdd("staging___", "Staging Ground___");
+            correctionAdd("stage___", "Staging Ground___");
+            correctionAdd("stg___", "Staging Ground___");
+            correctionAdd("S/G___", "Staging Ground___");
+            correctionAdd("SG___", "Staging Ground___");
+            correctionAdd("sg___", "Staging Ground___");
+
+            // Stack Overflow / Stack Exchange
+            correctionAdd("Charcoal Project___", "SmokeDetector___");
+            correctionAdd("Charcoal project___", "SmokeDetector___");
+            correctionAdd("Smoke Detector___", "SmokeDetector___");
+            correctionAdd("smoke detector___", "SmokeDetector___");
+            correctionAdd("charcoal___", "SmokeDetector___");
+            correctionAdd("Charcoal___", "SmokeDetector___");
+            correctionAdd("SD___", "SmokeDetector___");
+
             // For a link to a "What is it?" page
             correctionAdd("Stack&nbsp;Overflow___", "Stack Overflow___");
 
@@ -184830,6 +184882,7 @@ namespace OverflowHelper.core
             correctionAdd("lmde7___", "LMDE 7 (Gigi)___");
             correctionAdd("Gigi___", "LMDE 7 (Gigi)___");
             correctionAdd("gigi___", "LMDE 7 (Gigi)___");
+            correctionAdd("Gigy___", "LMDE 7 (Gigi)___");
 
             // A Linux distribution
             correctionAdd("Linux MX___", "MX Linux___");
@@ -185302,19 +185355,6 @@ namespace OverflowHelper.core
             correctionAdd("ard___", "hard___");
 
             correctionAdd("business___", "busyness___");
-
-            // Stack Overflow
-            correctionAdd("Staging ground___", "Staging Ground___");
-            correctionAdd("staging ground___", "Staging Ground___");
-            correctionAdd("staging-around___", "Staging Ground___");
-            correctionAdd("staying ground___", "Staging Ground___");
-            correctionAdd("Stagin Ground___", "Staging Ground___");
-            correctionAdd("staging___", "Staging Ground___");
-            correctionAdd("stage___", "Staging Ground___");
-            correctionAdd("stg___", "Staging Ground___");
-            correctionAdd("S/G___", "Staging Ground___");
-            correctionAdd("SG___", "Staging Ground___");
-            correctionAdd("sg___", "Staging Ground___");
 
             // A wireless BLE microcontroller
             //
@@ -186194,6 +186234,8 @@ namespace OverflowHelper.core
 
             URL_Add("form___", "https://en.wiktionary.org/wiki/form#Noun");
 
+            URL_Add("SmokeDetector___", "https://stackoverflow.blog/2020/06/25/how-does-spam-protection-work-on-stack-exchange/");
+
         } //addLookupData_alternativeWordSet3()
 
 
@@ -186466,6 +186508,7 @@ namespace OverflowHelper.core
             correctionAdd("por____", "for____");
             correctionAdd("sor____", "for____");
             correctionAdd("gor____", "for____");
+            correctionAdd("fpr____", "for____"); // A true typo
             correctionAdd("fr____", "for____");
             correctionAdd("fo____", "for____");
             correctionAdd("or____", "for____");
