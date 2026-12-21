@@ -99,7 +99,7 @@ namespace OverflowHelper
          ****************************************************************************/
         public static string versionString()
         {
-            string toReturn = "1.1.52a460";
+            string toReturn = "1.1.52a461";
             return toReturn;
         }
 

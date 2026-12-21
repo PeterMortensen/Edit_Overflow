@@ -2350,7 +2350,18 @@ namespace OverflowHelper.core
             // Statistics
             correctionAdd("Mixture Model", "mixture model");
 
-            // Related to simulated intelligence (so-called AI)
+            // Note: "component" is in an alternative word set
+            correctionAdd("componentes", "components");
+            correctionAdd("componente", "components");
+            correctionAdd("compone ts", "components"); // A true typo (involving the space bar)
+
+            correctionAdd("Higher Order Component", "higher-order component");
+            correctionAdd("higher order component", "higher-order component");
+            correctionAdd("HoC", "higher-order component");
+            correctionAdd("Hoc", "higher-order component");
+            correctionAdd("HOC", "higher-order component");
+
+            // R2elated to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
             correctionAdd("Machine Learning", "machine learning");
             correctionAdd("machine-learning", "machine learning");
@@ -9917,6 +9928,7 @@ namespace OverflowHelper.core
             correctionAdd("somebody elses", "somebody else’s");
 
             correctionAdd("any body", "anybody");
+            correctionAdd("any ody", "anybody"); // A true typo (involving the space bar)
             correctionAdd("anbody", "anybody");
 
             correctionAdd("every body", "everybody");
@@ -15306,6 +15318,7 @@ namespace OverflowHelper.core
             correctionAdd("adjecent", "adjacent");
             correctionAdd("adjesant", "adjacent");
 
+            correctionAdd("adjuat", "adjust"); // A true typo
             correctionAdd("ajust", "adjust");
 
             correctionAdd("ajustment", "adjustment");
@@ -16500,20 +16513,23 @@ namespace OverflowHelper.core
 
             correctionAdd("Type Erasure", "type erasure");
 
+            correctionAdd("Measuring", "measuring");
+
+            correctionAdd("mesured", "measured");
+
             // The noun
             correctionAdd("meassure", "measure");
             correctionAdd("measuer", "measure");
             correctionAdd("mesure", "measure");
             correctionAdd("Mesure", "measure");
 
+            // The noun
             correctionAdd("measurea", "measures");
             correctionAdd("meassurs", "measures");
 
-            correctionAdd("Measuring", "measuring");
-
-            correctionAdd("mesured", "measured");
-
             correctionAdd("measureable", "measurable");
+
+            correctionAdd("measuerer", "measurer");
 
             correctionAdd("meassurement", "measurement");
             correctionAdd("measurment", "measurement");
@@ -60203,15 +60219,6 @@ namespace OverflowHelper.core
 
             // An extension of GB 2312 (simplified Chinese characters)
             correctionAdd("gbk", "GBK");
-
-            correctionAdd("componentes", "components");
-            correctionAdd("componente", "components");
-
-            correctionAdd("Higher Order Component", "higher-order component");
-            correctionAdd("higher order component", "higher-order component");
-            correctionAdd("HoC", "higher-order component");
-            correctionAdd("Hoc", "higher-order component");
-            correctionAdd("HOC", "higher-order component");
 
             correctionAdd("User Defined Function", "user-defined function");
             correctionAdd("user defined function", "user-defined function");
@@ -113655,8 +113662,6 @@ namespace OverflowHelper.core
 
             URL_Add("happily", "https://en.wiktionary.org/wiki/happily#Adverb");
 
-            URL_Add("measurable", "https://en.wiktionary.org/wiki/measurable#Adjective");
-
             URL_Add("pick up", "https://en.wiktionary.org/wiki/pick_up#Verb");
 
             URL_Add("RSA", "https://en.wikipedia.org/wiki/RSA_(cryptosystem)");
@@ -119708,8 +119713,6 @@ namespace OverflowHelper.core
             URL_Add("finished", "https://en.wiktionary.org/wiki/finish#Verb");
 
             URL_Add("large", "https://en.wiktionary.org/wiki/large#Adjective");
-
-            URL_Add("measuring", "https://en.wiktionary.org/wiki/measure#Verb");
 
             URL_Add("nonfunctional", "https://en.wiktionary.org/wiki/nonfunctional#Adjective");
 
@@ -135459,8 +135462,6 @@ namespace OverflowHelper.core
 
             URL_Add("Group Policy Editor", "https://en.wikipedia.org/wiki/Group_Policy");
 
-            URL_Add("Measure-Command", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Utility/Measure-Command");
-
             URL_Add("Format-List", "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/format-list"); // Old: <http://technet.microsoft.com/en-us/library/hh849957.aspx>
 
             URL_Add("Format-Table", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Utility/Format-Table"); // Old: http://technet.microsoft.com/en-us/library/hh849892.aspx
@@ -135500,6 +135501,8 @@ namespace OverflowHelper.core
             URL_Add("Get-PnpDeviceProperty", "https://learn.microsoft.com/en-us/powershell/module/pnpdevice/get-pnpdeviceproperty");
 
             URL_Add("Get-PnpDevice", "https://learn.microsoft.com/en-us/powershell/module/pnpdevice/get-pnpdevice");
+
+            URL_Add("Measure-Command", "https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Utility/Measure-Command");
 
             URL_Add("cmdlet", "https://en.wikipedia.org/wiki/PowerShell#Cmdlets"); // https://en.wikipedia.org/wiki/Windows_PowerShell#Cmdlets
 
@@ -139425,14 +139428,6 @@ namespace OverflowHelper.core
             URL_Add("JFrame", "https://docs.oracle.com/en/java/javase/24/docs/api/java.desktop/javax/swing/JFrame.html");
 
             URL_Add("PortableApps.com", "https://en.wikipedia.org/wiki/PortableApps.com");
-
-            URL_Add("measure", "https://en.wiktionary.org/wiki/measure#Noun");
-
-            URL_Add("measured", "https://en.wiktionary.org/wiki/measure#Verb");
-
-            URL_Add("measures", "https://en.wiktionary.org/wiki/measure#Noun");
-
-            URL_Add("measurement", "https://en.wiktionary.org/wiki/measurement#Noun");
 
             URL_Add("job", "https://en.wiktionary.org/wiki/job#Noun");
 
@@ -154224,6 +154219,20 @@ namespace OverflowHelper.core
 
             URL_Add("MFT", "https://en.wikipedia.org/wiki/NTFS#Internals");
 
+            URL_Add("measuring", "https://en.wiktionary.org/wiki/measure#Verb");
+
+            URL_Add("measured", "https://en.wiktionary.org/wiki/measure#Verb");
+
+            URL_Add("measurable", "https://en.wiktionary.org/wiki/measurable#Adjective");
+
+            URL_Add("measurer", "https://en.wiktionary.org/wiki/measurer#Noun");
+
+            URL_Add("measure", "https://en.wiktionary.org/wiki/measure#Noun");
+
+            URL_Add("measures", "https://en.wiktionary.org/wiki/measure#Noun");
+
+            URL_Add("measurement", "https://en.wiktionary.org/wiki/measurement#Noun");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -159819,6 +159828,8 @@ namespace OverflowHelper.core
             correctionAdd("k*lled_", "killed_");
             correctionAdd("K*lled_", "killed_");
             correctionAdd("wasted_", "killed_");
+            correctionAdd("K1lled_", "killed_");
+            correctionAdd("k1lled_", "killed_");
 
             // Linux / Unix
             //
@@ -183277,6 +183288,7 @@ namespace OverflowHelper.core
             correctionAdd("ere___", "are___");
             correctionAdd("sre___", "are___"); // A true typo
             correctionAdd("arr___", "are___"); // A true typo
+            correctionAdd("arw___", "are___"); // A true typo
             correctionAdd("re___", "are___");
             correctionAdd("r___", "are___");
 
@@ -189247,6 +189259,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("the bleached brigade_____", "White_____");
             correctionAdd("bleached brigade_____", "White_____");
+            correctionAdd("pale pieces_____", "White_____");
             correctionAdd("white_____", "White_____");
 
             // Bloatware for Asus keyboards (similar bloatware is "iCUE").
