@@ -1698,8 +1698,8 @@ function wordListExport()
 #
 # Gotcha:
 #
-#   Will also fire if we use "//" instead of "#" 
-#   for comments. It isn't at all clear from the 
+#   Will also fire if we use "//" instead of "#"
+#   for comments. It isn't at all clear from the
 #   error message. We need to improve it!
 #
 # Parameter:
@@ -1931,10 +1931,10 @@ timeStamp "Start time"
 sudo ls > /dev/null
 
 
-# Activate the Python virtual environment. This is 
+# Activate the Python virtual environment. This is
 # necessary on later Linux versions, e.g., LMDE 7.
 #
-# For example, Pylint and Selenium are 
+# For example, Pylint and Selenium are
 # installed inside of it.
 #
 source ~/.Edit_Overflow_environment/bin/activate
@@ -2512,7 +2512,7 @@ cd ${SELENIUM_DRIVERSCRIPT_DIR}
 #
 # Gotcha:
 #
-#   On later Linux versions, e.g., LMDE 7, it only 
+#   On later Linux versions, e.g., LMDE 7, it only
 #   works inside a Python virtual environment
 #   (which we activate in this build script)
 #
@@ -3025,7 +3025,7 @@ cat "$HOME/UserProf/At_PC2016/_Incorporated_files/Header_EditOverflow_forMySQL_U
 #       2022-01-25: 5374604 bytes
 
 # Note: The same build number
-wordListExport 31 "SQL" $SQL_FILE 14810000 16300000
+wordListExport 31 "SQL" $SQL_FILE 15110000 16630000
 
 # Note: The same build number
 export MATCHING_LINES=`grep -c 'DROP TABLE EditOverflow'  ${SQL_FILE}`
@@ -3572,19 +3572,19 @@ retrieveWebHostingErrorLog  "_before_"
 #
 # Gotcha:
 #
-#   On later Linux versions, e.g., LMDE 7, it only 
+#   On later Linux versions, e.g., LMDE 7, it only
 #   works inside a Python virtual environment
 #   (which we activate in this build script).
 #
-#   Otherwise, we get this error message (as 
-#   Selenium is only installed inside the 
+#   Otherwise, we get this error message (as
+#   Selenium is only installed inside the
 #   Python virtual environment):
 #
 #       from selenium import webdriver
 #       ModuleNotFoundError: No module named 'selenium'
 #
-#   For example, this is important if only running 
-#   selected parts (e.g., only for the local web 
+#   For example, this is important if only running
+#   selected parts (e.g., only for the local web
 #   server), from outside of this script, e.g.,
 #
 #       export SELENIUM_DRIVERSCRIPT_FILENAME="$HOME/UserProf/At_PC2016/Edit_Overflow/Web_Application/__regressTest__/web_regress.py"
