@@ -20660,6 +20660,8 @@ namespace OverflowHelper.core
             correctionAdd("thankx", "thanks");
             correctionAdd("Thanms", "thanks");
             correctionAdd("thanms", "thanks");
+            correctionAdd("Thatnk", "thanks");
+            correctionAdd("thatnk", "thanks");
             correctionAdd("thans", "thanks");
             correctionAdd("thaks", "thanks");
             correctionAdd("Thans", "thanks");
@@ -50353,10 +50355,10 @@ namespace OverflowHelper.core
             correctionAdd("Some where", "somewhere");
             correctionAdd("some where", "somewhere");
             correctionAdd("some place", "somewhere");
-            correctionAdd("somehwere", "somewhere");
             correctionAdd("somwwhere", "somewhere");
-            correctionAdd("Somehwere", "somewhere");
             correctionAdd("someplace", "somewhere");
+            correctionAdd("somehwere", "somewhere");
+            correctionAdd("Somehwere", "somewhere");
             correctionAdd("somwhere", "somewhere");
             correctionAdd("somewhre", "somewhere");
             correctionAdd("somewher", "somewhere");
@@ -59602,36 +59604,30 @@ namespace OverflowHelper.core
             //
             //                     Additive         Additive,          Type
             //                                      in primary
-            //   --------------------------------------------------------------------
+            //   --------------------------------------------------------------------------
             //   Red                                  Red              Primary
             //
-            //   Orange            Red +   Yellow   2*Red +   1*Green  Tertiary
+            //   Orange            Red +   Yellow   2*Red +   1*Green  Tertiary   No blue.
             //
-            //   Yellow            Red +   Green      Red +     Green  Secondary
+            //   Yellow            Red +   Green      Red +     Green  Secondary  No blue.
             //
-            //   Chartreuse Green  Green + Yellow   1*Red +   2*Green  Tertiary
+            //   Chartreuse Green  Green + Yellow   1*Red +   2*Green  Tertiary   No blue.
             //
             //   Green             Green              Green            Primary
             //
-            //   Spring Green      Green + Cyan     2*Green + 1*Blue   Tertiary
+            //   Spring Green      Green + Cyan     2*Green + 1*Blue   Tertiary   No red.
             //
-            //   Cyan              Green + Blue       Green +   Blue   Secondary
+            //   Cyan              Green + Blue       Green +   Blue   Secondary  No red.
             //
-            //   Azure             Blue +  Cyan     1*Green + 2*Blue   Tertiary
+            //   Azure             Blue +  Cyan     1*Green + 2*Blue   Tertiary   No red.
             //
             //   Blue              Blue               Blue             Primary
             //
-            //   Violet            Blue +  Magenta  1*Red +   2*Blue   Tertiary
+            //   Violet            Blue +  Magenta  1*Red +   2*Blue   Tertiary   No green.
             //
-            //   Magenta           Green + Blue       Green +   Blue   Secondary
+            //   Magenta           Red + Blue       Red +       Blue   Secondary  No green.
             //
-            //   Rose              Red +   Magenta  2*Red +   1*Blue   Tertiary
-            //
-            // Additive: yellow + red = 2*red + 1*green
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Orange_(colour)>
+            //   Rose              Red +   Magenta  2*Red +   1*Blue   Tertiary   No green.
             //
             //   <https://en.wikipedia.org/wiki/File:RGB_color_wheel.svg>
             //
@@ -59746,6 +59742,14 @@ namespace OverflowHelper.core
             //
             correctionAdd("grn", "green");
 
+            // A colour. Green + yellow = 1*red + 2*green (tertiary)
+            correctionAdd("Chartreuse green", "chartreuse green");
+            correctionAdd("Chartreuse Green", "chartreuse green");
+
+            // A colour. Green + cyan = 2*green + 1*blue (tertiary)
+            correctionAdd("Spring green", "spring green");
+            correctionAdd("Spring Green", "spring green");
+
             // Additive: Blue + green (red out)
             correctionAdd("CYAN", "cyan");
             correctionAdd("Cyan", "cyan");
@@ -59816,6 +59820,7 @@ namespace OverflowHelper.core
             //
             // Note: "apples and oranges" is in an alternative word set
             correctionAdd("oragne", "orange");
+            correctionAdd("Orange", "orange");
 
             correctionAdd("orange HRM", "OrangeHRM");
 
@@ -68555,6 +68560,26 @@ namespace OverflowHelper.core
             //
             // Alternative URLs:
             //
+            //   <https://www.xda-developers.com/cool-tricks-qmk-firmware/>
+            //
+            //     Good overview with examples of advanced QMK features,
+            //     explaining in plain words what they are (in contrast
+            //     to the terse QMK documentation):
+            //
+            //        * Tap dance
+            //
+            //        * Tap-hold keyboard modifier keys
+            //
+            //        * One-shot keys
+            //
+            //        * Layer lock
+            //
+            //        * Caps word
+            //
+            //        * Auto shift
+            //
+            //        * Sequencer (MIDI)
+            //
             //   <https://wiki.keyboard.gay/KITS.html#claims-for-qmkvia-support-with-wireless>
             //     "...the QMK maintainers refuse to merge support for
             //      keyboards that run QMK on one microcontroller and
@@ -69768,6 +69793,7 @@ namespace OverflowHelper.core
             correctionAdd("solid colour", "QMK lighting modes");
             correctionAdd("Solid colour", "QMK lighting modes");
             correctionAdd("RGB effects", "QMK lighting modes");
+            correctionAdd("RGB colours", "QMK lighting modes");
             correctionAdd("RGB lights", "QMK lighting modes");
             correctionAdd("rgb lights", "QMK lighting modes");
             correctionAdd("RGB modes", "QMK lighting modes");
@@ -91123,6 +91149,8 @@ namespace OverflowHelper.core
             //
             // RGB (per-key) north-facing (***no***
             // unwanted light bleed) lighting
+            //
+            // Formerly JamesDonkey J2.
             //
             // J2 user manual:
             //
@@ -141807,7 +141835,203 @@ namespace OverflowHelper.core
 
             URL_Add("ARGB", "https://en.wikipedia.org/wiki/RGBA_color_model#ARGB32"); // Older: <https://en.wikipedia.org/wiki/RGBA_color_space#ARGB_(word-order)>
 
+            URL_Add("grey", "https://en.wiktionary.org/wiki/grey#Adjective");
+
+            URL_Add("pink", "https://en.wikipedia.org/wiki/Pink");
+
+            URL_Add("yellow", "https://en.wiktionary.org/wiki/yellow#Adjective");
+
+            URL_Add("coral", "https://en.wikipedia.org/wiki/Coral_(color)");
+
+            URL_Add("orange", "https://en.wiktionary.org/wiki/orange#Noun");
+
+            URL_Add("goldenrod", "https://en.wikipedia.org/wiki/Goldenrod_(color)");
+
+            URL_Add("green", "https://en.wiktionary.org/wiki/green#Noun");
+
+            URL_Add("chartreuse green", "https://en.wikipedia.org/wiki/Chartreuse_(color)");
+
+            URL_Add("spring green", "https://en.wikipedia.org/wiki/Spring_green");
+
+            URL_Add("cyan", "https://en.wikipedia.org/wiki/Cyan");
+
+            URL_Add("tealish", "https://en.wiktionary.org/wiki/tealish#Adjective");
+
+            URL_Add("turquoise", "https://en.wikipedia.org/wiki/Turquoise_(color)");
+
+            URL_Add("purple", "https://en.wiktionary.org/wiki/purple#Noun");
+
+            URL_Add("magenta", "https://en.wiktionary.org/wiki/magenta#Noun");
+
+            URL_Add("violet", "https://en.wikipedia.org/wiki/Violet_(color)");
+
+            URL_Add("whiteness", "https://en.wiktionary.org/wiki/whiteness#Noun");
+
+            URL_Add("white-labelling", "https://en.wikipedia.org/wiki/White-label_product");
+
+            URL_Add("white space", "https://en.wiktionary.org/wiki/white_space#Noun");
+
+            URL_Add("white spaces", "https://en.wiktionary.org/wiki/white_space#Noun");
+
+            URL_Add("white noise", "https://en.wikipedia.org/wiki/White_noise");
+
+            URL_Add("white dwarf", "https://en.wikipedia.org/wiki/White_dwarf");
+
+            URL_Add("whiteboard", "https://en.wiktionary.org/wiki/whiteboard#Noun");
+
+            URL_Add("nonwhite", "https://en.wiktionary.org/wiki/nonwhite#Adjective");
+
+            URL_Add("black-and-white", "https://en.wiktionary.org/wiki/black-and-white#Adjective");
+
+            URL_Add("black-on-white", "https://en.wikipedia.org/wiki/Light-on-dark_color_scheme#History");
+
+            URL_Add("white-on-black", "https://en.wikipedia.org/wiki/Light-on-dark_color_scheme#History");
+
+            URL_Add("pitch-black", "https://en.wiktionary.org/wiki/pitch-black#Adjective");
+
+            URL_Add("black box", "https://en.wiktionary.org/wiki/black_box#Noun");
+
+            URL_Add("blackjack", "https://en.wikipedia.org/wiki/Blackjack");
+
+            URL_Add("blackbody", "https://en.wiktionary.org/wiki/blackbody#Noun");
+
+            URL_Add("blackbodies", "https://en.wiktionary.org/wiki/blackbody#Noun");
+
+            URL_Add("black-body radiation", "https://en.wikipedia.org/wiki/Black-body_radiation");
+
+            URL_Add("black hole", "https://en.wikipedia.org/wiki/Black_hole");
+
+            URL_Add("grayed out", "https://en.wiktionary.org/wiki/grayed_out#Adjective");
+
+            URL_Add("grayscale", "https://en.wiktionary.org/wiki/grayscale#Noun");
+
+            URL_Add("graybeard", "https://en.wiktionary.org/wiki/graybeard#Noun");
+
+            URL_Add("Gray code", "https://en.wikipedia.org/wiki/Gray_code");
+
+            URL_Add("red flag", "https://en.wiktionary.org/wiki/red_flag#Noun");
+
+            URL_Add("red herring", "https://en.wiktionary.org/wiki/red_herring#Noun");
+
+            URL_Add("red pill", "https://en.wikipedia.org/wiki/Manosphere#Jargon"); // Old: <https://en.wikipedia.org/wiki/Manosphere#Ideology_and_content>
+
+            URL_Add("redshift", "https://en.wikipedia.org/wiki/Redshift");
+
+            URL_Add("red-black tree", "https://en.wikipedia.org/wiki/Red%E2%80%93black_tree");
+
+            URL_Add("yellow fever", "https://en.wikipedia.org/wiki/Yellow_fever");
+
+            URL_Add("pinky", "https://en.wiktionary.org/wiki/pinky#Noun_2");
+
+            URL_Add("brown-bag lunch", "https://en.wikipedia.org/wiki/Packed_lunch#Technique");
+
+            URL_Add("brownout", "https://en.wiktionary.org/wiki/brownout#Noun");
+
+            URL_Add("Brownian motion", "https://en.wikipedia.org/wiki/Brownian_motion");
+
             URL_Add("OpenRGB", "https://www.youtube.com/watch?v=2MHtLEiXaXg");
+
+            URL_Add("Gateron Jupiter Yellow switches", "https://digiva.net/gateron-switch-guide/#Gateron_Switches_Main_Line-Up");
+
+            URL_Add("Gateron G Pro Yellow switches", "https://www.gateron.co/products/gateron-switch-set?variant=40017397514329");
+
+            URL_Add("Gateron Yellow switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
+
+            URL_Add("Gateron Red switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
+
+            URL_Add("Gateron KS-3 Milky Pro Red switches", "https://www.gateron.co/products/gateron-ks-3-milky-pro-switch-set?variant=40124530131033");
+
+            URL_Add("Gateron Jupiter Red switches", "https://milktooth.com/products/switches/jupiter-red");
+
+            URL_Add("Gateron Jupiter Banana switches", "https://milktooth.com/comparisons/jupiter-banana-vs-jupiter-red"); // Old (malicious?): <https://digiva.net/gateron-switch-guide/#Gateron_Jupiter_Switch>
+
+            URL_Add("Gateron Jupiter Brown switches", "https://milktooth.com/products/switches/jupiter-brown");
+
+            URL_Add("Gateron switches", "https://switchandclick.com/2020/07/09/gateron-switch-guide-budget-friendly-and-smooth/");
+
+            URL_Add("Gateron Pink switches", "https://dailyclack.com/products/gateron-pink");
+
+            URL_Add("Gateron Baby Kangaroo switches", "https://www.reddit.com/r/Keychron/comments/131jyf5/keychron_k_pro_brown_vs_banana_vs_gateron_baby/");
+
+            URL_Add("Gateron Blue Cap switches", "https://www.gateron.co/blogs/news/a-detailed-review-of-the-gateron-cap-blue-and-cap-brown-switches");
+
+            URL_Add("Gateron Brown Cap switches", "https://www.gateron.co/blogs/news/a-detailed-review-of-the-gateron-cap-blue-and-cap-brown-switches");
+
+            URL_Add("Gateron Brown switches", "https://dailyclack.com/products/gateron-switches");
+
+            URL_Add("Gateron G Pro Brown switches", "https://www.gateron.co/collections/g-pro-series/products/gateron-switch-set?variant=40017397448793");
+
+            URL_Add("Gateron G Pro switches", "https://hhkeyboard.us/blog/gateron-switches-guide");
+
+            URL_Add("Gateron low-profile key switches", "https://github.com/beekeeb/crkbd-glp");
+
+            URL_Add("Gateron Oil King switches", "https://digiva.net/gateron-switch-guide#Gateron_New_Switches");
+
+            URL_Add("Glorious Gateron Green switches", "https://www.microcenter.com/product/649446/glorious-gateron-mechanical-keyboard-switches-green");
+
+            URL_Add("Gateron Milky Black switches", "https://digiva.net/gateron-switch-guide/#Gateron_Milky_Switches");
+
+            URL_Add("Gateron Ink Black V2 switches", "https://www.gateron.co/blogs/news/what-s-the-best-gateron-linear-switch-for-mechanical-keyboards");
+
+            URL_Add("Cherry MX switches", "https://en.wikipedia.org/wiki/Cherry_AG#Cherry_MX"); // Old: https://en.wikipedia.org/wiki/Cherry_(company)#Cherry_MX_switches_in_consumer_keyboards. Even older: https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards
+
+            URL_Add("Cherry MX Silent Red switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
+
+            URL_Add("Cherry MX Silent Black switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
+
+            URL_Add("Cherry MX Clear switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX");
+
+            URL_Add("Cherry MX Tactile Grey switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
+
+            URL_Add("Cherry MX Black switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
+
+            URL_Add("Kailh switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
+
+            URL_Add("Kailh Chocolate switches", "https://www.youtube.com/watch?v=yARYeV8X7d8&t=2m45s");
+
+            URL_Add("Kailh BOX V2 Red switches", "https://www.kailh.net/products/kailh-box-v2-switch-set");
+
+            URL_Add("Kailh BOX Cream Pro switches", "https://www.youtube.com/watch?v=zq3q3Zn7A7o&t=1m23s");
+
+            URL_Add("Kailh Blue switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
+
+            URL_Add("Kailh BOX Jade switches", "https://switchandclick.com/best-clicky-switches-for-your-mechanical-keyboard/");
+
+            URL_Add("Kailh BOX White switches", "https://switchandclick.com/best-clicky-switches-for-your-mechanical-keyboard/");
+
+            URL_Add("Kailh BOX Silent Pink switches", "https://www.keychron.com/products/kailh-box-cream-pro-switch");
+
+            URL_Add("Kailh BOX Pink switches", "https://www.kailh.net/collections/box-switches/products/kailh-coco-pink-box-v2-switch-set");
+
+            URL_Add("Alps SKCM Black switches", "https://www.youtube.com/watch?v=jvDluHoe7ro&t=4m45s");
+
+            URL_Add("Alps SKCM Cream damped switches", "https://www.youtube.com/watch?v=huCdi0bljgk&t=5m7s");
+
+            URL_Add("TTC mechanical switches", "https://techbullish.com/ttc-switches/");
+
+            URL_Add("Gazzew Boba U4 switches", "https://www.youtube.com/watch?v=ce9LsfoJl34&t=14m33s");
+
+            URL_Add("Outemu switches", "https://switchandclick.com/outemu-switches-are-they-good/");
+
+            URL_Add("Topre switches", "https://www.youtube.com/watch?v=sAo_URRIAiA&t=6m13s");
+
+            URL_Add("KVM switch", "https://en.wikipedia.org/wiki/KVM_switch");
+
+            URL_Add("DIP switch", "https://en.wikipedia.org/wiki/DIP_switch");
+
+            URL_Add("miniature snap-action switch", "https://en.wikipedia.org/wiki/Miniature_snap-action_switch");
+
+            URL_Add("low-profile mechanical switches", "https://switchandclick.com/low-profile-switches-explained/");
+
+            URL_Add("ultra-low-profile mechanical switches", "https://github.com/pashutk/Cherry_MX_ULP");
+
+            URL_Add("linear switches", "https://switchandclick.com/linear-vs-tactile-vs-clicky-switches-a-helpful-guide-with-an-infographic/");
+
+            URL_Add("tactile switches", "https://switchandclick.com/top-5-best-tactile-switches-for-your-mechanical-keyboard/");
+
+            URL_Add("clicky switches", "https://switchandclick.com/best-clicky-switches-for-your-mechanical-keyboard/");
+
+            URL_Add("optical switches", "https://www.tomshardware.com/news/what-are-optical-keyboard-switches,32352.html");
 
             URL_Add("development board", "https://en.wikipedia.org/wiki/Microprocessor_development_board");
 
@@ -142042,108 +142266,6 @@ namespace OverflowHelper.core
             URL_Add("QMK lighting modes", "https://pmortensen.eu/world2/2023/06/19/keychron-v5-a-reasonably-priced-fully-macro-capable-qmk-based-mechanical-keyboard#LightingModes");
 
             URL_Add("setting up the default RGB lighting configuration in QMK", "https://pmortensen.eu/world2/2023/06/19/keychron-v5-a-reasonably-priced-fully-macro-capable-qmk-based-mechanical-keyboard#default_RGB_lighting");
-
-            URL_Add("KVM switch", "https://en.wikipedia.org/wiki/KVM_switch");
-
-            URL_Add("DIP switch", "https://en.wikipedia.org/wiki/DIP_switch");
-
-            URL_Add("miniature snap-action switch", "https://en.wikipedia.org/wiki/Miniature_snap-action_switch");
-
-            URL_Add("low-profile mechanical switches", "https://switchandclick.com/low-profile-switches-explained/");
-
-            URL_Add("ultra-low-profile mechanical switches", "https://github.com/pashutk/Cherry_MX_ULP");
-
-            URL_Add("linear switches", "https://switchandclick.com/linear-vs-tactile-vs-clicky-switches-a-helpful-guide-with-an-infographic/");
-
-            URL_Add("tactile switches", "https://switchandclick.com/top-5-best-tactile-switches-for-your-mechanical-keyboard/");
-
-            URL_Add("clicky switches", "https://switchandclick.com/best-clicky-switches-for-your-mechanical-keyboard/");
-
-            URL_Add("optical switches", "https://www.tomshardware.com/news/what-are-optical-keyboard-switches,32352.html");
-
-            URL_Add("Cherry MX switches", "https://en.wikipedia.org/wiki/Cherry_AG#Cherry_MX"); // Old: https://en.wikipedia.org/wiki/Cherry_(company)#Cherry_MX_switches_in_consumer_keyboards. Even older: https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards
-
-            URL_Add("Cherry MX Silent Red switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
-
-            URL_Add("Cherry MX Silent Black switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
-
-            URL_Add("Cherry MX Clear switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX");
-
-            URL_Add("Cherry MX Tactile Grey switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
-
-            URL_Add("Cherry MX Black switches", "https://en.wikipedia.org/wiki/Cherry_(keyboards)#Cherry_MX_switches_in_consumer_keyboards");
-
-            URL_Add("Gateron switches", "https://switchandclick.com/2020/07/09/gateron-switch-guide-budget-friendly-and-smooth/");
-
-            URL_Add("Gateron Pink switches", "https://dailyclack.com/products/gateron-pink");
-
-            URL_Add("Gateron Baby Kangaroo switches", "https://www.reddit.com/r/Keychron/comments/131jyf5/keychron_k_pro_brown_vs_banana_vs_gateron_baby/");
-
-            URL_Add("Gateron Blue Cap switches", "https://www.gateron.co/blogs/news/a-detailed-review-of-the-gateron-cap-blue-and-cap-brown-switches");
-
-            URL_Add("Gateron Brown Cap switches", "https://www.gateron.co/blogs/news/a-detailed-review-of-the-gateron-cap-blue-and-cap-brown-switches");
-
-            URL_Add("Gateron Brown switches", "https://dailyclack.com/products/gateron-switches");
-
-            URL_Add("Gateron G Pro Brown switches", "https://www.gateron.co/collections/g-pro-series/products/gateron-switch-set?variant=40017397448793");
-
-            URL_Add("Gateron G Pro switches", "https://hhkeyboard.us/blog/gateron-switches-guide");
-
-            URL_Add("Gateron Jupiter Banana switches", "https://milktooth.com/comparisons/jupiter-banana-vs-jupiter-red"); // Old (malicious?): <https://digiva.net/gateron-switch-guide/#Gateron_Jupiter_Switch>
-
-            URL_Add("Gateron Jupiter Brown switches", "https://milktooth.com/products/switches/jupiter-brown");
-
-            URL_Add("Gateron Jupiter Red switches", "https://milktooth.com/products/switches/jupiter-red");
-
-            URL_Add("Gateron Jupiter Yellow switches", "https://digiva.net/gateron-switch-guide/#Gateron_Switches_Main_Line-Up");
-
-            URL_Add("Gateron KS-3 Milky Pro Red switches", "https://www.gateron.co/products/gateron-ks-3-milky-pro-switch-set?variant=40124530131033");
-
-            URL_Add("Gateron low-profile key switches", "https://github.com/beekeeb/crkbd-glp");
-
-            URL_Add("Gateron Oil King switches", "https://digiva.net/gateron-switch-guide#Gateron_New_Switches");
-
-            URL_Add("Gateron Red switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
-
-            URL_Add("Gateron G Pro Yellow switches", "https://www.gateron.co/products/gateron-switch-set?variant=40017397514329");
-
-            URL_Add("Gateron Yellow switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
-
-            URL_Add("Glorious Gateron Green switches", "https://www.microcenter.com/product/649446/glorious-gateron-mechanical-keyboard-switches-green");
-
-            URL_Add("Gateron Milky Black switches", "https://digiva.net/gateron-switch-guide/#Gateron_Milky_Switches");
-
-            URL_Add("Gateron Ink Black V2 switches", "https://www.gateron.co/blogs/news/what-s-the-best-gateron-linear-switch-for-mechanical-keyboards");
-
-            URL_Add("Kailh switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
-
-            URL_Add("Kailh Chocolate switches", "https://www.youtube.com/watch?v=yARYeV8X7d8&t=2m45s");
-
-            URL_Add("Kailh BOX V2 Red switches", "https://www.kailh.net/products/kailh-box-v2-switch-set");
-
-            URL_Add("Kailh BOX Cream Pro switches", "https://www.youtube.com/watch?v=zq3q3Zn7A7o&t=1m23s");
-
-            URL_Add("Kailh Blue switches", "https://en.wikipedia.org/wiki/List_of_keyboard_switches");
-
-            URL_Add("Kailh BOX Jade switches", "https://switchandclick.com/best-clicky-switches-for-your-mechanical-keyboard/");
-
-            URL_Add("Kailh BOX White switches", "https://switchandclick.com/best-clicky-switches-for-your-mechanical-keyboard/");
-
-            URL_Add("Kailh BOX Silent Pink switches", "https://www.keychron.com/products/kailh-box-cream-pro-switch");
-
-            URL_Add("Kailh BOX Pink switches", "https://www.kailh.net/collections/box-switches/products/kailh-coco-pink-box-v2-switch-set");
-
-            URL_Add("Alps SKCM Black switches", "https://www.youtube.com/watch?v=jvDluHoe7ro&t=4m45s");
-
-            URL_Add("Alps SKCM Cream damped switches", "https://www.youtube.com/watch?v=huCdi0bljgk&t=5m7s");
-
-            URL_Add("TTC mechanical switches", "https://techbullish.com/ttc-switches/");
-
-            URL_Add("Gazzew Boba U4 switches", "https://www.youtube.com/watch?v=ce9LsfoJl34&t=14m33s");
-
-            URL_Add("Outemu switches", "https://switchandclick.com/outemu-switches-are-they-good/");
-
-            URL_Add("Topre switches", "https://www.youtube.com/watch?v=sAo_URRIAiA&t=6m13s");
 
             URL_Add("96%", "https://switchandclick.com/keyboard-sizes/");
 
@@ -147369,96 +147491,6 @@ namespace OverflowHelper.core
 
             URL_Add("overengineering", "https://en.wiktionary.org/wiki/overengineer#Verb");
 
-            URL_Add("grey", "https://en.wiktionary.org/wiki/grey#Adjective");
-
-            URL_Add("pink", "https://en.wikipedia.org/wiki/Pink");
-
-            URL_Add("yellow", "https://en.wiktionary.org/wiki/yellow#Adjective");
-
-            URL_Add("coral", "https://en.wikipedia.org/wiki/Coral_(color)");
-
-            URL_Add("orange", "https://en.wiktionary.org/wiki/orange#Noun");
-
-            URL_Add("goldenrod", "https://en.wikipedia.org/wiki/Goldenrod_(color)");
-
-            URL_Add("green", "https://en.wiktionary.org/wiki/green#Noun");
-
-            URL_Add("cyan", "https://en.wikipedia.org/wiki/Cyan");
-
-            URL_Add("tealish", "https://en.wiktionary.org/wiki/tealish#Adjective");
-
-            URL_Add("turquoise", "https://en.wikipedia.org/wiki/Turquoise_(color)");
-
-            URL_Add("purple", "https://en.wiktionary.org/wiki/purple#Noun");
-
-            URL_Add("magenta", "https://en.wiktionary.org/wiki/magenta#Noun");
-
-            URL_Add("violet", "https://en.wikipedia.org/wiki/Violet_(color)");
-
-            URL_Add("whiteness", "https://en.wiktionary.org/wiki/whiteness#Noun");
-
-            URL_Add("white-labelling", "https://en.wikipedia.org/wiki/White-label_product");
-
-            URL_Add("white space", "https://en.wiktionary.org/wiki/white_space#Noun");
-
-            URL_Add("white spaces", "https://en.wiktionary.org/wiki/white_space#Noun");
-
-            URL_Add("white noise", "https://en.wikipedia.org/wiki/White_noise");
-
-            URL_Add("white dwarf", "https://en.wikipedia.org/wiki/White_dwarf");
-
-            URL_Add("whiteboard", "https://en.wiktionary.org/wiki/whiteboard#Noun");
-
-            URL_Add("nonwhite", "https://en.wiktionary.org/wiki/nonwhite#Adjective");
-
-            URL_Add("black-and-white", "https://en.wiktionary.org/wiki/black-and-white#Adjective");
-
-            URL_Add("black-on-white", "https://en.wikipedia.org/wiki/Light-on-dark_color_scheme#History");
-
-            URL_Add("white-on-black", "https://en.wikipedia.org/wiki/Light-on-dark_color_scheme#History");
-
-            URL_Add("pitch-black", "https://en.wiktionary.org/wiki/pitch-black#Adjective");
-
-            URL_Add("black box", "https://en.wiktionary.org/wiki/black_box#Noun");
-
-            URL_Add("blackjack", "https://en.wikipedia.org/wiki/Blackjack");
-
-            URL_Add("blackbody", "https://en.wiktionary.org/wiki/blackbody#Noun");
-
-            URL_Add("blackbodies", "https://en.wiktionary.org/wiki/blackbody#Noun");
-
-            URL_Add("black-body radiation", "https://en.wikipedia.org/wiki/Black-body_radiation");
-
-            URL_Add("black hole", "https://en.wikipedia.org/wiki/Black_hole");
-
-            URL_Add("grayed out", "https://en.wiktionary.org/wiki/grayed_out#Adjective");
-
-            URL_Add("grayscale", "https://en.wiktionary.org/wiki/grayscale#Noun");
-
-            URL_Add("graybeard", "https://en.wiktionary.org/wiki/graybeard#Noun");
-
-            URL_Add("Gray code", "https://en.wikipedia.org/wiki/Gray_code");
-
-            URL_Add("red flag", "https://en.wiktionary.org/wiki/red_flag#Noun");
-
-            URL_Add("red herring", "https://en.wiktionary.org/wiki/red_herring#Noun");
-
-            URL_Add("red pill", "https://en.wikipedia.org/wiki/Manosphere#Jargon"); // Old: <https://en.wikipedia.org/wiki/Manosphere#Ideology_and_content>
-
-            URL_Add("redshift", "https://en.wikipedia.org/wiki/Redshift");
-
-            URL_Add("red-black tree", "https://en.wikipedia.org/wiki/Red%E2%80%93black_tree");
-
-            URL_Add("yellow fever", "https://en.wikipedia.org/wiki/Yellow_fever");
-
-            URL_Add("pinky", "https://en.wiktionary.org/wiki/pinky#Noun_2");
-
-            URL_Add("brown-bag lunch", "https://en.wikipedia.org/wiki/Packed_lunch#Technique");
-
-            URL_Add("brownout", "https://en.wiktionary.org/wiki/brownout#Noun");
-
-            URL_Add("Brownian motion", "https://en.wikipedia.org/wiki/Brownian_motion");
-
             URL_Add("Greenland", "https://en.wikipedia.org/wiki/Greenland");
 
             URL_Add("Inuit", "https://en.wiktionary.org/wiki/Inuit#Noun");
@@ -147762,6 +147794,8 @@ namespace OverflowHelper.core
             URL_Add("Jupiterian", "https://en.wiktionary.org/wiki/Jupiterian#Noun");
 
             URL_Add("hot Jupiter", "https://en.wikipedia.org/wiki/Hot_Jupiter");
+
+            URL_Add("Jupiter Icy Moons Explorer", "https://en.wikipedia.org/wiki/Jupiter_Icy_Moons_Explorer");
 
             URL_Add("Saturn", "https://en.wikipedia.org/wiki/Saturn");
 
@@ -149336,8 +149370,6 @@ namespace OverflowHelper.core
             URL_Add("Astraea", "https://en.wikipedia.org/wiki/Astraea");
 
             URL_Add("Lagrange point", "https://en.wikipedia.org/wiki/Lagrange_point");
-
-            URL_Add("Jupiter Icy Moons Explorer", "https://en.wikipedia.org/wiki/Jupiter_Icy_Moons_Explorer");
 
             URL_Add("NASA", "https://en.wikipedia.org/wiki/NASA");
 
@@ -154486,6 +154518,9 @@ namespace OverflowHelper.core
 
             // A dark cyan colour
             correctionAdd("Teal_", "teal_");
+
+            // A colour. Red + magenta = 2*red + 1*blue (tertiary)
+            correctionAdd("Rose_", "rose_");
 
             correctionAdd("miscoloration_", "miscolouration_");
 
@@ -175077,6 +175112,8 @@ namespace OverflowHelper.core
 
             URL_Add("teal_", "https://en.wikipedia.org/wiki/Teal");
 
+            URL_Add("rose_", "https://en.wikipedia.org/wiki/Rose_(color)");
+
             URL_Add("green_", "https://en.wikipedia.org/wiki/Environmentally_friendly");
 
             URL_Add("blacklist_", "https://en.wiktionary.org/wiki/blacklist#Verb");
@@ -182279,8 +182316,6 @@ namespace OverflowHelper.core
 
             URL_Add("imperative programming__", "https://en.wikipedia.org/wiki/Imperative_programming");
 
-            URL_Add("azure__", "https://en.wikipedia.org/wiki/Azure_(color)");
-
             URL_Add("flash mode AKA firmware update mode AKA bootloader mode AKA DFU mode AKA burn mode__", "https://en.wikipedia.org/wiki/Bootloader#Embedded_and_multi-stage_boot_loaders");
 
             URL_Add("assistive technology__", "https://en.wikipedia.org/wiki/Assistive_technology");
@@ -182854,6 +182889,8 @@ namespace OverflowHelper.core
             URL_Add("Team Foundation Server__", "https://en.wikipedia.org/wiki/Azure_DevOps_Server"); // Old: https://en.wikipedia.org/wiki/Team_Foundation_Server
 
             URL_Add("change data capture__", "https://en.wikipedia.org/wiki/Change_data_capture");
+
+            URL_Add("azure__", "https://en.wikipedia.org/wiki/Azure_(color)");
 
         } //addLookupData_alternativeWordSet2()
 
