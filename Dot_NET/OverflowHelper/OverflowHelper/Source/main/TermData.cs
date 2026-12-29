@@ -582,8 +582,11 @@ namespace OverflowHelper.core
             correctionAdd("MS WINDOWS", "Windows");
             correctionAdd("MS-WINDOWS", "Windows");
             correctionAdd("MS windows", "Windows");
+            correctionAdd("Windows OS", "Windows");
+            correctionAdd("windows OS", "Windows");
             correctionAdd("MSWindows", "Windows");
             correctionAdd("Windblows", "Windows");
+            correctionAdd("windowsOS", "Windows");
             correctionAdd("Windwows", "Windows");
             correctionAdd("winsdows", "Windows");
             correctionAdd("winblows", "Windows");
@@ -11377,6 +11380,9 @@ namespace OverflowHelper.core
             correctionAdd("copyediting", "copy editing");
             correctionAdd("Copyediting", "copy editing");
 
+            // The verb
+            correctionAdd("proof read", "proofread");
+
             correctionAdd("proof-reader", "proof reader");
             correctionAdd("proofreader", "proof reader");
 
@@ -13334,6 +13340,43 @@ namespace OverflowHelper.core
 
             // Linux
             correctionAdd("Firewalld", "firewalld");
+
+            correctionAdd("Firewall", "firewall");
+
+            // Linux. A firewall (physical / not a software firewall)
+            correctionAdd("pfsense", "pfSense");
+
+            // A firewall for Linux.
+            correctionAdd("ufw", "UFW");
+            correctionAdd("uncomplicated firewall", "UFW");
+            correctionAdd("Uncomplicated Firewall", "UFW");
+
+            // A firewall, e.g., for Linux
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.linux-magazine.com/Issues/2022/259/OpenSnitch>
+            //   <https://twitter.com/pentestmag/status/857321886807605248>
+            //
+            correctionAdd("opensnitch", "OpenSnitch");
+
+            // A Windows firewall
+            correctionAdd("Zone Alarm", "ZoneAlarm");
+            correctionAdd("zone alarm", "ZoneAlarm");
+            correctionAdd("zonealarm", "ZoneAlarm");
+
+            // A firewall for Mac
+            correctionAdd("Little Snitch.app", "Little Snitch");
+            correctionAdd("little snitch", "Little Snitch");
+            correctionAdd("snitch", "Little Snitch");
+
+            // Microsoft. Firewall-like
+            correctionAdd("Microsoft Internet Security and Acceleration Server", "Forefront TMG");
+            correctionAdd("Microsoft Forefront Threat Management Gateway", "Forefront TMG");
+            correctionAdd("Microsoft ISA proxy", "Forefront TMG");
+            correctionAdd("ISA Server", "Forefront TMG");
+            correctionAdd("ISA proxy", "Forefront TMG");
+            correctionAdd("TMG", "Forefront TMG");
 
             correctionAdd("truncate(1)", "truncate"); // Linux
 
@@ -18134,6 +18177,10 @@ namespace OverflowHelper.core
 
             // Walmart
             correctionAdd("Sam's Club", "Sam’s Club");
+            correctionAdd("Sam's club", "Sam’s Club");
+            correctionAdd("sam's club", "Sam’s Club");
+            correctionAdd("Sams Club", "Sam’s Club");
+            correctionAdd("sams club", "Sam’s Club");
             correctionAdd("Sam's", "Sam’s Club");
             correctionAdd("sams", "Sam’s Club");
 
@@ -19577,6 +19624,9 @@ namespace OverflowHelper.core
 
             // macOS software. Related to "Boot Camp"
             correctionAdd("brigadier", "Brigadier");
+
+            // Networking configuration
+            correctionAdd("bonjour", "Bonjour");
 
             // macOS software. Keyboard-related
             //
@@ -23901,6 +23951,7 @@ namespace OverflowHelper.core
             correctionAdd("khertz", "&nbsp;kHz");
             correctionAdd("khrtz", "&nbsp;kHz");
             correctionAdd("K Hz", "&nbsp;kHz");
+            correctionAdd("k hz", "&nbsp;kHz");
             correctionAdd("KHz", "&nbsp;kHz"); // Spelling/case.
             correctionAdd("Khz", "&nbsp;kHz"); // Spelling/case.
             correctionAdd("khz", "&nbsp;kHz"); // Spelling/case.
@@ -41547,6 +41598,7 @@ namespace OverflowHelper.core
             // Note: Not to be confused with "Elgato Stream Deck"
             //       (which includes an "r"), a macro pad.
             //
+            correctionAdd("steam decks", "Steam Deck");
             correctionAdd("Steam deck", "Steam Deck");
             correctionAdd("steam deck", "Steam Deck");
             correctionAdd("steamdeck", "Steam Deck");
@@ -44441,6 +44493,7 @@ namespace OverflowHelper.core
             correctionAdd("Apache", "Apache HTTP Server");
             correctionAdd("Apace", "Apache HTTP Server");
             correctionAdd("Apche", "Apache HTTP Server");
+            correctionAdd("apche", "Apache HTTP Server");
 
             correctionAdd("apache2", "Apache 2");
             correctionAdd("Apache2", "Apache 2");
@@ -50139,6 +50192,7 @@ namespace OverflowHelper.core
             correctionAdd("stratagic", "strategic");
 
             correctionAdd("Qualifier", "qualifier");
+            correctionAdd("qualifire", "qualifier");
 
             correctionAdd("qualifed", "qualified");
 
@@ -50720,6 +50774,7 @@ namespace OverflowHelper.core
             correctionAdd("for the benefit of future readers", "DenverCoder9");
             correctionAdd("future readers would like to know", "DenverCoder9");
             correctionAdd("the benefit of future readers", "DenverCoder9");
+            correctionAdd("please post your results here", "DenverCoder9");
             correctionAdd("inquiring minds want to know", "DenverCoder9");
             correctionAdd("Future readers want to know", "DenverCoder9");
             correctionAdd("future readers want to know", "DenverCoder9");
@@ -50735,6 +50790,7 @@ namespace OverflowHelper.core
             correctionAdd("report the outcome here", "DenverCoder9");
             correctionAdd("know about the progress", "DenverCoder9");
             correctionAdd("ego deletion on Reddit", "DenverCoder9");
+            correctionAdd("post your results here", "DenverCoder9");
             correctionAdd("has left the building", "DenverCoder9");
             correctionAdd("Thanks for the report", "DenverCoder9");
             correctionAdd("thanks for the report", "DenverCoder9");
@@ -63681,40 +63737,6 @@ namespace OverflowHelper.core
 
             correctionAdd("non aggressively", "nonaggressively");
 
-            correctionAdd("Firewall", "firewall");
-
-            // A firewall for Linux
-            correctionAdd("ufw", "UFW");
-            correctionAdd("uncomplicated firewall", "UFW");
-            correctionAdd("Uncomplicated Firewall", "UFW");
-
-            // A firewall, e.g., for Linux
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.linux-magazine.com/Issues/2022/259/OpenSnitch>
-            //   <https://twitter.com/pentestmag/status/857321886807605248>
-            //
-            correctionAdd("opensnitch", "OpenSnitch");
-
-            // A Windows firewall
-            correctionAdd("Zone Alarm", "ZoneAlarm");
-            correctionAdd("zone alarm", "ZoneAlarm");
-            correctionAdd("zonealarm", "ZoneAlarm");
-
-            // A firewall for Mac
-            correctionAdd("Little Snitch.app", "Little Snitch");
-            correctionAdd("little snitch", "Little Snitch");
-            correctionAdd("snitch", "Little Snitch");
-
-            // Microsoft. Firewall-like
-            correctionAdd("Microsoft Internet Security and Acceleration Server", "Forefront TMG");
-            correctionAdd("Microsoft Forefront Threat Management Gateway", "Forefront TMG");
-            correctionAdd("Microsoft ISA proxy", "Forefront TMG");
-            correctionAdd("ISA Server", "Forefront TMG");
-            correctionAdd("ISA proxy", "Forefront TMG");
-            correctionAdd("TMG", "Forefront TMG");
-
             correctionAdd("encyclopeodic", "encyclopedic");
 
             correctionAdd("Encyclopedia", "encyclopedia");
@@ -71751,6 +71773,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("EurKEY layout", "EurKEY keyboard layout");
             correctionAdd("eurkey layout", "EurKEY keyboard layout");
+            correctionAdd("Eurkey layout", "EurKEY keyboard layout");
             correctionAdd("eur-keys", "EurKEY keyboard layout");
             correctionAdd("euro-key", "EurKEY keyboard layout");
             correctionAdd("eur keys", "EurKEY keyboard layout");
@@ -71773,6 +71796,7 @@ namespace OverflowHelper.core
             correctionAdd("EurKey", "EurKEY keyboard layout");
             correctionAdd("eurkey", "EurKEY keyboard layout");
             correctionAdd("EURkey", "EurKEY keyboard layout");
+            correctionAdd("Eurkey", "EurKEY keyboard layout");
 
             // Sets of two consecutive keys
             //
@@ -78407,6 +78431,7 @@ namespace OverflowHelper.core
             correctionAdd("suppoosed", "supposed");
             correctionAdd("supoused", "supposed");
             correctionAdd("sopposed", "supposed");
+            correctionAdd("suposted", "supposed");
             correctionAdd("suposed", "supposed");
             correctionAdd("suppose", "supposed");
 
@@ -87612,6 +87637,7 @@ namespace OverflowHelper.core
             correctionAdd("lili58", "Lily58 (55%)");
             correctionAdd("Lilly", "Lily58 (55%)");
             correctionAdd("Lily", "Lily58 (55%)");
+            correctionAdd("lily", "Lily58 (55%)");
 
             // A 58-key (55%) crippled open source low-profile
             // split ergonomic mechanical keyboard.
@@ -91045,11 +91071,13 @@ namespace OverflowHelper.core
             correctionAdd("Keychron Lemokey L5 HE 8K (proprietary keyboard firmware, not open source)", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("Keychron Lemokey L5 HE 8K", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("Keychron Lemokey L5 HE", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
+            correctionAdd("Lemokey L5 HE 8K", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("Lemokey L5 HE", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("Lemokey 8K HE", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("Lemokey HE 8K", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("lemokey l5 he", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("Lemokey L5", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
+            correctionAdd("L5 HE 8K", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("L5 HE", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("L5HE", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
             correctionAdd("L5", "Keychron Lemokey L5 HE 8K (80%) (proprietary keyboard firmware, not open source)");
@@ -104487,6 +104515,7 @@ namespace OverflowHelper.core
             correctionAdd("betwen", "between");
             correctionAdd("b/w", "between");
             correctionAdd("b/t", "between");
+            correctionAdd("b/n", "between");
 
             correctionAdd("inbetween", "in-between");
             correctionAdd("in between", "in-between");
@@ -110463,6 +110492,8 @@ namespace OverflowHelper.core
             // The noun
             correctionAdd("SWEARS", "swears");
             correctionAdd("svears", "swears");
+            correctionAdd("SWAERS", "swears");
+            correctionAdd("swaers", "swears");
 
             correctionAdd("swearword", "swear word");
 
@@ -112198,8 +112229,6 @@ namespace OverflowHelper.core
 
             URL_Add("Play Framework", "https://en.wikipedia.org/wiki/Play_Framework");
 
-            URL_Add("Calendar", "https://en.wikipedia.org/wiki/Calendar_(Apple)"); // Old: https://en.wikipedia.org/wiki/Calendar_%28application%29
-
             URL_Add("SparkFun", "https://en.wikipedia.org/wiki/SparkFun_Electronics");
 
             URL_Add("Factor", "https://en.wikipedia.org/wiki/Factor_%28programming_language%29");
@@ -112423,8 +112452,6 @@ namespace OverflowHelper.core
             URL_Add("SSE", "https://en.wikipedia.org/wiki/Streaming_SIMD_Extensions");
 
             URL_Add("FXML", "https://en.wikipedia.org/wiki/FXML");
-
-            URL_Add("QuickTime", "https://en.wikipedia.org/wiki/QuickTime");
 
             URL_Add("Ember.js", "https://en.wikipedia.org/wiki/Ember.js");
 
@@ -116652,8 +116679,6 @@ namespace OverflowHelper.core
 
             URL_Add("ensure", "https://en.wiktionary.org/wiki/ensure#Verb");
 
-            URL_Add("iPhone XS", "https://en.wikipedia.org/wiki/IPhone_XS");
-
             URL_Add("properties", "https://en.wiktionary.org/wiki/property#Noun");
 
             URL_Add("Purify", "https://en.wikipedia.org/wiki/PurifyPlus");
@@ -117532,8 +117557,6 @@ namespace OverflowHelper.core
 
             URL_Add("wordwise", "https://en.wiktionary.org/wiki/wordwise#Adverb");
 
-            URL_Add("iTerm2", "https://en.wikipedia.org/wiki/ITerm2");
-
             URL_Add("Hindu", "https://en.wiktionary.org/wiki/Hindu#Adjective");
 
             URL_Add("anti-Semitic", "https://en.wiktionary.org/wiki/anti-Semitic#Adjective");
@@ -118383,10 +118406,6 @@ namespace OverflowHelper.core
             URL_Add("bog-standard", "https://en.wiktionary.org/wiki/bog-standard#Adjective");
 
             URL_Add("horizontal", "https://en.wiktionary.org/wiki/horizontal#Adjective");
-
-            URL_Add("iPhone XR", "https://en.wikipedia.org/wiki/IPhone_XR");
-
-            URL_Add("iPhoto", "https://en.wikipedia.org/wiki/IPhoto");
 
             URL_Add("include", "https://en.wiktionary.org/wiki/include#Verb");
 
@@ -120205,8 +120224,6 @@ namespace OverflowHelper.core
             URL_Add("face recognition", "https://en.wikipedia.org/wiki/Facial_recognition_system");
 
             URL_Add("follow suit", "https://en.wiktionary.org/wiki/follow_suit#Verb");
-
-            URL_Add("iPhone SE", "https://en.wikipedia.org/wiki/IPhone_SE_(1st_generation)");
 
             URL_Add("midsentence", "https://en.wiktionary.org/wiki/midsentence#Adjective");
 
@@ -123114,8 +123131,6 @@ namespace OverflowHelper.core
 
             URL_Add("style guide", "https://en.wiktionary.org/wiki/style_guide#Noun");
 
-            URL_Add("iPhone 7", "https://en.wikipedia.org/wiki/IPhone_7");
-
             URL_Add("apology", "https://en.wiktionary.org/wiki/apology#Noun");
 
             URL_Add("historical", "https://en.wiktionary.org/wiki/historical#Adjective");
@@ -123402,6 +123417,10 @@ namespace OverflowHelper.core
 
             URL_Add("glad", "https://en.wiktionary.org/wiki/glad#Adjective");
 
+            URL_Add("abomination", "https://en.wiktionary.org/wiki/abomination#Noun");
+
+            URL_Add("iOS 6", "https://en.wikipedia.org/wiki/IOS_6");
+
             URL_Add("iOS 7", "https://en.wikipedia.org/wiki/IOS_7");
 
             URL_Add("iOS 8", "https://en.wikipedia.org/wiki/IOS_8");
@@ -123412,9 +123431,29 @@ namespace OverflowHelper.core
 
             URL_Add("iOS 11", "https://en.wikipedia.org/wiki/IOS_11");
 
-            URL_Add("abomination", "https://en.wiktionary.org/wiki/abomination#Noun");
+            URL_Add("iOS 13", "https://en.wikipedia.org/wiki/IOS_13");
+
+            URL_Add("iOS 16", "https://en.wikipedia.org/wiki/IOS_16");
+
+            URL_Add("iOS 17", "https://en.wikipedia.org/wiki/IOS_17");
+
+            URL_Add("iPhone 7", "https://en.wikipedia.org/wiki/IPhone_7");
+
+            URL_Add("iPhone 13", "https://en.wikipedia.org/wiki/IPhone_13");
 
             URL_Add("iPhone 14", "https://en.wikipedia.org/wiki/IPhone_14");
+
+            URL_Add("iPhone XS", "https://en.wikipedia.org/wiki/IPhone_XS");
+
+            URL_Add("iPhone SE", "https://en.wikipedia.org/wiki/IPhone_SE_(1st_generation)");
+
+            URL_Add("iPhone X", "https://en.wikipedia.org/wiki/IPhone_X");
+
+            URL_Add("iPhone 3GS", "https://en.wikipedia.org/wiki/IPhone_3GS");
+
+            URL_Add("iPhone XR", "https://en.wikipedia.org/wiki/IPhone_XR");
+
+            URL_Add("iPad Pro", "https://en.wikipedia.org/wiki/IPad_Pro");
 
             URL_Add("fuel gauge", "https://en.wiktionary.org/wiki/fuel_gauge#Noun");
 
@@ -123427,16 +123466,6 @@ namespace OverflowHelper.core
             URL_Add("treasures", "https://en.wiktionary.org/wiki/treasure#Noun");
 
             URL_Add("circuit breaker", "https://en.wikipedia.org/wiki/Circuit_breaker");
-
-            URL_Add("iOS 16", "https://en.wikipedia.org/wiki/IOS_16");
-
-            URL_Add("iOS 17", "https://en.wikipedia.org/wiki/IOS_17");
-
-            URL_Add("iPad Pro", "https://en.wikipedia.org/wiki/IPad_Pro");
-
-            URL_Add("iPhone 13", "https://en.wikipedia.org/wiki/IPhone_13");
-
-            URL_Add("iPhone X", "https://en.wikipedia.org/wiki/IPhone_X");
 
             URL_Add("Microsoft Intune", "https://en.wikipedia.org/wiki/Microsoft_Intune");
 
@@ -123951,8 +123980,6 @@ namespace OverflowHelper.core
             URL_Add("noncolliding", "https://en.wiktionary.org/wiki/noncolliding#Adjective");
 
             URL_Add("underrated", "https://en.wiktionary.org/wiki/underrated#Adjective");
-
-            URL_Add("iOS 13", "https://en.wikipedia.org/wiki/IOS_13");
 
             URL_Add("sidebar", "https://en.wiktionary.org/wiki/sidebar#Noun");
 
@@ -125027,8 +125054,6 @@ namespace OverflowHelper.core
             URL_Add("just kidding", "https://en.wiktionary.org/wiki/just_kidding#Interjection");
 
             URL_Add("kick-ass", "https://en.wiktionary.org/wiki/kick-ass#Adjective");
-
-            URL_Add("proof reader", "https://en.wiktionary.org/wiki/proof_reader#Noun");
 
             URL_Add("Counter-Strike 2", "https://en.wikipedia.org/wiki/Counter-Strike_2");
 
@@ -127738,10 +127763,6 @@ namespace OverflowHelper.core
 
             URL_Add("double duty", "https://en.wiktionary.org/wiki/double_duty#Noun");
 
-            URL_Add("Adium", "https://en.wikipedia.org/wiki/Adium");
-
-            URL_Add("Alfred", "https://en.wikipedia.org/wiki/Alfred_(software)");
-
             URL_Add("Holy Spirit", "https://en.wikipedia.org/wiki/Holy_Spirit");
 
             URL_Add("unassigned", "https://en.wiktionary.org/wiki/unassigned#Adjective");
@@ -128413,8 +128434,6 @@ namespace OverflowHelper.core
             URL_Add("DPI", "https://en.wikipedia.org/wiki/Dots_per_inch");
 
             URL_Add("in a pinch", "https://en.wiktionary.org/wiki/in_a_pinch#Prepositional_phrase");
-
-            URL_Add("iOS 6", "https://en.wikipedia.org/wiki/IOS_6");
 
             URL_Add("nominally", "https://en.wiktionary.org/wiki/nominally#Adverb");
 
@@ -129554,8 +129573,6 @@ namespace OverflowHelper.core
 
             URL_Add("Grails", "https://en.wikipedia.org/wiki/Grails_%28framework%29");
 
-            URL_Add("iMessage", "https://en.wikipedia.org/wiki/IMessage");
-
             URL_Add("summarising", "https://en.wiktionary.org/wiki/summarise#Verb");
 
             URL_Add("underlie", "https://en.wiktionary.org/wiki/underlie#Verb");
@@ -130233,8 +130250,6 @@ namespace OverflowHelper.core
             URL_Add("CSPICE", "https://github.com/GregoireHENRY/rust-spice");
 
             URL_Add("Konva", "https://github.com/konvajs/konva");
-
-            URL_Add("InsomniaX", "https://github.com/semaja2/InsomniaX");
 
             URL_Add("Nx", "https://github.com/nrwl/nx");
 
@@ -133954,8 +133969,6 @@ namespace OverflowHelper.core
 
             URL_Add("Hwinfo.exe", "https://support.microsoft.com/en-us/topic/description-of-the-microsoft-hardware-diagnostic-tool-c446e28e-8589-d236-bac2-37a0113e7848");
 
-            URL_Add("Screen Time", "https://support.apple.com/guide/mac-help/what-is-screen-time-mchlfb0b5864/mac");
-
             URL_Add("bottle", "https://www.codeweavers.com/support/docs/crossover-mac/index#working-with-bottles");
 
             URL_Add("product number", "https://support.hp.com/us-en/products?openCLC=true");
@@ -133965,8 +133978,6 @@ namespace OverflowHelper.core
             URL_Add("Snyk", "https://docs.snyk.io/products/snyk-open-source/language-and-package-manager-support/snyk-for-python");
 
             URL_Add("Apipheny", "https://apipheny.io/support/#features");
-
-            URL_Add("Power Nap", "https://support.apple.com/guide/mac-help/turn-power-nap-on-or-off-mh40774/mac");
 
             URL_Add("WebDriverWait", "https://www.selenium.dev/selenium/docs/api/py/webdriver_support/selenium.webdriver.support.wait.html");
 
@@ -134285,8 +134296,6 @@ namespace OverflowHelper.core
             URL_Add("IndieWeb", "https://en.wikipedia.org/wiki/IndieWeb");
 
             URL_Add("DietPi", "https://dietpi.com/");
-
-            URL_Add("Brigadier", "https://github.com/timsutton/brigadier");
 
             URL_Add("Fluor", "https://github.com/Pyroh/Fluor");
 
@@ -135909,8 +135918,6 @@ namespace OverflowHelper.core
             URL_Add("normalisations", "https://en.wiktionary.org/wiki/normalisation#Noun");
 
             URL_Add("untyped", "https://en.wiktionary.org/wiki/untyped#Adjective");
-
-            URL_Add("iPhone 3GS", "https://en.wikipedia.org/wiki/IPhone_3GS");
 
             URL_Add("C", "https://en.wikipedia.org/wiki/C_%28programming_language%29");
 
@@ -143160,8 +143167,6 @@ namespace OverflowHelper.core
             URL_Add("rectangular", "https://en.wiktionary.org/wiki/rectangular#Adjective");
 
             URL_Add("Rectangle", "https://www.reddit.com/r/mac/comments/fjmlgo/try_rectangle_before_buying_magnet/");
-
-            URL_Add("Magnet", "https://www.howtogeek.com/892556/the-magnet-app-brings-my-favorite-windows-feature-to-mac/");
 
             URL_Add("electric", "https://en.wiktionary.org/wiki/electric#Adjective");
 
@@ -154265,6 +154270,38 @@ namespace OverflowHelper.core
 
             URL_Add("measurement", "https://en.wiktionary.org/wiki/measurement#Noun");
 
+            URL_Add("pfSense", "https://en.wikipedia.org/wiki/PfSense");
+
+            URL_Add("proofread", "https://en.wiktionary.org/wiki/proofread#Verb");
+
+            URL_Add("proof reader", "https://en.wiktionary.org/wiki/proof_reader#Noun");
+
+            URL_Add("iPhoto", "https://en.wikipedia.org/wiki/IPhoto");
+
+            URL_Add("Calendar", "https://en.wikipedia.org/wiki/Calendar_(Apple)"); // Old: https://en.wikipedia.org/wiki/Calendar_%28application%29
+
+            URL_Add("iMessage", "https://en.wikipedia.org/wiki/IMessage");
+
+            URL_Add("InsomniaX", "https://github.com/semaja2/InsomniaX");
+
+            URL_Add("Power Nap", "https://support.apple.com/guide/mac-help/turn-power-nap-on-or-off-mh40774/mac");
+
+            URL_Add("Screen Time", "https://support.apple.com/guide/mac-help/what-is-screen-time-mchlfb0b5864/mac");
+
+            URL_Add("QuickTime", "https://en.wikipedia.org/wiki/QuickTime");
+
+            URL_Add("iTerm2", "https://en.wikipedia.org/wiki/ITerm2");
+
+            URL_Add("Magnet", "https://www.howtogeek.com/892556/the-magnet-app-brings-my-favorite-windows-feature-to-mac/");
+
+            URL_Add("Adium", "https://en.wikipedia.org/wiki/Adium");
+
+            URL_Add("Alfred", "https://en.wikipedia.org/wiki/Alfred_(software)");
+
+            URL_Add("Brigadier", "https://github.com/timsutton/brigadier");
+
+            URL_Add("Bonjour", "https://en.wikipedia.org/wiki/Bonjour_(software)");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -155379,6 +155416,7 @@ namespace OverflowHelper.core
             correctionAdd("eigther_", "either_");
             correctionAdd("eiether_", "either_");
             correctionAdd("eighter_", "either_");
+            correctionAdd("eithers_", "either_");
             correctionAdd("ethier_", "either_"); // Multiple typos
             correctionAdd("Ethier_", "either_"); // Multiple typos
             correctionAdd("wither_", "either_"); // A true typo
@@ -159779,6 +159817,7 @@ namespace OverflowHelper.core
             correctionAdd("designe_", "designed_");
             correctionAdd("designd_", "designed_");
 
+            correctionAdd("designeer_", "designer_");
             correctionAdd("Desiner_", "designer_");
 
             correctionAdd("Microsoft Design Language_", "Metro_");
@@ -171334,8 +171373,6 @@ namespace OverflowHelper.core
 
             URL_Add("Node.js (tag wiki)_", "https://stackoverflow.com/questions/tagged/node.js");
 
-            URL_Add("iOS (tag wiki)_", "https://stackoverflow.com/questions/tagged/ios");
-
             URL_Add("LoopBack (tag wiki)_", "https://stackoverflow.com/questions/tagged/loopbackjs"); // Old: https://stackoverflow.com/tags/loopbackjs/info
 
             URL_Add("CodePlex (tag wiki)_", "https://stackoverflow.com/questions/tagged/codeplex");
@@ -171577,6 +171614,8 @@ namespace OverflowHelper.core
             URL_Add("Objective-C (tag wiki)_", "https://stackoverflow.com/questions/tagged/objective-c");
 
             URL_Add("Processing (tag wiki)_", "https://stackoverflow.com/questions/tagged/processing");
+
+            URL_Add("iOS (tag wiki)_", "https://stackoverflow.com/questions/tagged/ios");
 
             //URL_Add("Zephyr RTOS (tag wiki)_", "https://stackoverflow.com/questions/tagged/zephyr-rtos");
             //
@@ -176403,6 +176442,7 @@ namespace OverflowHelper.core
 
             correctionAdd("But__", "buy__");
             correctionAdd("but__", "buy__");
+            correctionAdd("bue__", "buy__");
             correctionAdd("by__", "buy__");
             correctionAdd("bu__", "buy__");
 
@@ -186974,6 +187014,7 @@ namespace OverflowHelper.core
             correctionAdd("Thw____", "the____");
             correctionAdd("thw____", "the____");
             correctionAdd("teh____", "the____"); // A true typo
+            correctionAdd("Teh____", "the____");
             correctionAdd("tbe____", "the____");
             correctionAdd("tge____", "the____"); // A true typo
             correctionAdd("Tge____", "the____"); // A true typo
