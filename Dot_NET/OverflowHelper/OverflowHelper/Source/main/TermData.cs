@@ -790,6 +790,7 @@ namespace OverflowHelper.core
             correctionAdd("Labtop", "laptop");
             correctionAdd("labtop", "laptop");
             correctionAdd("lapton", "laptop");
+            correctionAdd("leptop", "laptop");
             correctionAdd("lapto", "laptop");
             correctionAdd("lap", "laptop");
 
@@ -10553,6 +10554,7 @@ namespace OverflowHelper.core
             correctionAdd("toher", "other"); // A true typo
             correctionAdd("othee", "other"); // A true typo
             correctionAdd("ather", "other");
+            correctionAdd("ither", "other");
             correctionAdd("oder", "other");
             correctionAdd("othe", "other");
 
@@ -10721,6 +10723,7 @@ namespace OverflowHelper.core
             correctionAdd("could'n", "couldn’t");
             correctionAdd("couln't", "couldn’t");
             correctionAdd("coulndt", "couldn’t");
+            correctionAdd("couldn'", "couldn’t");
             correctionAdd("coulnd", "couldn’t");
             correctionAdd("coudnt", "couldn’t");
             correctionAdd("cudn't", "couldn’t");
@@ -35385,6 +35388,8 @@ namespace OverflowHelper.core
 
             correctionAdd("invokation", "invocation");
 
+            correctionAdd("invokations", "invocations");
+
             correctionAdd("re-invoke", "reinvoke");
 
             correctionAdd("p/invoke", "P/Invoke");
@@ -39255,6 +39260,7 @@ namespace OverflowHelper.core
             correctionAdd("clicke", "click");
             correctionAdd("cclick", "click");
             correctionAdd("clique", "click");
+            correctionAdd("clicck", "click");
             correctionAdd("clicl", "click");
             correctionAdd("CLick", "click");
             correctionAdd("Click", "click");
@@ -49239,6 +49245,7 @@ namespace OverflowHelper.core
             correctionAdd("intergating", "integrating");
             correctionAdd("integating", "integrating");
 
+            correctionAdd("intergrated", "integrated");
             correctionAdd("integreted", "integrated");
             correctionAdd("integrted", "integrated");
 
@@ -50143,6 +50150,7 @@ namespace OverflowHelper.core
 
             correctionAdd("Call", "call");
 
+            correctionAdd("callling", "calling");
             correctionAdd("colling", "calling");
             correctionAdd("callng", "calling");
             correctionAdd("callig", "calling");
@@ -55923,6 +55931,7 @@ namespace OverflowHelper.core
             correctionAdd("Beautiful soup", "Beautiful Soup");
             correctionAdd("BeautifoulSoup", "Beautiful Soup");
             correctionAdd("BEAUTIFUL SOUP", "Beautiful Soup");
+            correctionAdd("becautifulsoup", "Beautiful Soup");
             correctionAdd("beautifulsoap", "Beautiful Soup");
             correctionAdd("beautifulsoup", "Beautiful Soup");
             correctionAdd("BeautifulSoup", "Beautiful Soup");
@@ -59608,6 +59617,9 @@ namespace OverflowHelper.core
             // An audio file format
             correctionAdd("wav", "WAV");
 
+            correctionAdd("Resource Interchange File Format", "RIFF");
+            correctionAdd("riff", "RIFF");
+
             // An audio file format
             correctionAdd("mp3", "MP3");
             correctionAdd("Mp3", "MP3");
@@ -59983,6 +59995,7 @@ namespace OverflowHelper.core
             correctionAdd("succeffully", "successfully");
             correctionAdd("succesfuly", "successfully");
             correctionAdd("succefully", "successfully");
+            correctionAdd("SUCCEFULLY", "successfully");
             correctionAdd("sucessfuly", "successfully");
             correctionAdd("sucesfully", "successfully");
             correctionAdd("sussfully", "successfully");
@@ -60807,6 +60820,7 @@ namespace OverflowHelper.core
 
             // The noun
             correctionAdd("reasonn", "reason");
+            correctionAdd("reasone", "reason");
             correctionAdd("rdason", "reason");
             correctionAdd("reqson", "reason");
             correctionAdd("resoan", "reason");
@@ -77747,6 +77761,7 @@ namespace OverflowHelper.core
 
             correctionAdd("conculde", "conclude");
 
+            correctionAdd("consclusion", "conclusion");
             correctionAdd("conculsion", "conclusion");
             correctionAdd("conclution", "conclusion");
 
@@ -110474,6 +110489,8 @@ namespace OverflowHelper.core
             //
             correctionAdd("prettify", "Prettify");
 
+            correctionAdd("Scrooge", "scrooge");
+
             // Alternative URLs:
             //
             //   <https://en.wiktionary.org/wiki/for_the_love_of#Preposition>
@@ -111731,9 +111748,11 @@ namespace OverflowHelper.core
 
             URL_Add("MonoTouch", "https://en.wikipedia.org/wiki/Mono_(software)#MonoTouch");
 
+            URL_Add("CPython", "https://en.wikipedia.org/wiki/CPython");
+
             URL_Add("WAV", "https://en.wikipedia.org/wiki/WAV");
 
-            URL_Add("CPython", "https://en.wikipedia.org/wiki/CPython");
+            URL_Add("RIFF", "https://en.wikipedia.org/wiki/Resource_Interchange_File_Format");
 
             URL_Add("MP3", "https://en.wikipedia.org/wiki/MP3");
 
@@ -145026,6 +145045,8 @@ namespace OverflowHelper.core
 
             URL_Add("invocation", "https://en.wiktionary.org/wiki/invocation#Noun");
 
+            URL_Add("invocations", "https://en.wiktionary.org/wiki/invocation#Noun");
+
             URL_Add("involve", "https://en.wiktionary.org/wiki/involve#Verb");
 
             URL_Add("involves", "https://en.wiktionary.org/wiki/involve#Verb");
@@ -154301,6 +154322,8 @@ namespace OverflowHelper.core
             URL_Add("Brigadier", "https://github.com/timsutton/brigadier");
 
             URL_Add("Bonjour", "https://en.wikipedia.org/wiki/Bonjour_(software)");
+
+            URL_Add("scrooge", "https://en.wiktionary.org/wiki/scrooge#Noun");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -166654,6 +166677,8 @@ namespace OverflowHelper.core
 
             correctionAdd("enrtiry_", "entity_");
             correctionAdd("entitiy_", "entity_");
+            correctionAdd("Enityt_", "entity_");
+            correctionAdd("enityt_", "entity_");
 
             // Through it is more likely a shorthand for 'entity characters'
             correctionAdd("enitities_", "entities_");
@@ -186591,13 +186616,14 @@ namespace OverflowHelper.core
             correctionAdd("für____", "for____");
             correctionAdd("fur____", "for____");
             correctionAdd("får____", "for____");
-            correctionAdd("Fir____", "for____");
-            correctionAdd("fir____", "for____");
-            correctionAdd("fro____", "for____"); // A true typo
             correctionAdd("por____", "for____");
             correctionAdd("sor____", "for____");
             correctionAdd("gor____", "for____");
+            correctionAdd("Fir____", "for____");
+            correctionAdd("fir____", "for____"); // A true typo
             correctionAdd("fpr____", "for____"); // A true typo
+            correctionAdd("fro____", "for____"); // A true typo
+            correctionAdd("ofr____", "for____"); // A true typo
             correctionAdd("fr____", "for____");
             correctionAdd("fo____", "for____");
             correctionAdd("or____", "for____");
