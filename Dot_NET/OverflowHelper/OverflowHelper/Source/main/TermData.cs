@@ -1946,6 +1946,7 @@ namespace OverflowHelper.core
 
             // Note: "definition" is in an alternative word set
             correctionAdd("definitionss", "definitions");
+            correctionAdd("definitioons", "definitions");
             correctionAdd("definetions", "definitions");
             correctionAdd("defintions", "definitions");
             correctionAdd("definitons", "definitions");
@@ -3178,8 +3179,6 @@ namespace OverflowHelper.core
 
             correctionAdd("singleuse", "single-use");
 
-            correctionAdd("easy to use", "easy-to-use");
-
             correctionAdd("reusage", "reuse");
             correctionAdd("re-use", "reuse");
 
@@ -3239,6 +3238,73 @@ namespace OverflowHelper.core
             correctionAdd("usefullness", "usefulness");
 
             correctionAdd("non-useful", "nonuseful");
+
+            correctionAdd("easy to use", "easy-to-use");
+
+            correctionAdd("easeses", "eases");
+
+            correctionAdd("easiy", "easy");
+            correctionAdd("Essay", "easy");
+            correctionAdd("essay", "easy");
+            correctionAdd("eaay", "easy");
+            correctionAdd("rasy", "easy");
+            correctionAdd("esay", "easy");
+            correctionAdd("wasy", "easy");
+            correctionAdd("eesy", "easy");
+            correctionAdd("esey", "easy");
+            correctionAdd("ez", "easy");
+            correctionAdd("EZ", "easy");
+
+            correctionAdd("more easier", "easier");
+            correctionAdd("more esier", "easier");
+            correctionAdd("more easy", "easier");
+            correctionAdd("Easieser", "easier");
+            correctionAdd("easieser", "easier");
+            correctionAdd("easisier", "easier");
+            correctionAdd("easyer", "easier");
+            correctionAdd("eaiser", "easier");
+            correctionAdd("easer", "easier");
+            correctionAdd("easir", "easier");
+
+            correctionAdd("most easiest", "easiest");
+            correctionAdd("Most easiest", "easiest");
+            correctionAdd("Most easiste", "easiest");
+            correctionAdd("most easiste", "easiest");
+            correctionAdd("Most easist", "easiest");
+            correctionAdd("most easist", "easiest");
+            correctionAdd("most easy", "easiest");
+            correctionAdd("Most easy", "easiest");
+            correctionAdd("esasiest", "easiest");
+            correctionAdd("easyest", "easiest");
+            correctionAdd("Easyest", "easiest");
+            correctionAdd("easist", "easiest");
+            correctionAdd("esiest", "easiest");
+
+            correctionAdd("easilly", "easily");
+            correctionAdd("easiliy", "easily");
+            correctionAdd("Eeasily", "easily");
+            correctionAdd("eeasily", "easily");
+            correctionAdd("easibly", "easily");
+            correctionAdd("easili", "easily");
+            correctionAdd("easyly", "easily");
+            correctionAdd("easely", "easily");
+            correctionAdd("esaily", "easily");
+            correctionAdd("EASLY", "easily");
+            correctionAdd("easly", "easily");
+
+            correctionAdd("Easy peasy", "easy peasy");
+            correctionAdd("easypeasy", "easy peasy");
+
+            correctionAdd("ieasyness", "easiness");
+            correctionAdd("easyness", "easiness");
+
+            // Idiomatic
+            correctionAdd("easy on the eye", "easy on the eyes");
+
+            correctionAdd("unneasy", "uneasy");
+
+            correctionAdd("easy-going", "easygoing");
+            correctionAdd("easy going", "easygoing");
 
             correctionAdd("recenltly", "recently");
             correctionAdd("reciently", "recently");
@@ -4516,6 +4582,7 @@ namespace OverflowHelper.core
             correctionAdd("Capacitor", "capacitor");
             correctionAdd("capactior", "capacitor");
             correctionAdd("capatitor", "capacitor");
+            correctionAdd("condenser", "capacitor");
             correctionAdd("Capcitor", "capacitor");
             correctionAdd("capcitor", "capacitor");
             correctionAdd("Cap", "capacitor");
@@ -10554,7 +10621,7 @@ namespace OverflowHelper.core
             correctionAdd("toher", "other"); // A true typo
             correctionAdd("othee", "other"); // A true typo
             correctionAdd("ather", "other");
-            correctionAdd("ither", "other");
+            correctionAdd("ither", "other"); // A true typo
             correctionAdd("oder", "other");
             correctionAdd("othe", "other");
 
@@ -15688,6 +15755,7 @@ namespace OverflowHelper.core
             correctionAdd("Platform", "platform");
             correctionAdd("platofrm", "platform"); // A true typo
             correctionAdd("platorm", "platform");
+            correctionAdd("plat", "platform");
 
             correctionAdd("plattforms", "platforms");
             correctionAdd("Plattforms", "platforms");
@@ -32933,6 +33001,8 @@ namespace OverflowHelper.core
 
             correctionAdd("IAEA", "International Atomic Energy Agency");
 
+            correctionAdd("prliferation", "proliferation");
+
             correctionAdd("Fusion", "fusion");
 
             // Physics
@@ -37985,6 +38055,7 @@ namespace OverflowHelper.core
             correctionAdd("softwares", "software");
             correctionAdd("softwears", "software");
             correctionAdd("softrware", "software"); // A true typo
+            correctionAdd("softwared", "software"); // A true typo
             correctionAdd("Softwere", "software");
             correctionAdd("softwere", "software");
             correctionAdd("sofeware", "software");
@@ -39799,9 +39870,6 @@ namespace OverflowHelper.core
             correctionAdd("Lego land", "Legoland");
 
             correctionAdd("AFOL", "adult fan of Lego");
-
-            correctionAdd("easy-going", "easygoing");
-            correctionAdd("easy going", "easygoing");
 
             correctionAdd("jbehave", "JBehave");
 
@@ -45267,6 +45335,7 @@ namespace OverflowHelper.core
             correctionAdd("Vanilla JavaScript", "vanilla JavaScript");
             correctionAdd("vanilla Javascript", "vanilla JavaScript");
             correctionAdd("vanilla javascript", "vanilla JavaScript");
+            correctionAdd("Vanilla Javascript", "vanilla JavaScript");
             correctionAdd("vanilla js", "vanilla JavaScript");
             correctionAdd("Vanilla JS", "vanilla JavaScript");
             correctionAdd("vanilla JS", "vanilla JavaScript");
@@ -45886,6 +45955,8 @@ namespace OverflowHelper.core
             correctionAdd("React Ntive", "React Native");
             correctionAdd("React nativ", "React Native");
             correctionAdd("react nativ", "React Native");
+            correctionAdd("Reactnative", "React Native");
+            correctionAdd("recatnative", "React Native");
             correctionAdd("native", "React Native");
             correctionAdd("rn", "React Native");
             correctionAdd("RN", "React Native");
@@ -53408,6 +53479,7 @@ namespace OverflowHelper.core
 
             correctionAdd("pern", "PERN");
 
+            correctionAdd("expressjs.com", "Express.js");
             correctionAdd("Express JS", "Express.js");
             correctionAdd("express js", "Express.js");
             correctionAdd("Express Js", "Express.js");
@@ -54148,6 +54220,9 @@ namespace OverflowHelper.core
 
             // Likely a duplicate of "GitLab CI"
             correctionAdd("Gitlab CI/CD", "GitLab CI/CD");
+            correctionAdd("gitlab cicd", "GitLab CI/CD");
+            correctionAdd("GitLab cicd", "GitLab CI/CD");
+            correctionAdd("GitLab CICD", "GitLab CI/CD");
 
             // Similar to GitHub
             correctionAdd("gitorious", "Gitorious");
@@ -60688,6 +60763,8 @@ namespace OverflowHelper.core
             correctionAdd("condescendence", "condescension");
             correctionAdd("condascension", "condescension");
 
+            correctionAdd("condensate", "condense");
+
             correctionAdd("Tokens", "tokens");
 
             correctionAdd("access-token", "access token");
@@ -63975,6 +64052,7 @@ namespace OverflowHelper.core
             correctionAdd("synchonized", "synchronised");
             correctionAdd("synched", "synchronised");
             correctionAdd("sync'd", "synchronised");
+            correctionAdd("synced", "synchronised");
 
             // Note: "synchronisation" is in an alternative word set
             correctionAdd("synchroniuous", "synchronous");
@@ -66283,65 +66361,6 @@ namespace OverflowHelper.core
             correctionAdd("scaryness", "scariness");
 
             correctionAdd("exapanded", "expanded");
-
-            correctionAdd("easeses", "eases");
-
-            correctionAdd("easiy", "easy");
-            correctionAdd("Essay", "easy");
-            correctionAdd("essay", "easy");
-            correctionAdd("eaay", "easy");
-            correctionAdd("rasy", "easy");
-            correctionAdd("esay", "easy");
-            correctionAdd("wasy", "easy");
-            correctionAdd("eesy", "easy");
-            correctionAdd("esey", "easy");
-            correctionAdd("ez", "easy");
-            correctionAdd("EZ", "easy");
-
-            correctionAdd("more easier", "easier");
-            correctionAdd("more esier", "easier");
-            correctionAdd("more easy", "easier");
-            correctionAdd("Easieser", "easier");
-            correctionAdd("easieser", "easier");
-            correctionAdd("easisier", "easier");
-            correctionAdd("easyer", "easier");
-            correctionAdd("eaiser", "easier");
-            correctionAdd("easer", "easier");
-            correctionAdd("easir", "easier");
-
-            correctionAdd("most easiest", "easiest");
-            correctionAdd("Most easiest", "easiest");
-            correctionAdd("Most easiste", "easiest");
-            correctionAdd("most easiste", "easiest");
-            correctionAdd("Most easist", "easiest");
-            correctionAdd("most easist", "easiest");
-            correctionAdd("most easy", "easiest");
-            correctionAdd("Most easy", "easiest");
-            correctionAdd("esasiest", "easiest");
-            correctionAdd("easyest", "easiest");
-            correctionAdd("Easyest", "easiest");
-            correctionAdd("easist", "easiest");
-            correctionAdd("esiest", "easiest");
-
-            correctionAdd("easilly", "easily");
-            correctionAdd("easiliy", "easily");
-            correctionAdd("Eeasily", "easily");
-            correctionAdd("eeasily", "easily");
-            correctionAdd("easibly", "easily");
-            correctionAdd("easili", "easily");
-            correctionAdd("easyly", "easily");
-            correctionAdd("easely", "easily");
-            correctionAdd("esaily", "easily");
-            correctionAdd("EASLY", "easily");
-            correctionAdd("easly", "easily");
-
-            correctionAdd("Easy peasy", "easy peasy");
-            correctionAdd("easypeasy", "easy peasy");
-
-            // Idiomatic
-            correctionAdd("easy on the eye", "easy on the eyes");
-
-            correctionAdd("unneasy", "uneasy");
 
             correctionAdd("percrnt", "percent");
 
@@ -79087,6 +79106,8 @@ namespace OverflowHelper.core
             correctionAdd("andrid", "Android");
             correctionAdd("adroid", "Android");
 
+            correctionAdd("android sdk", "Android SDK");
+
             correctionAdd("Android Wear", "Wear OS");
             correctionAdd("wear os", "Wear OS");
             correctionAdd("wear OS", "Wear OS");
@@ -79836,6 +79857,7 @@ namespace OverflowHelper.core
             correctionAdd("assit", "assist");
 
             correctionAdd("assistent", "assistant");
+            correctionAdd("assitant", "assistant");
             correctionAdd("Asst", "assistant");
             correctionAdd("asst", "assistant");
 
@@ -84045,6 +84067,7 @@ namespace OverflowHelper.core
 
             correctionAdd("Median", "median");
 
+            correctionAdd("mediaqueries", "media queries");
             correctionAdd("media query", "media queries");
             correctionAdd("media Query", "media queries");
 
@@ -91622,6 +91645,7 @@ namespace OverflowHelper.core
             correctionAdd("K3 Ultra", "Keychron K3 Ultra 8K (80%)");
             correctionAdd("k3 ultra", "Keychron K3 Ultra 8K (80%)");
             correctionAdd("K3 8K", "Keychron K3 Ultra 8K (80%)");
+            correctionAdd("k3 he", "Keychron K3 Ultra 8K (80%)");
 
             // A 85-key (80%. Not true TKL) crippled
             // wired and wireless (only Bluetooth)
@@ -97711,6 +97735,20 @@ namespace OverflowHelper.core
             correctionAdd("keychain v6 8k", "Keychron V6 8K (105%)");
             correctionAdd("V6 8K", "Keychron V6 8K (105%)");
             correctionAdd("v6 8k", "Keychron V6 8K (105%)");
+            correctionAdd("V6 8k", "Keychron V6 8K (105%)");
+
+            // A 109-key (105%. Not true TKL) full-size wired-only
+            // QMK/Via-capable mechanical keyboard from Keychron
+            // with a knob.
+            //
+            // Notes:
+            //
+            //   * Supports both ordinary mechanical switches and
+            //     Hall effect switches
+            //
+            correctionAdd("Keychron V6 Ultra Hybrid 8K", "Keychron V6 Ultra Hybrid 8K (105%)");
+            correctionAdd("V6 Ultra Hybrid 8k", "Keychron V6 Ultra Hybrid 8K (105%)");
+            correctionAdd("V6 Ultra Hybrid 8K", "Keychron V6 Ultra Hybrid 8K (105%)");
 
             // A 109-key (105%. Not true TKL) full-size low-profile
             // wired and wireless (only Bluetooth) QMK/Via-capable
@@ -98568,6 +98606,8 @@ namespace OverflowHelper.core
             correctionAdd("kinf", "kind"); // A true typo
             correctionAdd("knd", "kind");
 
+            correctionAdd("kindy", "kindly");
+
             correctionAdd("kind off", "kind of");
             correctionAdd("kind-of", "kind of");
             correctionAdd("kind so", "kind of");
@@ -99156,6 +99196,7 @@ namespace OverflowHelper.core
             correctionAdd("Yak shaving", "yak shaving");
 
             correctionAdd("carrousel", "carousel");
+            correctionAdd("corousel", "carousel");
 
             correctionAdd("Owl", "Owl Carousel");
             correctionAdd("owl", "Owl Carousel");
@@ -104901,24 +104942,25 @@ namespace OverflowHelper.core
 
             correctionAdd("ldo", "LDO");
 
+            correctionAdd("basiacally", "basically");
+            correctionAdd("bascically", "basically");
             correctionAdd("basicially", "basically");
             correctionAdd("basicallly", "basically");
-            correctionAdd("basiacally", "basically");
             correctionAdd("Basicallly", "basically");
-            correctionAdd("bascically", "basically");
             correctionAdd("Bascially", "basically");
             correctionAdd("bascially", "basically");
-            correctionAdd("basicilly", "basically");
             correctionAdd("Basecally", "basically");
             correctionAdd("basecally", "basically");
             correctionAdd("basiaclly", "basically");
             correctionAdd("Basiaclly", "basically");
-            correctionAdd("Basicaly", "basically"); // Not 100% correct (case)
-            correctionAdd("basicaly", "basically");
-            correctionAdd("basiclly", "basically");
+            correctionAdd("basivally", "basically"); // A true typo
+            correctionAdd("basicilly", "basically");
             correctionAdd("Bsically", "basically");
             correctionAdd("bsically", "basically");
             correctionAdd("Basiclly", "basically");
+            correctionAdd("Basicaly", "basically"); // Not 100% correct (case)
+            correctionAdd("basicaly", "basically");
+            correctionAdd("basiclly", "basically");
             correctionAdd("basicly", "basically");
             correctionAdd("Basicly", "basically");
 
@@ -104926,9 +104968,9 @@ namespace OverflowHelper.core
             correctionAdd("bacics", "basics");
             correctionAdd("basisc", "basics"); // A true typo
 
+            correctionAdd("BASCI", "BASIC");
             correctionAdd("basic", "BASIC");
             correctionAdd("Basic", "BASIC");
-            correctionAdd("BASCI", "BASIC");
 
             correctionAdd("Altair Basic", "Altair BASIC");
 
@@ -109354,8 +109396,10 @@ namespace OverflowHelper.core
             correctionAdd("query-string", "query string");
             correctionAdd("query String", "query string");
             correctionAdd("query-String", "query string");
+            correctionAdd("Query String", "query string");
             correctionAdd("querystring", "query string");
             correctionAdd("queryString", "query string");
+            correctionAdd("QueryString", "query string");
 
             correctionAdd("sock puppetting", "sock puppeting");
             correctionAdd("sock-puppeting", "sock puppeting");
@@ -112204,6 +112248,14 @@ namespace OverflowHelper.core
 
             URL_Add("BASIC", "https://en.wikipedia.org/wiki/BASIC");
 
+            URL_Add("basically", "https://en.wiktionary.org/wiki/basically#Adverb"); // Old: https://en.wiktionary.org/wiki/basicly
+
+            URL_Add("basics", "https://en.wiktionary.org/wiki/basic#Noun");
+
+            URL_Add("basic service set identifier", "https://en.wikipedia.org/wiki/Service_set_(802.11_network)");
+
+            URL_Add("Basic Regular Expressions", "https://en.wikipedia.org/wiki/Regular_expression#IEEE_POSIX_Standard");
+
             URL_Add("WinMerge", "https://en.wikipedia.org/wiki/WinMerge");
 
             URL_Add("GIMP", "https://en.wikipedia.org/wiki/GIMP");
@@ -112527,8 +112579,6 @@ namespace OverflowHelper.core
             URL_Add("Chinese", "https://en.wiktionary.org/wiki/Chinese#Adjective");
 
             URL_Add("frequency", "https://en.wikipedia.org/wiki/Frequency");
-
-            URL_Add("basically", "https://en.wiktionary.org/wiki/basically#Adverb"); // Old: https://en.wiktionary.org/wiki/basicly
 
             URL_Add("Chocolatey", "https://en.wikipedia.org/wiki/NuGet#Chocolatey"); // Old: https://en.wikipedia.org/wiki/Chocolatey
 
@@ -113161,8 +113211,6 @@ namespace OverflowHelper.core
             URL_Add("appreciate", "https://en.wiktionary.org/wiki/appreciate#Verb");
 
             URL_Add("disastrous", "https://en.wiktionary.org/wiki/disastrous#Adjective");
-
-            URL_Add("easy", "https://en.wiktionary.org/wiki/easy#Adjective");
 
             URL_Add("ideally", "https://en.wiktionary.org/wiki/ideally#Adverb");
 
@@ -113850,8 +113898,6 @@ namespace OverflowHelper.core
 
             URL_Add("artefact", "https://en.wiktionary.org/wiki/artefact#Noun");
 
-            URL_Add("easiest", "https://en.wiktionary.org/wiki/easiest#Adjective");
-
             URL_Add("external", "https://en.wiktionary.org/wiki/external#Adjective");
 
             URL_Add("minimalistic", "https://en.wiktionary.org/wiki/minimalistic#Adjective");
@@ -113893,8 +113939,6 @@ namespace OverflowHelper.core
             URL_Add(".htaccess", "https://en.wikipedia.org/wiki/.htaccess");
 
             URL_Add("1&1 IONOS", "https://en.wikipedia.org/wiki/1%261_Ionos");
-
-            URL_Add("EasyPHP", "https://de.wikipedia.org/wiki/EasyPHP");
 
             URL_Add("TUI", "https://sourceware.org/gdb/onlinedocs/gdb/TUI.html");
 
@@ -116194,8 +116238,6 @@ namespace OverflowHelper.core
 
             URL_Add("bleach", "https://en.wikipedia.org/wiki/Bleach");
 
-            URL_Add("easily", "https://en.wiktionary.org/wiki/easily#Adverb");
-
             URL_Add("kicks in", "https://en.wiktionary.org/wiki/kick_in#Verb");
 
             URL_Add("low-pass filter", "https://en.wikipedia.org/wiki/Low-pass_filter");
@@ -116658,8 +116700,6 @@ namespace OverflowHelper.core
 
             URL_Add("approve", "https://en.wiktionary.org/wiki/approve#Verb");
 
-            URL_Add("easier", "https://en.wiktionary.org/wiki/easier#Adjective");
-
             URL_Add("good manners", "https://en.wiktionary.org/wiki/good_manners#Noun");
 
             URL_Add("here", "https://en.wiktionary.org/wiki/here#Noun");
@@ -116827,8 +116867,6 @@ namespace OverflowHelper.core
             URL_Add("Michael Jackson", "https://en.wikipedia.org/wiki/Michael_Jackson");
 
             URL_Add("UTF-32", "https://en.wikipedia.org/wiki/UTF-32");
-
-            URL_Add("easy peasy", "https://en.wiktionary.org/wiki/easy_peasy#Adjective");
 
             URL_Add("stood", "https://en.wiktionary.org/wiki/stand#Verb");
 
@@ -117162,8 +117200,6 @@ namespace OverflowHelper.core
 
             URL_Add("Core Data", "https://developer.apple.com/documentation/coredata");
 
-            URL_Add("EasyEDA", "https://en.wikipedia.org/wiki/EasyEDA");
-
             URL_Add("Edsger W. Dijkstra", "https://en.wikipedia.org/wiki/Edsger_W._Dijkstra");
 
             URL_Add("RISC-V", "https://en.wikipedia.org/wiki/RISC-V");
@@ -117410,8 +117446,6 @@ namespace OverflowHelper.core
 
             URL_Add("Qutebrowser", "https://en.wikipedia.org/wiki/Qutebrowser");
 
-            URL_Add("eases", "https://en.wiktionary.org/wiki/ease#Verb");
-
             URL_Add("embrittlement", "https://en.wiktionary.org/wiki/embrittlement#Noun");
 
             URL_Add("become", "https://en.wiktionary.org/wiki/become#Verb");
@@ -117595,14 +117629,6 @@ namespace OverflowHelper.core
             URL_Add("foreigners", "https://en.wiktionary.org/wiki/foreigner#Noun");
 
             URL_Add("imitate", "https://en.wiktionary.org/wiki/imitate#Verb");
-
-            URL_Add("sent", "https://en.wiktionary.org/wiki/send#Verb");
-
-            URL_Add("sending", "https://en.wiktionary.org/wiki/send#Verb");
-
-            URL_Add("descendingly", "https://en.wiktionary.org/wiki/descendingly#Adverb");
-
-            URL_Add("condescending", "https://en.wiktionary.org/wiki/condescending#Adjective");
 
             URL_Add("COVAX", "https://en.wikipedia.org/wiki/COVAX");
 
@@ -120760,8 +120786,6 @@ namespace OverflowHelper.core
 
             URL_Add("hemoglobin", "https://en.wikipedia.org/wiki/Hemoglobin");
 
-            URL_Add("uneasy", "https://en.wiktionary.org/wiki/uneasy#Adjective_2");
-
             URL_Add("uprobe", "https://brendangregg.com/blog/2015-06-28/linux-ftrace-uprobe.html");
 
             URL_Add("Dynamic Probes", "https://en.wikipedia.org/wiki/Dprobes");
@@ -122230,8 +122254,6 @@ namespace OverflowHelper.core
 
             URL_Add("numerical", "https://en.wiktionary.org/wiki/numerical#Adjective");
 
-            URL_Add("EasyChair", "https://en.wikipedia.org/wiki/EasyChair");
-
             URL_Add("S&P 500", "https://en.wikipedia.org/wiki/S%26P_500");
 
             URL_Add("stay", "https://en.wiktionary.org/wiki/stay#Verb");
@@ -123218,9 +123240,9 @@ namespace OverflowHelper.core
 
             URL_Add("Glarses", "https://www.youtube.com/watch?v=dbRkFWabPew");
 
-            URL_Add("basics", "https://en.wiktionary.org/wiki/basic#Noun");
-
             URL_Add("kind", "https://en.wiktionary.org/wiki/kind#Noun");
+
+            URL_Add("kindly", "https://en.wiktionary.org/wiki/kindly#Adverb");
 
             URL_Add("U-turn", "https://en.wiktionary.org/wiki/U-turn#Noun");
 
@@ -125318,8 +125340,6 @@ namespace OverflowHelper.core
 
             URL_Add("parametrising", "https://en.wiktionary.org/wiki/parametrise#Verb");
 
-            URL_Add("easy on the eyes", "https://en.wiktionary.org/wiki/easy_on_the_eyes#Adjective");
-
             URL_Add("naming conventions", "https://en.wikipedia.org/wiki/Naming_convention_(programming)");
 
             URL_Add("Allman indentation style", "https://en.wikipedia.org/wiki/Indentation_style#Allman");
@@ -126317,8 +126337,6 @@ namespace OverflowHelper.core
             URL_Add("Bent Larsen", "https://en.wikipedia.org/wiki/Bent_Larsen");
 
             URL_Add("Surface Pro 7+", "https://en.wikipedia.org/wiki/Surface_Pro_7");
-
-            URL_Add("condescension", "https://en.wiktionary.org/wiki/condescension#Noun");
 
             URL_Add("eye()", "https://www.mathworks.com/help/matlab/ref/eye.html");
 
@@ -129862,8 +129880,6 @@ namespace OverflowHelper.core
 
             URL_Add("network topology", "https://en.wikipedia.org/wiki/Network_topology");
 
-            URL_Add("basic service set identifier", "https://en.wikipedia.org/wiki/Service_set_(802.11_network)");
-
             URL_Add("gping", "https://en.wikipedia.org/wiki/List_of_Plan_9_applications#Network_utilities");
 
             URL_Add("NetSim", "https://en.wikipedia.org/wiki/Network_simulation#List_of_network_simulators");
@@ -130237,8 +130253,6 @@ namespace OverflowHelper.core
             URL_Add("Pydantic", "https://github.com/pydantic/pydantic");
 
             URL_Add("FlutterFlow", "https://github.com/FlutterFlow/flutterflow-docs");
-
-            URL_Add("EasyOCR", "https://github.com/JaidedAI/EasyOCR");
 
             URL_Add("Fastify", "https://github.com/fastify/fastify");
 
@@ -134338,8 +134352,6 @@ namespace OverflowHelper.core
 
             URL_Add("outdated answers project", "https://meta.stackoverflow.com/questions/405302/introducing-outdated-answers-project");
 
-            URL_Add("easy-to-use", "https://english.stackexchange.com/questions/293323/easy-to-use-versus-easy-to-use/293326#293326");
-
             URL_Add("What have you tried?", "https://meta.stackexchange.com/questions/172758/what-have-you-tried-epidemic");
 
             URL_Add("meta effect", "https://meta.stackexchange.com/questions/235225/what-is-the-meta-effect");
@@ -134903,8 +134915,6 @@ namespace OverflowHelper.core
             URL_Add("DOCUMENT_ROOT", "https://httpd.apache.org/docs/2.4/mod/mod_rewrite.html#rewritecond");
 
             URL_Add("REQUEST_FILENAME", "https://httpd.apache.org/docs/2.4/mod/mod_rewrite.html#rewritecond");
-
-            URL_Add("ChatPDF", "https://easywithai.com/ai-writers/chatpdf/");
 
             URL_Add("impeccable", "https://en.wiktionary.org/wiki/impeccable#Adjective");
 
@@ -136029,6 +136039,8 @@ namespace OverflowHelper.core
             URL_Add("HTC Desire Z", "https://en.wikipedia.org/wiki/HTC_Desire_Z");
 
             URL_Add("Android", "https://en.wikipedia.org/wiki/Android_%28operating_system%29");
+
+            URL_Add("Android SDK", "https://en.wikipedia.org/wiki/Android_SDK");
 
             URL_Add("Android Asset Packaging Tool", "https://developer.android.com/studio/command-line/aapt2");
 
@@ -140571,26 +140583,6 @@ namespace OverflowHelper.core
 
             URL_Add("within", "https://en.wiktionary.org/wiki/within#Preposition");
 
-            URL_Add("cheat sheet", "https://en.wiktionary.org/wiki/cheat_sheet#Noun");
-
-            URL_Add("anti-cheat software", "https://en.wikipedia.org/wiki/Cheating_in_online_games#Anti-cheating_methods_and_limitations");
-
-            URL_Add("FACEIT Anti-cheat", "https://www.gamingonlinux.com/2023/07/faceit-anti-cheat-to-support-linux-steam-deck-with-battlebit-remastered/");
-
-            URL_Add("BattlEye", "https://en.wikipedia.org/wiki/BattlEye");
-
-            URL_Add("Easy Anti-Cheat", "https://www.pcgamer.com/games/battle-royale/easy-anti-cheat-washes-its-hands-of-the-apex-legends-hacking-disaster-that-saw-streamer-accounts-hijacked-live-there-is-no-rce-vulnerability-within-eac/");
-
-            URL_Add("Valve Anti-Cheat", "https://en.wikipedia.org/wiki/Valve_Anti-Cheat");
-
-            URL_Add("Electronic Arts AntiCheat", "https://www.theverge.com/2022/9/13/23351900/ea-kernel-level-anti-cheat-system-fifa-23");
-
-            URL_Add("Riot Vanguard", "https://en.wikipedia.org/wiki/Riot_Vanguard");
-
-            URL_Add("aimbot", "https://en.wikipedia.org/wiki/Cheating_in_online_games#Aimbots_and_triggerbots");
-
-            URL_Add("Diablo II", "https://en.wikipedia.org/wiki/Diablo_II");
-
             URL_Add("Fourier series", "https://en.wikipedia.org/wiki/Fourier_series");
 
             URL_Add("Fourier transform", "https://en.wikipedia.org/wiki/Fourier_transform");
@@ -143025,6 +143017,8 @@ namespace OverflowHelper.core
 
             URL_Add("Keychron V6 8K (105%)", "https://www.keychron.com/products/keychron-v6-8k-qmk-wired-custom-mechanical-keyboard");
 
+            URL_Add("Keychron V6 Ultra Hybrid 8K (105%)", "https://www.keychron.com/products/keychron-v6-ultra-hybrid-8k-wireless-custom-magnetic-mechanical-keyboard");
+
             URL_Add("Keychron M3", "https://www.keychron.com/products/keychron-m3-wireless-mouse");
 
             URL_Add("Keychron M4", "https://www.keychron.com/products/keychron-m4-wireless-mouse");
@@ -144829,24 +144823,6 @@ namespace OverflowHelper.core
 
             URL_Add("nawk", "https://en.wikipedia.org/wiki/AWK#History");
 
-            URL_Add("easygoing", "https://en.wiktionary.org/wiki/easygoing#Adjective");
-
-            URL_Add("goes", "https://en.wiktionary.org/wiki/go#Verb");
-
-            URL_Add("going", "https://en.wiktionary.org/wiki/go#Verb");
-
-            URL_Add("gone", "https://en.wiktionary.org/wiki/go#Verb");
-
-            URL_Add("ongoing", "https://en.wiktionary.org/wiki/ongoing#Adjective");
-
-            URL_Add("going on", "https://en.wiktionary.org/wiki/go_on#Verb");
-
-            URL_Add("is going to", "https://en.wiktionary.org/wiki/going_to#Phrase"); // Old: https://en.wiktionary.org/wiki/going_to#English
-
-            URL_Add("I’m going to", "https://en.wiktionary.org/wiki/going_to#Phrase");
-
-            URL_Add("I am not going to lie", "https://en.wiktionary.org/wiki/NGL#Phrase");
-
             URL_Add("plug", "https://en.wiktionary.org/wiki/plug#Verb");
 
             URL_Add("plugged", "https://en.wiktionary.org/wiki/plug#Verb");
@@ -145240,8 +145216,6 @@ namespace OverflowHelper.core
             URL_Add("PCRE", "https://en.wikipedia.org/wiki/Perl_kible_Regular_Expressions");
 
             URL_Add("PCRE2", "https://en.wikipedia.org/wiki/Perl_Compatible_Regular_Expressions");
-
-            URL_Add("Basic Regular Expressions", "https://en.wikipedia.org/wiki/Regular_expression#IEEE_POSIX_Standard");
 
             URL_Add("XPath", "https://en.wikipedia.org/wiki/XPath");
 
@@ -148529,6 +148503,10 @@ namespace OverflowHelper.core
 
             URL_Add("Albert Einstein", "https://en.wikipedia.org/wiki/Albert_Einstein");
 
+            URL_Add("photoelectric effect", "https://en.wikipedia.org/wiki/Photoelectric_effect");
+
+            URL_Add("backscatter", "https://en.wikipedia.org/wiki/Backscatter");
+
             URL_Add("Einsteinian", "https://en.wiktionary.org/wiki/Einsteinian#Adjective");
 
             URL_Add("Einstein–Podolsky–Rosen paradox", "https://en.wikipedia.org/wiki/Einstein%E2%80%93Podolsky%E2%80%93Rosen_paradox");
@@ -148537,9 +148515,17 @@ namespace OverflowHelper.core
 
             URL_Add("Bose-Einstein condensate", "https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate");
 
-            URL_Add("photoelectric effect", "https://en.wikipedia.org/wiki/Photoelectric_effect");
+            URL_Add("condense", "https://en.wiktionary.org/wiki/condense#Verb");
 
-            URL_Add("backscatter", "https://en.wikipedia.org/wiki/Backscatter");
+            URL_Add("condescending", "https://en.wiktionary.org/wiki/condescending#Adjective");
+
+            URL_Add("condescension", "https://en.wiktionary.org/wiki/condescension#Noun");
+
+            URL_Add("descendingly", "https://en.wiktionary.org/wiki/descendingly#Adverb");
+
+            URL_Add("sent", "https://en.wiktionary.org/wiki/send#Verb");
+
+            URL_Add("sending", "https://en.wiktionary.org/wiki/send#Verb");
 
             URL_Add("stencil", "https://en.wikipedia.org/wiki/Stencil_printing");
 
@@ -149377,6 +149363,8 @@ namespace OverflowHelper.core
 
             URL_Add("International Atomic Energy Agency", "https://en.wikipedia.org/wiki/International_Atomic_Energy_Agency");
 
+            URL_Add("proliferation", "https://en.wiktionary.org/wiki/proliferation#Noun");
+
             URL_Add("fusion", "https://en.wikipedia.org/wiki/Nuclear_fusion");
 
             URL_Add("superheavy", "https://en.wiktionary.org/wiki/superheavy#Adjective");
@@ -149798,10 +149786,6 @@ namespace OverflowHelper.core
             URL_Add("piecemeal", "https://en.wiktionary.org/wiki/piecemeal#Adjective");
 
             URL_Add("masterpiece", "https://en.wiktionary.org/wiki/masterpiece#Noun");
-
-            URL_Add("Operating Systems: Three Easy Pieces", "https://github.com/gedeonych/csc/blob/master/coursepages/ostep/README.md");
-
-            URL_Add("Operating System Command", "https://en.wikipedia.org/wiki/ANSI_escape_code#Operating_System_Command_sequences"); // Old: <https://en.wikipedia.org/wiki/ANSI_escape_code#OSC_(Operating_System_Command)_sequences>
 
             URL_Add("highlight", "https://en.wiktionary.org/wiki/highlight#Verb");
 
@@ -151497,8 +151481,6 @@ namespace OverflowHelper.core
             URL_Add("Wild West", "https://en.wiktionary.org/wiki/Wild_West#Proper_noun");
 
             URL_Add("Westmere (1st generation)", "https://en.wikipedia.org/wiki/Westmere_(microarchitecture)");
-
-            URL_Add("Western Digital Easystore", "https://en.wikipedia.org/wiki/Western_Digital#WD_brand");
 
             URL_Add("easting", "https://en.wiktionary.org/wiki/easting#Noun");
 
@@ -154324,6 +154306,80 @@ namespace OverflowHelper.core
             URL_Add("Bonjour", "https://en.wikipedia.org/wiki/Bonjour_(software)");
 
             URL_Add("scrooge", "https://en.wiktionary.org/wiki/scrooge#Noun");
+
+            URL_Add("eases", "https://en.wiktionary.org/wiki/ease#Verb");
+
+            URL_Add("easy", "https://en.wiktionary.org/wiki/easy#Adjective");
+
+            URL_Add("easier", "https://en.wiktionary.org/wiki/easier#Adjective");
+
+            URL_Add("easiest", "https://en.wiktionary.org/wiki/easiest#Adjective");
+
+            URL_Add("easily", "https://en.wiktionary.org/wiki/easily#Adverb");
+
+            URL_Add("uneasy", "https://en.wiktionary.org/wiki/uneasy#Adjective_2");
+
+            URL_Add("easiness", "https://en.wiktionary.org/wiki/easiness#Noun");
+
+            URL_Add("easy-to-use", "https://english.stackexchange.com/questions/293323/easy-to-use-versus-easy-to-use/293326#293326");
+
+            URL_Add("easy peasy", "https://en.wiktionary.org/wiki/easy_peasy#Adjective");
+
+            URL_Add("easy on the eyes", "https://en.wiktionary.org/wiki/easy_on_the_eyes#Adjective");
+
+            URL_Add("easygoing", "https://en.wiktionary.org/wiki/easygoing#Adjective");
+
+            URL_Add("EasyPHP", "https://de.wikipedia.org/wiki/EasyPHP");
+
+            URL_Add("EasyEDA", "https://en.wikipedia.org/wiki/EasyEDA");
+
+            URL_Add("EasyChair", "https://en.wikipedia.org/wiki/EasyChair");
+
+            URL_Add("EasyOCR", "https://github.com/JaidedAI/EasyOCR");
+
+            URL_Add("Operating Systems: Three Easy Pieces", "https://github.com/gedeonych/csc/blob/master/coursepages/ostep/README.md");
+
+            URL_Add("Western Digital Easystore", "https://en.wikipedia.org/wiki/Western_Digital#WD_brand");
+
+            URL_Add("Operating System Command", "https://en.wikipedia.org/wiki/ANSI_escape_code#Operating_System_Command_sequences"); // Old: <https://en.wikipedia.org/wiki/ANSI_escape_code#OSC_(Operating_System_Command)_sequences>
+
+            URL_Add("goes", "https://en.wiktionary.org/wiki/go#Verb");
+
+            URL_Add("going", "https://en.wiktionary.org/wiki/go#Verb");
+
+            URL_Add("gone", "https://en.wiktionary.org/wiki/go#Verb");
+
+            URL_Add("ongoing", "https://en.wiktionary.org/wiki/ongoing#Adjective");
+
+            URL_Add("going on", "https://en.wiktionary.org/wiki/go_on#Verb");
+
+            URL_Add("is going to", "https://en.wiktionary.org/wiki/going_to#Phrase"); // Old: https://en.wiktionary.org/wiki/going_to#English
+
+            URL_Add("I’m going to", "https://en.wiktionary.org/wiki/going_to#Phrase");
+
+            URL_Add("I am not going to lie", "https://en.wiktionary.org/wiki/NGL#Phrase");
+
+            URL_Add("ChatPDF", "https://easywithai.com/ai-writers/chatpdf/");
+
+            URL_Add("cheat sheet", "https://en.wiktionary.org/wiki/cheat_sheet#Noun");
+
+            URL_Add("anti-cheat software", "https://en.wikipedia.org/wiki/Cheating_in_online_games#Anti-cheating_methods_and_limitations");
+
+            URL_Add("FACEIT Anti-cheat", "https://www.gamingonlinux.com/2023/07/faceit-anti-cheat-to-support-linux-steam-deck-with-battlebit-remastered/");
+
+            URL_Add("BattlEye", "https://en.wikipedia.org/wiki/BattlEye");
+
+            URL_Add("Easy Anti-Cheat", "https://www.pcgamer.com/games/battle-royale/easy-anti-cheat-washes-its-hands-of-the-apex-legends-hacking-disaster-that-saw-streamer-accounts-hijacked-live-there-is-no-rce-vulnerability-within-eac/");
+
+            URL_Add("Valve Anti-Cheat", "https://en.wikipedia.org/wiki/Valve_Anti-Cheat");
+
+            URL_Add("Electronic Arts AntiCheat", "https://www.theverge.com/2022/9/13/23351900/ea-kernel-level-anti-cheat-system-fifa-23");
+
+            URL_Add("Riot Vanguard", "https://en.wikipedia.org/wiki/Riot_Vanguard");
+
+            URL_Add("aimbot", "https://en.wikipedia.org/wiki/Cheating_in_online_games#Aimbots_and_triggerbots");
+
+            URL_Add("Diablo II", "https://en.wikipedia.org/wiki/Diablo_II");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -162420,6 +162476,7 @@ namespace OverflowHelper.core
             correctionAdd("explanin_", "explain_");
             correctionAdd("explaien_", "explain_");
             correctionAdd("explaine_", "explain_");
+            correctionAdd("explane_", "explain_");
             correctionAdd("explin_", "explain_");
             correctionAdd("expain_", "explain_");
 
@@ -166677,8 +166734,8 @@ namespace OverflowHelper.core
 
             correctionAdd("enrtiry_", "entity_");
             correctionAdd("entitiy_", "entity_");
-            correctionAdd("Enityt_", "entity_");
-            correctionAdd("enityt_", "entity_");
+            correctionAdd("Enityt_", "entity_"); // A true typo (multiple)
+            correctionAdd("enityt_", "entity_"); // A true typo (multiple)
 
             // Through it is more likely a shorthand for 'entity characters'
             correctionAdd("enitities_", "entities_");
@@ -171576,8 +171633,6 @@ namespace OverflowHelper.core
 
             URL_Add("ASP.NET (tag wiki)_", "https://stackoverflow.com/questions/tagged/asp.net");
 
-            URL_Add("Android (tag wiki)_", "https://stackoverflow.com/questions/tagged/android");
-
             URL_Add("Perl (tag wiki)_", "https://stackoverflow.com/questions/tagged/perl");
 
             URL_Add("csh (tag wiki)_", "https://stackoverflow.com/questions/tagged/csh");
@@ -171641,6 +171696,8 @@ namespace OverflowHelper.core
             URL_Add("Processing (tag wiki)_", "https://stackoverflow.com/questions/tagged/processing");
 
             URL_Add("iOS (tag wiki)_", "https://stackoverflow.com/questions/tagged/ios");
+
+            URL_Add("Android (tag wiki)_", "https://stackoverflow.com/questions/tagged/android");
 
             //URL_Add("Zephyr RTOS (tag wiki)_", "https://stackoverflow.com/questions/tagged/zephyr-rtos");
             //
@@ -172119,8 +172176,6 @@ namespace OverflowHelper.core
             URL_Add("sandboxes_", "https://en.wiktionary.org/wiki/sandbox#Noun");
 
             URL_Add("C runtime_", "https://en.wikipedia.org/wiki/Crt0");
-
-            URL_Add("basic_", "https://en.wiktionary.org/wiki/basic#Adjective");
 
             URL_Add("open-plan office_", "https://en.wiktionary.org/wiki/open-plan#Adjective");
 
@@ -175632,8 +175687,6 @@ namespace OverflowHelper.core
 
             URL_Add("Multi-Threaded Apartment_", "https://en.wikipedia.org/wiki/Component_Object_Model#Threading");
 
-            URL_Add("Basic Multilingual Plane_", "https://en.wikipedia.org/wiki/Plane_(Unicode)");
-
             URL_Add("octal_", "https://en.wiktionary.org/wiki/octal#Adjective");
 
             URL_Add("decimal_", "https://en.wiktionary.org/wiki/decimal#Noun");
@@ -175999,6 +176052,10 @@ namespace OverflowHelper.core
             URL_Add("comprehensive_", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
 
             URL_Add("list comprehension_", "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions");
+
+            URL_Add("basic_", "https://en.wiktionary.org/wiki/basic#Adjective");
+
+            URL_Add("Basic Multilingual Plane_", "https://en.wikipedia.org/wiki/Plane_(Unicode)");
 
         } //addLookupData_alternativeWordSet()
 
@@ -178705,6 +178762,8 @@ namespace OverflowHelper.core
 
             correctionAdd("r*pe__", "rape__");
             correctionAdd("R*PE__", "rape__");
+            correctionAdd("r*p*__", "rape__");
+            correctionAdd("R*P*__", "rape__");
             correctionAdd("tape__", "rape__"); // A true typo
 
             correctionAdd("r*ping__", "raping__");
@@ -185734,8 +185793,6 @@ namespace OverflowHelper.core
 
             URL_Add("immunoprecipitation___", "https://en.wikipedia.org/wiki/Immunoprecipitation");
 
-            URL_Add("101___", "https://en.wiktionary.org/wiki/101#Adjective");
-
             URL_Add("%20 (space. URL encoded)___", "https://en.wikipedia.org/wiki/Percent-encoding#Reserved_characters");
 
             URL_Add("%21 (exclamation mark. URL encoded)___", "https://en.wikipedia.org/wiki/Percent-encoding#Reserved_characters");
@@ -186350,6 +186407,8 @@ namespace OverflowHelper.core
 
             URL_Add("SmokeDetector___", "https://stackoverflow.blog/2020/06/25/how-does-spam-protection-work-on-stack-exchange/");
 
+            URL_Add("101___", "https://en.wiktionary.org/wiki/101#Adjective");
+
         } //addLookupData_alternativeWordSet3()
 
 
@@ -186471,6 +186530,7 @@ namespace OverflowHelper.core
 
             correctionAdd("numnber____", "number____");
             correctionAdd("Numnber____", "number____");
+            correctionAdd("nummber____", "number____");
             correctionAdd("numbes____", "number____");
             correctionAdd("nember____", "number____");
             correctionAdd("nmuber____", "number____"); // A true typo
