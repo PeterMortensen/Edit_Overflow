@@ -2387,6 +2387,8 @@ namespace OverflowHelper.core
 
             correctionAdd("AutoML", "automated machine learning");
 
+            correctionAdd("interence", "inference");
+
             // Alternative URLs:
             //
             //   <https://en.wikipedia.org/wiki/Orthonormality>
@@ -2545,6 +2547,20 @@ namespace OverflowHelper.core
             // Not to be confused with 'Enabling Linux in Safety Applications'
             //
             correctionAdd("ELISA", "ELIZA");
+
+            // Simulated intelligence
+            //
+            // Alternative URL: <https://theamericangenius.com/tech-news/large-language-models/>
+            //
+            correctionAdd("Large Language Model", "large language model");
+            correctionAdd("LLM", "large language model");
+            correctionAdd("llm", "large language model");
+
+            correctionAdd("Large Language Models", "large language models");
+            correctionAdd("llm,s", "large language models");
+            correctionAdd("llm's", "large language models");
+            correctionAdd("LLMs", "large language models");
+            correctionAdd("llms", "large language models");
 
             // An simulated intelligence company
             correctionAdd("closedai", "OpenAI");
@@ -2873,6 +2889,8 @@ namespace OverflowHelper.core
             correctionAdd("LlaMA.cpp", "Large Language Model Meta AI"); // Not 100% correct: It is the open source software library
             correctionAdd("LLaMA.cpp", "Large Language Model Meta AI"); // Not 100% correct: It is the open source software library
             correctionAdd("llama.cpp", "Large Language Model Meta AI"); // Official spelling of llama.cpp. Not 100% correct: It is the open source software library
+            correctionAdd("LLama.Cpp", "Large Language Model Meta AI");
+            correctionAdd("LLamaCpp", "Large Language Model Meta AI");
             correctionAdd("LLaMA", "Large Language Model Meta AI"); // Official spelling of the shorthand
             correctionAdd("LLaMa", "Large Language Model Meta AI");
             correctionAdd("llama", "Large Language Model Meta AI");
@@ -10597,8 +10615,11 @@ namespace OverflowHelper.core
             correctionAdd("way around", "workaround");
             correctionAdd("workagound", "workaround");
             correctionAdd("workground", "workaround");
+            correctionAdd("Workaround", "workaround");
             correctionAdd("workgound", "workaround");
             correctionAdd("workround", "workaround");
+            correctionAdd("Woraround", "workaround");
+            correctionAdd("woraround", "workaround");
             correctionAdd("w/a", "workaround");
 
             correctionAdd("the other way round", "the other way around");
@@ -14319,7 +14340,10 @@ namespace OverflowHelper.core
             //
             //   <https://en.linuxadictos.com/linux-mint-is-now-focused-on-the-development-of-lmde-6.html>
             //
-            //   See entry "LMDE 6 (Faye)__" for more.
+            //     See entry "LMDE 6 (Faye)__" for more.
+            //
+            //   <https://en.wikipedia.org/wiki/Linux_Mint#Release_history>
+            //     Near "Linux Mint Debian Edition version history" (LMDE)
             //
             correctionAdd("Linux Mint DE", "Linux Mint Debian Edition");
             correctionAdd("LDME", "Linux Mint Debian Edition");
@@ -28222,6 +28246,10 @@ namespace OverflowHelper.core
             correctionAdd("tightly-coupled", "tightly coupled");
 
             correctionAdd("looser coupling", "loose coupling");
+            correctionAdd("Low coupling", "loose coupling");
+            correctionAdd("low coupling", "loose coupling");
+
+            correctionAdd("loosely-coupled", "loosely coupled");
 
             correctionAdd("Cohesion", "cohesion"); // Software engineering
 
@@ -28240,8 +28268,6 @@ namespace OverflowHelper.core
             correctionAdd("loosey goosey", "loosey-goosey");
             correctionAdd("loosi goosy", "loosey-goosey");
             correctionAdd("loosy-goosy", "loosey-goosey");
-
-            correctionAdd("loosely-coupled", "loosely coupled");
 
             correctionAdd("mith", "myth");
 
@@ -59256,6 +59282,7 @@ namespace OverflowHelper.core
 
             correctionAdd("unavailble", "unavailable");
             correctionAdd("unavalable", "unavailable");
+            correctionAdd("unvailable", "unavailable");
 
             correctionAdd("High Availability", "high availability");
             correctionAdd("HA", "high availability");
@@ -62144,6 +62171,8 @@ namespace OverflowHelper.core
             correctionAdd("interactivly", "interactively");
 
             correctionAdd("non-interactive", "noninteractive");
+
+            correctionAdd("non-interactively", "noninteractively");
 
             // Note: "activate" and "activated" are in an alternative word set
             correctionAdd("actives", "activates");
@@ -78809,6 +78838,9 @@ namespace OverflowHelper.core
             correctionAdd("over reported", "overreported");
 
             correctionAdd("self reported", "self-reported");
+
+            correctionAdd("Silicon Graphics", "SGI");
+            correctionAdd("SiliconGraphics", "SGI");
 
             correctionAdd("IMB", "IBM");
             correctionAdd("ibm", "IBM");
@@ -117635,8 +117667,6 @@ namespace OverflowHelper.core
 
             URL_Add("Beer–Lambert law", "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law");
 
-            URL_Add("interactively", "https://en.wiktionary.org/wiki/interactively#Adverb");
-
             URL_Add("kind of", "https://en.wiktionary.org/wiki/kind_of#Adverb");
 
             URL_Add("noninverting", "https://en.wiktionary.org/wiki/noninverting#Adjective");
@@ -118324,8 +118354,6 @@ namespace OverflowHelper.core
             URL_Add("Leiningen", "https://en.wikipedia.org/wiki/Leiningen_(software)");
 
             URL_Add("ecosystem", "https://en.wiktionary.org/wiki/ecosystem#Noun");
-
-            URL_Add("interactive", "https://en.wiktionary.org/wiki/interactive#Adjective");
 
             URL_Add("varieties", "https://en.wiktionary.org/wiki/variety#Noun");
 
@@ -124272,8 +124300,6 @@ namespace OverflowHelper.core
             URL_Add("top tier", "https://en.wiktionary.org/wiki/top_tier#Adjective");
 
             URL_Add("gelatin", "https://en.wikipedia.org/wiki/Gelatin");
-
-            URL_Add("noninteractive", "https://en.wiktionary.org/wiki/noninteractive#Adjective");
 
             URL_Add("switch on", "https://en.wiktionary.org/wiki/switch_on#Verb");
 
@@ -135059,6 +135085,10 @@ namespace OverflowHelper.core
 
             URL_Add("Google Bard", "https://en.wikipedia.org/wiki/Bard_(chatbot)");
 
+            URL_Add("large language model", "https://en.wikipedia.org/wiki/Large_language_model");
+
+            URL_Add("large language models", "https://en.wikipedia.org/wiki/Large_language_model");
+
             URL_Add("OpenAI", "https://en.wikipedia.org/wiki/OpenAI");
 
             URL_Add("ChatGPT", "https://en.wikipedia.org/wiki/ChatGPT"); // Old: https://en.wikipedia.org/wiki/OpenAI#History
@@ -135260,6 +135290,8 @@ namespace OverflowHelper.core
             URL_Add("DVD", "https://en.wikipedia.org/wiki/DVD");
 
             URL_Add("CD-ROM", "https://en.wikipedia.org/wiki/CD-ROM");
+
+            URL_Add("SGI", "https://en.wikipedia.org/wiki/Silicon_Graphics");
 
             URL_Add("IBM", "https://en.wikipedia.org/wiki/IBM");
 
@@ -136623,22 +136655,6 @@ namespace OverflowHelper.core
             URL_Add("indicated airspeed", "https://en.wikipedia.org/wiki/Indicated_airspeed");
 
             URL_Add("indices", "https://en.wiktionary.org/wiki/indices#Noun");
-
-            URL_Add("tight", "https://en.wiktionary.org/wiki/tight#Adjective");
-
-            URL_Add("tightened", "https://en.wiktionary.org/wiki/tighten#Verb");
-
-            URL_Add("tightly", "https://en.wiktionary.org/wiki/tightly#Adverb");
-
-            URL_Add("tight-knit", "https://en.wiktionary.org/wiki/tight-knit#Adjective");
-
-            URL_Add("tight coupling", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
-
-            URL_Add("tightly coupled", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
-
-            URL_Add("airtight", "https://en.wiktionary.org/wiki/airtight#Adjective");
-
-            URL_Add("watertight", "https://en.wiktionary.org/wiki/watertight#Adjective");
 
             URL_Add("water cooler", "https://en.wiktionary.org/wiki/water_cooler#Noun");
 
@@ -140932,13 +140948,29 @@ namespace OverflowHelper.core
 
             URL_Add("coupon code", "https://en.wikipedia.org/wiki/Coupon#Electronic");
 
+            URL_Add("tight", "https://en.wiktionary.org/wiki/tight#Adjective");
+
+            URL_Add("tightened", "https://en.wiktionary.org/wiki/tighten#Verb");
+
+            URL_Add("tightly", "https://en.wiktionary.org/wiki/tightly#Adverb");
+
+            URL_Add("tight-knit", "https://en.wiktionary.org/wiki/tight-knit#Adjective");
+
+            URL_Add("tightly coupled", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
+
+            URL_Add("tight coupling", "https://en.wikipedia.org/wiki/Coupling_%28computer_programming%29#Disadvantages_of_tight_coupling");
+
             URL_Add("loose coupling", "https://en.wikipedia.org/wiki/Loose_coupling");
+
+            URL_Add("loosely coupled", "https://en.wikipedia.org/wiki/Loose_coupling");
+
+            URL_Add("airtight", "https://en.wiktionary.org/wiki/airtight#Adjective");
+
+            URL_Add("watertight", "https://en.wiktionary.org/wiki/watertight#Adjective");
 
             URL_Add("DLL Hell", "https://en.wikipedia.org/wiki/DLL_Hell");
 
             URL_Add("cohesion", "https://en.wikipedia.org/wiki/Cohesion_(computer_science)");
-
-            URL_Add("loosely coupled", "https://en.wikipedia.org/wiki/Loose_coupling");
 
             URL_Add("coupled", "https://en.wiktionary.org/wiki/couple#Verb");
 
@@ -145326,13 +145358,91 @@ namespace OverflowHelper.core
 
             URL_Add("assembly code", "https://en.wikipedia.org/wiki/Assembly_language");
 
-            URL_Add("Interactive Disassembler", "https://en.wikipedia.org/wiki/Interactive_Disassembler");
-
             URL_Add("WebAssembly", "https://en.wikipedia.org/wiki/WebAssembly");
 
             URL_Add("NASM", "https://en.wikipedia.org/wiki/Netwide_Assembler");
 
             URL_Add("TASM", "https://en.wikipedia.org/wiki/Turbo_Assembler");
+
+            URL_Add("Interactive Disassembler", "https://en.wikipedia.org/wiki/Interactive_Disassembler");
+
+            URL_Add("interactively", "https://en.wiktionary.org/wiki/interactively#Adverb");
+
+            URL_Add("interactive", "https://en.wiktionary.org/wiki/interactive#Adjective");
+
+            URL_Add("noninteractive", "https://en.wiktionary.org/wiki/noninteractive#Adjective");
+
+            URL_Add("noninteractively", "https://en.wiktionary.org/wiki/noninteractively#Adverb");
+
+            URL_Add("zk-SNARK", "https://en.wikipedia.org/wiki/Non-interactive_zero-knowledge_proof");
+
+            URL_Add("zero-knowledge proof", "https://en.wikipedia.org/wiki/Zero-knowledge_proof");
+
+            URL_Add("know", "https://en.wiktionary.org/wiki/know#Verb");
+
+            URL_Add("knew", "https://en.wiktionary.org/wiki/know#Verb");
+
+            URL_Add("known", "https://en.wiktionary.org/wiki/known#Adjective");
+
+            URL_Add("all-knowing", "https://en.wiktionary.org/wiki/all-knowing#Adjective");
+
+            URL_Add("less-known", "https://en.wiktionary.org/wiki/less-known#Adjective");
+
+            URL_Add("lesser-known", "https://en.wiktionary.org/wiki/lesser-known#Adjective");
+
+            URL_Add("unknown", "https://en.wiktionary.org/wiki/unknown#Adjective");
+
+            URL_Add("unknowingly", "https://en.wiktionary.org/wiki/unknowingly#Adverb");
+
+            URL_Add("unbeknownst", "https://en.wiktionary.org/wiki/unbeknownst#Adverb");
+
+            URL_Add("as-yet-unknown", "https://en.wiktionary.org/wiki/as-yet-unknown#Adjective");
+
+            URL_Add("I know", "https://en.wiktionary.org/wiki/I_know#Phrase");
+
+            URL_Add("you know", "https://en.wiktionary.org/wiki/you_know#Interjection");
+
+            URL_Add("don't know", "https://en.wiktionary.org/wiki/I_don%27t_know#Phrase");
+
+            URL_Add("God knows", "https://en.wiktionary.org/wiki/God_knows#Phrase");
+
+            URL_Add("God only knows", "https://en.wiktionary.org/wiki/God_only_knows#Phrase");
+
+            URL_Add("you know what I mean", "https://en.wiktionary.org/wiki/YKWIM#Phrase");
+
+            URL_Add("if you know, you know", "https://en.wiktionary.org/wiki/IYKYK#Phrase");
+
+            URL_Add("let you know", "https://en.wiktionary.org/wiki/let_know#Verb");
+
+            URL_Add("if you didn't know", "https://en.wiktionary.org/wiki/IYDK#Phrase");
+
+            URL_Add("as far as I know", "https://en.wiktionary.org/wiki/AFAIK#Adverb"); // Old: https://en.wiktionary.org/wiki/AFAIK
+
+            URL_Add("know your customer", "https://en.wikipedia.org/wiki/Know_your_customer");
+
+            URL_Add("On the Internet, nobody knows you’re a dog", "https://en.wikipedia.org/wiki/On_the_Internet%2C_nobody_knows_you're_a_dog");
+
+            URL_Add("know-how", "https://en.wiktionary.org/wiki/know-how#Noun");
+
+            URL_Add("knowledge", "https://en.wiktionary.org/wiki/knowledge#Noun");
+
+            URL_Add("knowledgeable", "https://en.wiktionary.org/wiki/knowledgeable#Adjective");
+
+            URL_Add("fount of all knowledge", "https://en.wiktionary.org/wiki/fount_of_all_wisdom#Noun");
+
+            URL_Add("knowledge transfer", "https://en.wikipedia.org/wiki/Knowledge_transfer");
+
+            URL_Add("knowledge base", "https://en.wiktionary.org/wiki/knowledge_base#Noun");
+
+            URL_Add("connoisseur", "https://en.wiktionary.org/wiki/connoisseur#Noun");
+
+            URL_Add("acknowledge", "https://en.wiktionary.org/wiki/acknowledge#Verb");
+
+            URL_Add("acknowledges", "https://en.wiktionary.org/wiki/acknowledge#Verb");
+
+            URL_Add("acknowledging", "https://en.wiktionary.org/wiki/acknowledge#Verb");
+
+            URL_Add("acknowledged", "https://en.wiktionary.org/wiki/acknowledged#Adjective");
 
             URL_Add("importantly", "https://en.wiktionary.org/wiki/importantly#Adverb");
 
@@ -151123,76 +151233,6 @@ namespace OverflowHelper.core
 
             URL_Add("Titanic", "https://en.wikipedia.org/wiki/RMS_Titanic");
 
-            URL_Add("know", "https://en.wiktionary.org/wiki/know#Verb");
-
-            URL_Add("knew", "https://en.wiktionary.org/wiki/know#Verb");
-
-            URL_Add("known", "https://en.wiktionary.org/wiki/known#Adjective");
-
-            URL_Add("all-knowing", "https://en.wiktionary.org/wiki/all-knowing#Adjective");
-
-            URL_Add("less-known", "https://en.wiktionary.org/wiki/less-known#Adjective");
-
-            URL_Add("lesser-known", "https://en.wiktionary.org/wiki/lesser-known#Adjective");
-
-            URL_Add("unknown", "https://en.wiktionary.org/wiki/unknown#Adjective");
-
-            URL_Add("unknowingly", "https://en.wiktionary.org/wiki/unknowingly#Adverb");
-
-            URL_Add("unbeknownst", "https://en.wiktionary.org/wiki/unbeknownst#Adverb");
-
-            URL_Add("as-yet-unknown", "https://en.wiktionary.org/wiki/as-yet-unknown#Adjective");
-
-            URL_Add("I know", "https://en.wiktionary.org/wiki/I_know#Phrase");
-
-            URL_Add("you know", "https://en.wiktionary.org/wiki/you_know#Interjection");
-
-            URL_Add("don't know", "https://en.wiktionary.org/wiki/I_don%27t_know#Phrase");
-
-            URL_Add("God knows", "https://en.wiktionary.org/wiki/God_knows#Phrase");
-
-            URL_Add("God only knows", "https://en.wiktionary.org/wiki/God_only_knows#Phrase");
-
-            URL_Add("you know what I mean", "https://en.wiktionary.org/wiki/YKWIM#Phrase");
-
-            URL_Add("if you know, you know", "https://en.wiktionary.org/wiki/IYKYK#Phrase");
-
-            URL_Add("let you know", "https://en.wiktionary.org/wiki/let_know#Verb");
-
-            URL_Add("if you didn't know", "https://en.wiktionary.org/wiki/IYDK#Phrase");
-
-            URL_Add("as far as I know", "https://en.wiktionary.org/wiki/AFAIK#Adverb"); // Old: https://en.wiktionary.org/wiki/AFAIK
-
-            URL_Add("know your customer", "https://en.wikipedia.org/wiki/Know_your_customer");
-
-            URL_Add("On the Internet, nobody knows you’re a dog", "https://en.wikipedia.org/wiki/On_the_Internet%2C_nobody_knows_you're_a_dog");
-
-            URL_Add("know-how", "https://en.wiktionary.org/wiki/know-how#Noun");
-
-            URL_Add("knowledge", "https://en.wiktionary.org/wiki/knowledge#Noun");
-
-            URL_Add("knowledgeable", "https://en.wiktionary.org/wiki/knowledgeable#Adjective");
-
-            URL_Add("fount of all knowledge", "https://en.wiktionary.org/wiki/fount_of_all_wisdom#Noun");
-
-            URL_Add("knowledge transfer", "https://en.wikipedia.org/wiki/Knowledge_transfer");
-
-            URL_Add("knowledge base", "https://en.wiktionary.org/wiki/knowledge_base#Noun");
-
-            URL_Add("connoisseur", "https://en.wiktionary.org/wiki/connoisseur#Noun");
-
-            URL_Add("zero-knowledge proof", "https://en.wikipedia.org/wiki/Zero-knowledge_proof");
-
-            URL_Add("zk-SNARK", "https://en.wikipedia.org/wiki/Non-interactive_zero-knowledge_proof");
-
-            URL_Add("acknowledge", "https://en.wiktionary.org/wiki/acknowledge#Verb");
-
-            URL_Add("acknowledges", "https://en.wiktionary.org/wiki/acknowledge#Verb");
-
-            URL_Add("acknowledging", "https://en.wiktionary.org/wiki/acknowledge#Verb");
-
-            URL_Add("acknowledged", "https://en.wiktionary.org/wiki/acknowledged#Adjective");
-
             URL_Add("welfare", "https://en.wiktionary.org/wiki/welfare#Noun");
 
             URL_Add("welfare queen", "https://en.wiktionary.org/wiki/welfare_queen#Noun");
@@ -154198,6 +154238,8 @@ namespace OverflowHelper.core
 
             URL_Add("automated machine learning", "https://en.wikipedia.org/wiki/Automated_machine_learning");
 
+            URL_Add("inference", "https://en.wiktionary.org/wiki/inference#Noun");
+
             URL_Add("DTD", "https://en.wikipedia.org/wiki/Document_type_definition");
 
             URL_Add("adult child", "https://www.lexico.com/definition/adult_child");
@@ -155027,10 +155069,7 @@ namespace OverflowHelper.core
             //
             correctionAdd("inputted_", "imputed_");
 
-            // Simulated intelligence. A company
-            correctionAdd("anthropic_", "Anthropic_");
-            correctionAdd("antropic_", "Anthropic_");
-            correctionAdd("tropic_", "Anthropic_");
+            correctionAdd("large language model_", "LLM_");
 
             // Simulated intelligence
             //
@@ -155071,6 +155110,11 @@ namespace OverflowHelper.core
             correctionAdd("Deep Learning_", "deep learning_");
             correctionAdd("Deep learning_", "deep learning_");
             correctionAdd("deeplearning_", "deep learning_");
+
+            // Simulated intelligence. A company
+            correctionAdd("anthropic_", "Anthropic_");
+            correctionAdd("antropic_", "Anthropic_");
+            correctionAdd("tropic_", "Anthropic_");
 
             // Machine learning / artificial intelligence (accelerator)
             correctionAdd("tpu_", "TPU_");
@@ -155137,20 +155181,6 @@ namespace OverflowHelper.core
             correctionAdd("cv_", "computer vision_");
 
             // Simulated intelligence
-            //
-            // Alternative URL: <https://theamericangenius.com/tech-news/large-language-models/>
-            //
-            correctionAdd("Large Language Model_", "large language model_");
-            correctionAdd("LLM_", "large language model_");
-            correctionAdd("llm_", "large language model_");
-
-            correctionAdd("Large Language Models_", "large language models_");
-            correctionAdd("llm,s_", "large language models_");
-            correctionAdd("llm's_", "large language models_");
-            correctionAdd("LLMs_", "large language models_");
-            correctionAdd("llms_", "large language models_");
-
-            // Simulated intelligence
             correctionAdd("Large Language Model Meta AI_", "LLaMA_");
             correctionAdd("Llama_", "LLaMA_");
             correctionAdd("LLama_", "LLaMA_");
@@ -155180,6 +155210,29 @@ namespace OverflowHelper.core
             correctionAdd("anti-gravity_", "Google Antigravity_");
             correctionAdd("Antigravity_", "Google Antigravity_");
             correctionAdd("antigravity_", "Google Antigravity_");
+
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=kVXp6UNVPTo>
+            //     How watermarks track AI generated content - Computerphile
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Artificial_intelligence_content_detection#Text_detection>
+            //
+            //   <https://aiwiki.ai/wiki/watermarking>
+            //
+            //   <https://edition.cnn.com/2026/08/20/us/word-of-the-week-ai-watermark-cec>
+            //
+            //   <https://en.wikipedia.org/wiki/Digital_watermarking>
+            //
+            //   <https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing>
+            //
+            correctionAdd("Text watermarking_", "simulated intelligence watermarking_");
+            correctionAdd("AI watermarking_", "simulated intelligence watermarking_");
+            correctionAdd("AI Watermarking_", "simulated intelligence watermarking_");
+            correctionAdd("watermarking_", "simulated intelligence watermarking_");
+            correctionAdd("watermark_", "simulated intelligence watermarking_");
 
             correctionAdd("librabries_", "libraries_");
             correctionAdd("linbraries_", "libraries_");
@@ -162283,6 +162336,7 @@ namespace OverflowHelper.core
 
             correctionAdd("activited_", "activated_");
             correctionAdd("acticated_", "activated_"); // A true typo
+            correctionAdd("acitvated_", "activated_");
             correctionAdd("activted_", "activated_");
             correctionAdd("actived_", "activated_");
 
@@ -168081,6 +168135,7 @@ namespace OverflowHelper.core
 
             correctionAdd("sun microsystems_", "Sun Microsystems_");
             correctionAdd("Sun_", "Sun Microsystems_");
+            correctionAdd("SUN_", "Sun Microsystems_");
 
             correctionAdd("ADT_", "abstract data type_");
             correctionAdd("adt_", "abstract data type_");
@@ -171042,29 +171097,6 @@ namespace OverflowHelper.core
             correctionAdd("PCF_", "photonic-crystal fiber_");
 
             correctionAdd("repro_", "reproduction_");
-
-            // Alternative URLs:
-            //
-            //   <https://www.youtube.com/watch?v=kVXp6UNVPTo>
-            //     How watermarks track AI generated content - Computerphile
-            //
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Artificial_intelligence_content_detection#Text_detection>
-            //
-            //   <https://aiwiki.ai/wiki/watermarking>
-            //
-            //   <https://edition.cnn.com/2026/08/20/us/word-of-the-week-ai-watermark-cec>
-            //
-            //   <https://en.wikipedia.org/wiki/Digital_watermarking>
-            //
-            //   <https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing>
-            //
-            correctionAdd("Text watermarking_", "simulated intelligence watermarking_");
-            correctionAdd("AI watermarking_", "simulated intelligence watermarking_");
-            correctionAdd("AI Watermarking_", "simulated intelligence watermarking_");
-            correctionAdd("watermarking_", "simulated intelligence watermarking_");
-            correctionAdd("watermark_", "simulated intelligence watermarking_");
 
             correctionAdd("sae_", "saw_"); // A true typo
 
@@ -174518,10 +174550,6 @@ namespace OverflowHelper.core
 
             URL_Add("machine translation_", "https://en.wikipedia.org/wiki/Machine_translation");
 
-            URL_Add("MCP_", "https://en.wikipedia.org/wiki/Model_Context_Protocol");
-
-            URL_Add("Google Antigravity_", "https://en.wikipedia.org/wiki/Google_Antigravity");
-
             URL_Add("Spanish_", "https://en.wiktionary.org/wiki/Spanish#Adjective"); // Old: https://en.wiktionary.org/wiki/Spanish
 
             URL_Add("Portuguese_", "https://en.wiktionary.org/wiki/Portuguese#Proper_noun");
@@ -174990,10 +175018,6 @@ namespace OverflowHelper.core
 
             URL_Add("Enlightenment_", "https://en.wikipedia.org/wiki/Enlightenment_(software)");
 
-            URL_Add("LoRA_", "https://huggingface.co/docs/diffusers/main/en/training/lora");
-
-            URL_Add("LLaMA_", "https://en.wikipedia.org/wiki/Llama_(language_model)"); // Old: <https://en.wikipedia.org/wiki/LLaMA>
-
             URL_Add("TPU_", "https://en.wikipedia.org/wiki/Tensor_Processing_Unit");
 
             URL_Add("machine language instruction_", "https://en.wikipedia.org/wiki/Machine_code");
@@ -175404,8 +175428,6 @@ namespace OverflowHelper.core
 
             URL_Add("the gasket problem_", "https://www.reddit.com/r/Keychron/comments/1fh6h26/comment/mqitys7/");
 
-            URL_Add("agent skill_", "https://www.reddit.com/r/qmk/comments/1v09ul7/comment/oz2ib4v/");
-
             URL_Add("Scan_", "https://www.reddit.com/r/buildapc/comments/191id2d/is_scancouk_safe_to_use/");
 
             URL_Add("atomic Linux system_", "https://www.reddit.com/r/linux_gaming/comments/1cb91pd/comment/l0wvioh/");
@@ -175748,15 +175770,23 @@ namespace OverflowHelper.core
 
             URL_Add("simulated intelligence watermarking_", "https://en.wikipedia.org/wiki/Text_watermarking#History");
 
-            URL_Add("large language model_", "https://en.wikipedia.org/wiki/Large_language_model");
+            URL_Add("LLM_", "https://en.wiktionary.org/wiki/LLM#Noun");
 
-            URL_Add("large language models_", "https://en.wikipedia.org/wiki/Large_language_model");
+            URL_Add("agent skill_", "https://www.reddit.com/r/qmk/comments/1v09ul7/comment/oz2ib4v/");
+
+            URL_Add("LoRA_", "https://huggingface.co/docs/diffusers/main/en/training/lora");
+
+            URL_Add("LLaMA_", "https://en.wikipedia.org/wiki/Llama_(language_model)"); // Old: <https://en.wikipedia.org/wiki/LLaMA>
 
             URL_Add("GPT_", "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer");
 
-            URL_Add("Copilot (copyright laundering machine)_", "https://odysee.com/@TheLinuxExperiment:e/microsoft-isn't-the-enemy-of-linux-and:3");
-
             URL_Add("Hugging Face_", "https://en.wikipedia.org/wiki/Hugging_Face");
+
+            URL_Add("MCP_", "https://en.wikipedia.org/wiki/Model_Context_Protocol");
+
+            URL_Add("Google Antigravity_", "https://en.wikipedia.org/wiki/Google_Antigravity");
+
+            URL_Add("Copilot (copyright laundering machine)_", "https://odysee.com/@TheLinuxExperiment:e/microsoft-isn't-the-enemy-of-linux-and:3");
 
             URL_Add("Anthropic_", "https://en.wikipedia.org/wiki/Anthropic");
 
@@ -185928,8 +185958,6 @@ namespace OverflowHelper.core
 
             URL_Add("glide path___", "https://en.wiktionary.org/wiki/glide_path#Noun");
 
-            URL_Add("Interactive Connectivity Establishment___", "https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment");
-
             URL_Add("text as an image___", "https://meta.stackoverflow.com/questions/285551/");
 
             URL_Add("wary___", "https://en.wiktionary.org/wiki/wary#Adjective");
@@ -186465,6 +186493,8 @@ namespace OverflowHelper.core
             URL_Add("SmokeDetector___", "https://stackoverflow.blog/2020/06/25/how-does-spam-protection-work-on-stack-exchange/");
 
             URL_Add("101___", "https://en.wiktionary.org/wiki/101#Adjective");
+
+            URL_Add("Interactive Connectivity Establishment___", "https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment");
 
         } //addLookupData_alternativeWordSet3()
 
