@@ -2366,6 +2366,17 @@ namespace OverflowHelper.core
             correctionAdd("Hoc", "higher-order component");
             correctionAdd("HOC", "higher-order component");
 
+            correctionAdd("staete", "state");
+            correctionAdd("stade", "state");
+
+            correctionAdd("srated", "stated");
+            correctionAdd("sated", "stated");
+
+            correctionAdd("statefull", "stateful");
+            correctionAdd("stafull", "stateful");
+
+            correctionAdd("re-instate", "reinstate");
+
             // R2elated to simulated intelligence (so-called AI)
             correctionAdd("Machine learning", "machine learning");
             correctionAdd("Machine Learning", "machine learning");
@@ -3862,6 +3873,7 @@ namespace OverflowHelper.core
             correctionAdd("explain to me like I am 10 years old", "explain like I'm five");
             correctionAdd("teach me like I'm five", "explain like I'm five");
             correctionAdd("like I am 10 years old", "explain like I'm five");
+            correctionAdd("explane like I'm five", "explain like I'm five");
             correctionAdd("like I'm five", "explain like I'm five");
             correctionAdd("ELI-5", "explain like I'm five");
             correctionAdd("ELIF", "explain like I'm five");
@@ -3928,16 +3940,18 @@ namespace OverflowHelper.core
 
             // Note: "explain" is in an alternative word set
             correctionAdd("explaines", "explains");
+            correctionAdd("explanes", "explains");
 
             correctionAdd("explainign", "explaining");
-            correctionAdd("explainig", "explaining");
-            correctionAdd("explaning", "explaining");
-            correctionAdd("explainin", "explaining");
             correctionAdd("splaining", "explaining");
+            correctionAdd("explaning", "explaining");
+            correctionAdd("explainig", "explaining");
+            correctionAdd("explainin", "explaining");
             correctionAdd("splainin", "explaining");
 
             correctionAdd("explainined", "explained");
             correctionAdd("explaiend", "explained");
+            correctionAdd("explaned", "explained");
 
             // A defence of "overexplaining" (<https://www.youtube.com/watch?v=9Ch4a6ffPZY&lc=UgwepJk-cekxOkfZt4J4AaABAg>):
             //
@@ -3970,21 +3984,21 @@ namespace OverflowHelper.core
             correctionAdd("over explaining", "overexplaining");
 
             correctionAdd("explenations", "explanation"); // Not 100% correct - plural.
-            correctionAdd("Explaination", "explanation");
-            correctionAdd("explaination", "explanation");
             correctionAdd("Explannation", "explanation");
             correctionAdd("explannation", "explanation");
             correctionAdd("Expalanation", "explanation");
             correctionAdd("expalanation", "explanation");
+            correctionAdd("Explaination", "explanation");
+            correctionAdd("explaination", "explanation");
             correctionAdd("explenation", "explanation");
             correctionAdd("explination", "explanation");
             correctionAdd("Explination", "explanation");
             correctionAdd("explanition", "explanation");
-            correctionAdd("Explainaton", "explanation");
-            correctionAdd("explainaton", "explanation");
             correctionAdd("expaination", "explanation");
             correctionAdd("Explanation", "explanation");
             correctionAdd("explonation", "explanation");
+            correctionAdd("Explainaton", "explanation");
+            correctionAdd("explainaton", "explanation");
             correctionAdd("expanation", "explanation");
             correctionAdd("Expanation", "explanation");
             correctionAdd("explnation", "explanation");
@@ -10801,6 +10815,7 @@ namespace OverflowHelper.core
             correctionAdd("coulda", "could have");
 
             correctionAdd("swill", "will");
+            correctionAdd("willl", "will");
             correctionAdd("wlil", "will");
             correctionAdd("wiil", "will");
             correctionAdd("WIll", "will");
@@ -17224,8 +17239,6 @@ namespace OverflowHelper.core
 
             correctionAdd("free spirited", "free-spirited");
 
-            correctionAdd("re-instate", "reinstate");
-
             correctionAdd("mein", "mean");
             correctionAdd("msan", "mean");
             correctionAdd("meen", "mean");
@@ -22118,6 +22131,7 @@ namespace OverflowHelper.core
             correctionAdd("Exmaple", "example");
             correctionAdd("exemplo", "example");
             correctionAdd("examplo", "example");
+            correctionAdd("exapmle", "example"); // A true typo (a swap)
             correctionAdd("Exampe", "example");
             correctionAdd("exampe", "example");
             correctionAdd("exmple", "example");
@@ -31063,6 +31077,7 @@ namespace OverflowHelper.core
 
             correctionAdd("detailled", "detailed");
             correctionAdd("detialed", "detailed");
+            correctionAdd("delailed", "detailed");
 
             correctionAdd("Eaater", "Easter");
             correctionAdd("easter", "Easter");
@@ -32389,11 +32404,9 @@ namespace OverflowHelper.core
 
             correctionAdd("black body", "blackbody");
 
-            correctionAdd("Black-Holes", "black hole"); // Not 100% correct - plural.
-            correctionAdd("Black-holes", "black hole"); // Not 100% correct - plural.
-            correctionAdd("black-holes", "black hole"); // Not 100% correct - plural.
-            correctionAdd("Black-hole", "black hole"); // Not 100% correct - plural.
-            correctionAdd("black-hole", "black hole"); // Not 100% correct - plural.
+            correctionAdd("Black-hole", "black hole");
+            correctionAdd("black-hole", "black hole");
+            correctionAdd("Black-Hole", "black hole");
             correctionAdd("Black Hole", "black hole");
             correctionAdd("Black hole", "black hole");
             correctionAdd("Blackhole", "black hole");
@@ -32695,6 +32708,13 @@ namespace OverflowHelper.core
 
             correctionAdd("quantized", "quantised");
 
+            correctionAdd("wave-function", "wave function");
+            correctionAdd("wavefunction", "wave function");
+
+            correctionAdd("wave-like", "wavelike");
+
+            correctionAdd("super-positions", "superpositions");
+
             correctionAdd("Schroedinger's equation", "Schrödinger equation");
             correctionAdd("Schrodinger's equation", "Schrödinger equation");
             correctionAdd("schrodinger's equation", "Schrödinger equation");
@@ -32734,13 +32754,50 @@ namespace OverflowHelper.core
             correctionAdd("Schrödinger bug", "heisenbug");
             correctionAdd("Heisenbug", "heisenbug");
 
-            correctionAdd("Gross-Pitaevskii equation", "Gross–Pitaevskii equation");
+            // Quantum mechanics / general relativity
+            correctionAdd("Wheeler-DeWitt metric", "Wheeler–DeWitt metric");
+            correctionAdd("de-Witt metric", "Wheeler–DeWitt metric");
+            correctionAdd("de Witt metric", "Wheeler–DeWitt metric");
+            correctionAdd("de Witt", "Wheeler–DeWitt metric");
+            correctionAdd("de-Witt", "Wheeler–DeWitt metric");
+
+            // Quantum mechanics
+            correctionAdd("non-linear sigma model", "nonlinear σ model");
+            correctionAdd("Non-Linear Sigma Model", "nonlinear σ model");
+            correctionAdd("NLSM", "nonlinear σ model");
+
+            // Quantum mechanics
+            correctionAdd("hidden-variables", "hidden variables");
+
+            // Quantum mechanics
+            //
+            // Alternative URLs:
+            //
+            //   <https://en.wikipedia.org/wiki/Bell%27s_theorem>
+            //
+            correctionAdd("Bell's theorem", "Bell test"); // Not 100% correct.
+            correctionAdd("Bell’s Theorem", "Bell test"); // Not 100% correct.
+            correctionAdd("Bell's Theorem", "Bell test"); // Not 100% correct.
+            correctionAdd("Bell Test", "Bell test");
+            correctionAdd("Bell", "Bell test");
+
+            // Quantum mechanics
+            correctionAdd("Bell inequality", "Bell (CHSH) inequality");
+
+            // Quantum mechanics
+            correctionAdd("Lamb Shift", "Lamb shift");
+            correctionAdd("lamb shift", "Lamb shift");
+
+            // Quantum mechanics
+            correctionAdd("fock state", "Fock state");
 
             correctionAdd("non-local", "nonlocal");
             correctionAdd("non local", "nonlocal");
 
             // Quantum mechanics
             correctionAdd("non-locality", "nonlocality");
+
+            correctionAdd("Gross-Pitaevskii equation", "Gross–Pitaevskii equation");
 
             correctionAdd("Entanglement", "entanglement");
             correctionAdd("entenglement", "entanglement");
@@ -32784,47 +32841,9 @@ namespace OverflowHelper.core
             correctionAdd("Quantum Gravity", "quantum gravity");
             correctionAdd("Quantum Gravi", "quantum gravity");
 
-            correctionAdd("wave-function", "wave function");
-            correctionAdd("wavefunction", "wave function");
-
-            correctionAdd("wave-like", "wavelike");
-
-            correctionAdd("super-positions", "superpositions");
-
             correctionAdd("Born", "Max Born");
 
             correctionAdd("Born Rule", "Born rule");
-
-            // Quantum mechanics / general relativity
-            correctionAdd("Wheeler-DeWitt metric", "Wheeler–DeWitt metric");
-            correctionAdd("de-Witt metric", "Wheeler–DeWitt metric");
-            correctionAdd("de Witt metric", "Wheeler–DeWitt metric");
-            correctionAdd("de Witt", "Wheeler–DeWitt metric");
-            correctionAdd("de-Witt", "Wheeler–DeWitt metric");
-
-            // Quantum mechanics
-            correctionAdd("non-linear sigma model", "nonlinear σ model");
-            correctionAdd("Non-Linear Sigma Model", "nonlinear σ model");
-            correctionAdd("NLSM", "nonlinear σ model");
-
-            // Quantum mechanics
-            correctionAdd("hidden-variables", "hidden variables");
-
-            // Alternative URLs:
-            //
-            //   <https://en.wikipedia.org/wiki/Bell%27s_theorem>
-            //
-            correctionAdd("Bell's theorem", "Bell test"); // Not 100% correct.
-            correctionAdd("Bell’s Theorem", "Bell test"); // Not 100% correct.
-            correctionAdd("Bell's Theorem", "Bell test"); // Not 100% correct.
-            correctionAdd("Bell Test", "Bell test");
-            correctionAdd("Bell", "Bell test");
-
-            correctionAdd("Bell inequality", "Bell (CHSH) inequality");
-
-            // Quantum mechanics
-            correctionAdd("Lamb Shift", "Lamb shift");
-            correctionAdd("lamb shift", "Lamb shift");
 
             // Software for molecular modelling (physics/chemistry)
             correctionAdd("Quantum Espresso", "Quantum ESPRESSO");
@@ -40951,8 +40970,6 @@ namespace OverflowHelper.core
             correctionAdd("Radon-Nikodym theorem", "Radon–Nikodym theorem");
             correctionAdd("Radon-Nikodym Theorem", "Radon–Nikodym theorem");
 
-            correctionAdd("fock state", "Fock state");
-
             correctionAdd("Pythagoras' theorem", "Pythagorean theorem");
             correctionAdd("pythagorean theorem", "Pythagorean theorem");
             correctionAdd("Pythagoras' Theorem", "Pythagorean theorem");
@@ -43593,6 +43610,7 @@ namespace OverflowHelper.core
             correctionAdd("functionnality", "functionality");
             correctionAdd("functionalitly", "functionality");
             correctionAdd("functionalilty", "functionality");
+            correctionAdd("functionaility", "functionality");
             correctionAdd("functianlilty", "functionality");
             correctionAdd("funcationlity", "functionality");
             correctionAdd("functioanlity", "functionality");
@@ -50645,12 +50663,16 @@ namespace OverflowHelper.core
             correctionAdd("north-pole", "north pole");
             correctionAdd("North-pole", "north pole");
             correctionAdd("N-pole", "north pole");
+            correctionAdd("N pole", "north pole");
+            correctionAdd("n pole", "north pole");
 
             correctionAdd("South pole", "south pole");
             correctionAdd("south-pole", "south pole");
             correctionAdd("South Pole", "south pole");
             correctionAdd("South-pole", "south pole");
             correctionAdd("S-pole", "south pole");
+            correctionAdd("S pole", "south pole");
+            correctionAdd("s pole", "south pole");
 
             correctionAdd("arctic", "Arctic");
             correctionAdd("Artic", "Arctic");
@@ -50822,6 +50844,7 @@ namespace OverflowHelper.core
             correctionAdd("hacked in Perl", "we hacked most of it together in Perl");
 
             correctionAdd("[citation needed]", "Wikipedian protester");
+            correctionAdd("[Citation needed]", "Wikipedian protester");
             correctionAdd("Citatition needed", "Wikipedian protester");
             correctionAdd("citatition needed", "Wikipedian protester");
             correctionAdd("citation needed", "Wikipedian protester");
@@ -52210,6 +52233,14 @@ namespace OverflowHelper.core
 
             correctionAdd("Linearithmic", "linearithmic");
 
+            // Machine learning
+            //
+            // Alternative URLs:
+            //
+            //   <https://stackoverflow.com/tags/rapidminer/info>
+            //
+            correctionAdd("Rapidminer", "RapidMiner");
+
             correctionAdd("glm", "generalized linear model");
             correctionAdd("GLM", "generalized linear model");
 
@@ -52914,6 +52945,7 @@ namespace OverflowHelper.core
             correctionAdd("Postgre", "PostgreSQL");
             correctionAdd("postgre", "PostgreSQL");
             correctionAdd("postreg", "PostgreSQL");
+            correctionAdd("postsql", "PostgreSQL");
             correctionAdd("pgsql", "PostgreSQL");
             correctionAdd("pgSQL", "PostgreSQL");
             correctionAdd("PgSQL", "PostgreSQL");
@@ -53657,6 +53689,7 @@ namespace OverflowHelper.core
             correctionAdd("wethere", "whether");
             correctionAdd("whethee", "whether");
             correctionAdd("weather", "whether"); // Stuff with rain, snow, etc. is "weather".
+            correctionAdd("weither", "whether");
             correctionAdd("wheter", "whether");
             correctionAdd("wither", "whether");
             correctionAdd("whethe", "whether");
@@ -55358,6 +55391,7 @@ namespace OverflowHelper.core
             correctionAdd("Micropython", "MicroPython");
             correctionAdd("micropython", "MicroPython");
             correctionAdd("microPython", "MicroPython");
+            correctionAdd("mircopython", "MicroPython");
             correctionAdd("µPython", "MicroPython");
 
             // A Python library. BOM. UTF-8. Unicode. ASCII.
@@ -56360,6 +56394,7 @@ namespace OverflowHelper.core
             correctionAdd("irrisponsible", "irresponsible");
             correctionAdd("irresponsiple", "irresponsible");
             correctionAdd("irresponsable", "irresponsible");
+            correctionAdd("unresponsible", "irresponsible");
             correctionAdd("iresponsable", "irresponsible");
 
             correctionAdd("responsibilitites", "responsibilities");
@@ -73831,6 +73866,8 @@ namespace OverflowHelper.core
             correctionAdd("gatern", "Gateron switches");
             correctionAdd("gatron", "Gateron switches");
             correctionAdd("Garon", "Gateron switches");
+            correctionAdd("Gats", "Gateron switches");
+            correctionAdd("gats", "Gateron switches");
             correctionAdd("Gat", "Gateron switches");
             correctionAdd("gat", "Gateron switches");
 
@@ -78422,6 +78459,7 @@ namespace OverflowHelper.core
             // The verb
             correctionAdd("indend", "intend");
             correctionAdd("intent", "intend");
+            correctionAdd("entend", "intend");
             correctionAdd("inted", "intend");
 
             correctionAdd("intendent", "intended");
@@ -82743,6 +82781,7 @@ namespace OverflowHelper.core
             correctionAdd("affetcs", "affects");
             correctionAdd("Affects", "affects");
 
+            correctionAdd("affetcted", "affected");
             correctionAdd("effected", "affected");
 
             // Only observed misspelt after 17 years!!!
@@ -84119,14 +84158,6 @@ namespace OverflowHelper.core
             correctionAdd("thse", "these");
             correctionAdd("This", "these");
             correctionAdd("this", "these");
-
-            correctionAdd("staete", "state");
-
-            correctionAdd("srated", "stated");
-            correctionAdd("sated", "stated");
-
-            correctionAdd("statefull", "stateful");
-            correctionAdd("stafull", "stateful");
 
             // Is not in the dictionaries...
             correctionAdd("full speed", "full-speed");
@@ -100373,6 +100404,7 @@ namespace OverflowHelper.core
             correctionAdd("disabliing", "disabling");
             correctionAdd("Disabliing", "disabling");
             correctionAdd("disabeling", "disabling");
+            correctionAdd("disabbling", "disabling");
 
             correctionAdd("Desableed", "disabled");
             correctionAdd("desableed", "disabled");
@@ -105210,6 +105242,7 @@ namespace OverflowHelper.core
             correctionAdd("Belowe", "below");
             correctionAdd("Bellow", "below");
             correctionAdd("belows", "below");
+            correctionAdd("belove", "below");
             correctionAdd("Below", "below");
             correctionAdd("Blow", "below");
             correctionAdd("blow", "below");
@@ -110689,6 +110722,8 @@ namespace OverflowHelper.core
             correctionAdd("*ss", "ass");
             correctionAdd("A$$", "ass");
             correctionAdd("a$$", "ass");
+            correctionAdd("A**", "ass");
+            correctionAdd("a**", "ass");
 
             correctionAdd("smart-ass", "smartass");
 
@@ -120705,10 +120740,6 @@ namespace OverflowHelper.core
             URL_Add("test bench", "https://en.wiktionary.org/wiki/test_bench#Noun");
 
             URL_Add("consists", "https://en.wiktionary.org/wiki/consist#Verb");
-
-            URL_Add("dynamic generalized linear model", "https://link.springer.com/article/10.1007/s11009-011-9255-6");
-
-            URL_Add("generalized linear model", "https://en.wikipedia.org/wiki/Generalized_linear_model");
 
             URL_Add("primitive", "https://en.wiktionary.org/wiki/primitive#Noun");
 
@@ -145571,6 +145602,12 @@ namespace OverflowHelper.core
 
             URL_Add("Rectified Linear Unit", "https://en.wikipedia.org/wiki/Rectifier_(neural_networks)");
 
+            URL_Add("dynamic generalized linear model", "https://link.springer.com/article/10.1007/s11009-011-9255-6");
+
+            URL_Add("generalized linear model", "https://en.wikipedia.org/wiki/Generalized_linear_model");
+
+            URL_Add("RapidMiner", "https://en.wikipedia.org/wiki/RapidMiner");
+
             URL_Add("spectrum analyser", "https://en.wikipedia.org/wiki/Spectrum_analyzer");
 
             URL_Add("Saleae logic analyzer", "https://www.sigrok.org/wiki/Saleae_Logic");
@@ -146141,8 +146178,6 @@ namespace OverflowHelper.core
 
             URL_Add("Populist badge", "https://meta.stackexchange.com/questions/67397/what-are-the-badges-i-can-earn-on-each-site-and-what-are-the-exact-criteria-for/68258#68258");
 
-            URL_Add("Explainer badge", "https://meta.stackexchange.com/questions/67397/what-are-the-badges-i-can-earn-on-each-site-and-what-are-the-exact-criteria-for/68258#68258");
-
             URL_Add("Illuminator badge", "https://meta.stackexchange.com/questions/67397/what-are-the-badges-i-can-earn-on-each-site-and-what-are-the-exact-criteria-for/68258#68258");
 
             URL_Add("Archaeologist badge", "https://meta.stackexchange.com/questions/67397/what-are-the-badges-i-can-earn-on-each-site-and-what-are-the-exact-criteria-for/188732#188732");
@@ -146152,6 +146187,8 @@ namespace OverflowHelper.core
             URL_Add("Strunk & White badge", "https://meta.stackexchange.com/questions/67397/what-are-the-badges-i-can-earn-on-each-site-and-what-are-the-exact-criteria-for/188732#188732");
 
             URL_Add("Mortarboard badge", "https://meta.stackexchange.com/questions/67397/what-are-the-badges-i-can-earn-on-each-site-and-what-are-the-exact-criteria-for/67399#67399");
+
+            URL_Add("Explainer badge", "https://meta.stackexchange.com/questions/67397/what-are-the-badges-i-can-earn-on-each-site-and-what-are-the-exact-criteria-for/68258#68258");
 
             URL_Add("bad faith", "https://en.wiktionary.org/wiki/bad_faith#Noun");
 
@@ -154623,6 +154660,9 @@ namespace OverflowHelper.core
 
             // Mostly for the cross-reference. But
             // also for a direct lookup
+            correctionAdd("Black-Holes_", "black holes_");
+            correctionAdd("Black-holes_", "black holes_");
+            correctionAdd("black-holes_", "black holes_");
             correctionAdd("blackholes_", "black holes_");
             correctionAdd("black hole_", "black holes_"); // For the cross-reference
 
@@ -162277,8 +162317,6 @@ namespace OverflowHelper.core
             correctionAdd("cicles_", "circles_");
             correctionAdd("cycles_", "circles_");
 
-            correctionAdd("CSR_", "corporate social responsibility_");
-
             // Alternative URLs:
             //
             //   <https://stallmansupport.org/>
@@ -163280,16 +163318,29 @@ namespace OverflowHelper.core
             //
             // Notes:
             //
-            //   1. In contrast to the original, it has both Bluetooth
+            //   1. K HE and Q HE series:
+            //
+            //      Original: South pole facing downward (uncommon)
+            //
+            //      2026 hardware version: North pole
+            //      facing downward (common)
+            //
+            //         And probably with different calibration built
+            //         into the firmware (so they work out of the
+            //         box, without having to calibrate):
+            //
+            //           <https://www.reddit.com/r/Keychron/comments/1yih2pt/comment/19tzawc3kmnsw/>
+            //
+            //   2. In contrast to the original, it has both Bluetooth
             //      and '2.4 GHz'.
             //
-            //   2. Hall sensor (HE) "switches". That is, very simple
+            //   3. Hall sensor (HE) "switches". That is, very simple
             //      in the form of a 1 mm x 2 mm magnet with a linear
             //      movement (Gateron 'double-rail magnetic Nebula').
             //
-            //   3. A Kickstarter compaign
+            //   4. A Kickstarter compaign
             //
-            //   4. It had bad "switches" or PCB sensors, leading to
+            //   5. It had bad "switches" or PCB sensors, leading to
             //      nearly 3,000 comments on the Kickstarter page,
             //      e.g. "The shipping of the K2 HE is delayed since
             //      we have found there is a problem of the K2 HE.
@@ -163299,21 +163350,17 @@ namespace OverflowHelper.core
             //        <https://www.reddit.com/r/Keychron/comments/1geok1p/defective_key_on_k2_he/>
             //          Defective key on K2 HE
             //
-            //   5. The "Win"/"Mac" is on the left side (not at the back)
+            //   6. The "Win"/"Mac" is on the left side (not at the back)
             //
-            //   6. HE "switches": Double rail (reduces key wobble):
+            //   7. HE "switches": Double rail (reduces key wobble):
             //
             //      <https://www.youtube.com/watch?v=KlZDhrD7-sg&t=7m58s>
             //
-            //   7. An exception to the rule that a dongle can
+            //   8. An exception to the rule that a dongle can
             //      only connect to one device (at a time):
             //
             //        <https://www.keychron.com/products/keychron-k2-he-keyboard-and-m3-mouse-wireless-elite-bundle>
             //          Keychron K2 HE keyboard and M3 mouse wireless elite bundle
-            //
-            //   8. K HE and Q HE series:
-            //
-            //      South pole facing downward (uncommon)
             //
             //   9. There is apparently a hardware version 2:
             //
@@ -165720,12 +165767,13 @@ namespace OverflowHelper.core
             correctionAdd("Propably_", "probably_");
             correctionAdd("propably_", "probably_");
             correctionAdd("proabbly_", "probably_");
-            correctionAdd("probally_", "probably_");
             correctionAdd("probalby_", "probably_"); // A true typo
             correctionAdd("prob lay_", "probably_");
             correctionAdd("Probbaly_", "probably_");
             correctionAdd("probbaly_", "probably_");
             correctionAdd("peobably_", "probably_"); // A true typo
+            correctionAdd("probally_", "probably_");
+            correctionAdd("Probally_", "probably_");
             correctionAdd("probaly_", "probably_");
             correctionAdd("proably_", "probably_");
             correctionAdd("probabl_", "probably_");
@@ -169459,6 +169507,10 @@ namespace OverflowHelper.core
 
             correctionAdd("responds_", "responses_");
 
+            correctionAdd("unresponsible_", "unresponsive_");
+
+            correctionAdd("CSR_", "corporate social responsibility_");
+
             correctionAdd("most simplest_", "simplest_");
             correctionAdd("most simple_", "simplest_");
             correctionAdd("Most simple_", "simplest_");
@@ -169540,6 +169592,7 @@ namespace OverflowHelper.core
 
             // The verb. The noun is in the main word set
             correctionAdd("excersise_", "exercise_");
+            correctionAdd("excersize_", "exercise_");
 
             correctionAdd("cflags_", "CFLAGS_"); // For Make
 
@@ -173901,8 +173954,6 @@ namespace OverflowHelper.core
 
             URL_Add("chameleon question_", "https://meta.stackexchange.com/questions/43478/exit-strategies-for-chameleon-questions");
 
-            URL_Add("corporate social responsibility_", "https://en.wikipedia.org/wiki/Corporate_social_responsibility");
-
             URL_Add("Bitvise client_", "https://www.bitvise.com/ssh-client");
 
             URL_Add("BitTorrent_", "https://en.wikipedia.org/wiki/BitTorrent");
@@ -175079,12 +175130,6 @@ namespace OverflowHelper.core
 
             URL_Add("reseating_", "https://en.wikipedia.org/wiki/Electrical_connector#Failure_modes");
 
-            URL_Add("responded_", "https://en.wiktionary.org/wiki/respond#Verb");
-
-            URL_Add("response_", "https://en.wiktionary.org/wiki/response#Noun");
-
-            URL_Add("responses_", "https://en.wiktionary.org/wiki/response#Noun");
-
             URL_Add("respectively_", "https://en.wiktionary.org/wiki/respectively#Adverb");
 
             URL_Add("resistance_", "https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance#Introduction");
@@ -176056,6 +176101,16 @@ namespace OverflowHelper.core
             URL_Add("basic_", "https://en.wiktionary.org/wiki/basic#Adjective");
 
             URL_Add("Basic Multilingual Plane_", "https://en.wikipedia.org/wiki/Plane_(Unicode)");
+
+            URL_Add("response_", "https://en.wiktionary.org/wiki/response#Noun");
+
+            URL_Add("responses_", "https://en.wiktionary.org/wiki/response#Noun");
+
+            URL_Add("responded_", "https://en.wiktionary.org/wiki/respond#Verb");
+
+            URL_Add("unresponsive_", "https://en.wiktionary.org/wiki/unresponsive#Adjective");
+
+            URL_Add("corporate social responsibility_", "https://en.wikipedia.org/wiki/Corporate_social_responsibility");
 
         } //addLookupData_alternativeWordSet()
 
@@ -179311,6 +179366,8 @@ namespace OverflowHelper.core
             correctionAdd("Mac OS X v10.7 (Lion)__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
             correctionAdd("Mac OS Lion (10.7)__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
             correctionAdd("Mac OS X Lion 10.7__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
+            correctionAdd("Mac OS X 10.7 Lion__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
+            correctionAdd("mac os x 10.7 Lion__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
             correctionAdd("Lion OS X 10.7__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
             correctionAdd("OS X Lion 10.7__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
             correctionAdd("Mac OS X v10.7__", "Mac OS X v10.7 (Lion) (2011 vintage)__");
