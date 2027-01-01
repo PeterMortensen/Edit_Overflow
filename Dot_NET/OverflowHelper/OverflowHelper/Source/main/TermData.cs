@@ -709,6 +709,186 @@ namespace OverflowHelper.core
 
             correctionAdd("short-story", "short story");
 
+            // Alternative URL:
+            //
+            //   <https://en.wikipedia.org/wiki/Capitalization#Pronouns>
+            //
+            //correctionAdd("k", "I");   conflict...  # A true typo
+            correctionAdd("Ich", "I");
+            correctionAdd("ich", "I");
+            correctionAdd("iu", "I");
+            correctionAdd("ii", "I");
+            correctionAdd("IO", "I");
+            correctionAdd("yI", "I");
+            correctionAdd("ı", "I"); // It is U+0131 (LATIN SMALL LETTER DOTLESS I) used in Turkey (Turkish), etc. (<https://en.wikipedia.org/wiki/Dotless_I>) UTF-8: 304 261 (octal). 0xC4 0xB1 (hexadecimal). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=300>. It can be searched for using the regular expression \x{0131} ("\u0131" in Visual Studio Code and some others).
+            correctionAdd("i", "I");
+            correctionAdd("1", "I"); // The number...
+            correctionAdd("o", "I");
+            correctionAdd("O", "I");
+            correctionAdd("a", "I");
+            correctionAdd("A", "I");
+
+            // Note: "am" is in an alternative word set
+            //
+            correctionAdd("I yam", "I’m");
+            correctionAdd("i mam", "I’m");
+            correctionAdd("i 'am", "I’m");
+            correctionAdd("I am", "I’m");
+            correctionAdd("i am", "I’m");
+            correctionAdd("I 'm", "I’m");
+            correctionAdd("II'm", "I’m");
+            correctionAdd("I\\m", "I’m");
+            correctionAdd("It'm", "I’m");
+            correctionAdd("I'am", "I’m");
+            correctionAdd("i 'm", "I’m");
+            correctionAdd("I ma", "I’m");
+            correctionAdd("i'am", "I’m");
+            correctionAdd("A am", "I’m");
+            correctionAdd("a am", "I’m");
+            correctionAdd("I\"m", "I’m");
+            correctionAdd("i' m", "I’m");
+            correctionAdd("i m", "I’m");
+            correctionAdd("i'm", "I’m");
+            correctionAdd("I`m", "I’m");
+            correctionAdd("I´m", "I’m");
+            correctionAdd("I‘m", "I’m");
+            correctionAdd("I'm", "I’m");
+            correctionAdd("I m", "I’m");
+            correctionAdd("I,m", "I’m");
+            correctionAdd("I'M", "I’m");
+            correctionAdd("i'n", "I’m");
+            correctionAdd("I.m", "I’m");
+            correctionAdd("Im'", "I’m");
+            correctionAdd("i´m", "I’m");
+            correctionAdd("i`m", "I’m");
+            correctionAdd("I'n", "I’m");
+            correctionAdd("iam", "I’m");
+            correctionAdd("Iam", "I’m");
+            correctionAdd("Ian", "I’m");
+            correctionAdd("ima", "I’m");
+            correctionAdd("m i", "I’m");
+            correctionAdd("U'm", "I’m");
+            correctionAdd("U´m", "I’m");
+            correctionAdd("Iḿ", "I’m");
+            correctionAdd("im", "I’m"); // Collision with Instant messaging and ImageMagick.
+            correctionAdd("Im", "I’m");
+            correctionAdd("ım", "I’m"); // The "i" is U+0131 (LATIN SMALL LETTER DOTLESS I) used in Turkey (Turkish), etc. (<https://en.wikipedia.org/wiki/Dotless_I>) UTF-8: 304 261 (octal). 0xC4 0xB1 (hexadecimal). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=300>. It can be searched for using the regular expression \x{0131} ("\u0131" in Visual Studio Code and some others).
+            correctionAdd("'m", "I’m");
+            correctionAdd("IM", "I’m");
+            correctionAdd("Ím", "I’m");
+            correctionAdd("In", "I’m");
+            correctionAdd("in", "I’m");
+            correctionAdd("Um", "I’m");
+            correctionAdd("am", "I’m");
+            correctionAdd("mi", "I’m");
+            correctionAdd("I'", "I’m");
+            correctionAdd("I’", "I’m");
+            correctionAdd("i'", "I’m");
+
+            correctionAdd("hes", "he’s");
+
+            // Note: "be" is in an alternative word set
+            //
+            // Note: "am" is in an alternative word set
+            //
+            // Note: "are" is in an alternative word set
+            //
+            // Note: "is" is in an alternative word set
+            //
+            // Note: "been" is in an alternative word set
+            //
+            correctionAdd("isnt't", "isn’t");
+            correctionAdd("Istn't", "isn’t");
+            correctionAdd("istn't", "isn’t");
+            correctionAdd("ain't", "isn’t");
+            correctionAdd("isn´t", "isn’t");
+            correctionAdd("ain´t", "isn’t");
+            correctionAdd("isn't", "isn’t");
+            correctionAdd("ISN'T", "isn’t");
+            correctionAdd("Isn't", "isn’t");
+            correctionAdd("Isn’t", "isn’t");
+            correctionAdd("izn't", "isn’t");
+            correctionAdd("is nt", "isn’t");
+            correctionAdd("Ain't", "isn’t");
+            correctionAdd("is'nt", "isn’t");
+            correctionAdd("issnt", "isn’t");
+            correctionAdd("isnt", "isn’t");
+            correctionAdd("aint", "isn’t");
+            correctionAdd("inst", "isn’t");
+            correctionAdd("is't", "isn’t");
+            correctionAdd("is’t", "isn’t");
+            correctionAdd("is n", "isn’t");
+            correctionAdd("Isnt", "isn’t");
+
+            correctionAdd("arend't", "aren’t");
+            correctionAdd("aren't", "aren’t");
+            correctionAdd("arent", "aren’t");
+            correctionAdd("arn't", "aren’t");
+            correctionAdd("Arent", "aren’t");
+            correctionAdd("arnte", "aren’t");
+            correctionAdd("arnt", "aren’t");
+            correctionAdd("aret", "aren’t");
+            correctionAdd("arte", "aren’t"); // Multiple typos (including a slide of two)
+
+            correctionAdd("beeing", "being");
+            correctionAdd("beiing", "being");
+            correctionAdd("beaing", "being");
+            correctionAdd("behing", "being");
+            correctionAdd("beung", "being");
+            correctionAdd("beign", "being");
+            correctionAdd("beein", "being");
+            correctionAdd("begin", "being"); // An autocorrect "masterpiece"?
+            correctionAdd("veing", "being"); // A true typo
+            correctionAdd("bean", "being");
+            correctionAdd("bein", "being");
+
+            // Idiomatic
+            correctionAdd("been there done that", "been there, done that");
+
+            correctionAdd("waas", "was");
+            correctionAdd("wass", "was");
+            correctionAdd("waqs", "was");
+            correctionAdd("whas", "was");
+            correctionAdd("wad", "was");
+            correctionAdd("waa", "was");
+            correctionAdd("wqs", "was");
+            correctionAdd("wss", "was"); // A true typo
+            correctionAdd("wes", "was");
+            correctionAdd("wa", "was");
+            correctionAdd("ws", "was");
+
+            correctionAdd("wasn't", "wasn’t");
+            correctionAdd("wasnt", "wasn’t");
+            correctionAdd("wsn't", "wasn’t");
+            correctionAdd("wasna", "wasn’t");
+            correctionAdd("wasn", "wasn’t");
+
+            // Alternative URLs:
+            //
+            //   <https://www.wikihow.com/Use-Where,-Were-and-We're>
+            //     Though it is effectively broken
+            //
+            correctionAdd("where", "were"); // A homonym/homophone
+            correctionAdd("vere", "were");
+            correctionAdd("werr", "were"); // A true typo
+            correctionAdd("Were", "were");
+            correctionAdd("ware", "were");
+
+            correctionAdd("Were'nt", "weren’t");
+            correctionAdd("weren't", "weren’t");
+            correctionAdd("were'nt", "weren’t");
+            correctionAdd("wern't", "weren’t");
+            correctionAdd("werent", "weren’t");
+
+            correctionAdd("be ware", "beware");
+            correctionAdd("Be ware", "beware");
+
+            correctionAdd("wary", "aware");
+
+            correctionAdd("unawared", "unaware");
+            correctionAdd("unawere", "unaware");
+            correctionAdd("unware", "unaware");
+
             correctionAdd("equiped", "equipped");
 
             correctionAdd("ill equipped", "ill-equipped");
@@ -2006,6 +2186,7 @@ namespace OverflowHelper.core
             correctionAdd("infinty", "infinity");
 
             correctionAdd("infinitive", "infinite"); // Depends on context. It may be correct.
+            correctionAdd("inifinite", "infinite");
             correctionAdd("infifite", "infinite");
             correctionAdd("infinte", "infinite");
             correctionAdd("Infinit", "infinite");
@@ -4159,7 +4340,6 @@ namespace OverflowHelper.core
 
             correctionAdd("qouting", "quoting");
 
-            correctionAdd("quotation marks", "quotes");
             correctionAdd("quetes", "quotes");
             correctionAdd("quotas", "quotes");
             correctionAdd("qoutes", "quotes");
@@ -4239,7 +4419,7 @@ namespace OverflowHelper.core
 
             correctionAdd("qutation", "quotation");
 
-            correctionAdd("quotation signs", "quotation mark"); // Not 100% correct (plural)
+            // Note: "quotation marks" is in an alternative word set
             correctionAdd("quatation mark", "quotation mark");
             correctionAdd("Quotation mark", "quotation mark");
             correctionAdd("quotation sign", "quotation mark");
@@ -10325,10 +10505,6 @@ namespace OverflowHelper.core
             correctionAdd("Deep Sleep", "deep sleep");
             correctionAdd("deep-sleep", "deep sleep");
 
-            // Idiomatic
-            correctionAdd("sleep on", "sleep on it");
-            correctionAdd("sleep", "sleep on it");
-
             correctionAdd("nurchering", "nurturing");
 
             correctionAdd("fastfood", "fast food");
@@ -12868,18 +13044,104 @@ namespace OverflowHelper.core
             correctionAdd("GNU/linux", "GNU/Linux");
             correctionAdd("Gnu/Linux", "GNU/Linux");
 
+            // Linux / Unix
+            //
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=T-4Q7i6mNeM&list=PL5--8gKSku16Uy93K3MBGhyXFxNCrOKXf&index=33>
+            //     'ls' - list directory contents - video man pages
+            //   <https://odysee.com/@DistroTube:2/'ls'-list-directory-contents-video-man:7>
+            //     Without any advertisements, but it is not
+            //     bandwidth-friendly: Only available in the
+            //     highest resolution
+            //
+            //   <https://en.wikipedia.org/wiki/Ls#Behavior>
+            //
+            correctionAdd("ls(1)", "ls");
+            correctionAdd("LS", "ls");
+
+            // Unix/Linux command. But also on Windows.
+            correctionAdd("change directory", "cd");
+            correctionAdd("CD", "cd");
+
             // Linux
-            correctionAdd("grub", "GRUB");
-            correctionAdd("Grub", "GRUB");
+            //
+            // Alternative URL:
+            //
+            //   <https://linux.die.net/man/1/cp>
+            //
+            correctionAdd("CP", "cp");
+
+            // Linux command
+            correctionAdd("RM", "rm");
 
             // Linux / Unix command
             correctionAdd("WC", "wc");
 
-            // Linux command
-            correctionAdd("GROUPADD", "groupadd");
+            // Linux
+            //
+            // Parent: <https://en.wikipedia.org/wiki/List_of_Unix_commands>
+            //
+            // Show only the first match (though it may match more than
+            // once on a particular line and return more than one
+            // match in that case):
+            //
+            //   -m 1
+            //
+            // Alternative URL:
+            //
+            //   <https://linux.die.net/man/1/grep>
+            //
+            correctionAdd("grepp", "grep");
 
-            // Linux command
-            correctionAdd("HDPARM", "hdparm");
+            // The Linux/Unix command
+            //
+            // Modification dates:
+            //
+            //   One way is printing out the
+            //   date. Add option:
+            //
+            //     -printf "%TY-%Tm-%TdT%TT %p\n"
+            //
+            //     But it will not work with xargs
+            //     (unless it is filtered out)
+            //
+            //   Using -mtime (days) or -mmin (minutes)
+            //
+            //   Back this much time (only newest files, not old ones):
+            //
+            //     24 hours:    -mtime  -1
+            //
+            //      2 hours:    -mmin -120
+            //
+            //     30 minutes:  -mmin  -30
+            //
+            //     40 minutes:  -mmin  -40
+            //
+            // Alternative URL:
+            //
+            //   <https://linux.die.net/man/1/find>
+            //
+            correctionAdd("find(1)", "find");
+            correctionAdd("finde", "find");
+            correctionAdd("Find", "find");
+            correctionAdd("fine", "find"); // A true typo
+            correctionAdd("FIND", "find");
+            correctionAdd("fin", "find");
+
+            // Alternative URLs:
+            //
+            //   <https://www.youtube.com/watch?v=z55PFrvuBqk>
+            //     6 min. Video man pages
+            //
+            correctionAdd("sort (unix)", "sort (Unix)");
+            correctionAdd("sort", "sort (Unix)");
+
+            // Linux / Unix
+            correctionAdd("XARGS", "xargs");
+
+            // Linux / Unix
+            correctionAdd("MORE", "more");
 
             // The Linux command
             //
@@ -12899,25 +13161,10 @@ namespace OverflowHelper.core
             // Linux / Unix
             correctionAdd("PKILL", "pkill");
 
-            // Linux / Unix
-            correctionAdd("MORE", "more");
-
-            // Linux command
-            correctionAdd("RM", "rm");
-
-            // Linux / Unix command
-            //
-            // In Perl: <https://perldoc.perl.org/functions/tr>
-            //
-            correctionAdd("TR", "tr");
-
-            // Alternative URLs:
-            //
-            //   <https://www.youtube.com/watch?v=z55PFrvuBqk>
-            //     6 min. Video man pages
-            //
-            correctionAdd("sort (unix)", "sort (Unix)");
-            correctionAdd("sort", "sort (Unix)");
+            // Linux / Unix. Command line
+            correctionAdd("man 1 sleep", "sleep");
+            correctionAdd("man sleep", "sleep");
+            correctionAdd("SLEEP", "sleep");
 
             // Linux
             correctionAdd("SUDO", "sudo");
@@ -12928,6 +13175,48 @@ namespace OverflowHelper.core
 
             // Linux
             correctionAdd("VISUDO", "visudo");
+
+            // Linux / Unix command
+            //
+            // In Perl: <https://perldoc.perl.org/functions/tr>
+            //
+            correctionAdd("TR", "tr");
+
+            // Linux / Unix
+            correctionAdd("tutch", "touch");
+
+            correctionAdd("DF", "df"); // Unix/Linux command
+
+            // The Linux/Unix command
+            //
+            correctionAdd("WHICH", "which");
+
+            // Linux. Hexadecimal dump
+            correctionAdd("XXD", "xxd");
+
+            correctionAdd("UNAME", "uname");
+
+            // Linux / Unix
+            //
+            // Alternative URLs:
+            //
+            //   <https://linux.die.net/man/1/cut>
+            //
+            correctionAdd("cut(1)", "cut");
+            correctionAdd("Cut", "cut");
+
+            // Linux / Unix
+            correctionAdd("TEST", "test");
+
+            // Linux
+            correctionAdd("grub", "GRUB");
+            correctionAdd("Grub", "GRUB");
+
+            // Linux command
+            correctionAdd("GROUPADD", "groupadd");
+
+            // Linux command
+            correctionAdd("HDPARM", "hdparm");
 
             // Unix
             correctionAdd("userspace", "user space");
@@ -23989,6 +24278,7 @@ namespace OverflowHelper.core
 
             // A unit (of time)
             correctionAdd("&nbsp;nanosecond", "&nbsp;ns");
+            correctionAdd("nano-second", "&nbsp;ns");
             correctionAdd("Nanosecond", "&nbsp;ns");
             correctionAdd("nanosec", "&nbsp;ns");
             correctionAdd("nano", "&nbsp;ns");
@@ -36012,114 +36302,6 @@ namespace OverflowHelper.core
             correctionAdd("apue", "Advanced Programming in the Unix Environment");
             correctionAdd("APUE", "Advanced Programming in the Unix Environment");
 
-            // Unix/Linux command. But also on Windows.
-            correctionAdd("change directory", "cd");
-            correctionAdd("CD", "cd");
-
-            correctionAdd("DF", "df"); // Unix/Linux command
-
-            // Linux
-            //
-            // Parent: <https://en.wikipedia.org/wiki/List_of_Unix_commands>
-            //
-            // Show only the first match (though it may match more than
-            // once on a particular line and return more than one
-            // match in that case):
-            //
-            //   -m 1
-            //
-            // Alternative URL:
-            //
-            //   <https://linux.die.net/man/1/grep>
-            //
-            correctionAdd("grepp", "grep");
-
-            // Linux
-            //
-            // Alternative URL:
-            //
-            //   <https://linux.die.net/man/1/cp>
-            //
-            correctionAdd("CP", "cp");
-
-            // Linux / Unix
-            correctionAdd("tutch", "touch");
-
-            // Linux / Unix
-            correctionAdd("XARGS", "xargs");
-
-            // The Linux/Unix command
-            //
-            // Modification dates:
-            //
-            //   One way is printing out the
-            //   date. Add option:
-            //
-            //     -printf "%TY-%Tm-%TdT%TT %p\n"
-            //
-            //     But it will not work with xargs
-            //     (unless it is filtered out)
-            //
-            //   Using -mtime (days) or -mmin (minutes)
-            //
-            //   Back this much time (only newest files, not old ones):
-            //
-            //     24 hours:    -mtime  -1
-            //
-            //      2 hours:    -mmin -120
-            //
-            //     30 minutes:  -mmin  -30
-            //
-            //     40 minutes:  -mmin  -40
-            //
-            // Alternative URL:
-            //
-            //   <https://linux.die.net/man/1/find>
-            //
-            correctionAdd("find(1)", "find");
-            correctionAdd("finde", "find");
-            correctionAdd("Find", "find");
-            correctionAdd("fine", "find"); // A true typo
-            correctionAdd("FIND", "find");
-            correctionAdd("fin", "find");
-
-            // The Linux/Unix command
-            //
-            correctionAdd("WHICH", "which");
-
-            // Linux. Hexadecimal dump
-            correctionAdd("XXD", "xxd");
-
-            correctionAdd("UNAME", "uname");
-
-            // Linux / Unix
-            //
-            // Alternative URLs:
-            //
-            //   <https://www.youtube.com/watch?v=T-4Q7i6mNeM&list=PL5--8gKSku16Uy93K3MBGhyXFxNCrOKXf&index=33>
-            //     'ls' - list directory contents - video man pages
-            //   <https://odysee.com/@DistroTube:2/'ls'-list-directory-contents-video-man:7>
-            //     Without any advertisements, but it is not
-            //     bandwidth-friendly: Only available in the
-            //     highest resolution
-            //
-            //   <https://en.wikipedia.org/wiki/Ls#Behavior>
-            //
-            correctionAdd("ls(1)", "ls");
-            correctionAdd("LS", "ls");
-
-            // Linux / Unix
-            //
-            // Alternative URLs:
-            //
-            //   <https://linux.die.net/man/1/cut>
-            //
-            correctionAdd("cut(1)", "cut");
-            correctionAdd("Cut", "cut");
-
-            // Linux / Unix
-            correctionAdd("TEST", "test");
-
             correctionAdd("cutable", "cuttable");
 
             correctionAdd("cutout", "cut-out");
@@ -37946,6 +38128,7 @@ namespace OverflowHelper.core
             correctionAdd("befour", "before");
             correctionAdd("becore", "before"); // A true typo
             correctionAdd("befkre", "before"); // A true typo
+            correctionAdd("beofre", "before");
             correctionAdd("bofre", "before");
             correctionAdd("befor", "before");
             correctionAdd("Befor", "before");
@@ -38669,183 +38852,6 @@ namespace OverflowHelper.core
             correctionAdd("attetion", "attention");
 
             correctionAdd("tiring", "tiering");
-
-            // Alternative URL:
-            //
-            //   <https://en.wikipedia.org/wiki/Capitalization#Pronouns>
-            //
-            //correctionAdd("k", "I");   conflict...  # A true typo
-            correctionAdd("Ich", "I");
-            correctionAdd("ich", "I");
-            correctionAdd("iu", "I");
-            correctionAdd("ii", "I");
-            correctionAdd("IO", "I");
-            correctionAdd("yI", "I");
-            correctionAdd("ı", "I"); // It is U+0131 (LATIN SMALL LETTER DOTLESS I) used in Turkey (Turkish), etc. (<https://en.wikipedia.org/wiki/Dotless_I>) UTF-8: 304 261 (octal). 0xC4 0xB1 (hexadecimal). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=300>. It can be searched for using the regular expression \x{0131} ("\u0131" in Visual Studio Code and some others).
-            correctionAdd("i", "I");
-            correctionAdd("1", "I"); // The number...
-            correctionAdd("o", "I");
-            correctionAdd("O", "I");
-            correctionAdd("a", "I");
-            correctionAdd("A", "I");
-
-            // Note: "am" is in an alternative word set
-            //
-            correctionAdd("I yam", "I’m");
-            correctionAdd("i mam", "I’m");
-            correctionAdd("i 'am", "I’m");
-            correctionAdd("I am", "I’m");
-            correctionAdd("i am", "I’m");
-            correctionAdd("I 'm", "I’m");
-            correctionAdd("II'm", "I’m");
-            correctionAdd("I\\m", "I’m");
-            correctionAdd("It'm", "I’m");
-            correctionAdd("I'am", "I’m");
-            correctionAdd("i 'm", "I’m");
-            correctionAdd("I ma", "I’m");
-            correctionAdd("i'am", "I’m");
-            correctionAdd("A am", "I’m");
-            correctionAdd("a am", "I’m");
-            correctionAdd("I\"m", "I’m");
-            correctionAdd("i' m", "I’m");
-            correctionAdd("i m", "I’m");
-            correctionAdd("i'm", "I’m");
-            correctionAdd("I`m", "I’m");
-            correctionAdd("I´m", "I’m");
-            correctionAdd("I‘m", "I’m");
-            correctionAdd("I'm", "I’m");
-            correctionAdd("I m", "I’m");
-            correctionAdd("I,m", "I’m");
-            correctionAdd("I'M", "I’m");
-            correctionAdd("i'n", "I’m");
-            correctionAdd("I.m", "I’m");
-            correctionAdd("Im'", "I’m");
-            correctionAdd("i´m", "I’m");
-            correctionAdd("i`m", "I’m");
-            correctionAdd("I'n", "I’m");
-            correctionAdd("iam", "I’m");
-            correctionAdd("Iam", "I’m");
-            correctionAdd("Ian", "I’m");
-            correctionAdd("ima", "I’m");
-            correctionAdd("m i", "I’m");
-            correctionAdd("U'm", "I’m");
-            correctionAdd("U´m", "I’m");
-            correctionAdd("Iḿ", "I’m");
-            correctionAdd("im", "I’m"); // Collision with Instant messaging and ImageMagick.
-            correctionAdd("Im", "I’m");
-            correctionAdd("ım", "I’m"); // The "i" is U+0131 (LATIN SMALL LETTER DOTLESS I) used in Turkey (Turkish), etc. (<https://en.wikipedia.org/wiki/Dotless_I>) UTF-8: 304 261 (octal). 0xC4 0xB1 (hexadecimal). <https://www.utf8-chartable.de/unicode-utf8-table.pl?start=300>. It can be searched for using the regular expression \x{0131} ("\u0131" in Visual Studio Code and some others).
-            correctionAdd("'m", "I’m");
-            correctionAdd("IM", "I’m");
-            correctionAdd("Ím", "I’m");
-            correctionAdd("In", "I’m");
-            correctionAdd("in", "I’m");
-            correctionAdd("Um", "I’m");
-            correctionAdd("am", "I’m");
-            correctionAdd("mi", "I’m");
-            correctionAdd("I'", "I’m");
-            correctionAdd("I’", "I’m");
-            correctionAdd("i'", "I’m");
-
-            correctionAdd("hes", "he’s");
-
-            // Note: "be" is in an alternative word set
-            //
-            // Note: "am" is in an alternative word set
-            //
-            // Note: "are" is in an alternative word set
-            //
-            // Note: "is" is in an alternative word set
-            //
-            // Note: "been" is in an alternative word set
-            //
-            correctionAdd("isnt't", "isn’t");
-            correctionAdd("Istn't", "isn’t");
-            correctionAdd("istn't", "isn’t");
-            correctionAdd("ain't", "isn’t");
-            correctionAdd("isn´t", "isn’t");
-            correctionAdd("ain´t", "isn’t");
-            correctionAdd("isn't", "isn’t");
-            correctionAdd("ISN'T", "isn’t");
-            correctionAdd("Isn't", "isn’t");
-            correctionAdd("Isn’t", "isn’t");
-            correctionAdd("izn't", "isn’t");
-            correctionAdd("is nt", "isn’t");
-            correctionAdd("Ain't", "isn’t");
-            correctionAdd("is'nt", "isn’t");
-            correctionAdd("issnt", "isn’t");
-            correctionAdd("isnt", "isn’t");
-            correctionAdd("aint", "isn’t");
-            correctionAdd("inst", "isn’t");
-            correctionAdd("is't", "isn’t");
-            correctionAdd("is’t", "isn’t");
-            correctionAdd("is n", "isn’t");
-            correctionAdd("Isnt", "isn’t");
-
-            correctionAdd("arend't", "aren’t");
-            correctionAdd("aren't", "aren’t");
-            correctionAdd("arent", "aren’t");
-            correctionAdd("arn't", "aren’t");
-            correctionAdd("Arent", "aren’t");
-            correctionAdd("arnte", "aren’t");
-            correctionAdd("arnt", "aren’t");
-            correctionAdd("aret", "aren’t");
-            correctionAdd("arte", "aren’t"); // Multiple typos (including a slide of two)
-
-            correctionAdd("beeing", "being");
-            correctionAdd("beiing", "being");
-            correctionAdd("beaing", "being");
-            correctionAdd("behing", "being");
-            correctionAdd("beung", "being");
-            correctionAdd("beign", "being");
-            correctionAdd("beein", "being");
-            correctionAdd("begin", "being"); // An autocorrect "masterpiece"?
-            correctionAdd("veing", "being"); // A true typo
-            correctionAdd("bean", "being");
-            correctionAdd("bein", "being");
-
-            // Idiomatic
-            correctionAdd("been there done that", "been there, done that");
-
-            correctionAdd("waas", "was");
-            correctionAdd("wass", "was");
-            correctionAdd("waqs", "was");
-            correctionAdd("whas", "was");
-            correctionAdd("wad", "was");
-            correctionAdd("waa", "was");
-            correctionAdd("wqs", "was");
-            correctionAdd("wss", "was"); // A true typo
-            correctionAdd("wes", "was");
-            correctionAdd("wa", "was");
-            correctionAdd("ws", "was");
-
-            correctionAdd("wasn't", "wasn’t");
-            correctionAdd("wasnt", "wasn’t");
-            correctionAdd("wsn't", "wasn’t");
-            correctionAdd("wasna", "wasn’t");
-            correctionAdd("wasn", "wasn’t");
-
-            // Alternative URLs:
-            //
-            //   <https://www.wikihow.com/Use-Where,-Were-and-We're>
-            //     Though it is effectively broken
-            //
-            correctionAdd("where", "were"); // A homonym/homophone
-            correctionAdd("vere", "were");
-            correctionAdd("werr", "were"); // A true typo
-            correctionAdd("Were", "were");
-            correctionAdd("ware", "were");
-
-            correctionAdd("Were'nt", "weren’t");
-            correctionAdd("weren't", "weren’t");
-            correctionAdd("were'nt", "weren’t");
-            correctionAdd("wern't", "weren’t");
-            correctionAdd("werent", "weren’t");
-
-            correctionAdd("wary", "aware");
-
-            correctionAdd("unawared", "unaware");
-            correctionAdd("unawere", "unaware");
-            correctionAdd("unware", "unaware");
 
             correctionAdd("all years", "all ears");
 
@@ -60659,6 +60665,7 @@ namespace OverflowHelper.core
             correctionAdd("abouve", "above");
             correctionAdd("Above", "above");
             correctionAdd("avobe", "above");
+            correctionAdd("aboec", "above"); // A true typo (multiple)
 
             // The verb
             correctionAdd("mentiuon", "mention");
@@ -65774,6 +65781,7 @@ namespace OverflowHelper.core
             correctionAdd("Suggestion", "suggestion");
             correctionAdd("sugestion", "suggestion");
             correctionAdd("suggetion", "suggestion");
+            correctionAdd("sugestino", "suggestion");
             correctionAdd("Sugg", "suggestion");
             correctionAdd("sugg", "suggestion");
 
@@ -65797,6 +65805,8 @@ namespace OverflowHelper.core
 
             correctionAdd("detectected", "detected");
             correctionAdd("detecter", "detected");
+
+            correctionAdd("detaction", "detection");
 
             correctionAdd("mis-detect", "misdetect");
 
@@ -108742,6 +108752,7 @@ namespace OverflowHelper.core
             correctionAdd("WinRT XAML", "WinUI");
             correctionAdd("UWP XAML", "WinUI");
             correctionAdd("winui", "WinUI");
+            correctionAdd("Winui", "WinUI");
 
             // Is NOT PowerShell related...
             correctionAdd("commons math", "Commons-Math");
@@ -113517,8 +113528,6 @@ namespace OverflowHelper.core
 
             URL_Add("profitable", "https://en.wiktionary.org/wiki/profitable#Adjective");
 
-            URL_Add("suggest", "https://en.wiktionary.org/wiki/suggest#Verb");
-
             URL_Add("OneDrive", "https://en.wikipedia.org/wiki/OneDrive");
 
             URL_Add("Kaggle", "https://en.wikipedia.org/wiki/Kaggle");
@@ -113662,8 +113671,6 @@ namespace OverflowHelper.core
             URL_Add("simple", "https://en.wiktionary.org/wiki/simple#Adjective");
 
             URL_Add("sound card", "https://en.wikipedia.org/wiki/Sound_card");
-
-            URL_Add("suggestion", "https://en.wiktionary.org/wiki/suggestion#Noun");
 
             URL_Add("coerce", "https://en.wiktionary.org/wiki/coerce#Verb");
 
@@ -116849,8 +116856,6 @@ namespace OverflowHelper.core
 
             URL_Add("liquefy", "https://en.wiktionary.org/wiki/liquefy#Verb");
 
-            URL_Add("suggests", "https://en.wiktionary.org/wiki/suggest#Verb");
-
             URL_Add("unintentionally", "https://en.wiktionary.org/wiki/unintentionally#Adverb");
 
             URL_Add("watchOS", "https://en.wikipedia.org/wiki/WatchOS");
@@ -117051,10 +117056,6 @@ namespace OverflowHelper.core
 
             URL_Add("Murphy's law", "https://en.wikipedia.org/wiki/Murphy's_law");
 
-            URL_Add("autodetect", "https://en.wiktionary.org/wiki/autodetect#Verb");
-
-            URL_Add("autodetected", "https://en.wiktionary.org/wiki/autodetect#Verb");
-
             URL_Add("cargo cult", "https://en.wikipedia.org/wiki/Cargo_cult");
 
             URL_Add("parlance", "https://en.wiktionary.org/wiki/parlance#Noun");
@@ -117242,8 +117243,6 @@ namespace OverflowHelper.core
             URL_Add("Copy/Paste Detector", "https://en.wikipedia.org/wiki/PMD_(software)#Copy/Paste_Detector_(CPD)");
 
             URL_Add("OSI model", "https://en.wikipedia.org/wiki/OSI_model");
-
-            URL_Add("intrusion detection system", "https://en.wikipedia.org/wiki/Intrusion_detection_system");
 
             URL_Add("left", "https://en.wiktionary.org/wiki/left#Noun");
 
@@ -117849,8 +117848,6 @@ namespace OverflowHelper.core
 
             URL_Add("practitioners", "https://en.wiktionary.org/wiki/practitioner#Noun");
 
-            URL_Add("suggested", "https://en.wiktionary.org/wiki/suggest#Verb");
-
             URL_Add("FIDE Master", "https://en.wikipedia.org/wiki/FIDE_titles#FIDE_Master_(FM)");
 
             URL_Add("JBOD", "https://en.wikipedia.org/wiki/Non-RAID_drive_architectures");
@@ -118030,8 +118027,6 @@ namespace OverflowHelper.core
             URL_Add("insert", "https://en.wiktionary.org/wiki/insert#Verb");
 
             URL_Add("metaphysical", "https://en.wiktionary.org/wiki/metaphysical#Adjective");
-
-            URL_Add("misdetect", "https://en.wiktionary.org/wiki/misdetect#Verb");
 
             URL_Add("Avast Antivirus", "https://en.wikipedia.org/wiki/Avast_Antivirus");
 
@@ -119939,8 +119934,6 @@ namespace OverflowHelper.core
 
             URL_Add("unary operator", "https://en.wikipedia.org/wiki/Unary_operation#Examples_from_programming_languages");
 
-            URL_Add("unaware", "https://en.wiktionary.org/wiki/unaware#Adjective");
-
             URL_Add("Flatpak", "https://en.wikipedia.org/wiki/Flatpak");
 
             URL_Add("adaptation", "https://en.wiktionary.org/wiki/adaptation#Noun");
@@ -120470,8 +120463,6 @@ namespace OverflowHelper.core
             URL_Add("Netlify", "https://en.wikipedia.org/wiki/Netlify");
 
             URL_Add("adapt", "https://en.wiktionary.org/wiki/adapt#Verb");
-
-            URL_Add("detect", "https://en.wiktionary.org/wiki/detect#Verb");
 
             URL_Add("obstacle", "https://en.wiktionary.org/wiki/obstacle#Noun");
 
@@ -122937,8 +122928,6 @@ namespace OverflowHelper.core
 
             URL_Add("Harvard CS50", "https://en.wikipedia.org/wiki/CS50");
 
-            URL_Add("aware", "https://en.wiktionary.org/wiki/aware#Adjective");
-
             URL_Add("Confucius", "https://en.wikipedia.org/wiki/Confucius");
 
             URL_Add("for-profit", "https://en.wiktionary.org/wiki/for-profit#Adjective");
@@ -123894,8 +123883,6 @@ namespace OverflowHelper.core
             URL_Add("Open Hardware Monitor", "https://openhardwaremonitor.org/");
 
             URL_Add("S.M.A.R.T", "https://en.wikipedia.org/wiki/Self-Monitoring,_Analysis_and_Reporting_Technology");
-
-            URL_Add("GRUB", "https://en.wikipedia.org/wiki/GNU_GRUB");
 
             URL_Add("DISPLAY environment variable", "https://en.wikipedia.org/wiki/Environment_variable#True_environment_variables");
 
@@ -125511,7 +125498,33 @@ namespace OverflowHelper.core
 
             URL_Add("courageous", "https://en.wiktionary.org/wiki/courageous#Adjective");
 
+            URL_Add("suggest", "https://en.wiktionary.org/wiki/suggest#Verb");
+
+            URL_Add("suggestion", "https://en.wiktionary.org/wiki/suggestion#Noun");
+
+            URL_Add("suggestions", "https://en.wiktionary.org/wiki/suggestion#Noun");
+
+            URL_Add("suggests", "https://en.wiktionary.org/wiki/suggest#Verb");
+
+            URL_Add("suggested", "https://en.wiktionary.org/wiki/suggest#Verb");
+
+            URL_Add("autodetect", "https://en.wiktionary.org/wiki/autodetect#Verb");
+
+            URL_Add("autodetected", "https://en.wiktionary.org/wiki/autodetect#Verb");
+
+            URL_Add("detect", "https://en.wiktionary.org/wiki/detect#Verb");
+
             URL_Add("detected", "https://en.wiktionary.org/wiki/detect#Verb");
+
+            URL_Add("detection", "https://en.wiktionary.org/wiki/detection#Noun");
+
+            URL_Add("misdetect", "https://en.wiktionary.org/wiki/misdetect#Verb");
+
+            URL_Add("nonintrusive", "https://en.wiktionary.org/wiki/nonintrusive#Adjective");
+
+            URL_Add("intrusion detection system", "https://en.wikipedia.org/wiki/Intrusion_detection_system");
+
+            URL_Add("host-based intrusion prevention system", "https://en.wikipedia.org/wiki/Intrusion_detection_system#Classification");
 
             URL_Add("glorious", "https://en.wiktionary.org/wiki/glorious#Adjective");
 
@@ -125949,8 +125962,6 @@ namespace OverflowHelper.core
 
             URL_Add("routes", "https://en.wiktionary.org/wiki/route#Noun");
 
-            URL_Add("nonintrusive", "https://en.wiktionary.org/wiki/nonintrusive#Adjective");
-
             URL_Add("colon", "https://en.wiktionary.org/wiki/colon#Noun");
 
             URL_Add("at sign", "https://en.wikipedia.org/wiki/At_sign");
@@ -126238,8 +126249,6 @@ namespace OverflowHelper.core
             URL_Add("annoyance", "https://en.wiktionary.org/wiki/annoyance#Noun");
 
             URL_Add("nail clipper", "https://en.wikipedia.org/wiki/Nail_clipper");
-
-            URL_Add("suggestions", "https://en.wiktionary.org/wiki/suggestion#Noun");
 
             URL_Add("pet", "https://en.wiktionary.org/wiki/pet#Noun");
 
@@ -133491,8 +133500,6 @@ namespace OverflowHelper.core
 
             URL_Add("e-bike", "https://en.wikipedia.org/wiki/Electric_bicycle");
 
-            URL_Add("host-based intrusion prevention system", "https://en.wikipedia.org/wiki/Intrusion_detection_system#Classification");
-
             URL_Add("binary cross entropy", "https://en.wikipedia.org/wiki/Loss_functions_for_classification#Logistic_loss");
 
             URL_Add("classical time format (chess)", "https://en.wikipedia.org/wiki/Time_control#Classification");
@@ -135833,6 +135840,36 @@ namespace OverflowHelper.core
 
             URL_Add("ProcDump", "https://en.wikipedia.org/wiki/ProcDump");
 
+            URL_Add("unlink()", "https://en.wikipedia.org/wiki/Unlink_(Unix)");
+
+            URL_Add("system call", "https://en.wikipedia.org/wiki/System_call");
+
+            URL_Add("poll()", "https://en.wikipedia.org/wiki/Poll_(Unix)");
+
+            URL_Add("shuf", "https://linux.die.net/man/1/shuf");
+
+            URL_Add("`man bash`", "https://linux.die.net/man/1/bash");
+
+            URL_Add("shopt", "https://linux.die.net/man/1/bash");
+
+            URL_Add("test", "https://linux.die.net/man/1/test");
+
+            URL_Add("egrep", "https://linux.die.net/man/1/egrep");
+
+            URL_Add("pgrep", "https://linux.die.net/man/1/pgrep");
+
+            URL_Add("GRUB", "https://en.wikipedia.org/wiki/GNU_GRUB");
+
+            URL_Add("wc", "https://linux.die.net/man/1/wc");
+
+            URL_Add("sleep", "https://linux.die.net/man/1/sleep");
+
+            URL_Add("groupadd", "https://linux.die.net/man/8/groupadd");
+
+            URL_Add("md5sum", "https://linux.die.net/man/1/md5sum");
+
+            URL_Add("ls", "https://linux.die.net/man/1/ls");
+
             URL_Add("mtr", "https://en.wikipedia.org/wiki/MTR_(software)"); // Old: https://en.wikipedia.org/wiki/Traceroute
 
             URL_Add("DTrace", "https://en.wikipedia.org/wiki/DTrace");
@@ -135863,37 +135900,11 @@ namespace OverflowHelper.core
 
             URL_Add("tr", "https://en.wikipedia.org/wiki/Tr_(Unix)");
 
-            URL_Add("unlink()", "https://en.wikipedia.org/wiki/Unlink_(Unix)");
-
-            URL_Add("system call", "https://en.wikipedia.org/wiki/System_call");
-
-            URL_Add("poll()", "https://en.wikipedia.org/wiki/Poll_(Unix)");
-
-            URL_Add("shuf", "https://linux.die.net/man/1/shuf");
-
-            URL_Add("`man bash`", "https://linux.die.net/man/1/bash");
-
-            URL_Add("shopt", "https://linux.die.net/man/1/bash");
-
-            URL_Add("test", "https://linux.die.net/man/1/test");
-
-            URL_Add("egrep", "https://linux.die.net/man/1/egrep");
-
-            URL_Add("pgrep", "https://linux.die.net/man/1/pgrep");
-
-            URL_Add("wc", "https://linux.die.net/man/1/wc");
-
-            URL_Add("md5sum", "https://linux.die.net/man/1/md5sum");
-
-            URL_Add("ls", "https://linux.die.net/man/1/ls");
-
             URL_Add("lsblk", "https://linux.die.net/man/8/lsblk");
 
             URL_Add("blkid", "https://linux.die.net/man/8/blkid");
 
             URL_Add("stat", "https://linux.die.net/man/1/stat");
-
-            URL_Add("groupadd", "https://linux.die.net/man/8/groupadd");
 
             URL_Add("uname", "https://linux.die.net/man/1/uname");
 
@@ -141343,8 +141354,6 @@ namespace OverflowHelper.core
             URL_Add("Dogecoin", "https://en.wikipedia.org/wiki/Dogecoin");
 
             URL_Add("asleep", "https://en.wiktionary.org/wiki/asleep#Adjective");
-
-            URL_Add("sleep on it", "https://en.wiktionary.org/wiki/sleep_on#Verb");
 
             URL_Add("deep sleep", "https://en.wiktionary.org/wiki/deep_sleep#Noun");
 
@@ -150588,6 +150597,12 @@ namespace OverflowHelper.core
 
             URL_Add("were", "https://en.wiktionary.org/wiki/were#Verb");
 
+            URL_Add("beware", "https://en.wiktionary.org/wiki/beware#Verb");
+
+            URL_Add("aware", "https://en.wiktionary.org/wiki/aware#Adjective");
+
+            URL_Add("unaware", "https://en.wiktionary.org/wiki/unaware#Adjective");
+
             URL_Add("client-side", "https://en.wiktionary.org/wiki/client-side#Adjective");
 
             URL_Add("server", "https://en.wikipedia.org/wiki/Server_(computing)");
@@ -159722,6 +159737,10 @@ namespace OverflowHelper.core
 
             correctionAdd("qotas_", "quotas_");
 
+            correctionAdd("quotation signs_", "quotation marks_");
+            correctionAdd("qutation marks_", "quotation marks_");
+            correctionAdd("quotation mark_", "quotation marks_"); // For the cross-reference
+
             correctionAdd("proove_", "prove_");
             correctionAdd("proof_", "prove_");
 
@@ -162336,7 +162355,7 @@ namespace OverflowHelper.core
 
             correctionAdd("activited_", "activated_");
             correctionAdd("acticated_", "activated_"); // A true typo
-            correctionAdd("acitvated_", "activated_");
+            correctionAdd("acitvated_", "activated_"); // A true typo (a swap)
             correctionAdd("activted_", "activated_");
             correctionAdd("actived_", "activated_");
 
@@ -171508,10 +171527,6 @@ namespace OverflowHelper.core
 
             URL_Add("samba_", "https://en.wikipedia.org/wiki/Samba");
 
-            URL_Add("quota_", "https://en.wiktionary.org/wiki/quota#Noun");
-
-            URL_Add("quotas_", "https://en.wiktionary.org/wiki/quota#Noun");
-
             URL_Add("CC-by-SA_", "https://en.wikipedia.org/wiki/Creative_Commons_license#Seven_regularly_used_licenses");
 
             URL_Add("tumbleweed_", "https://en.wikipedia.org/wiki/Tumbleweed");
@@ -176142,6 +176157,12 @@ namespace OverflowHelper.core
 
             URL_Add("corporate social responsibility_", "https://en.wikipedia.org/wiki/Corporate_social_responsibility");
 
+            URL_Add("quota_", "https://en.wiktionary.org/wiki/quota#Noun");
+
+            URL_Add("quotas_", "https://en.wiktionary.org/wiki/quota#Noun");
+
+            URL_Add("quotation marks_", "https://en.wiktionary.org/wiki/quotation_mark#Noun");
+
         } //addLookupData_alternativeWordSet()
 
 
@@ -177080,6 +177101,7 @@ namespace OverflowHelper.core
             correctionAdd("gettimeofday__", "gettimeofday()__");
 
             // Linux (Linux Programmer's Manual)
+            // The C function, not the command line 'sleep'
             correctionAdd("man 3 sleep__", "sleep()__"); // For the same as in the reference on the command line (man page)
             correctionAdd("sleep(1)__", "sleep()__"); // Not strictly correct. That is the command line program: <https://linux.die.net/man/1/sleep>
             correctionAdd("sleep(3)__", "sleep()__");
@@ -188857,6 +188879,10 @@ namespace OverflowHelper.core
             correctionAdd("subscrition____", "subscription____");
             correctionAdd("sub____", "subscription____");
 
+            // Idiomatic
+            correctionAdd("sleep on____", "sleep on it____");
+            correctionAdd("sleep____", "sleep on it____");
+
             // URL mappings
             //
             URL_Add("NOT____", "https://en.wikipedia.org/wiki/Negation");
@@ -189158,6 +189184,8 @@ namespace OverflowHelper.core
             URL_Add("split ergonomic ortholinear mechanical keyboard____", "https://en.wikipedia.org/wiki/Ergonomic_keyboard");
 
             URL_Add("ask____", "https://en.wiktionary.org/wiki/ask#Verb");
+
+            URL_Add("sleep on it____", "https://en.wiktionary.org/wiki/sleep_on#Verb");
 
         } //addLookupData_alternativeWordSet4()
 
