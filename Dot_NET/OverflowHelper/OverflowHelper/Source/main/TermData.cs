@@ -2966,6 +2966,11 @@ namespace OverflowHelper.core
             //
             correctionAdd("opencode", "OpenCode");
 
+            correctionAdd("Dystopia", "dystopia");
+
+            // Anthropic
+            correctionAdd("Dario", "Dario Amodei");
+
             // Simulated intelligence
             correctionAdd("claude.ai", "Claude");
             correctionAdd("Claude.ai", "Claude");
@@ -8015,6 +8020,10 @@ namespace OverflowHelper.core
             correctionAdd("analog devices", "Analog Devices");
 
             // Floating-point numbers
+            correctionAdd("Significand", "significand");
+
+            // Floating-point numbers
+            correctionAdd("IEEE-754", "IEEE 754");
             correctionAdd("IEEE754", "IEEE 754");
             correctionAdd("IEEE", "IEEE 754");
 
@@ -11728,6 +11737,65 @@ namespace OverflowHelper.core
 
             correctionAdd("Diet-Pi", "DietPi");
             correctionAdd("DietPI", "DietPi");
+
+            correctionAdd("stanadard", "standard");
+            correctionAdd("standart", "standard");
+            correctionAdd("standerd", "standard");
+            correctionAdd("standrad", "standard"); // A true typo
+            correctionAdd("Stardard", "standard");
+            correctionAdd("stardard", "standard");
+            correctionAdd("standar", "standard");
+            correctionAdd("stander", "standard");
+            correctionAdd("stanrd", "standard");
+            correctionAdd("std", "standard");
+            correctionAdd("STD", "standard");
+
+            correctionAdd("standarda", "standards");
+
+            correctionAdd("standardized", "standardised");
+
+            correctionAdd("Standartization", "standardisation");
+            correctionAdd("standartization", "standardisation");
+            correctionAdd("standardization", "standardisation");
+            correctionAdd("standarization", "standardisation");
+
+            correctionAdd("non-standard", "nonstandard");
+            correctionAdd("non standard", "nonstandard");
+            correctionAdd("Non standard", "nonstandard");
+            correctionAdd("not standard", "nonstandard");
+            correctionAdd("Nonstandard", "nonstandard");
+
+            correctionAdd("standard faire", "standard fare");
+
+            correctionAdd("bog standard", "bog-standard");
+            correctionAdd("bogstandard", "bog-standard");
+
+            correctionAdd("standard in put", "standard input");
+            correctionAdd("standard in", "standard input");
+            correctionAdd("std input", "standard input");
+            correctionAdd("Stdin", "standard input");
+            correctionAdd("stdin", "standard input");
+            correctionAdd("STDIN", "standard input");
+
+            correctionAdd("Standard output", "standard output");
+            correctionAdd("standard out", "standard output");
+            correctionAdd("std output", "standard output");
+            correctionAdd("StdOut", "standard output");
+            correctionAdd("stdout", "standard output");
+            correctionAdd("STDOUT", "standard output");
+            correctionAdd("Stdout", "standard output");
+            correctionAdd("stdOut", "standard output");
+
+            correctionAdd("Standard-Error", "standard error");
+            correctionAdd("Standard Error", "standard error");
+            correctionAdd("standard-error", "standard error");
+            correctionAdd("standard err", "standard error");
+            correctionAdd("stderror", "standard error");
+            correctionAdd("std-err", "standard error");
+            correctionAdd("std err", "standard error");
+            correctionAdd("StdErr", "standard error");
+            correctionAdd("stderr", "standard error");
+            correctionAdd("STDERR", "standard error");
 
             correctionAdd("sharted", "shared");
             correctionAdd("Shares", "shared");
@@ -16878,6 +16946,7 @@ namespace OverflowHelper.core
             correctionAdd("kkow", "know");
             correctionAdd("kmow", "know"); // A true typo
             correctionAdd("kniw", "know");
+            correctionAdd("Know", "know");
             correctionAdd("kow", "know");
             correctionAdd("now", "know");
             correctionAdd("kno", "know");
@@ -30064,17 +30133,20 @@ namespace OverflowHelper.core
             // Aviation
             correctionAdd("metar", "METAR");
 
-            // The spelling alphabet used in spoken communication over radio
-            //
-            // It isn't a phonetic alphabet! Nor invented by NATO.
+            // The spelling alphabet used in spoken communication
+            // over radio, for example, in aviation
             //
             // Not to be confused with International Phonetic Alphabet
             // (written representation for the sounds of speech).
+            //
+            // It isn't a phonetic alphabet! Nor invented by NATO.
             //
             // Alternative URLs:
             //
             //   <https://www.youtube.com/watch?v=UAT-eOzeY4M>
             //
+            correctionAdd("International Radiotelephony Spelling Alphabet", "ICAO phonetic alphabet");
+            correctionAdd("international radiotelephony spelling alphabet", "ICAO phonetic alphabet");
             correctionAdd("NATO phonetic alphabet", "ICAO phonetic alphabet");
             correctionAdd("phonetic alphabet", "ICAO phonetic alphabet");
             correctionAdd("NATO", "ICAO phonetic alphabet");
@@ -37326,6 +37398,8 @@ namespace OverflowHelper.core
             correctionAdd("while-loop", "while loop");
             correctionAdd("While-loop", "while loop");
 
+            correctionAdd("pigeon hole", "pigeonhole");
+
             correctionAdd("loop hole", "loophole");
             correctionAdd("loop-hole", "loophole");
 
@@ -43292,64 +43366,6 @@ namespace OverflowHelper.core
 
             correctionAdd("ome", "home");
 
-            correctionAdd("stanadard", "standard");
-            correctionAdd("standart", "standard");
-            correctionAdd("standerd", "standard");
-            correctionAdd("standrad", "standard"); // A true typo
-            correctionAdd("Stardard", "standard");
-            correctionAdd("stardard", "standard");
-            correctionAdd("standar", "standard");
-            correctionAdd("stander", "standard");
-            correctionAdd("stanrd", "standard");
-            correctionAdd("std", "standard");
-
-            correctionAdd("standarda", "standards");
-
-            correctionAdd("standardized", "standardised");
-
-            correctionAdd("Standartization", "standardisation");
-            correctionAdd("standartization", "standardisation");
-            correctionAdd("standardization", "standardisation");
-            correctionAdd("standarization", "standardisation");
-
-            correctionAdd("non-standard", "nonstandard");
-            correctionAdd("non standard", "nonstandard");
-            correctionAdd("Non standard", "nonstandard");
-            correctionAdd("not standard", "nonstandard");
-            correctionAdd("Nonstandard", "nonstandard");
-
-            correctionAdd("standard faire", "standard fare");
-
-            correctionAdd("bog standard", "bog-standard");
-            correctionAdd("bogstandard", "bog-standard");
-
-            correctionAdd("standard in put", "standard input");
-            correctionAdd("standard in", "standard input");
-            correctionAdd("std input", "standard input");
-            correctionAdd("Stdin", "standard input");
-            correctionAdd("stdin", "standard input");
-            correctionAdd("STDIN", "standard input");
-
-            correctionAdd("Standard output", "standard output");
-            correctionAdd("standard out", "standard output");
-            correctionAdd("std output", "standard output");
-            correctionAdd("StdOut", "standard output");
-            correctionAdd("stdout", "standard output");
-            correctionAdd("STDOUT", "standard output");
-            correctionAdd("Stdout", "standard output");
-            correctionAdd("stdOut", "standard output");
-
-            correctionAdd("Standard-Error", "standard error");
-            correctionAdd("Standard Error", "standard error");
-            correctionAdd("standard-error", "standard error");
-            correctionAdd("standard err", "standard error");
-            correctionAdd("stderror", "standard error");
-            correctionAdd("std-err", "standard error");
-            correctionAdd("std err", "standard error");
-            correctionAdd("StdErr", "standard error");
-            correctionAdd("stderr", "standard error");
-            correctionAdd("STDERR", "standard error");
-
             correctionAdd("flate", "flat");
 
             // Linux
@@ -47048,6 +47064,8 @@ namespace OverflowHelper.core
             correctionAdd("Bootlader", "bootloader");
 
             correctionAdd("healp", "help");
+            correctionAdd("Helpp", "help");
+            correctionAdd("helpp", "help");
             correctionAdd("hepl", "help");
             correctionAdd("halp", "help");
             correctionAdd("Help", "help");
@@ -51199,6 +51217,7 @@ namespace OverflowHelper.core
             correctionAdd("micro-task", "microtask");
 
             correctionAdd("secction", "section");
+            correctionAdd("Section", "section");
             correctionAdd("sction", "section");
             correctionAdd("secton", "section");
             correctionAdd("secion", "section");
@@ -70867,6 +70886,8 @@ namespace OverflowHelper.core
             correctionAdd("shine through key caps", "shine-through keycaps");
             correctionAdd("shine through keycaps", "shine-through keycaps");
             correctionAdd("Shine-through Keycaps", "shine-through keycaps");
+            correctionAdd("shine through letters", "shine-through keycaps");
+            correctionAdd("shine-through letters", "shine-through keycaps");
             correctionAdd("Shine through keycap", "shine-through keycaps");
             correctionAdd("shine through keycap", "shine-through keycaps");
             correctionAdd("shine trough keycaps", "shine-through keycaps");
@@ -74978,6 +74999,7 @@ namespace OverflowHelper.core
             correctionAdd("oage down", "PgDn key");
             correctionAdd("page down", "PgDn key");
             correctionAdd("Page_Down", "PgDn key");
+            correctionAdd("Page down", "PgDn key");
             correctionAdd("PageDown", "PgDn key");
             correctionAdd("pageDown", "PgDn key");
             correctionAdd("pg down", "PgDn key");
@@ -74999,6 +75021,7 @@ namespace OverflowHelper.core
             correctionAdd("Page Up", "PgUp key");
             correctionAdd("page up", "PgUp key");
             correctionAdd("Page_Up", "PgUp key");
+            correctionAdd("Page up", "PgUp key");
             correctionAdd("PageUp", "PgUp key");
             correctionAdd("pageUp", "PgUp key");
             correctionAdd("pageup", "PgUp key");
@@ -76408,6 +76431,7 @@ namespace OverflowHelper.core
 
             correctionAdd("lang-matlab", "```lang-matlab");
 
+            correctionAdd("```lang-rs", "```lang-rust");
             correctionAdd("lang-rust", "```lang-rust");
             correctionAdd("'''rust", "```lang-rust");
             correctionAdd("```rust", "```lang-rust");
@@ -81253,10 +81277,10 @@ namespace OverflowHelper.core
             correctionAdd("exibited", "exhibited");
             correctionAdd("exebited", "exhibited");
 
+            correctionAdd("prohibitely", "prohibitively");
+
             correctionAdd("rabbithole", "rabbit hole");
             correctionAdd("rabit hole", "rabbit hole");
-
-            correctionAdd("prohibitely", "prohibitively");
 
             correctionAdd("FitBit", "Fitbit");
 
@@ -105600,6 +105624,7 @@ namespace OverflowHelper.core
             correctionAdd("exactily", "exactly");
             correctionAdd("egzactly", "exactly");
             correctionAdd("excactly", "exactly");
+            correctionAdd("exactlly", "exactly");
             correctionAdd("excatly", "exactly");
             correctionAdd("EXACLTY", "exactly");
             correctionAdd("exaclty", "exactly");
@@ -108023,6 +108048,7 @@ namespace OverflowHelper.core
             correctionAdd("Disclamer", "disclaimer");
             correctionAdd("DISCLAMER", "disclaimer");
 
+            correctionAdd("Mantissa", "mantissa");
             correctionAdd("mantiss", "mantissa");
 
             correctionAdd("anialated", "annihilated");
@@ -112307,7 +112333,409 @@ namespace OverflowHelper.core
 
             URL_Add("QEMU", "https://en.wikipedia.org/wiki/QEMU");
 
+            URL_Add("GNU/Linux", "https://en.wikipedia.org/wiki/Linux");
+
+            URL_Add("GNU Guix", "https://en.wikipedia.org/wiki/GNU_Guix");
+
             URL_Add("GNU", "https://en.wikipedia.org/wiki/GNU");
+
+            URL_Add("GNU Autotools", "https://en.wikipedia.org/wiki/GNU_Autotools");
+
+            URL_Add("GNU Binary Utilities", "https://en.wikipedia.org/wiki/GNU_Binutils");
+
+            URL_Add("GNU Core Utilities", "https://en.wikipedia.org/wiki/GNU_Core_Utilities");
+
+            URL_Add("Autoconf", "https://en.wikipedia.org/wiki/Autoconf");
+
+            URL_Add("GNU C", "https://www.gnu.org/software/gnu-c-manual/gnu-c-manual.html");
+
+            URL_Add("GNU Bison", "https://en.wikipedia.org/wiki/GNU_Bison");
+
+            URL_Add("GNU linker", "https://en.wikipedia.org/wiki/Linker_%28computing%29#GNU_linker");
+
+            URL_Add("GNU Make", "https://en.wikipedia.org/wiki/Make_(software)#Derivatives");
+
+            URL_Add("GDB", "https://en.wikipedia.org/wiki/GNU_Debugger");
+
+            URL_Add("GDB debugging protocol", "https://en.wikipedia.org/wiki/GNU_Debugger#Remote_debugging");
+
+            URL_Add("GNU Privacy Guard", "https://en.wikipedia.org/wiki/GNU_Privacy_Guard");
+
+            URL_Add("GNU Guile", "https://en.wikipedia.org/wiki/GNU_Guile");
+
+            URL_Add("GNU cflow", "https://en.wikipedia.org/wiki/GNU_cflow");
+
+            URL_Add("GNU Scientific Library", "https://en.wikipedia.org/wiki/GNU_Scientific_Library");
+
+            URL_Add("GNU Guix System", "https://en.wikipedia.org/wiki/GNU_Guix#GNU_Guix_System_(operating_system)");
+
+            URL_Add("GNU FreeFont", "https://en.wikipedia.org/wiki/GNU_FreeFont");
+
+            URL_Add("GNUstep", "https://en.wikipedia.org/wiki/GNUstep");
+
+            URL_Add("GMP", "https://en.wikipedia.org/wiki/GNU_Multiple_Precision_Arithmetic_Library");
+
+            URL_Add("Screen", "https://en.wikipedia.org/wiki/GNU_Screen");
+
+            URL_Add("Make", "https://en.wikipedia.org/wiki/Make_%28software%29");
+
+            URL_Add("CMake", "https://en.wikipedia.org/wiki/CMake");
+
+            URL_Add("CMakeLists.txt", "https://cmake.org/cmake/help/latest/manual/cmake-language.7.html#organization");
+
+            URL_Add("CMakeCache.txt", "https://cmake.org/cmake/help/book/mastering-cmake/chapter/CMake%20Cache.html");
+
+            URL_Add("CFLAGS", "https://cmake.org/cmake/help/latest/envvar/CFLAGS.html");
+
+            URL_Add("CXXFLAGS", "https://cmake.org/cmake/help/latest/envvar/CXXFLAGS.html");
+
+            URL_Add("NMAKE", "https://msdn.microsoft.com/en-us/library/dd9y37ha.aspx");
+
+            URL_Add("qmake", "https://en.wikipedia.org/wiki/Qmake");
+
+            URL_Add("Xmake", "https://github.com/xmake-io/xmake/wiki#introduction-%E4%B8%AD%E6%96%87");
+
+            URL_Add("Automake", "https://en.wikipedia.org/wiki/Automake");
+
+            URL_Add("EGCS", "https://en.wikipedia.org/wiki/GNU_Compiler_Collection#History");
+
+            URL_Add("GFortran", "https://en.wikipedia.org/wiki/GNU_Fortran");
+
+            URL_Add("GRUB", "https://en.wikipedia.org/wiki/GNU_GRUB");
+
+            URL_Add("GRUB 2", "https://en.wikipedia.org/wiki/GNU_GRUB#Version_2_(GRUB_2)");
+
+            URL_Add("Octave", "https://en.wikipedia.org/wiki/GNU_Octave");
+
+            URL_Add("LGPL", "https://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License");
+
+            URL_Add("GPL", "https://en.wikipedia.org/wiki/GNU_General_Public_License");
+
+            URL_Add("GPLv2", "https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_2");
+
+            URL_Add("GPLv3", "https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3");
+
+            URL_Add("Emacs Lisp Package Archive", "https://en.wikipedia.org/wiki/GNU_Emacs#Release_history");
+
+            URL_Add("Emacs Lisp", "https://en.wikipedia.org/wiki/Emacs_Lisp");
+
+            URL_Add("MELPA", "https://www.emacswiki.org/emacs/MELPA");
+
+            URL_Add("SBCL", "https://en.wikipedia.org/wiki/Steel_Bank_Common_Lisp");
+
+            URL_Add("CLOS", "https://en.wikipedia.org/wiki/Common_Lisp_Object_System");
+
+            URL_Add("debugging", "https://en.wiktionary.org/wiki/debugging#Verb");
+
+            URL_Add("debugger", "https://en.wikipedia.org/wiki/Debugger");
+
+            URL_Add("debugged", "https://en.wiktionary.org/wiki/debug#Verb");
+
+            URL_Add("debuggability", "https://en.wiktionary.org/wiki/debuggability#Noun");
+
+            URL_Add("debuggable", "https://en.wiktionary.org/wiki/debuggable#Adjective");
+
+            URL_Add("print debugging", "https://en.wikipedia.org/wiki/Debugging#Techniques");
+
+            URL_Add("psychic debugging", "https://meta.stackexchange.com/questions/186035/policy-and-rationale-for-making-close-votes-invisible-to-most-users/186047#186047");
+
+            URL_Add("rubber duck debugging", "https://en.wikipedia.org/wiki/Rubber_duck_debugging");
+
+            URL_Add("Xdebug", "https://en.wikipedia.org/wiki/Xdebug");
+
+            URL_Add("DebugView", "https://docs.microsoft.com/en-us/sysinternals/downloads/debugview");
+
+            URL_Add("OpenOCD", "https://en.wikipedia.org/wiki/List_of_ARM_Cortex-M_development_tools#Debugging_tools");
+
+            URL_Add("Segger", "https://en.wikipedia.org/wiki/Segger"); // Old: <https://en.wikipedia.org/wiki/Segger_Microcontroller_Systems>
+
+            URL_Add("embOS", "https://en.wikipedia.org/wiki/Segger#History"); // Old: <https://en.wikipedia.org/wiki/Segger_Microcontroller_Systems#History>
+
+            URL_Add("J-Link", "https://www.segger.com/products/debug-probes/j-link/");
+
+            URL_Add("Serial Wire JTAG", "https://en.wikipedia.org/wiki/ARM_architecture_family#Debug_Access_Port");
+
+            URL_Add("Dr. Watson", "https://en.wikipedia.org/wiki/Dr._Watson_(debugger)");
+
+            URL_Add("Spy++", "https://docs.microsoft.com/en-us/visualstudio/debugger/introducing-spy-increment?view=vs-2022");
+
+            URL_Add("Apport", "https://documentation.ubuntu.com/project/contributors/debugging/apport/");
+
+            URL_Add("Wolfgang Amadeus Mozart", "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart");
+
+            URL_Add("Ludwig van Beethoven", "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven");
+
+            URL_Add("Moonlight Sonata", "https://en.wikipedia.org/wiki/Piano_Sonata_No._14_(Beethoven)");
+
+            URL_Add("Moonlight", "https://en.wikipedia.org/wiki/Moonlight_%28runtime%29");
+
+            URL_Add("Tuxedo OS", "https://www.linuxinsider.com/story/new-tux-desktop-release-dresses-up-linuxs-distro-closet-176715.html");
+
+            URL_Add("Knoppix", "https://en.wikipedia.org/wiki/Knoppix");
+
+            URL_Add("SteamOS", "https://en.wikipedia.org/wiki/SteamOS");
+
+            URL_Add("Chimera Linux", "https://en.wikipedia.org/wiki/Chimera_Linux");
+
+            URL_Add("Tru64 UNIX", "https://en.wikipedia.org/wiki/Tru64_UNIX");
+
+            URL_Add("Xenix", "https://en.wikipedia.org/wiki/Xenix");
+
+            URL_Add("Absolute Linux", "https://en.wikipedia.org/wiki/Absolute_Linux");
+
+            URL_Add("Bodhi Linux", "https://en.wikipedia.org/wiki/Bodhi_Linux");
+
+            URL_Add("Porteus", "https://en.wikipedia.org/wiki/Porteus_(operating_system)");
+
+            URL_Add("LXLE Linux", "https://en.wikipedia.org/wiki/LXLE_Linux");
+
+            URL_Add("Mendel Linux", "https://coral.googlesource.com/docs/+/refs/heads/master/ReadMe.md");
+
+            URL_Add("Asahi Linux", "https://en.wikipedia.org/wiki/Asahi_Linux");
+
+            URL_Add("NuTyX", "https://distrowatch.com/table.php?distribution=nutyx");
+
+            URL_Add("CachyOS", "https://en.wikipedia.org/wiki/Arch_Linux#Derivatives");
+
+            URL_Add("Joli OS", "https://en.wikipedia.org/wiki/Joli_OS");
+
+            URL_Add("Vanilla OS", "https://distrowatch.com/table.php?distribution=vanilla");
+
+            URL_Add("PikaOS", "https://www.zdnet.com/article/pikaos-is-a-next-gen-linux-distribution-aimed-specifically-toward-gamers/");
+
+            URL_Add("PikeOS", "https://en.wikipedia.org/wiki/PikeOS");
+
+            URL_Add("RTLinux", "https://en.wikipedia.org/wiki/RTLinux");
+
+            URL_Add("Deepin", "https://en.wikipedia.org/wiki/Deepin");
+
+            URL_Add("Parrot OS", "https://en.wikipedia.org/wiki/Parrot_OS");
+
+            URL_Add("Clear Linux OS", "https://en.wikipedia.org/wiki/Clear_Linux_OS");
+
+            URL_Add("Mandriva Linux", "https://en.wikipedia.org/wiki/Mandriva_Linux");
+
+            URL_Add("SELinux", "https://en.wikipedia.org/wiki/SELinux");
+
+            URL_Add("GHex", "https://wiki.gnome.org/Apps/Ghex");
+
+            URL_Add("KRunner", "https://en.wikipedia.org/wiki/KDE_Frameworks#Components");
+
+            URL_Add("Krita", "https://en.wikipedia.org/wiki/Krita");
+
+            URL_Add("Krusader", "https://en.wikipedia.org/wiki/Krusader");
+
+            URL_Add("Kompare", "https://en.wikipedia.org/wiki/Kompare");
+
+            URL_Add("Myers' diff algorithm", "https://neil.fraser.name/writing/diff/myers.pdf"); // Old: <http://neil.fraser.name/software/diff_match_patch/myers.pdf>
+
+            URL_Add("diff3", "https://en.wikipedia.org/wiki/Diff3");
+
+            URL_Add("xxdiff", "https://manpages.debian.org/trixie/xxdiff/xxdiff.1.en.html");
+
+            URL_Add("KDiff3", "https://kdiff3.sourceforge.net/");
+
+            URL_Add("Meld", "https://meldmerge.org/");
+
+            URL_Add("FileMerge", "https://en.wikipedia.org/wiki/Apple_Developer_Tools#FileMerge");
+
+            URL_Add("diffraction-limited", "https://en.wikipedia.org/wiki/Diffraction-limited_system");
+
+            URL_Add("difficult", "https://en.wiktionary.org/wiki/difficult#Adjective");
+
+            URL_Add("difficulty", "https://en.wiktionary.org/wiki/difficulty#Noun");
+
+            URL_Add("difficulties", "https://en.wiktionary.org/wiki/difficulty#Noun");
+
+            URL_Add("diffusion", "https://en.wiktionary.org/wiki/diffusion#Noun");
+
+            URL_Add("Diffuse", "https://diffuse.sourceforge.net/index.html");
+
+            URL_Add("diffuser", "https://en.wiktionary.org/wiki/diffuser#Noun");
+
+            URL_Add("library", "https://en.wikipedia.org/wiki/Library_%28computing%29");
+
+            URL_Add("class library", "https://en.wikipedia.org/wiki/Library_(computing)#Class_libraries");
+
+            URL_Add("Enterprise Library", "https://en.wikipedia.org/wiki/Microsoft_Enterprise_Library");
+
+            URL_Add("OpenGL Utility Library", "https://en.wikipedia.org/wiki/OpenGL_Utility_Library");
+
+            URL_Add("open-source software", "https://en.wikipedia.org/wiki/Open-source_software");
+
+            URL_Add("open-sourcing", "https://en.wiktionary.org/wiki/open-source#Verb");
+
+            URL_Add("FOSS", "https://en.wikipedia.org/wiki/Free_and_open-source_software");
+
+            URL_Add("open source game", "https://osgameclones.com/?1");
+
+            URL_Add("OpenOffice", "https://en.wikipedia.org/wiki/OpenOffice.org");
+
+            URL_Add("OpenDocument", "https://en.wikipedia.org/wiki/OpenDocument");
+
+            URL_Add("OOXML", "https://en.wikipedia.org/wiki/Office_Open_XML");
+
+            URL_Add("OpenSCAD", "https://en.wikipedia.org/wiki/OpenSCAD");
+
+            URL_Add("OpenGL", "https://en.wikipedia.org/wiki/OpenGL");
+
+            URL_Add("OpenGL ES", "https://en.wikipedia.org/wiki/OpenGL_ES");
+
+            URL_Add("GLSL", "https://en.wikipedia.org/wiki/OpenGL_Shading_Language");
+
+            URL_Add("OpenCL", "https://en.wikipedia.org/wiki/OpenCL");
+
+            URL_Add("OpenCV 2", "https://en.wikipedia.org/wiki/OpenCV#History");
+
+            URL_Add("openSUSE", "https://en.wikipedia.org/wiki/OpenSUSE");
+
+            URL_Add("openSUSE Leap", "https://en.wikipedia.org/wiki/OpenSUSE#openSUSE_Leap");
+
+            URL_Add("openSUSE Tumbleweed", "https://en.wikipedia.org/wiki/OpenSUSE#openSUSE_Tumbleweed");
+
+            URL_Add("OpenBSD", "https://en.wikipedia.org/wiki/OpenBSD");
+
+            URL_Add("OpenSSL", "https://en.wikipedia.org/wiki/OpenSSL");
+
+            URL_Add("OpenSSH", "https://en.wikipedia.org/wiki/OpenSSH");
+
+            URL_Add("X/Open", "https://en.wikipedia.org/wiki/X/Open");
+
+            URL_Add("xdg-open", "https://wiki.archlinux.org/title/User:Larivact/xdg-open");
+
+            URL_Add("OpenSTLinux", "https://wiki.st.com/stm32mpu/wiki/OpenSTLinux_distribution");
+
+            URL_Add("OpenEdge", "https://en.wikipedia.org/wiki/OpenEdge");
+
+            URL_Add("OpenDNS", "https://en.wikipedia.org/wiki/OpenDNS");
+
+            URL_Add("OpenVPN", "https://en.wikipedia.org/wiki/OpenVPN");
+
+            URL_Add("OpenID", "https://en.wikipedia.org/wiki/OpenID");
+
+            URL_Add("MyOpenID", "https://en.wikipedia.org/wiki/OpenID#History"); // Old (broken now): http://myopenid.com/
+
+            URL_Add("OpenID Connect", "https://en.wikipedia.org/wiki/OpenID#OpenID_Connect_(OIDC)");
+
+            URL_Add("OpenSocial", "https://en.wikipedia.org/wiki/OpenSocial");
+
+            URL_Add("Open MPI", "https://en.wikipedia.org/wiki/Open_MPI");
+
+            URL_Add("OpenELEC", "https://en.wikipedia.org/wiki/OpenELEC");
+
+            URL_Add("OpenCart", "https://en.wikipedia.org/wiki/OpenCart");
+
+            URL_Add("OpenStack", "https://en.wikipedia.org/wiki/OpenStack");
+
+            URL_Add("OpenDoc", "https://en.wikipedia.org/wiki/OpenDoc");
+
+            URL_Add("OpenNTPD", "https://en.wikipedia.org/wiki/OpenNTPD");
+
+            URL_Add("Openbox", "https://en.wikipedia.org/wiki/Openbox");
+
+            URL_Add("OpenSolaris", "https://en.wikipedia.org/wiki/OpenSolaris");
+
+            URL_Add("OpenMP", "https://en.wikipedia.org/wiki/OpenMP");
+
+            URL_Add("OpenNIC", "https://en.wikipedia.org/wiki/OpenNIC");
+
+            URL_Add("OpenVINO", "https://en.wikipedia.org/wiki/OpenVINO");
+
+            URL_Add("OpenSC", "https://en.wikipedia.org/wiki/OpenSC");
+
+            URL_Add("OpenVPN ALS", "https://sourceforge.net/projects/openvpn-als/");
+
+            URL_Add("Open Container Initiative", "https://en.wikipedia.org/wiki/Open_Container_Initiative");
+
+            URL_Add("openpyxl", "https://openpyxl.readthedocs.io/en/stable/");
+
+            URL_Add("open drain", "https://en.wikipedia.org/wiki/Open_collector#Open_drain");
+
+            URL_Add("open-source intelligence", "https://en.wikipedia.org/wiki/Open-source_intelligence");
+
+            URL_Add("OpenSesame", "https://en.wikipedia.org/wiki/OpenSesame_Inc");
+
+            URL_Add("OpenACC", "https://en.wikipedia.org/wiki/OpenACC");
+
+            URL_Add("open-high-low-close chart", "https://en.wikipedia.org/wiki/Open-high-low-close_chart");
+
+            URL_Add("OBS Studio", "https://en.wikipedia.org/wiki/OBS_Studio");
+
+            URL_Add("Openfiler", "https://en.wikipedia.org/wiki/Openfiler");
+
+            URL_Add("Open Firmware", "https://en.wikipedia.org/wiki/Open_Firmware");
+
+            URL_Add("NX Open", "https://docs.plm.automation.siemens.com/tdoc/nx/10/nx_api/#uid:index");
+
+            URL_Add("Perplexity AI", "https://en.wikipedia.org/wiki/Perplexity_AI");
+
+            URL_Add("lexical parser", "https://en.wikipedia.org/wiki/Lexical_analysis#Lexical_token_and_lexical_tokenization");
+
+            URL_Add("Lex", "https://en.wikipedia.org/wiki/Lex_(software)");
+
+            URL_Add("Yacc", "https://en.wikipedia.org/wiki/Yacc");
+
+            URL_Add("Spirit Parser Framework", "https://en.wikipedia.org/wiki/Spirit_Parser_Framework");
+
+            URL_Add("glyph", "https://en.wiktionary.org/wiki/glyph#Noun");
+
+            URL_Add("font", "https://en.wiktionary.org/wiki/font#Noun_2");
+
+            URL_Add("Font Awesome", "https://en.wikipedia.org/wiki/Font_Awesome");
+
+            URL_Add("Lucida Console", "https://en.wikipedia.org/wiki/Lucida#Lucida_Console");
+
+            URL_Add("Cascadia Code", "https://en.wikipedia.org/wiki/Cascadia_Code");
+
+            URL_Add("Consolas", "https://en.wikipedia.org/wiki/Consolas");
+
+            URL_Add("Octicons", "https://github.com/primer/octicons");
+
+            URL_Add("San Francisco Mono", "https://en.wikipedia.org/wiki/San_Francisco_(sans-serif_typeface)#SF_Mono");
+
+            URL_Add("Comic Sans", "https://en.wikipedia.org/wiki/Comic_Sans");
+
+            URL_Add("ClearType", "https://en.wikipedia.org/wiki/ClearType");
+
+            URL_Add("Hack Nerd Font", "https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/Hack#linux");
+
+            URL_Add("Nerd Fonts", "https://www.nerdfonts.com/#features");
+
+            URL_Add("Arial", "https://en.wikipedia.org/wiki/Arial");
+
+            URL_Add("Courier", "https://en.wikipedia.org/wiki/Courier_(typeface)");
+
+            URL_Add("Fira Code", "https://en.wikipedia.org/wiki/Fira_(typeface)#Fira_Code");
+
+            URL_Add("Material Icons", "https://fonts.google.com/icons?icon.set=Material+Icons");
+
+            URL_Add("WOFF", "https://en.wikipedia.org/wiki/Web_Open_Font_Format");
+
+            URL_Add("Baskerville Old Face", "https://en.wikipedia.org/wiki/Baskerville#Digital_versions");
+
+            URL_Add("SIMD", "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data"); // Old: https://en.wikipedia.org/wiki/SIMD
+
+            URL_Add("troublemaker", "https://en.wiktionary.org/wiki/troublemaker#Noun");
+
+            URL_Add("pacemaker", "https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker");
+
+            URL_Add("moneymaker", "https://en.wiktionary.org/wiki/moneymaker#Noun");
+
+            URL_Add("chipmaker", "https://en.wiktionary.org/wiki/chipmaker#Noun");
+
+            URL_Add("Makefile", "https://en.wikipedia.org/wiki/Make_(software)#Makefile");
+
+            URL_Add("Flymake", "https://www.gnu.org/software/emacs/manual/html_mono/flymake.html"); // Old: <http://www.gnu.org/software/emacs/manual/html_mono/flymake.html>
+
+            URL_Add("Amazon SageMaker", "https://en.wikipedia.org/wiki/Amazon_SageMaker");
+
+            URL_Add("Texmaker", "https://en.wikipedia.org/wiki/Texmaker");
+
+            URL_Add("base 10", "https://en.wikipedia.org/wiki/Decimal#Other_bases");
+
+            URL_Add("hexadecimal", "https://en.wikipedia.org/wiki/Hexadecimal");
+
+            URL_Add("octahedron", "https://en.wiktionary.org/wiki/octahedron#Noun");
 
             URL_Add("YSlow", "https://yslow.org/"); // Old: <http://yslow.org/>
 
@@ -114787,8 +115215,6 @@ namespace OverflowHelper.core
 
             URL_Add("401(k)", "https://en.wikipedia.org/wiki/401(k)");
 
-            URL_Add("EGCS", "https://en.wikipedia.org/wiki/GNU_Compiler_Collection#History");
-
             URL_Add("Flip", "https://hackaday.com/2011/03/28/hiduino-the-only-limit-is-yourself/");
 
             URL_Add("fatigue", "https://en.wiktionary.org/wiki/fatigue#Noun");
@@ -115083,8 +115509,6 @@ namespace OverflowHelper.core
 
             URL_Add("Enron", "https://en.wikipedia.org/wiki/Enron");
 
-            URL_Add("GNU Privacy Guard", "https://en.wikipedia.org/wiki/GNU_Privacy_Guard");
-
             URL_Add("Olympics", "https://en.wiktionary.org/wiki/Olympics#Proper_noun");
 
             URL_Add("Stylish", "https://en.wikipedia.org/wiki/Stylish");
@@ -115266,8 +115690,6 @@ namespace OverflowHelper.core
             URL_Add("CodeSandbox", "https://codesandbox.io/");
 
             URL_Add("Ed25519", "https://en.wikipedia.org/wiki/EdDSA#Ed25519");
-
-            URL_Add("GNU Core Utilities", "https://en.wikipedia.org/wiki/GNU_Core_Utilities");
 
             URL_Add("Shopify", "https://en.wikipedia.org/wiki/Shopify");
 
@@ -116145,8 +116567,6 @@ namespace OverflowHelper.core
 
             URL_Add("percentage point", "https://en.wikipedia.org/wiki/Percentage_point");
 
-            URL_Add("GNUstep", "https://en.wikipedia.org/wiki/GNUstep");
-
             URL_Add("JSGI", "https://en.wikipedia.org/wiki/JSGI");
 
             URL_Add("Jake", "https://www.cappuccino.dev/blog/2010/04/introducing-jake-a-build-tool-for-javascript.html");
@@ -116972,8 +117392,6 @@ namespace OverflowHelper.core
             URL_Add("uninitialised", "https://en.wiktionary.org/wiki/uninitialised#Adjective");
 
             URL_Add("Clay Shirky", "https://en.wikipedia.org/wiki/Clay_Shirky");
-
-            URL_Add("GNU linker", "https://en.wikipedia.org/wiki/Linker_%28computing%29#GNU_linker");
 
             URL_Add("cast", "https://en.wiktionary.org/wiki/cast#Verb");
 
@@ -119179,8 +119597,6 @@ namespace OverflowHelper.core
 
             URL_Add("EViews", "https://en.wikipedia.org/wiki/EViews");
 
-            URL_Add("GFortran", "https://en.wikipedia.org/wiki/GNU_Fortran");
-
             URL_Add("SPSS", "https://en.wikipedia.org/wiki/SPSS");
 
             URL_Add("helper", "https://en.wiktionary.org/wiki/helper#Noun");
@@ -120929,8 +121345,6 @@ namespace OverflowHelper.core
 
             URL_Add("Cartesian product", "https://en.wiktionary.org/wiki/Cartesian_product#Noun");
 
-            URL_Add("GRUB 2", "https://en.wikipedia.org/wiki/GNU_GRUB#Version_2_(GRUB_2)");
-
             URL_Add("Kingston", "https://en.wikipedia.org/wiki/Kingston_Technology");
 
             URL_Add("RAM drive", "https://en.wikipedia.org/wiki/RAM_drive");
@@ -121036,8 +121450,6 @@ namespace OverflowHelper.core
             URL_Add("Dilbert", "https://en.wikipedia.org/wiki/Dilbert");
 
             URL_Add("Flashrom", "https://en.wikipedia.org/wiki/Flashrom_(utility)");
-
-            URL_Add("GNU Autotools", "https://en.wikipedia.org/wiki/GNU_Autotools");
 
             URL_Add("HDF5", "https://en.wikipedia.org/wiki/Hierarchical_Data_Format#HDF5");
 
@@ -122277,8 +122689,6 @@ namespace OverflowHelper.core
 
             URL_Add("misnomer", "https://en.wiktionary.org/wiki/misnomer#Noun");
 
-            URL_Add("GNU Binary Utilities", "https://en.wikipedia.org/wiki/GNU_Binutils");
-
             URL_Add("hadn’t", "https://en.wiktionary.org/wiki/hadn%27t#Verb");
 
             URL_Add("supposedly", "https://en.wiktionary.org/wiki/supposedly#Adverb");
@@ -122724,8 +123134,6 @@ namespace OverflowHelper.core
             URL_Add("pared down", "https://en.wiktionary.org/wiki/pare_down#Verb");
 
             URL_Add("Yoast SEO", "https://en.wikipedia.org/wiki/Yoast_SEO");
-
-            URL_Add("GNU Guile", "https://en.wikipedia.org/wiki/GNU_Guile");
 
             URL_Add("nonconventional", "https://en.wiktionary.org/wiki/nonconventional#Adjective");
 
@@ -124165,8 +124573,6 @@ namespace OverflowHelper.core
 
             URL_Add("JPL Horizons On-Line Ephemeris System", "https://en.wikipedia.org/wiki/JPL_Horizons_On-Line_Ephemeris_System");
 
-            URL_Add("GNU cflow", "https://en.wikipedia.org/wiki/GNU_cflow");
-
             URL_Add("HMAC", "https://en.wikipedia.org/wiki/HMAC");
 
             URL_Add("metaclass", "https://en.wiktionary.org/wiki/metaclass#Noun");
@@ -124434,6 +124840,8 @@ namespace OverflowHelper.core
             URL_Add("booted", "https://en.wiktionary.org/wiki/boot#Verb");
 
             URL_Add("CIFAR-10", "https://en.wikipedia.org/wiki/CIFAR-10");
+
+            URL_Add("significand", "https://en.wiktionary.org/wiki/significand#Noun");
 
             URL_Add("IEEE 754", "https://en.wikipedia.org/wiki/IEEE_754");
 
@@ -125359,11 +125767,7 @@ namespace OverflowHelper.core
 
             URL_Add("ROCm", "https://en.wikipedia.org/wiki/ROCm");
 
-            URL_Add("GNU Guix", "https://en.wikipedia.org/wiki/GNU_Guix");
-
             URL_Add("quoting", "https://en.wiktionary.org/wiki/quote#Verb");
-
-            URL_Add("GNU/Linux", "https://en.wikipedia.org/wiki/Linux");
 
             URL_Add("MonsGeek", "https://monsgeek.eu/pages/about-monsgeek");
 
@@ -129941,14 +130345,6 @@ namespace OverflowHelper.core
 
             URL_Add("Effective C++", "https://en.wikipedia.org/wiki/Scott_Meyers#Publications");
 
-            URL_Add("LGPL", "https://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License");
-
-            URL_Add("GPL", "https://en.wikipedia.org/wiki/GNU_General_Public_License");
-
-            URL_Add("GPLv2", "https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_2");
-
-            URL_Add("GPLv3", "https://en.wikipedia.org/wiki/GNU_General_Public_License#Version_3");
-
             URL_Add("Clean Architecture", "https://en.wikipedia.org/wiki/Robert_C._Martin#Publications");
 
             URL_Add("fingerprint", "https://en.wikipedia.org/wiki/Public_key_fingerprint");
@@ -131715,8 +132111,6 @@ namespace OverflowHelper.core
 
             URL_Add("subsequently", "https://en.wiktionary.org/wiki/subsequently#Adverb");
 
-            URL_Add("GNU C", "https://www.gnu.org/software/gnu-c-manual/gnu-c-manual.html");
-
             URL_Add("axiom of power set", "https://en.wikipedia.org/wiki/Axiom_of_power_set#Consequences");
 
             URL_Add("TCPView", "https://docs.microsoft.com/en-us/sysinternals/downloads/tcpview");
@@ -131726,6 +132120,12 @@ namespace OverflowHelper.core
             URL_Add("LILO", "https://en.wikipedia.org/wiki/LILO_%28boot_loader%29");
 
             URL_Add("PsExec", "https://docs.microsoft.com/en-us/sysinternals/downloads/psexec");
+
+            URL_Add("sex", "https://en.wikipedia.org/wiki/Sex");
+
+            URL_Add("sex appeal", "https://en.wiktionary.org/wiki/sex_appeal#Noun");
+
+            URL_Add("sex education", "https://en.wiktionary.org/wiki/sex_education#Noun");
 
             URL_Add("Tower", "https://downloads.zdnet.com/product/2229-75330136/");
 
@@ -132722,46 +133122,6 @@ namespace OverflowHelper.core
             URL_Add("made up", "https://en.wiktionary.org/wiki/make_up#Verb");
 
             URL_Add("make up my mind", "https://en.wiktionary.org/wiki/make_up_one%27s_mind#Verb");
-
-            URL_Add("troublemaker", "https://en.wiktionary.org/wiki/troublemaker#Noun");
-
-            URL_Add("pacemaker", "https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker");
-
-            URL_Add("moneymaker", "https://en.wiktionary.org/wiki/moneymaker#Noun");
-
-            URL_Add("chipmaker", "https://en.wiktionary.org/wiki/chipmaker#Noun");
-
-            URL_Add("Makefile", "https://en.wikipedia.org/wiki/Make_(software)#Makefile");
-
-            URL_Add("Make", "https://en.wikipedia.org/wiki/Make_%28software%29");
-
-            URL_Add("GNU Make", "https://en.wikipedia.org/wiki/Make_(software)#Derivatives");
-
-            URL_Add("CMake", "https://en.wikipedia.org/wiki/CMake");
-
-            URL_Add("CMakeLists.txt", "https://cmake.org/cmake/help/latest/manual/cmake-language.7.html#organization");
-
-            URL_Add("CMakeCache.txt", "https://cmake.org/cmake/help/book/mastering-cmake/chapter/CMake%20Cache.html");
-
-            URL_Add("CFLAGS", "https://cmake.org/cmake/help/latest/envvar/CFLAGS.html");
-
-            URL_Add("CXXFLAGS", "https://cmake.org/cmake/help/latest/envvar/CXXFLAGS.html");
-
-            URL_Add("NMAKE", "https://msdn.microsoft.com/en-us/library/dd9y37ha.aspx");
-
-            URL_Add("qmake", "https://en.wikipedia.org/wiki/Qmake");
-
-            URL_Add("Xmake", "https://github.com/xmake-io/xmake/wiki#introduction-%E4%B8%AD%E6%96%87");
-
-            URL_Add("Automake", "https://en.wikipedia.org/wiki/Automake");
-
-            URL_Add("Flymake", "https://www.gnu.org/software/emacs/manual/html_mono/flymake.html"); // Old: <http://www.gnu.org/software/emacs/manual/html_mono/flymake.html>
-
-            URL_Add("Amazon SageMaker", "https://en.wikipedia.org/wiki/Amazon_SageMaker");
-
-            URL_Add("Texmaker", "https://en.wikipedia.org/wiki/Texmaker");
-
-            URL_Add("Autoconf", "https://en.wikipedia.org/wiki/Autoconf");
 
             URL_Add("cross-compiles", "https://www.gnu.org/software/automake/manual/html_node/Cross_002dCompilation.html");
 
@@ -133766,6 +134126,10 @@ namespace OverflowHelper.core
             URL_Add("Eclipse v4.7 (Oxygen)", "https://en.wikipedia.org/wiki/Eclipse_%28software%29#Releases");
 
             URL_Add("OpenCode", "https://en.wikipedia.org/wiki/OpenCode");
+
+            URL_Add("dystopia", "https://en.wiktionary.org/wiki/dystopia#Noun");
+
+            URL_Add("Dario Amodei", "https://en.wikipedia.org/wiki/Dario_Amodei");
 
             URL_Add("Claude", "https://en.wikipedia.org/wiki/Claude_(language_model)");
 
@@ -135263,12 +135627,6 @@ namespace OverflowHelper.core
 
             URL_Add("TestFlight", "https://en.wikipedia.org/wiki/TestFlight");
 
-            URL_Add("sex", "https://en.wikipedia.org/wiki/Sex");
-
-            URL_Add("sex appeal", "https://en.wiktionary.org/wiki/sex_appeal#Noun");
-
-            URL_Add("sex education", "https://en.wiktionary.org/wiki/sex_education#Noun");
-
             URL_Add("Johnson & Johnson COVID-19 vaccine (Ad26.COV2.S)", "https://en.wikipedia.org/wiki/Ad26.COV2.S");
 
             URL_Add("ivermectin", "https://en.wikipedia.org/wiki/Ivermectin");
@@ -135872,8 +136230,6 @@ namespace OverflowHelper.core
             URL_Add("egrep", "https://linux.die.net/man/1/egrep");
 
             URL_Add("pgrep", "https://linux.die.net/man/1/pgrep");
-
-            URL_Add("GRUB", "https://en.wikipedia.org/wiki/GNU_GRUB");
 
             URL_Add("wc", "https://linux.die.net/man/1/wc");
 
@@ -136585,14 +136941,6 @@ namespace OverflowHelper.core
             URL_Add("Basecamp", "https://en.wikipedia.org/wiki/Basecamp_(company)#Basecamp");
 
             URL_Add("coding bootcamp", "https://en.wikipedia.org/wiki/Coding_bootcamp");
-
-            URL_Add("base 10", "https://en.wikipedia.org/wiki/Decimal#Other_bases");
-
-            URL_Add("hexadecimal", "https://en.wikipedia.org/wiki/Hexadecimal");
-
-            URL_Add("Octave", "https://en.wikipedia.org/wiki/GNU_Octave");
-
-            URL_Add("octahedron", "https://en.wiktionary.org/wiki/octahedron#Noun");
 
             URL_Add("rain gauge", "https://en.wikipedia.org/wiki/Rain_gauge");
 
@@ -138404,8 +138752,6 @@ namespace OverflowHelper.core
 
             URL_Add("CodePush", "https://github.com/Microsoft/code-push");
 
-            URL_Add("Screen", "https://en.wikipedia.org/wiki/GNU_Screen");
-
             URL_Add("cfdisk", "https://en.wikipedia.org/wiki/Cfdisk");
 
             URL_Add("fdisk", "https://en.wikipedia.org/wiki/Fdisk");
@@ -138505,46 +138851,6 @@ namespace OverflowHelper.core
             URL_Add("Hail Mary", "https://en.wiktionary.org/wiki/Hail_Mary#Noun");
 
             URL_Add("rgb_matrix_indicators_kb()", "https://docs.qmk.fm/features/rgb_matrix#api-rgb-matrix-indicators-kb");
-
-            URL_Add("debugging", "https://en.wiktionary.org/wiki/debugging#Verb");
-
-            URL_Add("debugger", "https://en.wikipedia.org/wiki/Debugger");
-
-            URL_Add("debugged", "https://en.wiktionary.org/wiki/debug#Verb");
-
-            URL_Add("debuggability", "https://en.wiktionary.org/wiki/debuggability#Noun");
-
-            URL_Add("debuggable", "https://en.wiktionary.org/wiki/debuggable#Adjective");
-
-            URL_Add("print debugging", "https://en.wikipedia.org/wiki/Debugging#Techniques");
-
-            URL_Add("psychic debugging", "https://meta.stackexchange.com/questions/186035/policy-and-rationale-for-making-close-votes-invisible-to-most-users/186047#186047");
-
-            URL_Add("rubber duck debugging", "https://en.wikipedia.org/wiki/Rubber_duck_debugging");
-
-            URL_Add("GDB", "https://en.wikipedia.org/wiki/GNU_Debugger");
-
-            URL_Add("GDB debugging protocol", "https://en.wikipedia.org/wiki/GNU_Debugger#Remote_debugging");
-
-            URL_Add("Xdebug", "https://en.wikipedia.org/wiki/Xdebug");
-
-            URL_Add("DebugView", "https://docs.microsoft.com/en-us/sysinternals/downloads/debugview");
-
-            URL_Add("OpenOCD", "https://en.wikipedia.org/wiki/List_of_ARM_Cortex-M_development_tools#Debugging_tools");
-
-            URL_Add("Segger", "https://en.wikipedia.org/wiki/Segger"); // Old: <https://en.wikipedia.org/wiki/Segger_Microcontroller_Systems>
-
-            URL_Add("embOS", "https://en.wikipedia.org/wiki/Segger#History"); // Old: <https://en.wikipedia.org/wiki/Segger_Microcontroller_Systems#History>
-
-            URL_Add("J-Link", "https://www.segger.com/products/debug-probes/j-link/");
-
-            URL_Add("Serial Wire JTAG", "https://en.wikipedia.org/wiki/ARM_architecture_family#Debug_Access_Port");
-
-            URL_Add("Dr. Watson", "https://en.wikipedia.org/wiki/Dr._Watson_(debugger)");
-
-            URL_Add("Spy++", "https://docs.microsoft.com/en-us/visualstudio/debugger/introducing-spy-increment?view=vs-2022");
-
-            URL_Add("Apport", "https://documentation.ubuntu.com/project/contributors/debugging/apport/");
 
             URL_Add("belt and suspenders", "https://en.wiktionary.org/wiki/belt_and_suspenders#Noun");
 
@@ -138733,100 +139039,6 @@ namespace OverflowHelper.core
             URL_Add("Desktop Management Interface", "https://en.wikipedia.org/wiki/Desktop_Management_Interface");
 
             URL_Add("Scratch", "https://en.wikipedia.org/wiki/Scratch_%28programming_language%29");
-
-            URL_Add("Wolfgang Amadeus Mozart", "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart");
-
-            URL_Add("Ludwig van Beethoven", "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven");
-
-            URL_Add("Moonlight Sonata", "https://en.wikipedia.org/wiki/Piano_Sonata_No._14_(Beethoven)");
-
-            URL_Add("Moonlight", "https://en.wikipedia.org/wiki/Moonlight_%28runtime%29");
-
-            URL_Add("Tuxedo OS", "https://www.linuxinsider.com/story/new-tux-desktop-release-dresses-up-linuxs-distro-closet-176715.html");
-
-            URL_Add("Knoppix", "https://en.wikipedia.org/wiki/Knoppix");
-
-            URL_Add("SteamOS", "https://en.wikipedia.org/wiki/SteamOS");
-
-            URL_Add("Chimera Linux", "https://en.wikipedia.org/wiki/Chimera_Linux");
-
-            URL_Add("Tru64 UNIX", "https://en.wikipedia.org/wiki/Tru64_UNIX");
-
-            URL_Add("Xenix", "https://en.wikipedia.org/wiki/Xenix");
-
-            URL_Add("Absolute Linux", "https://en.wikipedia.org/wiki/Absolute_Linux");
-
-            URL_Add("Bodhi Linux", "https://en.wikipedia.org/wiki/Bodhi_Linux");
-
-            URL_Add("Porteus", "https://en.wikipedia.org/wiki/Porteus_(operating_system)");
-
-            URL_Add("LXLE Linux", "https://en.wikipedia.org/wiki/LXLE_Linux");
-
-            URL_Add("Mendel Linux", "https://coral.googlesource.com/docs/+/refs/heads/master/ReadMe.md");
-
-            URL_Add("Asahi Linux", "https://en.wikipedia.org/wiki/Asahi_Linux");
-
-            URL_Add("NuTyX", "https://distrowatch.com/table.php?distribution=nutyx");
-
-            URL_Add("CachyOS", "https://en.wikipedia.org/wiki/Arch_Linux#Derivatives");
-
-            URL_Add("Joli OS", "https://en.wikipedia.org/wiki/Joli_OS");
-
-            URL_Add("Vanilla OS", "https://distrowatch.com/table.php?distribution=vanilla");
-
-            URL_Add("GNU Guix System", "https://en.wikipedia.org/wiki/GNU_Guix#GNU_Guix_System_(operating_system)");
-
-            URL_Add("PikaOS", "https://www.zdnet.com/article/pikaos-is-a-next-gen-linux-distribution-aimed-specifically-toward-gamers/");
-
-            URL_Add("PikeOS", "https://en.wikipedia.org/wiki/PikeOS");
-
-            URL_Add("RTLinux", "https://en.wikipedia.org/wiki/RTLinux");
-
-            URL_Add("Deepin", "https://en.wikipedia.org/wiki/Deepin");
-
-            URL_Add("Parrot OS", "https://en.wikipedia.org/wiki/Parrot_OS");
-
-            URL_Add("Clear Linux OS", "https://en.wikipedia.org/wiki/Clear_Linux_OS");
-
-            URL_Add("Mandriva Linux", "https://en.wikipedia.org/wiki/Mandriva_Linux");
-
-            URL_Add("SELinux", "https://en.wikipedia.org/wiki/SELinux");
-
-            URL_Add("GHex", "https://wiki.gnome.org/Apps/Ghex");
-
-            URL_Add("KRunner", "https://en.wikipedia.org/wiki/KDE_Frameworks#Components");
-
-            URL_Add("Krita", "https://en.wikipedia.org/wiki/Krita");
-
-            URL_Add("Krusader", "https://en.wikipedia.org/wiki/Krusader");
-
-            URL_Add("Kompare", "https://en.wikipedia.org/wiki/Kompare");
-
-            URL_Add("Myers' diff algorithm", "https://neil.fraser.name/writing/diff/myers.pdf"); // Old: <http://neil.fraser.name/software/diff_match_patch/myers.pdf>
-
-            URL_Add("diff3", "https://en.wikipedia.org/wiki/Diff3");
-
-            URL_Add("xxdiff", "https://manpages.debian.org/trixie/xxdiff/xxdiff.1.en.html");
-
-            URL_Add("KDiff3", "https://kdiff3.sourceforge.net/");
-
-            URL_Add("Meld", "https://meldmerge.org/");
-
-            URL_Add("FileMerge", "https://en.wikipedia.org/wiki/Apple_Developer_Tools#FileMerge");
-
-            URL_Add("diffraction-limited", "https://en.wikipedia.org/wiki/Diffraction-limited_system");
-
-            URL_Add("difficult", "https://en.wiktionary.org/wiki/difficult#Adjective");
-
-            URL_Add("difficulty", "https://en.wiktionary.org/wiki/difficulty#Noun");
-
-            URL_Add("difficulties", "https://en.wiktionary.org/wiki/difficulty#Noun");
-
-            URL_Add("diffusion", "https://en.wiktionary.org/wiki/diffusion#Noun");
-
-            URL_Add("Diffuse", "https://diffuse.sourceforge.net/index.html");
-
-            URL_Add("diffuser", "https://en.wiktionary.org/wiki/diffuser#Noun");
 
             URL_Add("Fick's laws", "https://en.wikipedia.org/wiki/Fick's_laws_of_diffusion");
 
@@ -141133,122 +141345,6 @@ namespace OverflowHelper.core
             URL_Add("dictionary", "https://en.wiktionary.org/wiki/dictionary#Noun");
 
             URL_Add("Wiktionary", "https://en.wikipedia.org/wiki/Wiktionary");
-
-            URL_Add("library", "https://en.wikipedia.org/wiki/Library_%28computing%29");
-
-            URL_Add("class library", "https://en.wikipedia.org/wiki/Library_(computing)#Class_libraries");
-
-            URL_Add("GNU Scientific Library", "https://en.wikipedia.org/wiki/GNU_Scientific_Library");
-
-            URL_Add("Enterprise Library", "https://en.wikipedia.org/wiki/Microsoft_Enterprise_Library");
-
-            URL_Add("OpenGL Utility Library", "https://en.wikipedia.org/wiki/OpenGL_Utility_Library");
-
-            URL_Add("open-source software", "https://en.wikipedia.org/wiki/Open-source_software");
-
-            URL_Add("open-sourcing", "https://en.wiktionary.org/wiki/open-source#Verb");
-
-            URL_Add("FOSS", "https://en.wikipedia.org/wiki/Free_and_open-source_software");
-
-            URL_Add("open source game", "https://osgameclones.com/?1");
-
-            URL_Add("OpenOffice", "https://en.wikipedia.org/wiki/OpenOffice.org");
-
-            URL_Add("OpenDocument", "https://en.wikipedia.org/wiki/OpenDocument");
-
-            URL_Add("OOXML", "https://en.wikipedia.org/wiki/Office_Open_XML");
-
-            URL_Add("OpenSCAD", "https://en.wikipedia.org/wiki/OpenSCAD");
-
-            URL_Add("OpenGL", "https://en.wikipedia.org/wiki/OpenGL");
-
-            URL_Add("OpenGL ES", "https://en.wikipedia.org/wiki/OpenGL_ES");
-
-            URL_Add("GLSL", "https://en.wikipedia.org/wiki/OpenGL_Shading_Language");
-
-            URL_Add("OpenCL", "https://en.wikipedia.org/wiki/OpenCL");
-
-            URL_Add("OpenCV 2", "https://en.wikipedia.org/wiki/OpenCV#History");
-
-            URL_Add("openSUSE", "https://en.wikipedia.org/wiki/OpenSUSE");
-
-            URL_Add("openSUSE Leap", "https://en.wikipedia.org/wiki/OpenSUSE#openSUSE_Leap");
-
-            URL_Add("openSUSE Tumbleweed", "https://en.wikipedia.org/wiki/OpenSUSE#openSUSE_Tumbleweed");
-
-            URL_Add("OpenBSD", "https://en.wikipedia.org/wiki/OpenBSD");
-
-            URL_Add("OpenSSL", "https://en.wikipedia.org/wiki/OpenSSL");
-
-            URL_Add("OpenSSH", "https://en.wikipedia.org/wiki/OpenSSH");
-
-            URL_Add("X/Open", "https://en.wikipedia.org/wiki/X/Open");
-
-            URL_Add("xdg-open", "https://wiki.archlinux.org/title/User:Larivact/xdg-open");
-
-            URL_Add("OpenSTLinux", "https://wiki.st.com/stm32mpu/wiki/OpenSTLinux_distribution");
-
-            URL_Add("OpenEdge", "https://en.wikipedia.org/wiki/OpenEdge");
-
-            URL_Add("OpenDNS", "https://en.wikipedia.org/wiki/OpenDNS");
-
-            URL_Add("OpenVPN", "https://en.wikipedia.org/wiki/OpenVPN");
-
-            URL_Add("OpenID", "https://en.wikipedia.org/wiki/OpenID");
-
-            URL_Add("MyOpenID", "https://en.wikipedia.org/wiki/OpenID#History"); // Old (broken now): http://myopenid.com/
-
-            URL_Add("OpenID Connect", "https://en.wikipedia.org/wiki/OpenID#OpenID_Connect_(OIDC)");
-
-            URL_Add("OpenSocial", "https://en.wikipedia.org/wiki/OpenSocial");
-
-            URL_Add("Open MPI", "https://en.wikipedia.org/wiki/Open_MPI");
-
-            URL_Add("OpenELEC", "https://en.wikipedia.org/wiki/OpenELEC");
-
-            URL_Add("OpenCart", "https://en.wikipedia.org/wiki/OpenCart");
-
-            URL_Add("OpenStack", "https://en.wikipedia.org/wiki/OpenStack");
-
-            URL_Add("OpenDoc", "https://en.wikipedia.org/wiki/OpenDoc");
-
-            URL_Add("OpenNTPD", "https://en.wikipedia.org/wiki/OpenNTPD");
-
-            URL_Add("Openbox", "https://en.wikipedia.org/wiki/Openbox");
-
-            URL_Add("OpenSolaris", "https://en.wikipedia.org/wiki/OpenSolaris");
-
-            URL_Add("OpenMP", "https://en.wikipedia.org/wiki/OpenMP");
-
-            URL_Add("OpenNIC", "https://en.wikipedia.org/wiki/OpenNIC");
-
-            URL_Add("OpenVINO", "https://en.wikipedia.org/wiki/OpenVINO");
-
-            URL_Add("OpenSC", "https://en.wikipedia.org/wiki/OpenSC");
-
-            URL_Add("OpenVPN ALS", "https://sourceforge.net/projects/openvpn-als/");
-
-            URL_Add("Open Container Initiative", "https://en.wikipedia.org/wiki/Open_Container_Initiative");
-
-            URL_Add("openpyxl", "https://openpyxl.readthedocs.io/en/stable/");
-
-            URL_Add("open drain", "https://en.wikipedia.org/wiki/Open_collector#Open_drain");
-
-            URL_Add("open-source intelligence", "https://en.wikipedia.org/wiki/Open-source_intelligence");
-
-            URL_Add("OpenSesame", "https://en.wikipedia.org/wiki/OpenSesame_Inc");
-
-            URL_Add("OpenACC", "https://en.wikipedia.org/wiki/OpenACC");
-
-            URL_Add("open-high-low-close chart", "https://en.wikipedia.org/wiki/Open-high-low-close_chart");
-
-            URL_Add("OBS Studio", "https://en.wikipedia.org/wiki/OBS_Studio");
-
-            URL_Add("Openfiler", "https://en.wikipedia.org/wiki/Openfiler");
-
-            URL_Add("Open Firmware", "https://en.wikipedia.org/wiki/Open_Firmware");
-
-            URL_Add("NX Open", "https://docs.plm.automation.siemens.com/tdoc/nx/10/nx_api/#uid:index");
 
             URL_Add("Xeon", "https://en.wikipedia.org/wiki/Xeon");
 
@@ -143888,16 +143984,6 @@ namespace OverflowHelper.core
 
             URL_Add("acceptable use policy", "https://en.wikipedia.org/wiki/Acceptable_use_policy");
 
-            URL_Add("Emacs Lisp", "https://en.wikipedia.org/wiki/Emacs_Lisp");
-
-            URL_Add("Emacs Lisp Package Archive", "https://en.wikipedia.org/wiki/GNU_Emacs#Release_history");
-
-            URL_Add("MELPA", "https://www.emacswiki.org/emacs/MELPA");
-
-            URL_Add("SBCL", "https://en.wikipedia.org/wiki/Steel_Bank_Common_Lisp");
-
-            URL_Add("CLOS", "https://en.wikipedia.org/wiki/Common_Lisp_Object_System");
-
             URL_Add("engineer", "https://en.wiktionary.org/wiki/engineer#Noun");
 
             URL_Add("engineered", "https://en.wiktionary.org/wiki/engineer#Verb");
@@ -145522,18 +145608,6 @@ namespace OverflowHelper.core
 
             URL_Add("inner", "https://en.wiktionary.org/wiki/inner#Adjective");
 
-            URL_Add("Perplexity AI", "https://en.wikipedia.org/wiki/Perplexity_AI");
-
-            URL_Add("lexical parser", "https://en.wikipedia.org/wiki/Lexical_analysis#Lexical_token_and_lexical_tokenization");
-
-            URL_Add("Lex", "https://en.wikipedia.org/wiki/Lex_(software)");
-
-            URL_Add("GNU Bison", "https://en.wikipedia.org/wiki/GNU_Bison");
-
-            URL_Add("Yacc", "https://en.wikipedia.org/wiki/Yacc");
-
-            URL_Add("Spirit Parser Framework", "https://en.wikipedia.org/wiki/Spirit_Parser_Framework");
-
             URL_Add("instruction local memory", "https://www.andestech.com/en/products-solutions/andestar-architecture/");
 
             URL_Add("data local memory", "https://www.andestech.com/en/products-solutions/andestar-architecture/");
@@ -145864,11 +145938,13 @@ namespace OverflowHelper.core
 
             URL_Add("macro pads", "https://keyboardsexpert.com/macropad-mechanical-keyboard-faqs/");
 
-            URL_Add("Keyboard Chattering Fix", "https://www.softpedia.com/get/System/System-Miscellaneous/Keyboard-Chattering-Fix.shtml");
-
             URL_Add("north-facing", "https://keyboardsexpert.com/north-facing-vs-south-facing-keyboard-switches/");
 
             URL_Add("south-facing", "https://keyboardsexpert.com/north-facing-vs-south-facing-keyboard-switches/");
+
+            URL_Add("bottoming out", "https://keyboardsexpert.com/bottoming-out-keyboard-switches/");
+
+            URL_Add("Keyboard Chattering Fix", "https://www.softpedia.com/get/System/System-Miscellaneous/Keyboard-Chattering-Fix.shtml");
 
             URL_Add("thock", "https://kineticlabs.com/blog/what-is-thock");
 
@@ -148876,10 +148952,6 @@ namespace OverflowHelper.core
 
             URL_Add("purporting", "https://en.wiktionary.org/wiki/purport#Verb");
 
-            URL_Add("SIMD", "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data"); // Old: https://en.wikipedia.org/wiki/SIMD
-
-            URL_Add("GMP", "https://en.wikipedia.org/wiki/GNU_Multiple_Precision_Arithmetic_Library");
-
             URL_Add("preemptive", "https://en.wiktionary.org/wiki/preemptive#Adjective");
 
             URL_Add("preemptively", "https://en.wiktionary.org/wiki/preemptively#Adverb");
@@ -149997,8 +150069,6 @@ namespace OverflowHelper.core
             URL_Add("bottom line", "https://en.wiktionary.org/wiki/bottom_line#Noun");
 
             URL_Add("bottom-left corner", "https://english.stackexchange.com/questions/123050/upper-left-corner-or-top-left-corner");
-
-            URL_Add("bottoming out", "https://keyboardsexpert.com/bottoming-out-keyboard-switches/");
 
             URL_Add("bottomed out", "https://en.wiktionary.org/wiki/bottom_out#Verb");
 
@@ -153320,44 +153390,6 @@ namespace OverflowHelper.core
 
             URL_Add("awesomely", "https://en.wiktionary.org/wiki/awesomely#Adverb");
 
-            URL_Add("glyph", "https://en.wiktionary.org/wiki/glyph#Noun");
-
-            URL_Add("font", "https://en.wiktionary.org/wiki/font#Noun_2");
-
-            URL_Add("Font Awesome", "https://en.wikipedia.org/wiki/Font_Awesome");
-
-            URL_Add("Lucida Console", "https://en.wikipedia.org/wiki/Lucida#Lucida_Console");
-
-            URL_Add("Cascadia Code", "https://en.wikipedia.org/wiki/Cascadia_Code");
-
-            URL_Add("Consolas", "https://en.wikipedia.org/wiki/Consolas");
-
-            URL_Add("Octicons", "https://github.com/primer/octicons");
-
-            URL_Add("San Francisco Mono", "https://en.wikipedia.org/wiki/San_Francisco_(sans-serif_typeface)#SF_Mono");
-
-            URL_Add("Comic Sans", "https://en.wikipedia.org/wiki/Comic_Sans");
-
-            URL_Add("ClearType", "https://en.wikipedia.org/wiki/ClearType");
-
-            URL_Add("Hack Nerd Font", "https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/Hack#linux");
-
-            URL_Add("Nerd Fonts", "https://www.nerdfonts.com/#features");
-
-            URL_Add("GNU FreeFont", "https://en.wikipedia.org/wiki/GNU_FreeFont");
-
-            URL_Add("Arial", "https://en.wikipedia.org/wiki/Arial");
-
-            URL_Add("Courier", "https://en.wikipedia.org/wiki/Courier_(typeface)");
-
-            URL_Add("Fira Code", "https://en.wikipedia.org/wiki/Fira_(typeface)#Fira_Code");
-
-            URL_Add("Material Icons", "https://fonts.google.com/icons?icon.set=Material+Icons");
-
-            URL_Add("WOFF", "https://en.wikipedia.org/wiki/Web_Open_Font_Format");
-
-            URL_Add("Baskerville Old Face", "https://en.wikipedia.org/wiki/Baskerville#Digital_versions");
-
             URL_Add("organic chemistry", "https://en.wikipedia.org/wiki/Organic_chemistry");
 
             URL_Add("protein", "https://en.wikipedia.org/wiki/Protein");
@@ -154494,6 +154526,8 @@ namespace OverflowHelper.core
 
             URL_Add("Diablo II", "https://en.wikipedia.org/wiki/Diablo_II");
 
+            URL_Add("pigeonhole", "https://en.wiktionary.org/wiki/pigeonhole#Noun");
+
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
             //
@@ -154563,6 +154597,7 @@ namespace OverflowHelper.core
             correctionAdd("summer time_", "summer time in Europe_");
             correctionAdd("summertime_", "summer time in Europe_");
 
+            // For the symbol
             correctionAdd("euro_", "€_");
 
             // Jupiter.
@@ -155176,6 +155211,8 @@ namespace OverflowHelper.core
             correctionAdd("deeplearning_", "deep learning_");
 
             // Simulated intelligence. A company
+            correctionAdd("Dario Amodei's dystopia_", "Anthropic_");
+            correctionAdd("Dario's dystopia_", "Anthropic_");
             correctionAdd("anthropic_", "Anthropic_");
             correctionAdd("antropic_", "Anthropic_");
             correctionAdd("tropic_", "Anthropic_");
@@ -156749,6 +156786,14 @@ namespace OverflowHelper.core
             correctionAdd("lc_", "legitimacy check_");
 
             correctionAdd("cross-check_", "crosscheck_");
+
+            correctionAdd("Gender_", "gender_");
+            correctionAdd("genre_", "gender_");
+            correctionAdd("Genre_", "gender_");
+
+            correctionAdd("sexually transmitted infection_", "STD_");
+            correctionAdd("sexually transmitted disease_", "STD_");
+            correctionAdd("STI_", "STD_");
 
             correctionAdd("mechanicical_", "mechanical_");
             correctionAdd("machanical_", "mechanical_");
@@ -160554,9 +160599,10 @@ namespace OverflowHelper.core
             correctionAdd("oxygen_", "Oxygen XML Editor_");
 
             // The text editor. Linux
-            correctionAdd("NANO_", "nano_");
-            correctionAdd("Nano_", "nano_");
-            correctionAdd("Pico_", "nano_"); // For the cross-reference (to another Linux text editor)
+            correctionAdd("NANO_", "GNU nano_");
+            correctionAdd("Nano_", "GNU nano_");
+            correctionAdd("nano_", "GNU nano_");
+            correctionAdd("Pico_", "GNU nano_"); // For the cross-reference (to another Linux text editor)
 
             // A text editor (line editor)
             //
@@ -160620,9 +160666,10 @@ namespace OverflowHelper.core
             //
             // Alternative URLs:
             //
-            // <https://linux.die.net/man/1/less>,
+            //   <https://linux.die.net/man/1/less>
             //
-            // <https://www.youtube.com/watch?v=pm0bHajdVoY>,
+            //   <https://www.youtube.com/watch?v=pm0bHajdVoY>
+            //     Also to be at <https://odysee.com/@DistroTube:2?view=home>
             //
             correctionAdd("LESS_", "less_");
             correctionAdd("Less_", "less_");
@@ -162367,6 +162414,7 @@ namespace OverflowHelper.core
             correctionAdd("actuall_", "actual_");
             correctionAdd("actaul_", "actual_");
             correctionAdd("acutal_", "actual_");
+            correctionAdd("aktual_", "actual_");
             correctionAdd("actul_", "actual_");
 
             correctionAdd("actitvate_", "activate_");
@@ -162384,10 +162432,6 @@ namespace OverflowHelper.core
 
             correctionAdd("ACT_", "Act_");
             correctionAdd("act_", "Act_");
-
-            correctionAdd("sexually transmitted infection_", "STD_");
-            correctionAdd("sexually transmitted disease_", "STD_");
-            correctionAdd("STI_", "STD_");
 
             // Alternative URLs:
             //
@@ -162565,6 +162609,9 @@ namespace OverflowHelper.core
             correctionAdd("GAS_", "GNU Assembler_");
             correctionAdd("gas_", "GNU Assembler_");
             correctionAdd("as_", "GNU Assembler_");
+
+            correctionAdd("gnu toolchain_", "GNU toolchain_");
+            correctionAdd("toolchain_", "GNU toolchain_");
 
             // To have a link to the GCC options index
             correctionAdd("-Wall_", "-Wall (in options index)_");
@@ -171937,12 +171984,6 @@ namespace OverflowHelper.core
 
             URL_Add("long-term support_", "https://en.wikipedia.org/wiki/Long-term_support");
 
-            URL_Add("EFI system partition_", "https://en.wikipedia.org/wiki/EFI_system_partition");
-
-            URL_Add("Parted_", "https://en.wikipedia.org/wiki/GNU_Parted");
-
-            URL_Add("GNU Units_", "https://en.wikipedia.org/wiki/GNU_Units");
-
             URL_Add("cutoff_", "https://en.wiktionary.org/wiki/cutoff#Noun");
 
             URL_Add("Flex_", "https://api.flutter.dev/flutter/widgets/Flex-class.html");
@@ -173699,8 +173740,6 @@ namespace OverflowHelper.core
 
             URL_Add("ar_", "https://en.wikipedia.org/wiki/Ar_(Unix)");
 
-            URL_Add("GNU Assembler_", "https://en.wikipedia.org/wiki/As_(Unix)");
-
             URL_Add("ls_", "https://en.wikipedia.org/wiki/Ls#Behavior");
 
             URL_Add("grep_", "https://linux.die.net/man/1/grep"); // Old: <http://linux.die.net/man/1/grep>
@@ -174230,8 +174269,6 @@ namespace OverflowHelper.core
             URL_Add("sleep()_", "https://www.php.net/manual/en/function.sleep.php");
 
             URL_Add("procfs_", "https://en.wikipedia.org/wiki/Procfs");
-
-            URL_Add("nano_", "https://en.wikipedia.org/wiki/GNU_nano");
 
             URL_Add("senior_", "https://en.wiktionary.org/wiki/senior#Adjective");
 
@@ -175132,6 +175169,10 @@ namespace OverflowHelper.core
             URL_Add("springs_", "https://deskthority.net/wiki/Spring");
 
             URL_Add("rotary knob_", "https://keyboardsexpert.com/rotary-encoder-knobs-guide/");
+
+            URL_Add("macros_", "https://en.wiktionary.org/wiki/macro#Noun_2");
+
+            URL_Add("macro pad_", "https://keyboardsexpert.com/macropad-mechanical-keyboard-faqs/");
 
             URL_Add("backup_", "https://en.wiktionary.org/wiki/backup#Noun");
 
@@ -176123,10 +176164,6 @@ namespace OverflowHelper.core
 
             URL_Add("ZMK Studio_", "https://zmk.dev/docs/features/studio");
 
-            URL_Add("macros_", "https://en.wiktionary.org/wiki/macro#Noun_2");
-
-            URL_Add("macro pad_", "https://keyboardsexpert.com/macropad-mechanical-keyboard-faqs/");
-
             URL_Add("Mac_", "https://en.wikipedia.org/wiki/Mac_(computer)"); // Collision with MAC, Media Access Control (computer networking related). Old: <https://en.wikipedia.org/wiki/Macintosh>
 
             URL_Add("Mac OS_", "https://en.wikipedia.org/wiki/Classic_Mac_OS");
@@ -176188,6 +176225,20 @@ namespace OverflowHelper.core
             URL_Add("quotation marks_", "https://en.wiktionary.org/wiki/quotation_mark#Noun");
 
             URL_Add("€_", "https://en.wiktionary.org/wiki/%E2%82%AC#Symbol");
+
+            URL_Add("gender_", "https://en.wiktionary.org/wiki/gender#Noun");
+
+            URL_Add("GNU Units_", "https://en.wikipedia.org/wiki/GNU_Units");
+
+            URL_Add("GNU Assembler_", "https://en.wikipedia.org/wiki/As_(Unix)");
+
+            URL_Add("GNU toolchain_", "https://en.wikipedia.org/wiki/GNU_toolchain");
+
+            URL_Add("GNU nano_", "https://en.wikipedia.org/wiki/GNU_nano");
+
+            URL_Add("EFI system partition_", "https://en.wikipedia.org/wiki/EFI_system_partition");
+
+            URL_Add("Parted_", "https://en.wikipedia.org/wiki/GNU_Parted");
 
         } //addLookupData_alternativeWordSet()
 
@@ -179120,12 +179171,12 @@ namespace OverflowHelper.core
             correctionAdd("Experts Exchange__", "Experts-Exchange__");
             correctionAdd("experts-exchange__", "Experts-Exchange__");
             correctionAdd("Expert Sexchange__", "Experts-Exchange__");
-            correctionAdd("expertsexchange__", "Experts-Exchange__");
             correctionAdd("the hyphen site__", "Experts-Exchange__");
-            correctionAdd("Expertsexchange__", "Experts-Exchange__");
-            correctionAdd("ExpertsExchange__", "Experts-Exchange__");
             correctionAdd("Expert-Exchange__", "Experts-Exchange__");
             correctionAdd("sex change site__", "Experts-Exchange__");
+            correctionAdd("Expertsexchange__", "Experts-Exchange__");
+            correctionAdd("expertsexchange__", "Experts-Exchange__");
+            correctionAdd("ExpertsExchange__", "Experts-Exchange__");
             correctionAdd("expertexchange__", "Experts-Exchange__");
             correctionAdd("hyphen site__", "Experts-Exchange__");
             correctionAdd("Hyphen Site__", "Experts-Exchange__");
@@ -179170,12 +179221,12 @@ namespace OverflowHelper.core
             correctionAdd("Stack EXCHANGE__", "Stack Exchange__");
             correctionAdd("Someplace Else__", "Stack Exchange__");
             correctionAdd("someplace else__", "Stack Exchange__");
-            correctionAdd("stacksexchange__", "Stack Exchange__");
             correctionAdd("Stac kExchange__", "Stack Exchange__");
             correctionAdd("Stake Exchange__", "Stack Exchange__");
             correctionAdd("Stach Exchange__", "Stack Exchange__");
             correctionAdd("Stack-Exchange__", "Stack Exchange__");
             correctionAdd("StackExchanges__", "Stack Exchange__");
+            correctionAdd("stacksexchange__", "Stack Exchange__");
             correctionAdd("stackexchange__", "Stack Exchange__");
             correctionAdd("stackExchange__", "Stack Exchange__");
             correctionAdd("StackExchange__", "Stack Exchange__");
@@ -182676,8 +182727,6 @@ namespace OverflowHelper.core
 
             URL_Add("Swift Playgrounds__", "https://en.wikipedia.org/wiki/Swift_Playgrounds");
 
-            URL_Add("GNU parallel__", "https://en.wikipedia.org/wiki/GNU_parallel");
-
             URL_Add("Sketch__", "https://en.wikipedia.org/wiki/Sketch_(software)");
 
             URL_Add("Adobe XD__", "https://en.wikipedia.org/wiki/Adobe_XD");
@@ -183151,6 +183200,8 @@ namespace OverflowHelper.core
             URL_Add("notes__", "https://en.wikipedia.org/wiki/Musical_note");
 
             URL_Add("Ode an die Freude__", "https://www.youtube.com/watch?v=kbJcQYVtZMo");
+
+            URL_Add("GNU parallel__", "https://en.wikipedia.org/wiki/GNU_parallel");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -191374,109 +191425,135 @@ namespace OverflowHelper.core
             // Note: Due to a glitch in a checking Perl script, there should
             //       be an empty line before the first block...
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("alfa_______", "Alfa_______");
             correctionAdd("A_______", "Alfa_______");
             correctionAdd("a_______", "Alfa_______");
-            correctionAdd("alfa_______", "Alfa_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("bravo_______", "Bravo_______");
             correctionAdd("B_______", "Bravo_______");
             correctionAdd("b_______", "Bravo_______");
-            correctionAdd("bravo_______", "Bravo_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("charlie_______", "Charlie_______");
             correctionAdd("C_______", "Charlie_______");
             correctionAdd("c_______", "Charlie_______");
-            correctionAdd("charlie_______", "Charlie_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("delta_______", "Delta_______");
             correctionAdd("D_______", "Delta_______");
             correctionAdd("d_______", "Delta_______");
-            correctionAdd("delta_______", "Delta_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("echo_______", "Echo_______");
             correctionAdd("E_______", "Echo_______");
             correctionAdd("e_______", "Echo_______");
-            correctionAdd("echo_______", "Echo_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("foxtrot_______", "Foxtrot_______");
             correctionAdd("F_______", "Foxtrot_______");
             correctionAdd("f_______", "Foxtrot_______");
-            correctionAdd("foxtrot_______", "Foxtrot_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("golf_______", "Golf_______");
             correctionAdd("G_______", "Golf_______");
             correctionAdd("g_______", "Golf_______");
-            correctionAdd("golf_______", "Golf_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("hotel_______", "Hotel_______");
             correctionAdd("H_______", "Hotel_______");
             correctionAdd("h_______", "Hotel_______");
-            correctionAdd("hotel_______", "Hotel_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("india_______", "India_______");
             correctionAdd("I_______", "India_______");
             correctionAdd("i_______", "India_______");
-            correctionAdd("india_______", "India_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("juliett_______", "Juliett_______");
             correctionAdd("J_______", "Juliett_______");
             correctionAdd("j_______", "Juliett_______");
-            correctionAdd("juliett_______", "Juliett_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("kilo_______", "Kilo_______");
             correctionAdd("K_______", "Kilo_______");
             correctionAdd("k_______", "Kilo_______");
-            correctionAdd("kilo_______", "Kilo_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("lima_______", "Lima_______");
             correctionAdd("L_______", "Lima_______");
             correctionAdd("l_______", "Lima_______");
-            correctionAdd("lima_______", "Lima_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("mike_______", "Mike_______");
             correctionAdd("M_______", "Mike_______");
             correctionAdd("m_______", "Mike_______");
-            correctionAdd("mike_______", "Mike_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("november_______", "November_______");
             correctionAdd("N_______", "November_______");
             correctionAdd("n_______", "November_______");
-            correctionAdd("november_______", "November_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("oscar_______", "Oscar_______");
             correctionAdd("O_______", "Oscar_______");
             correctionAdd("o_______", "Oscar_______");
-            correctionAdd("oscar_______", "Oscar_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("papa_______", "Papa_______");
             correctionAdd("P_______", "Papa_______");
             correctionAdd("p_______", "Papa_______");
-            correctionAdd("papa_______", "Papa_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("quebec_______", "Quebec_______");
             correctionAdd("Q_______", "Quebec_______");
             correctionAdd("q_______", "Quebec_______");
-            correctionAdd("quebec_______", "Quebec_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("romeo_______", "Romeo_______");
             correctionAdd("R_______", "Romeo_______");
             correctionAdd("r_______", "Romeo_______");
-            correctionAdd("romeo_______", "Romeo_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("sierra_______", "Sierra_______");
             correctionAdd("S_______", "Sierra_______");
             correctionAdd("s_______", "Sierra_______");
-            correctionAdd("sierra_______", "Sierra_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("tango_______", "Tango_______");
             correctionAdd("T_______", "Tango_______");
             correctionAdd("t_______", "Tango_______");
-            correctionAdd("tango_______", "Tango_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("uniform_______", "Uniform_______");
             correctionAdd("U_______", "Uniform_______");
             correctionAdd("u_______", "Uniform_______");
-            correctionAdd("uniform_______", "Uniform_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("victor_______", "Victor_______");
             correctionAdd("V_______", "Victor_______");
             correctionAdd("v_______", "Victor_______");
-            correctionAdd("victor_______", "Victor_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("whiskey_______", "Whiskey_______");
             correctionAdd("W_______", "Whiskey_______");
             correctionAdd("w_______", "Whiskey_______");
-            correctionAdd("whiskey_______", "Whiskey_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("xray_______", "Xray_______");
             correctionAdd("X_______", "Xray_______");
             correctionAdd("x_______", "Xray_______");
-            correctionAdd("xray_______", "Xray_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("yankee_______", "Yankee_______");
             correctionAdd("Y_______", "Yankee_______");
             correctionAdd("y_______", "Yankee_______");
-            correctionAdd("yankee_______", "Yankee_______");
 
+            // International radiotelephony spelling alphabet, used in aviation (AKA NATO phonetic alphabet)
+            correctionAdd("zulu_______", "Zulu_______");
             correctionAdd("Z_______", "Zulu_______");
             correctionAdd("z_______", "Zulu_______");
-            correctionAdd("zulu_______", "Zulu_______");
 
             correctionAdd("non breaking space_______", "non-breaking space_______");
             correctionAdd("Non-breaking space_______", "non-breaking space_______");
