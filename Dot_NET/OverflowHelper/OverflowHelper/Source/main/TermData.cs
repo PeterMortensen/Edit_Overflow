@@ -3349,6 +3349,7 @@ namespace OverflowHelper.core
             correctionAdd("utilization", "use"); // Misplaced formality. The verbose version of "use".
             correctionAdd("utilise", "use"); // Misplaced formality. The verbose version of "use".
             correctionAdd("utilize", "use"); // Misplaced formality. The verbose version of "use".
+            correctionAdd("utlize", "use"); // Misspelling of the verbose version of "use".
             correctionAdd("usage", "use"); // The verbose version of "use". See, e.g., Hacker Public Radio (HPR) podcast episode 4601
             correctionAdd("usue", "use");
             correctionAdd("usur", "use");
@@ -3695,6 +3696,33 @@ namespace OverflowHelper.core
 
             correctionAdd("Clause", "clause");
 
+            correctionAdd("due cource", "due course");
+            correctionAdd("due cause", "due course");
+
+            correctionAdd("run it's course", "run its course");
+
+            correctionAdd("Course", "course");
+
+            correctionAdd("coarse grained", "coarse-grained");
+
+            correctionAdd("fine grained", "fine-grained");
+            correctionAdd("finegrained", "fine-grained");
+            correctionAdd("fine grain", "fine-grained");
+
+            // Alternative URL:
+            //   <https://www.youtube.com/watch?v=VkezQMb1DHw&t=1m>
+            //
+            correctionAdd("worth a grain of salt", "with a grain of salt");
+            correctionAdd("a grain of salt", "with a grain of salt");
+            correctionAdd("grain of salt", "with a grain of salt");
+            correctionAdd("scoop of salt", "with a grain of salt");
+
+            correctionAdd("migrains", "migraines");
+            correctionAdd("MIGRAINS", "migraines");
+
+            correctionAdd("more trouble than it is worth", "more trouble than it's worth");
+            correctionAdd("more trouble than is worth", "more trouble than it's worth");
+
             // Forum software
             //
             // Alternative URLs:
@@ -3710,6 +3738,27 @@ namespace OverflowHelper.core
             //
             correctionAdd("discourse", "Discourse");
             correctionAdd("Discource", "Discourse");
+
+            correctionAdd("masive", "massive");
+
+            correctionAdd("OCW", "OpenCourseWare");
+
+            correctionAdd("MOOC", "massive open online course");
+
+            correctionAdd("coursera", "Coursera"); // A MOOC provider
+
+            // A programming course, probably at
+            // University of California, Berkeley
+            correctionAdd("CS61A", "CS 61A");
+
+            // A programming course at Harvard
+            correctionAdd("Harvard CS50x", "Harvard CS50");
+            correctionAdd("Harvards CS50", "Harvard CS50");
+            correctionAdd("harvard CS50", "Harvard CS50");
+            correctionAdd("cs50x", "Harvard CS50");
+            correctionAdd("CS50x", "Harvard CS50");
+            correctionAdd("CS50", "Harvard CS50");
+            correctionAdd("cs50", "Harvard CS50");
 
             correctionAdd("Dual role", "dual role");
             correctionAdd("dual-role", "dual role");
@@ -3786,34 +3835,6 @@ namespace OverflowHelper.core
             correctionAdd("irrelivant", "irrelevant");
             correctionAdd("irrelevent", "irrelevant");
             correctionAdd("irrelvant", "irrelevant");
-
-            correctionAdd("Course", "course");
-
-            correctionAdd("due cource", "due course");
-            correctionAdd("due cause", "due course");
-
-            correctionAdd("run it's course", "run its course");
-
-            correctionAdd("masive", "massive");
-
-            correctionAdd("OCW", "OpenCourseWare");
-
-            correctionAdd("MOOC", "massive open online course");
-
-            correctionAdd("coursera", "Coursera"); // A MOOC provider
-
-            // A programming course, probably at
-            // University of California, Berkeley
-            correctionAdd("CS61A", "CS 61A");
-
-            // A programming course at Harvard
-            correctionAdd("Harvard CS50x", "Harvard CS50");
-            correctionAdd("Harvards CS50", "Harvard CS50");
-            correctionAdd("harvard CS50", "Harvard CS50");
-            correctionAdd("cs50x", "Harvard CS50");
-            correctionAdd("CS50x", "Harvard CS50");
-            correctionAdd("CS50", "Harvard CS50");
-            correctionAdd("cs50", "Harvard CS50");
 
             // The common noun, not the keyboard key
             correctionAdd("space bar", "space"); // Mostly for cross-references
@@ -15773,7 +15794,7 @@ namespace OverflowHelper.core
             correctionAdd("UnetBootin", "UNetbootin");
             correctionAdd("uNetBootin", "UNetbootin");
 
-            // An organisation
+            // An organisation (***not*** a Linux distribution)
             correctionAdd("Euro Linux", "EuroLinux");
 
             // Bootloaders for Linux
@@ -23421,8 +23442,9 @@ namespace OverflowHelper.core
             correctionAdd("Straitforward", "straightforward");
 
             correctionAdd("straitght", "straight");
-            correctionAdd("stragiht", "straight");
-            correctionAdd("satright", "straight");
+            correctionAdd("stragiht", "straight"); // A true typo (a swap)
+            correctionAdd("satright", "straight"); // A true typo (shift of two)
+            correctionAdd("striaght", "straight"); // A true typo (a swap)
             correctionAdd("straigh", "straight");
             correctionAdd("strait", "straight");
 
@@ -23438,8 +23460,8 @@ namespace OverflowHelper.core
             correctionAdd("staritaway", "straight away");
 
             correctionAdd("straight up", "straight-up");
-            correctionAdd("satright up", "straight-up");
             correctionAdd("staright up", "straight-up");
+            correctionAdd("satright up", "straight-up");
             correctionAdd("straightup", "straight-up");
             correctionAdd("straigh up", "straight-up");
 
@@ -23468,6 +23490,26 @@ namespace OverflowHelper.core
             correctionAdd("alwys", "always");
             correctionAdd("Alway", "always");
             correctionAdd("alway", "always");
+
+            correctionAdd("cearing", "caring");
+
+            correctionAdd("carrefull", "careful");
+            correctionAdd("carefull", "careful");
+            correctionAdd("carreful", "careful");
+            correctionAdd("carefuly", "careful");
+            correctionAdd("carfull", "careful");
+            correctionAdd("carful", "careful");
+
+            correctionAdd("careffully", "carefully");
+
+            correctionAdd("care taking", "caretaking");
+
+            correctionAdd("TLC", "tender loving care");
+
+            correctionAdd("note-taking", "notetaking");
+
+            correctionAdd("Notablely", "notably");
+            correctionAdd("notablely", "notably");
 
             // The noun
             correctionAdd("takes aways", "takeaways");
@@ -32161,6 +32203,106 @@ namespace OverflowHelper.core
 
             correctionAdd("Random Variable", "random variable");
 
+            correctionAdd("wholistic", "holistic");
+
+            correctionAdd("wholer", "whole");
+            correctionAdd("while", "whole"); // Sample: "the while team gets the good news."
+            correctionAdd("hole", "whole");
+
+            correctionAdd("non-whole", "nonwhole");
+
+            correctionAdd("pigeon hole", "pigeonhole");
+
+            correctionAdd("rabbithole", "rabbit hole");
+            correctionAdd("rabit hole", "rabbit hole");
+
+            correctionAdd("loop hole", "loophole");
+            correctionAdd("loop-hole", "loophole");
+
+            correctionAdd("pre-pend", "prepend");
+            correctionAdd("preppend", "prepend");
+
+            correctionAdd("perpare", "prepare");
+            correctionAdd("prep", "prepare");
+
+            correctionAdd("preparinng", "preparing");
+            correctionAdd("perpraring", "preparing");
+            correctionAdd("perprering", "preparing");
+            correctionAdd("prepraring", "preparing");
+            correctionAdd("perpraing", "preparing");
+            correctionAdd("perpreing", "preparing");
+            correctionAdd("prepering", "preparing");
+            correctionAdd("prepraing", "preparing");
+            correctionAdd("prepreing", "preparing");
+
+            correctionAdd("prepapred", "prepared");
+            correctionAdd("prepered", "prepared");
+
+            correctionAdd("Prepared Statement", "prepared statement");
+            correctionAdd("prepare statement", "prepared statement");
+
+            correctionAdd("Prepared Statements", "prepared statements");
+
+            correctionAdd("if-statement", "if statement");
+
+            correctionAdd("loope", "loops");
+
+            correctionAdd("Loop Invariant", "loop invariant");
+
+            correctionAdd("Loop Unrolling", "loop unrolling");
+
+            correctionAdd("outer-loop", "outer loop");
+
+            // Related to software development
+            correctionAdd("for-statement", "for loop");
+            correctionAdd("'for' loop", "for loop");
+            correctionAdd("for' loop", "for loop");
+            correctionAdd("for cycle", "for loop");
+            correctionAdd("foor loop", "for loop");
+            correctionAdd("for-loop", "for loop");
+            correctionAdd("For-Loop", "for loop");
+            correctionAdd("For Loop", "for loop");
+            correctionAdd("For-loop", "for loop");
+            correctionAdd("forloop", "for loop");
+
+            correctionAdd("for-loops", "for loops");
+
+            // Related to software development
+            correctionAdd("while-loop", "while loop");
+            correctionAdd("While-loop", "while loop");
+
+            correctionAdd("LoopBack.js", "LoopBack");
+            correctionAdd("Loopback.js", "LoopBack");
+            correctionAdd("loopbackjs", "LoopBack");
+            correctionAdd("loopback", "LoopBack");
+            correctionAdd("Loopback", "LoopBack");
+
+            correctionAdd("Loopback 4", "LoopBack 4");
+            correctionAdd("loopback-4", "LoopBack 4");
+            correctionAdd("loopback 4", "LoopBack 4");
+
+            correctionAdd("FitBit", "Fitbit");
+
+            correctionAdd("habbit", "habit");
+
+            correctionAdd("tid bit", "tidbit");
+            correctionAdd("tit bit", "tidbit");
+            correctionAdd("tid-bit", "tidbit");
+            correctionAdd("titbit", "tidbit");
+
+            correctionAdd("submiter", "submitter");
+
+            correctionAdd("submited", "submitted");
+            correctionAdd("Summitted", "submitted");
+            correctionAdd("summitted", "submitted");
+
+            correctionAdd("sumbit", "submit");
+
+            correctionAdd("Submitting", "submitting");
+            correctionAdd("submiting", "submitting");
+
+            correctionAdd("re-submit", "resubmit");
+
             correctionAdd("cyrstalline", "crystalline");
 
             correctionAdd("fairy tail", "fairy tale");
@@ -37346,73 +37488,6 @@ namespace OverflowHelper.core
             correctionAdd("intuiive", "intuitive");
             correctionAdd("intuive", "intuitive");
 
-            correctionAdd("pre-pend", "prepend");
-            correctionAdd("preppend", "prepend");
-
-            correctionAdd("perpare", "prepare");
-            correctionAdd("prep", "prepare");
-
-            correctionAdd("preparinng", "preparing");
-            correctionAdd("perpraring", "preparing");
-            correctionAdd("perprering", "preparing");
-            correctionAdd("prepraring", "preparing");
-            correctionAdd("perpraing", "preparing");
-            correctionAdd("perpreing", "preparing");
-            correctionAdd("prepering", "preparing");
-            correctionAdd("prepraing", "preparing");
-            correctionAdd("prepreing", "preparing");
-
-            correctionAdd("prepapred", "prepared");
-            correctionAdd("prepered", "prepared");
-
-            correctionAdd("Prepared Statement", "prepared statement");
-            correctionAdd("prepare statement", "prepared statement");
-
-            correctionAdd("Prepared Statements", "prepared statements");
-
-            correctionAdd("if-statement", "if statement");
-
-            correctionAdd("loope", "loops");
-
-            correctionAdd("Loop Invariant", "loop invariant");
-
-            correctionAdd("Loop Unrolling", "loop unrolling");
-
-            correctionAdd("outer-loop", "outer loop");
-
-            // Related to software development
-            correctionAdd("for-statement", "for loop");
-            correctionAdd("'for' loop", "for loop");
-            correctionAdd("for' loop", "for loop");
-            correctionAdd("for cycle", "for loop");
-            correctionAdd("foor loop", "for loop");
-            correctionAdd("for-loop", "for loop");
-            correctionAdd("For-Loop", "for loop");
-            correctionAdd("For Loop", "for loop");
-            correctionAdd("For-loop", "for loop");
-            correctionAdd("forloop", "for loop");
-
-            correctionAdd("for-loops", "for loops");
-
-            // Related to software development
-            correctionAdd("while-loop", "while loop");
-            correctionAdd("While-loop", "while loop");
-
-            correctionAdd("pigeon hole", "pigeonhole");
-
-            correctionAdd("loop hole", "loophole");
-            correctionAdd("loop-hole", "loophole");
-
-            correctionAdd("LoopBack.js", "LoopBack");
-            correctionAdd("Loopback.js", "LoopBack");
-            correctionAdd("loopbackjs", "LoopBack");
-            correctionAdd("loopback", "LoopBack");
-            correctionAdd("Loopback", "LoopBack");
-
-            correctionAdd("Loopback 4", "LoopBack 4");
-            correctionAdd("loopback-4", "LoopBack 4");
-            correctionAdd("loopback 4", "LoopBack 4");
-
             correctionAdd("canncect", "connect");
             correctionAdd("connnect", "connect");
             correctionAdd("conncect", "connect");
@@ -40888,14 +40963,6 @@ namespace OverflowHelper.core
             // Idiomatic
             correctionAdd("to (one's) heart's content", "to (one's) heart’s content");
             correctionAdd("heart's content", "to (one's) heart’s content");
-
-            correctionAdd("wholistic", "holistic");
-
-            correctionAdd("wholer", "whole");
-            correctionAdd("while", "whole"); // Sample: "the while team gets the good news."
-            correctionAdd("hole", "whole");
-
-            correctionAdd("non-whole", "nonwhole");
 
             correctionAdd("coolor", "cooler");
 
@@ -47248,6 +47315,7 @@ namespace OverflowHelper.core
             correctionAdd("atributtes", "attributes");
             correctionAdd("atributes", "attributes");
             correctionAdd("attrbutes", "attributes");
+            correctionAdd("attibutes", "attributes");
 
             correctionAdd("attributon", "attribution");
             correctionAdd("attibution", "attribution");
@@ -63817,9 +63885,6 @@ namespace OverflowHelper.core
             correctionAdd("tag line", "tagline");
             correctionAdd("tag-line", "tagline");
 
-            correctionAdd("migrains", "migraines");
-            correctionAdd("MIGRAINS", "migraines");
-
             correctionAdd("mambo jumbo", "mumbo jumbo");
             correctionAdd("mumbo-jumpo", "mumbo jumbo");
             correctionAdd("mumbojumbo", "mumbo jumbo");
@@ -64907,23 +64972,6 @@ namespace OverflowHelper.core
             correctionAdd("jetbrain", "JetBrains");
             correctionAdd("JetBrain", "JetBrains");
             correctionAdd("Jetbrain", "JetBrains");
-
-            correctionAdd("fine grained", "fine-grained");
-            correctionAdd("finegrained", "fine-grained");
-            correctionAdd("fine grain", "fine-grained");
-
-            correctionAdd("coarse grained", "coarse-grained");
-
-            // Alternative URL:
-            //   <https://www.youtube.com/watch?v=VkezQMb1DHw&t=1m>
-            //
-            correctionAdd("worth a grain of salt", "with a grain of salt");
-            correctionAdd("a grain of salt", "with a grain of salt");
-            correctionAdd("grain of salt", "with a grain of salt");
-            correctionAdd("scoop of salt", "with a grain of salt");
-
-            correctionAdd("more trouble than it is worth", "more trouble than it's worth");
-            correctionAdd("more trouble than is worth", "more trouble than it's worth");
 
             correctionAdd("deadeicated", "dedicated");
             correctionAdd("dedeicated", "dedicated");
@@ -66396,24 +66444,6 @@ namespace OverflowHelper.core
             // Idiomatic
             correctionAdd("Can of worms", "can of worms");
 
-            correctionAdd("carrefull", "careful");
-            correctionAdd("carefull", "careful");
-            correctionAdd("carreful", "careful");
-            correctionAdd("carefuly", "careful");
-            correctionAdd("carfull", "careful");
-            correctionAdd("carful", "careful");
-
-            correctionAdd("careffully", "carefully");
-
-            correctionAdd("TLC", "tender loving care");
-
-            correctionAdd("care taking", "caretaking");
-
-            correctionAdd("note-taking", "notetaking");
-
-            correctionAdd("Notablely", "notably");
-            correctionAdd("notablely", "notably");
-
             correctionAdd("MasterCard", "Mastercard");
 
             correctionAdd("smart-card", "smart card");
@@ -67231,17 +67261,13 @@ namespace OverflowHelper.core
 
             correctionAdd("sensisible", "sensible");
 
-            correctionAdd("Comprehensive", "comprehensive");
+            correctionAdd("grsap", "grasp");
 
             correctionAdd("Comprehending", "comprehending");
 
             correctionAdd("comprehensed", "comprehended");
 
-            correctionAdd("Comprehension", "comprehension");
-
             correctionAdd("Comprehensible", "comprehensible");
-
-            correctionAdd("comprehensability", "comprehensibility");
 
             correctionAdd("uncomprehendable", "incomprehensible");
             correctionAdd("incompresensible", "incomprehensible");
@@ -67249,6 +67275,12 @@ namespace OverflowHelper.core
             correctionAdd("incomprehesible", "incomprehensible");
             correctionAdd("imcompresible", "incomprehensible");
             correctionAdd("incompresible", "incomprehensible");
+
+            correctionAdd("comprehensability", "comprehensibility");
+
+            correctionAdd("Comprehension", "comprehension");
+
+            correctionAdd("Comprehensive", "comprehensive");
 
             correctionAdd("non-comprehensive", "noncomprehensive");
             correctionAdd("Non-comprehensive", "noncomprehensive");
@@ -81278,31 +81310,6 @@ namespace OverflowHelper.core
             correctionAdd("exebited", "exhibited");
 
             correctionAdd("prohibitely", "prohibitively");
-
-            correctionAdd("rabbithole", "rabbit hole");
-            correctionAdd("rabit hole", "rabbit hole");
-
-            correctionAdd("FitBit", "Fitbit");
-
-            correctionAdd("habbit", "habit");
-
-            correctionAdd("tid bit", "tidbit");
-            correctionAdd("tit bit", "tidbit");
-            correctionAdd("tid-bit", "tidbit");
-            correctionAdd("titbit", "tidbit");
-
-            correctionAdd("submiter", "submitter");
-
-            correctionAdd("submited", "submitted");
-            correctionAdd("Summitted", "submitted");
-            correctionAdd("summitted", "submitted");
-
-            correctionAdd("sumbit", "submit");
-
-            correctionAdd("Submitting", "submitting");
-            correctionAdd("submiting", "submitting");
-
-            correctionAdd("re-submit", "resubmit");
 
             // Alternative URLs:
             //
@@ -106084,9 +106091,6 @@ namespace OverflowHelper.core
 
             correctionAdd("Spacy", "spaCy");
 
-            correctionAdd("corse", "coarse");
-            correctionAdd("Corse", "coarse");
-
             correctionAdd("gtk#", "Gtk#");
 
             correctionAdd("svelte", "Svelte");
@@ -112071,29 +112075,31 @@ namespace OverflowHelper.core
 
             URL_Add("XBee", "https://en.wikipedia.org/wiki/XBee"); // Old: https://en.wikipedia.org/wiki/Digi_International#Wireless
 
-            URL_Add("comprehensive", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
-
-            URL_Add("comprehensible", "https://en.wiktionary.org/wiki/comprehensible#Adjective");
-
-            URL_Add("though", "https://en.wiktionary.org/wiki/though#Adverb"); // Old: https://en.wiktionary.org/wiki/though
-
-            URL_Add("comprehensibility", "https://en.wiktionary.org/wiki/comprehensibility#Noun");
-
-            URL_Add("comprehension", "https://en.wiktionary.org/wiki/comprehension#Noun");
-
-            URL_Add("RADIUS", "https://en.wikipedia.org/wiki/RADIUS");
+            URL_Add("grasp", "https://en.wiktionary.org/wiki/grasp#Verb");
 
             URL_Add("comprehending", "https://en.wiktionary.org/wiki/comprehend#Verb");
 
             URL_Add("comprehended", "https://en.wiktionary.org/wiki/comprehend#Verb");
 
-            URL_Add("noncomprehensive", "https://en.wiktionary.org/wiki/noncomprehensive#Adjective");
+            URL_Add("comprehension", "https://en.wiktionary.org/wiki/comprehension#Noun");
+
+            URL_Add("comprehensibility", "https://en.wiktionary.org/wiki/comprehensibility#Noun");
+
+            URL_Add("comprehensive", "https://en.wiktionary.org/wiki/comprehensive#Adjective");
+
+            URL_Add("comprehensible", "https://en.wiktionary.org/wiki/comprehensible#Adjective");
 
             URL_Add("incomprehensible", "https://en.wiktionary.org/wiki/incomprehensible#Adjective");
+
+            URL_Add("noncomprehensive", "https://en.wiktionary.org/wiki/noncomprehensive#Adjective");
 
             URL_Add("incomprehensibility", "https://en.wiktionary.org/wiki/incomprehensibility#Noun");
 
             URL_Add("list comprehension", "https://en.wikipedia.org/wiki/List_comprehension#Python"); // Old: https://en.wikipedia.org/wiki/List_comprehension
+
+            URL_Add("though", "https://en.wiktionary.org/wiki/though#Adverb"); // Old: https://en.wiktionary.org/wiki/though
+
+            URL_Add("RADIUS", "https://en.wikipedia.org/wiki/RADIUS");
 
             URL_Add("compress", "https://en.wiktionary.org/wiki/compress#Verb");
 
@@ -113489,8 +113495,6 @@ namespace OverflowHelper.core
 
             URL_Add("appropriate", "https://en.wiktionary.org/wiki/appropriate#Adjective");
 
-            URL_Add("careful", "https://en.wiktionary.org/wiki/careful#Adjective");
-
             URL_Add("party", "https://en.wiktionary.org/wiki/party#Noun");
 
             URL_Add("rather", "https://en.wiktionary.org/wiki/rather#Adverb");
@@ -114699,8 +114703,6 @@ namespace OverflowHelper.core
 
             URL_Add("failproof", "https://en.wiktionary.org/wiki/failproof#Adjective");
 
-            URL_Add("fine-grained", "https://en.wiktionary.org/wiki/fine-grained#Adjective");
-
             URL_Add("follow-up", "https://en.wiktionary.org/wiki/follow-up#Noun");
 
             URL_Add("intended", "https://en.wiktionary.org/wiki/intended#Verb");
@@ -114974,8 +114976,6 @@ namespace OverflowHelper.core
             URL_Add("tank", "https://en.wikipedia.org/wiki/Tank");
 
             URL_Add("thrust", "https://en.wiktionary.org/wiki/thrust#Noun");
-
-            URL_Add("career", "https://en.wiktionary.org/wiki/career#Noun");
 
             URL_Add("conquer", "https://en.wiktionary.org/wiki/conquer#Verb");
 
@@ -116198,8 +116198,6 @@ namespace OverflowHelper.core
             URL_Add("WebWork", "https://en.wikipedia.org/wiki/WebWork");
 
             URL_Add("adding", "https://en.wiktionary.org/wiki/add#Verb");
-
-            URL_Add("coarse", "https://en.wiktionary.org/wiki/coarse#Adjective");
 
             URL_Add("interest", "https://en.wiktionary.org/wiki/interest#Noun");
 
@@ -118501,8 +118499,6 @@ namespace OverflowHelper.core
 
             URL_Add("scikit-learn", "https://en.wikipedia.org/wiki/Scikit-learn");
 
-            URL_Add("Pi-hole", "https://en.wikipedia.org/wiki/Pi-hole");
-
             URL_Add("adults", "https://en.wiktionary.org/wiki/adult#Noun");
 
             URL_Add("curly bracket", "https://en.wikipedia.org/wiki/Bracket");
@@ -118906,8 +118902,6 @@ namespace OverflowHelper.core
             URL_Add("British Columbia, Canada", "https://en.wikipedia.org/wiki/British_Columbia");
 
             URL_Add("bus error", "https://en.wikipedia.org/wiki/Bus_error");
-
-            URL_Add("carefully", "https://en.wiktionary.org/wiki/carefully#Adverb");
 
             URL_Add("converter", "https://en.wiktionary.org/wiki/converter#Noun");
 
@@ -120480,8 +120474,6 @@ namespace OverflowHelper.core
             URL_Add("suicide", "https://en.wiktionary.org/wiki/suicide#Noun");
 
             URL_Add("suicidal", "https://en.wiktionary.org/wiki/suicidal#Adjective");
-
-            URL_Add("Advanced SystemCare", "https://id.wikipedia.org/wiki/Advanced_SystemCare");
 
             URL_Add("FUBAR", "https://en.wiktionary.org/wiki/FUBAR#Adjective");
 
@@ -123415,8 +123407,6 @@ namespace OverflowHelper.core
 
             URL_Add("booby trap", "https://en.wiktionary.org/wiki/booby_trap#Noun");
 
-            URL_Add("career-limiting move", "https://en.wiktionary.org/wiki/career-limiting_move#Noun");
-
             URL_Add("clever", "https://en.wiktionary.org/wiki/clever#Adjective");
 
             URL_Add("Coderanch", "https://coderanch.com/");
@@ -124983,8 +124973,6 @@ namespace OverflowHelper.core
 
             URL_Add("along", "https://en.wiktionary.org/wiki/along#Adverb");
 
-            URL_Add("coarse-grained", "https://en.wiktionary.org/wiki/coarse-grained#Adjective");
-
             URL_Add("plebeian", "https://en.wiktionary.org/wiki/plebeian#Noun");
 
             URL_Add("preapproval", "https://en.wiktionary.org/wiki/preapproval#Noun");
@@ -126027,7 +126015,7 @@ namespace OverflowHelper.core
 
             URL_Add("Acer Aspire One", "https://en.wikipedia.org/wiki/Acer_Aspire_One");
 
-            URL_Add("EUR", "https://en.wikipedia.org/wiki/EUR");
+            URL_Add("EUR", "https://en.wikipedia.org/wiki/Euro"); // Old: <https://en.wikipedia.org/wiki/EUR>
 
             URL_Add("heresy", "https://en.wiktionary.org/wiki/heresy#Noun");
 
@@ -126672,8 +126660,6 @@ namespace OverflowHelper.core
             URL_Add("pet", "https://en.wiktionary.org/wiki/pet#Noun");
 
             URL_Add("elaboration", "https://en.wiktionary.org/wiki/elaboration#Noun");
-
-            URL_Add("migraines", "https://en.wiktionary.org/wiki/migraine#Noun");
 
             URL_Add("cleaned", "https://en.wiktionary.org/wiki/clean#Verb");
 
@@ -127862,8 +127848,6 @@ namespace OverflowHelper.core
             URL_Add("e-reader", "https://en.wikipedia.org/wiki/E-reader");
 
             URL_Add("Xplained Mini", "https://www.microchip.com/en-us/development-tool/ATMEGA328P-XMINI");
-
-            URL_Add("caretaking", "https://en.wiktionary.org/wiki/caretaking#Noun");
 
             URL_Add("eBPF", "https://en.wikipedia.org/wiki/Berkeley_Packet_Filter");
 
@@ -132145,14 +132129,6 @@ namespace OverflowHelper.core
 
             URL_Add("chicken coop", "https://en.wikipedia.org/wiki/Poultry_farming#Chicken_coop");
 
-            URL_Add("HM-10", "https://people.ece.cornell.edu/land/courses/ece4760/PIC32/uart/HM10/DSD%20TECH%20HM-10%20datasheet.pdf");
-
-            URL_Add("LIR", "https://web.eecs.umich.edu/~mahlke/courses/483f06/lectures/483L17.pdf");
-
-            URL_Add("development team", "https://www.coursera.org/articles/what-is-development-team");
-
-            URL_Add("VLIR", "https://www.ida.liu.se/~chrke55/courses/ACC/PDF-2012/F1-Multilevel-IR.pdf");
-
             URL_Add("segmenter", "https://en.wiktionary.org/wiki/segmenter#Noun");
 
             URL_Add("segmentation fault", "https://en.wikipedia.org/wiki/Segmentation_fault");
@@ -132642,68 +132618,6 @@ namespace OverflowHelper.core
             URL_Add("microphone", "https://en.wikipedia.org/wiki/Microphone");
 
             URL_Add("microphones", "https://en.wiktionary.org/wiki/microphone#Noun");
-
-            URL_Add("run", "https://en.wiktionary.org/wiki/run#Verb");
-
-            URL_Add("runs", "https://en.wiktionary.org/wiki/run#Verb");
-
-            URL_Add("running", "https://en.wiktionary.org/wiki/running#Verb");
-
-            URL_Add("ran", "https://en.wiktionary.org/wiki/run#Verb");
-
-            URL_Add("runnable", "https://en.wiktionary.org/wiki/runnable#Adjective");
-
-            URL_Add("runner", "https://en.wiktionary.org/wiki/runner#Noun");
-
-            URL_Add("runner-up", "https://en.wiktionary.org/wiki/runner-up#Noun");
-
-            URL_Add("runaway", "https://en.wiktionary.org/wiki/runaway#Noun");
-
-            URL_Add("rundown", "https://en.wiktionary.org/wiki/rundown#Noun");
-
-            URL_Add("run-of-the-mill", "https://en.wiktionary.org/wiki/run-of-the-mill#Adjective");
-
-            URL_Add("run time", "https://en.wiktionary.org/wiki/run_time#Noun");
-
-            URL_Add("at runtime", "https://en.wikipedia.org/wiki/Runtime_(program_lifecycle_phase)");
-
-            URL_Add("up and running", "https://en.wiktionary.org/wiki/up_and_running#Adjective");
-
-            URL_Add("run its course", "https://en.wiktionary.org/wiki/run_its_course#Verb");
-
-            URL_Add("run times", "https://en.wiktionary.org/wiki/run_time#Noun");
-
-            URL_Add("run-on sentence", "https://en.wikipedia.org/wiki/Sentence_clause_structure#Run-on_sentences"); // Old: <https://en.wikipedia.org/wiki/Sentence_clause_structure#Run-on_(fused)_sentences>
-
-            URL_Add("autorun", "https://en.wiktionary.org/wiki/autorun#Verb");
-
-            URL_Add("rerouted", "https://en.wiktionary.org/wiki/reroute#Verb");
-
-            URL_Add("rerun", "https://en.wiktionary.org/wiki/rerun#Verb");
-
-            URL_Add("rerunning", "https://en.wiktionary.org/wiki/rerun#Verb");
-
-            URL_Add("reran", "https://en.wiktionary.org/wiki/rerun#Verb");
-
-            URL_Add("reruns", "https://en.wiktionary.org/wiki/rerun#Noun");
-
-            URL_Add("course", "https://en.wiktionary.org/wiki/course#Noun");
-
-            URL_Add("due course", "https://en.wiktionary.org/wiki/due_course#Noun");
-
-            URL_Add("massive", "https://en.wiktionary.org/wiki/massive#Adjective");
-
-            URL_Add("OpenCourseWare", "https://en.wikipedia.org/wiki/OpenCourseWare");
-
-            URL_Add("massive open online course", "https://en.wikipedia.org/wiki/Massive_open_online_course");
-
-            URL_Add("massively multiplayer online game", "https://en.wikipedia.org/wiki/Massively_multiplayer_online_game");
-
-            URL_Add("massively multiplayer online role-playing game", "https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game");
-
-            URL_Add("Coursera", "https://en.wikipedia.org/wiki/Coursera");
-
-            URL_Add("Discourse", "https://en.wikipedia.org/wiki/Discourse_%28software%29");
 
             URL_Add("reread", "https://en.wiktionary.org/wiki/reread#Verb");
 
@@ -140864,8 +140778,6 @@ namespace OverflowHelper.core
 
             URL_Add("in conjunction with", "https://en.wiktionary.org/wiki/in_conjunction_with#Prepositional_phrase");
 
-            URL_Add("with a grain of salt", "https://en.wiktionary.org/wiki/with_a_grain_of_salt#Adverb");
-
             URL_Add("in this thread", "https://en.wiktionary.org/wiki/ITT#Phrase");
 
             URL_Add("within", "https://en.wiktionary.org/wiki/within#Preposition");
@@ -142103,6 +142015,12 @@ namespace OverflowHelper.core
             URL_Add("black-body radiation", "https://en.wikipedia.org/wiki/Black-body_radiation");
 
             URL_Add("black hole", "https://en.wikipedia.org/wiki/Black_hole");
+
+            URL_Add("supermassive black hole", "https://en.wikipedia.org/wiki/Supermassive_black_hole");
+
+            URL_Add("pigeonhole", "https://en.wiktionary.org/wiki/pigeonhole#Noun");
+
+            URL_Add("Pi-hole", "https://en.wikipedia.org/wiki/Pi-hole");
 
             URL_Add("grayed out", "https://en.wiktionary.org/wiki/grayed_out#Adjective");
 
@@ -148364,8 +148282,6 @@ namespace OverflowHelper.core
 
             URL_Add("H-2B visa", "https://en.wikipedia.org/wiki/H-2B_visa");
 
-            URL_Add("supermassive black hole", "https://en.wikipedia.org/wiki/Supermassive_black_hole");
-
             URL_Add("YAPF", "https://github.com/google/yapf");
 
             URL_Add("business intelligence", "https://en.wikipedia.org/wiki/Business_intelligence");
@@ -150366,8 +150282,6 @@ namespace OverflowHelper.core
 
             URL_Add("bollocks", "https://en.wiktionary.org/wiki/bollocks#Noun");
 
-            URL_Add("Landau and Lifshitz (text book)", "https://en.wikipedia.org/wiki/Course_of_Theoretical_Physics");
-
             URL_Add("pissing", "https://en.wiktionary.org/wiki/pissing#Noun");
 
             URL_Add("pissed", "https://en.wiktionary.org/wiki/pissing#Noun");
@@ -151950,80 +151864,6 @@ namespace OverflowHelper.core
             URL_Add("hamburger button", "https://en.wikipedia.org/wiki/Hamburger_button");
 
             URL_Add("I Can Has Cheezburger?", "https://en.wikipedia.org/wiki/I_Can_Has_Cheezburger%3F");
-
-            URL_Add("telescope", "https://en.wiktionary.org/wiki/telescope#Noun");
-
-            URL_Add("Schmidt–Cassegrain", "https://en.wikipedia.org/wiki/Schmidt%E2%80%93Cassegrain_telescope");
-
-            URL_Add("Hubble Space Telescope", "https://en.wikipedia.org/wiki/Hubble_Space_Telescope");
-
-            URL_Add("James Webb Space Telescope", "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope");
-
-            URL_Add("Nancy Grace Roman Space Telescope", "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope");
-
-            URL_Add("Very Large Telescope", "https://en.wikipedia.org/wiki/Very_Large_Telescope");
-
-            URL_Add("Dobsonian telescope", "https://en.wikipedia.org/wiki/Dobsonian_telescope");
-
-            URL_Add("Event Horizon Telescope", "https://en.wikipedia.org/wiki/Event_Horizon_Telescope");
-
-            URL_Add("radio button", "https://en.wikipedia.org/wiki/Radio_button");
-
-            URL_Add("radio dish", "https://en.wikipedia.org/wiki/Radio_telescope");
-
-            URL_Add("radioisotope thermoelectric generator", "https://en.wikipedia.org/wiki/Radioisotope_thermoelectric_generator");
-
-            URL_Add("radio", "https://en.wikipedia.org/wiki/Radio");
-
-            URL_Add("software-defined radio", "https://en.wikipedia.org/wiki/Software-defined_radio");
-
-            URL_Add("ham radio", "https://en.wikipedia.org/wiki/Amateur_radio");
-
-            URL_Add("HF", "https://en.wikipedia.org/wiki/High_frequency");
-
-            URL_Add("VHF", "https://en.wikipedia.org/wiki/Very_high_frequency");
-
-            URL_Add("walkie-talkie", "https://en.wikipedia.org/wiki/Walkie-talkie");
-
-            URL_Add("CW", "https://en.wikipedia.org/wiki/Continuous_wave");
-
-            URL_Add("FT8", "https://en.wikipedia.org/wiki/WSJT_(amateur_radio_software)#FT8");
-
-            URL_Add("HackRF", "https://en.wikipedia.org/wiki/HackRF_One");
-
-            URL_Add("LoRa", "https://en.wikipedia.org/wiki/LoRa");
-
-            URL_Add("LoRaWAN", "https://en.wikipedia.org/wiki/LoRa#LoRaWAN");
-
-            URL_Add("spreading factor", "https://en.wikipedia.org/wiki/LoRa#CSMA_for_LoRaWAN");
-
-            URL_Add("2-meter band", "https://en.wikipedia.org/wiki/2-meter_band");
-
-            URL_Add("quadriphase phase-shift keying", "https://en.wikipedia.org/wiki/Phase-shift_keying#Quadrature_phase-shift_keying_(QPSK)");
-
-            URL_Add("subcarrier", "https://en.wiktionary.org/wiki/subcarrier#Noun");
-
-            URL_Add("local oscillator (LO)", "https://en.wikipedia.org/wiki/Local_oscillator");
-
-            URL_Add("superheterodyne receiver", "https://en.wikipedia.org/wiki/Superheterodyne_receiver");
-
-            URL_Add("lumped-element model", "https://en.wikipedia.org/wiki/Lumped-element_model");
-
-            URL_Add("telegrapher’s equations", "https://en.wikipedia.org/wiki/Telegrapher's_equations");
-
-            URL_Add("GPRS", "https://en.wikipedia.org/wiki/General_Packet_Radio_Service");
-
-            URL_Add("MODIS", "https://en.wikipedia.org/wiki/Moderate_Resolution_Imaging_Spectroradiometer");
-
-            URL_Add("RFID", "https://en.wikipedia.org/wiki/Radio-frequency_identification");
-
-            URL_Add("FRB", "https://en.wikipedia.org/wiki/Fast_radio_burst");
-
-            URL_Add("ISM radio band", "https://en.wikipedia.org/wiki/ISM_radio_band");
-
-            URL_Add("Multi-Use Radio Service", "https://en.wikipedia.org/wiki/Multi-Use_Radio_Service");
-
-            URL_Add("ELT", "https://en.wikipedia.org/wiki/Emergency_position-indicating_radiobeacon#Timeline_of_ELT_development"); // Old: <https://en.wikipedia.org/wiki/Emergency_position-indicating_radiobeacon_station>
 
             URL_Add("understand", "https://en.wiktionary.org/wiki/understand#Verb");
 
@@ -154526,7 +154366,173 @@ namespace OverflowHelper.core
 
             URL_Add("Diablo II", "https://en.wikipedia.org/wiki/Diablo_II");
 
-            URL_Add("pigeonhole", "https://en.wiktionary.org/wiki/pigeonhole#Noun");
+            URL_Add("radio button", "https://en.wikipedia.org/wiki/Radio_button");
+
+            URL_Add("radio dish", "https://en.wikipedia.org/wiki/Radio_telescope");
+
+            URL_Add("radioisotope thermoelectric generator", "https://en.wikipedia.org/wiki/Radioisotope_thermoelectric_generator");
+
+            URL_Add("radio", "https://en.wikipedia.org/wiki/Radio");
+
+            URL_Add("software-defined radio", "https://en.wikipedia.org/wiki/Software-defined_radio");
+
+            URL_Add("ham radio", "https://en.wikipedia.org/wiki/Amateur_radio");
+
+            URL_Add("HF", "https://en.wikipedia.org/wiki/High_frequency");
+
+            URL_Add("VHF", "https://en.wikipedia.org/wiki/Very_high_frequency");
+
+            URL_Add("walkie-talkie", "https://en.wikipedia.org/wiki/Walkie-talkie");
+
+            URL_Add("CW", "https://en.wikipedia.org/wiki/Continuous_wave");
+
+            URL_Add("FT8", "https://en.wikipedia.org/wiki/WSJT_(amateur_radio_software)#FT8");
+
+            URL_Add("HackRF", "https://en.wikipedia.org/wiki/HackRF_One");
+
+            URL_Add("LoRa", "https://en.wikipedia.org/wiki/LoRa");
+
+            URL_Add("LoRaWAN", "https://en.wikipedia.org/wiki/LoRa#LoRaWAN");
+
+            URL_Add("spreading factor", "https://en.wikipedia.org/wiki/LoRa#CSMA_for_LoRaWAN");
+
+            URL_Add("2-meter band", "https://en.wikipedia.org/wiki/2-meter_band");
+
+            URL_Add("quadriphase phase-shift keying", "https://en.wikipedia.org/wiki/Phase-shift_keying#Quadrature_phase-shift_keying_(QPSK)");
+
+            URL_Add("subcarrier", "https://en.wiktionary.org/wiki/subcarrier#Noun");
+
+            URL_Add("local oscillator (LO)", "https://en.wikipedia.org/wiki/Local_oscillator");
+
+            URL_Add("superheterodyne receiver", "https://en.wikipedia.org/wiki/Superheterodyne_receiver");
+
+            URL_Add("lumped-element model", "https://en.wikipedia.org/wiki/Lumped-element_model");
+
+            URL_Add("telegrapher’s equations", "https://en.wikipedia.org/wiki/Telegrapher's_equations");
+
+            URL_Add("GPRS", "https://en.wikipedia.org/wiki/General_Packet_Radio_Service");
+
+            URL_Add("MODIS", "https://en.wikipedia.org/wiki/Moderate_Resolution_Imaging_Spectroradiometer");
+
+            URL_Add("RFID", "https://en.wikipedia.org/wiki/Radio-frequency_identification");
+
+            URL_Add("FRB", "https://en.wikipedia.org/wiki/Fast_radio_burst");
+
+            URL_Add("ISM radio band", "https://en.wikipedia.org/wiki/ISM_radio_band");
+
+            URL_Add("Multi-Use Radio Service", "https://en.wikipedia.org/wiki/Multi-Use_Radio_Service");
+
+            URL_Add("telescope", "https://en.wiktionary.org/wiki/telescope#Noun");
+
+            URL_Add("Hubble Space Telescope", "https://en.wikipedia.org/wiki/Hubble_Space_Telescope");
+
+            URL_Add("James Webb Space Telescope", "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope");
+
+            URL_Add("Nancy Grace Roman Space Telescope", "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope");
+
+            URL_Add("Very Large Telescope", "https://en.wikipedia.org/wiki/Very_Large_Telescope");
+
+            URL_Add("Dobsonian telescope", "https://en.wikipedia.org/wiki/Dobsonian_telescope");
+
+            URL_Add("Event Horizon Telescope", "https://en.wikipedia.org/wiki/Event_Horizon_Telescope");
+
+            URL_Add("ELT", "https://en.wikipedia.org/wiki/Emergency_position-indicating_radiobeacon#Timeline_of_ELT_development"); // Old: <https://en.wikipedia.org/wiki/Emergency_position-indicating_radiobeacon_station>
+
+            URL_Add("Schmidt–Cassegrain", "https://en.wikipedia.org/wiki/Schmidt%E2%80%93Cassegrain_telescope");
+
+            URL_Add("migraines", "https://en.wiktionary.org/wiki/migraine#Noun");
+
+            URL_Add("with a grain of salt", "https://en.wiktionary.org/wiki/with_a_grain_of_salt#Adverb");
+
+            URL_Add("fine-grained", "https://en.wiktionary.org/wiki/fine-grained#Adjective");
+
+            URL_Add("coarse-grained", "https://en.wiktionary.org/wiki/coarse-grained#Adjective");
+
+            URL_Add("course", "https://en.wiktionary.org/wiki/course#Noun");
+
+            URL_Add("due course", "https://en.wiktionary.org/wiki/due_course#Noun");
+
+            URL_Add("run its course", "https://en.wiktionary.org/wiki/run_its_course#Verb");
+
+            URL_Add("run", "https://en.wiktionary.org/wiki/run#Verb");
+
+            URL_Add("runs", "https://en.wiktionary.org/wiki/run#Verb");
+
+            URL_Add("running", "https://en.wiktionary.org/wiki/running#Verb");
+
+            URL_Add("ran", "https://en.wiktionary.org/wiki/run#Verb");
+
+            URL_Add("runnable", "https://en.wiktionary.org/wiki/runnable#Adjective");
+
+            URL_Add("runner", "https://en.wiktionary.org/wiki/runner#Noun");
+
+            URL_Add("runner-up", "https://en.wiktionary.org/wiki/runner-up#Noun");
+
+            URL_Add("runaway", "https://en.wiktionary.org/wiki/runaway#Noun");
+
+            URL_Add("rundown", "https://en.wiktionary.org/wiki/rundown#Noun");
+
+            URL_Add("run-of-the-mill", "https://en.wiktionary.org/wiki/run-of-the-mill#Adjective");
+
+            URL_Add("run time", "https://en.wiktionary.org/wiki/run_time#Noun");
+
+            URL_Add("at runtime", "https://en.wikipedia.org/wiki/Runtime_(program_lifecycle_phase)");
+
+            URL_Add("up and running", "https://en.wiktionary.org/wiki/up_and_running#Adjective");
+
+            URL_Add("run times", "https://en.wiktionary.org/wiki/run_time#Noun");
+
+            URL_Add("run-on sentence", "https://en.wikipedia.org/wiki/Sentence_clause_structure#Run-on_sentences"); // Old: <https://en.wikipedia.org/wiki/Sentence_clause_structure#Run-on_(fused)_sentences>
+
+            URL_Add("autorun", "https://en.wiktionary.org/wiki/autorun#Verb");
+
+            URL_Add("rerouted", "https://en.wiktionary.org/wiki/reroute#Verb");
+
+            URL_Add("rerun", "https://en.wiktionary.org/wiki/rerun#Verb");
+
+            URL_Add("rerunning", "https://en.wiktionary.org/wiki/rerun#Verb");
+
+            URL_Add("reran", "https://en.wiktionary.org/wiki/rerun#Verb");
+
+            URL_Add("reruns", "https://en.wiktionary.org/wiki/rerun#Noun");
+
+            URL_Add("HM-10", "https://people.ece.cornell.edu/land/courses/ece4760/PIC32/uart/HM10/DSD%20TECH%20HM-10%20datasheet.pdf");
+
+            URL_Add("LIR", "https://web.eecs.umich.edu/~mahlke/courses/483f06/lectures/483L17.pdf");
+
+            URL_Add("development team", "https://www.coursera.org/articles/what-is-development-team");
+
+            URL_Add("VLIR", "https://www.ida.liu.se/~chrke55/courses/ACC/PDF-2012/F1-Multilevel-IR.pdf");
+
+            URL_Add("massive", "https://en.wiktionary.org/wiki/massive#Adjective");
+
+            URL_Add("OpenCourseWare", "https://en.wikipedia.org/wiki/OpenCourseWare");
+
+            URL_Add("massive open online course", "https://en.wikipedia.org/wiki/Massive_open_online_course");
+
+            URL_Add("massively multiplayer online game", "https://en.wikipedia.org/wiki/Massively_multiplayer_online_game");
+
+            URL_Add("massively multiplayer online role-playing game", "https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game");
+
+            URL_Add("Coursera", "https://en.wikipedia.org/wiki/Coursera");
+
+            URL_Add("Discourse", "https://en.wikipedia.org/wiki/Discourse_%28software%29");
+
+            URL_Add("Landau and Lifshitz (text book)", "https://en.wikipedia.org/wiki/Course_of_Theoretical_Physics");
+
+            URL_Add("caring", "https://en.wiktionary.org/wiki/care#Verb");
+
+            URL_Add("careful", "https://en.wiktionary.org/wiki/careful#Adjective");
+
+            URL_Add("carefully", "https://en.wiktionary.org/wiki/carefully#Adverb");
+
+            URL_Add("caretaking", "https://en.wiktionary.org/wiki/caretaking#Noun");
+
+            URL_Add("career", "https://en.wiktionary.org/wiki/career#Noun");
+
+            URL_Add("career-limiting move", "https://en.wiktionary.org/wiki/career-limiting_move#Noun");
+
+            URL_Add("Advanced SystemCare", "https://id.wikipedia.org/wiki/Advanced_SystemCare");
 
             // ========================================================
             // BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB   A marker...
@@ -171566,8 +171572,6 @@ namespace OverflowHelper.core
 
             URL_Add("Azure Kubernetes Service_", "https://docs.microsoft.com/en-us/azure/aks/intro-kubernetes");
 
-            URL_Add("cause_", "https://en.wiktionary.org/wiki/cause#Verb");
-
             URL_Add("International Baccalaureate_", "https://en.wikipedia.org/wiki/International_Baccalaureate");
 
             URL_Add("IOTA_", "https://en.wikipedia.org/wiki/IOTA_(technology%29");
@@ -173280,8 +173284,6 @@ namespace OverflowHelper.core
 
             URL_Add("maximum_", "https://en.wiktionary.org/wiki/maximum#Adjective");
 
-            URL_Add("caused_", "https://en.wiktionary.org/wiki/cause#Verb");
-
             URL_Add("stem_", "https://en.wiktionary.org/wiki/stem#Noun");
 
             URL_Add("molecular orbital_", "https://en.wikipedia.org/wiki/Molecular_orbital");
@@ -173451,8 +173453,6 @@ namespace OverflowHelper.core
             URL_Add("shock_", "https://en.wiktionary.org/wiki/shock#Noun");
 
             URL_Add("more_", "https://en.wiktionary.org/wiki/more#Determiner");
-
-            URL_Add("care_", "https://en.wiktionary.org/wiki/care#Verb");
 
             URL_Add("fire_", "https://en.wiktionary.org/wiki/fire#Noun");
 
@@ -173633,10 +173633,6 @@ namespace OverflowHelper.core
             URL_Add("Pakistan International Airlines_", "https://en.wikipedia.org/wiki/Pakistan_International_Airlines");
 
             URL_Add("Delta Air Lines_", "https://en.wikipedia.org/wiki/Delta_Air_Lines");
-
-            URL_Add("root cause analysis_", "https://en.wikipedia.org/wiki/Root_cause_analysis#Systems_analysis");
-
-            URL_Add("root certificate_", "https://en.wikipedia.org/wiki/Root_certificate");
 
             URL_Add("complement_", "https://en.wiktionary.org/wiki/complement#Noun");
 
@@ -176239,6 +176235,16 @@ namespace OverflowHelper.core
             URL_Add("EFI system partition_", "https://en.wikipedia.org/wiki/EFI_system_partition");
 
             URL_Add("Parted_", "https://en.wikipedia.org/wiki/GNU_Parted");
+
+            URL_Add("cause_", "https://en.wiktionary.org/wiki/cause#Verb");
+
+            URL_Add("caused_", "https://en.wiktionary.org/wiki/cause#Verb");
+
+            URL_Add("root cause analysis_", "https://en.wikipedia.org/wiki/Root_cause_analysis#Systems_analysis");
+
+            URL_Add("root certificate_", "https://en.wikipedia.org/wiki/Root_certificate");
+
+            URL_Add("care_", "https://en.wiktionary.org/wiki/care#Verb");
 
         } //addLookupData_alternativeWordSet()
 
@@ -181428,13 +181434,13 @@ namespace OverflowHelper.core
             correctionAdd("offcourse__", "of course__");
             correctionAdd("of-course__", "of course__");
             correctionAdd("OF-COURSE__", "of course__");
-            correctionAdd("Of coarse__", "of course__");
-            correctionAdd("of coarse__", "of course__");
             correctionAdd("Of course__", "of course__");
             correctionAdd("OF course__", "of course__");
             correctionAdd("Of-course__", "of course__");
             correctionAdd("of yourse__", "of course__");
             correctionAdd("Of Course__", "of course__");
+            correctionAdd("Of coarse__", "of course__");
+            correctionAdd("of coarse__", "of course__");
             correctionAdd("Of couse__", "of course__");
             correctionAdd("of couse__", "of course__");
             correctionAdd("offcouse__", "of course__");
@@ -182226,8 +182232,6 @@ namespace OverflowHelper.core
             URL_Add("SOP__", "https://en.wikipedia.org/wiki/Small_outline_integrated_circuit#SOP_(JEITA/EIAJ)");
 
             URL_Add("thanks in advance__", "https://meta.stackexchange.com/questions/2950/should-hi-thanks-taglines-and-salutations-be-removed-from-posts");
-
-            URL_Add("of course__", "https://en.wiktionary.org/wiki/of_course#Adverb");
 
             URL_Add("moustache__", "https://en.wiktionary.org/wiki/moustache#Noun");
 
@@ -183202,6 +183206,8 @@ namespace OverflowHelper.core
             URL_Add("Ode an die Freude__", "https://www.youtube.com/watch?v=kbJcQYVtZMo");
 
             URL_Add("GNU parallel__", "https://en.wikipedia.org/wiki/GNU_parallel");
+
+            URL_Add("of course__", "https://en.wiktionary.org/wiki/of_course#Adverb");
 
         } //addLookupData_alternativeWordSet2()
 
@@ -186159,8 +186165,6 @@ namespace OverflowHelper.core
 
             URL_Add("room owner (RO - chat)___", "https://en.wikipedia.org/wiki/Online_chat");
 
-            URL_Add("par for the course___", "https://en.wiktionary.org/wiki/par_for_the_course#Adjective");
-
             URL_Add("isopropyl alcohol___", "https://en.wikipedia.org/wiki/Isopropyl_alcohol");
 
             URL_Add("post scriptum___", "https://en.wiktionary.org/wiki/PS#Alternative_forms");
@@ -186176,8 +186180,6 @@ namespace OverflowHelper.core
             URL_Add("notebook computer___", "https://en.wikipedia.org/wiki/Notebook_computer");
 
             URL_Add("gravitational wave___", "https://en.wikipedia.org/wiki/Gravitational_wave");
-
-            URL_Add("caret___", "https://en.wikipedia.org/wiki/Caret");
 
             URL_Add("Master of Arts___", "https://en.wikipedia.org/wiki/Master_of_Arts");
 
@@ -186604,6 +186606,10 @@ namespace OverflowHelper.core
             URL_Add("Interactive Connectivity Establishment___", "https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment");
 
             URL_Add("euro___", "https://en.wiktionary.org/wiki/euro#Noun");
+
+            URL_Add("par for the course___", "https://en.wiktionary.org/wiki/par_for_the_course#Adjective");
+
+            URL_Add("caret___", "https://en.wikipedia.org/wiki/Caret");
 
         } //addLookupData_alternativeWordSet3()
 
@@ -189084,8 +189090,6 @@ namespace OverflowHelper.core
 
             URL_Add("24 days 20 hours 31 minutes 23.647 seconds as milliseconds____", "https://docs.arduino.cc/language-reference/en/functions/time/millis/");
 
-            URL_Add("^____", "https://en.wiktionary.org/wiki/caret#Noun");
-
             URL_Add("west____", "https://en.wiktionary.org/wiki/west#Noun");
 
             URL_Add("high school____", "https://en.wikipedia.org/wiki/High_school_(North_America)");
@@ -189206,8 +189210,6 @@ namespace OverflowHelper.core
 
             URL_Add("Lemokey Launcher____", "https://www.reddit.com/r/Keychron/comments/1buwibx/comment/kxx3kt0/");
 
-            URL_Add("par for the course is resetting to factory defaults and reflashing the keyboard firmware____", "https://www.reddit.com/r/Keychron/comments/1h33l08/comment/lzozkuo/");
-
             URL_Add("disabled Via by default____", "https://www.reddit.com/r/olkb/comments/1ezxvwt/comment/lkhpen0/");
 
             URL_Add("Keychron____", "https://deskthority.net/wiki/Keychron");
@@ -189273,6 +189275,10 @@ namespace OverflowHelper.core
             URL_Add("ask____", "https://en.wiktionary.org/wiki/ask#Verb");
 
             URL_Add("sleep on it____", "https://en.wiktionary.org/wiki/sleep_on#Verb");
+
+            URL_Add("par for the course is resetting to factory defaults and reflashing the keyboard firmware____", "https://www.reddit.com/r/Keychron/comments/1h33l08/comment/lzozkuo/");
+
+            URL_Add("^____", "https://en.wiktionary.org/wiki/caret#Noun");
 
         } //addLookupData_alternativeWordSet4()
 
@@ -189400,7 +189406,12 @@ namespace OverflowHelper.core
             correctionAdd("SXSE_____", "Space Exploration (Stack Exchange site)_____");
             correctionAdd("SX_____", "Space Exploration (Stack Exchange site)_____");
 
+            // Note: It is at this high alternatively word set, because
+            //       "course" is used in every word set below it...
+            // 
             correctionAdd("course_____", "coarse_____");
+            correctionAdd("Corse_____", "coarse_____");
+            correctionAdd("corse_____", "coarse_____");
 
             // Alternative URLs:
             //
@@ -190621,8 +190632,6 @@ namespace OverflowHelper.core
 
             URL_Add("non-US backslash key_____", "https://github.com/qmk/qmk_firmware/blob/master/docs/keycodes.md#basic-keycodes-basic-keycodes");
 
-            URL_Add("coarse_____", "https://en.wiktionary.org/wiki/coarse#Adjective");
-
             URL_Add("read_____", "https://en.wiktionary.org/wiki/read#Verb");
 
             URL_Add("Git branch \"bluetooth_playground\" in Keychron's fork_____", "https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/k10_pro");
@@ -190650,6 +190659,8 @@ namespace OverflowHelper.core
             URL_Add("red blink of death_____", "https://www.reddit.com/r/Keychron/comments/1rsc5qp/comment/oa91ndl/");
 
             URL_Add("window_____", "https://en.wikipedia.org/wiki/Suspicious_Russia-related_deaths_since_2022");
+
+            URL_Add("coarse_____", "https://en.wiktionary.org/wiki/coarse#Adjective");
 
             URL_Add("&nbsp;K_____", "https://en.wikipedia.org/wiki/Kelvin");
 
@@ -191373,8 +191384,6 @@ namespace OverflowHelper.core
 
             URL_Add("compiling from source (branch \"wireless_playground\")______", "https://www.reddit.com/r/Keychron/comments/1ldmxo3/comment/myadkic/");
 
-            URL_Add("par for the course steps for HE (Hall effect switch) keyboards______", "https://www.reddit.com/r/Keychron/comments/1pisxi9/comment/nt8mmi3/");
-
             URL_Add("increase the number of macros and increase the space for Via macros______", "https://www.reddit.com/r/macro_pads/comments/1ge7cbi/comment/lu9jlcy/");
 
             URL_Add("\\______", "https://en.wikipedia.org/wiki/Backslash");
@@ -191404,6 +191413,8 @@ namespace OverflowHelper.core
             URL_Add("on______", "https://en.wiktionary.org/wiki/on#Preposition");
 
             URL_Add("to______", "https://en.wiktionary.org/wiki/to#Particle");
+
+            URL_Add("par for the course steps for HE (Hall effect switch) keyboards______", "https://www.reddit.com/r/Keychron/comments/1pisxi9/comment/nt8mmi3/");
 
         } //addLookupData_alternativeWordSet6()
 
